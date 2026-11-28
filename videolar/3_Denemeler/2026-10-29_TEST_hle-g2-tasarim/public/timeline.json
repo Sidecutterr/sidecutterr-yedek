@@ -1,0 +1,645 @@
+{
+ "total": 43.869,
+ "lines": [
+  {
+   "part": 1,
+   "text": "Temmuzda MSI'\u0131 kazanan HLE, bu gece Worlds'ten elenebilir.",
+   "start": 0.213,
+   "end": 3.231,
+   "words": [
+    {
+     "text": "Temmuzda",
+     "start": 0.213,
+     "end": 0.513
+    },
+    {
+     "text": "MSI'\u0131",
+     "start": 0.427,
+     "end": 0.64
+    },
+    {
+     "text": "kazanan",
+     "start": 0.64,
+     "end": 1.06
+    },
+    {
+     "text": "HLE,",
+     "start": 1.24,
+     "end": 1.42
+    },
+    {
+     "text": "bu",
+     "start": 1.42,
+     "end": 1.66
+    },
+    {
+     "text": "gece",
+     "start": 1.66,
+     "end": 1.86
+    },
+    {
+     "text": "Worlds'ten",
+     "start": 2.395,
+     "end": 2.695
+    },
+    {
+     "text": "elenebilir.",
+     "start": 2.931,
+     "end": 3.231
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "text": "\u00d6nce saat on birde Team Liquid ile LOS var. Kuzey Amerika ile Brezilya kar\u015f\u0131 kar\u015f\u0131ya.",
+   "start": 3.613,
+   "end": 8.413,
+   "words": [
+    {
+     "text": "\u00d6nce",
+     "start": 3.613,
+     "end": 3.933
+    },
+    {
+     "text": "saat",
+     "start": 3.933,
+     "end": 4.133
+    },
+    {
+     "text": "on",
+     "start": 4.408,
+     "end": 4.708
+    },
+    {
+     "text": "birde",
+     "start": 4.683,
+     "end": 4.983
+    },
+    {
+     "text": "Team",
+     "start": 4.958,
+     "end": 5.258
+    },
+    {
+     "text": "Liquid",
+     "start": 5.233,
+     "end": 5.533
+    },
+    {
+     "text": "ile",
+     "start": 5.508,
+     "end": 5.808
+    },
+    {
+     "text": "LOS",
+     "start": 5.783,
+     "end": 6.083
+    },
+    {
+     "text": "var.",
+     "start": 6.058,
+     "end": 6.333
+    },
+    {
+     "text": "Kuzey",
+     "start": 6.333,
+     "end": 6.593
+    },
+    {
+     "text": "Amerika",
+     "start": 6.593,
+     "end": 6.793
+    },
+    {
+     "text": "ile",
+     "start": 6.793,
+     "end": 7.153
+    },
+    {
+     "text": "Brezilya",
+     "start": 7.153,
+     "end": 7.653
+    },
+    {
+     "text": "kar\u015f\u0131",
+     "start": 7.653,
+     "end": 7.893
+    },
+    {
+     "text": "kar\u015f\u0131ya.",
+     "start": 7.893,
+     "end": 8.413
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "text": "\u0130kisi de bir galibiyet, iki ma\u011flubiyette. Kaybeden, turnuvaya veda ediyor.",
+   "start": 8.893,
+   "end": 12.673,
+   "words": [
+    {
+     "text": "\u0130kisi",
+     "start": 8.893,
+     "end": 9.173
+    },
+    {
+     "text": "de",
+     "start": 9.173,
+     "end": 9.313
+    },
+    {
+     "text": "bir",
+     "start": 9.313,
+     "end": 9.513
+    },
+    {
+     "text": "galibiyet,",
+     "start": 9.513,
+     "end": 9.953
+    },
+    {
+     "text": "iki",
+     "start": 10.093,
+     "end": 10.233
+    },
+    {
+     "text": "ma\u011flubiyette.",
+     "start": 10.233,
+     "end": 10.793
+    },
+    {
+     "text": "Kaybeden,",
+     "start": 11.073,
+     "end": 11.573
+    },
+    {
+     "text": "turnuvaya",
+     "start": 11.813,
+     "end": 12.053
+    },
+    {
+     "text": "veda",
+     "start": 12.053,
+     "end": 12.373
+    },
+    {
+     "text": "ediyor.",
+     "start": 12.373,
+     "end": 12.673
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "text": "Ve gecenin b\u00fcy\u00fck ma\u00e7\u0131, saat ikide G2 ile HLE.",
+   "start": 13.273,
+   "end": 16.226,
+   "words": [
+    {
+     "text": "Ve",
+     "start": 13.273,
+     "end": 13.373
+    },
+    {
+     "text": "gecenin",
+     "start": 13.373,
+     "end": 13.773
+    },
+    {
+     "text": "b\u00fcy\u00fck",
+     "start": 13.773,
+     "end": 13.953
+    },
+    {
+     "text": "ma\u00e7\u0131,",
+     "start": 14.143,
+     "end": 14.333
+    },
+    {
+     "text": "saat",
+     "start": 14.333,
+     "end": 14.653
+    },
+    {
+     "text": "ikide",
+     "start": 14.853,
+     "end": 15.053
+    },
+    {
+     "text": "G2",
+     "start": 15.053,
+     "end": 15.393
+    },
+    {
+     "text": "ile",
+     "start": 15.393,
+     "end": 15.613
+    },
+    {
+     "text": "HLE.",
+     "start": 15.926,
+     "end": 16.226
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "text": "HLE, d\u00fcnya g\u00fc\u00e7 s\u0131ralamas\u0131nda ikinci. Ama burada sadece TES'i yendi; Gen.G'ye ve iG'ye kaybetti.",
+   "start": 16.24,
+   "end": 21.413,
+   "words": [
+    {
+     "text": "HLE,",
+     "start": 16.24,
+     "end": 16.54
+    },
+    {
+     "text": "d\u00fcnya",
+     "start": 16.553,
+     "end": 16.913
+    },
+    {
+     "text": "g\u00fc\u00e7",
+     "start": 16.913,
+     "end": 17.093
+    },
+    {
+     "text": "s\u0131ralamas\u0131nda",
+     "start": 17.093,
+     "end": 17.773
+    },
+    {
+     "text": "ikinci.",
+     "start": 17.773,
+     "end": 18.213
+    },
+    {
+     "text": "Ama",
+     "start": 18.553,
+     "end": 18.673
+    },
+    {
+     "text": "burada",
+     "start": 18.673,
+     "end": 18.913
+    },
+    {
+     "text": "sadece",
+     "start": 18.913,
+     "end": 19.253
+    },
+    {
+     "text": "TES'i",
+     "start": 19.253,
+     "end": 19.793
+    },
+    {
+     "text": "yendi;",
+     "start": 19.793,
+     "end": 20.033
+    },
+    {
+     "text": "Gen.G'ye",
+     "start": 20.303,
+     "end": 20.573
+    },
+    {
+     "text": "ve",
+     "start": 20.573,
+     "end": 20.733
+    },
+    {
+     "text": "iG'ye",
+     "start": 20.853,
+     "end": 20.973
+    },
+    {
+     "text": "kaybetti.",
+     "start": 20.973,
+     "end": 21.413
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "text": "Kar\u015f\u0131s\u0131ndaki G2 ise Avrupa \u015fampiyonu olarak geldi. O da bir galibiyet, iki ma\u011flubiyette.",
+   "start": 21.993,
+   "end": 26.693,
+   "words": [
+    {
+     "text": "Kar\u015f\u0131s\u0131ndaki",
+     "start": 21.993,
+     "end": 22.553
+    },
+    {
+     "text": "G2",
+     "start": 22.553,
+     "end": 22.953
+    },
+    {
+     "text": "ise",
+     "start": 22.953,
+     "end": 23.213
+    },
+    {
+     "text": "Avrupa",
+     "start": 23.213,
+     "end": 23.613
+    },
+    {
+     "text": "\u015fampiyonu",
+     "start": 23.613,
+     "end": 24.153
+    },
+    {
+     "text": "olarak",
+     "start": 24.153,
+     "end": 24.293
+    },
+    {
+     "text": "geldi.",
+     "start": 24.293,
+     "end": 24.653
+    },
+    {
+     "text": "O",
+     "start": 24.993,
+     "end": 25.093
+    },
+    {
+     "text": "da",
+     "start": 25.093,
+     "end": 25.213
+    },
+    {
+     "text": "bir",
+     "start": 25.213,
+     "end": 25.353
+    },
+    {
+     "text": "galibiyet,",
+     "start": 25.353,
+     "end": 25.833
+    },
+    {
+     "text": "iki",
+     "start": 25.963,
+     "end": 26.093
+    },
+    {
+     "text": "ma\u011flubiyette.",
+     "start": 26.093,
+     "end": 26.693
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "text": "\u0130\u015fin ilgin\u00e7 yan\u0131 \u015fu: bu iki tak\u0131m MSI'da da kar\u015f\u0131la\u015fm\u0131\u015ft\u0131 ve HLE, G2'yi \u00fc\u00e7 s\u0131f\u0131r yenmi\u015fti.",
+   "start": 27.193,
+   "end": 32.266,
+   "words": [
+    {
+     "text": "\u0130\u015fin",
+     "start": 27.193,
+     "end": 27.493
+    },
+    {
+     "text": "ilgin\u00e7",
+     "start": 27.493,
+     "end": 27.893
+    },
+    {
+     "text": "yan\u0131",
+     "start": 28.113,
+     "end": 28.413
+    },
+    {
+     "text": "\u015fu:",
+     "start": 28.333,
+     "end": 28.553
+    },
+    {
+     "text": "bu",
+     "start": 28.553,
+     "end": 28.613
+    },
+    {
+     "text": "iki",
+     "start": 28.613,
+     "end": 28.773
+    },
+    {
+     "text": "tak\u0131m",
+     "start": 28.773,
+     "end": 29.113
+    },
+    {
+     "text": "MSI'da",
+     "start": 29.213,
+     "end": 29.413
+    },
+    {
+     "text": "da",
+     "start": 29.313,
+     "end": 29.413
+    },
+    {
+     "text": "kar\u015f\u0131la\u015fm\u0131\u015ft\u0131",
+     "start": 29.413,
+     "end": 30.313
+    },
+    {
+     "text": "ve",
+     "start": 30.313,
+     "end": 30.433
+    },
+    {
+     "text": "HLE,",
+     "start": 30.74,
+     "end": 31.04
+    },
+    {
+     "text": "G2'yi",
+     "start": 31.046,
+     "end": 31.346
+    },
+    {
+     "text": "\u00fc\u00e7",
+     "start": 31.353,
+     "end": 31.653
+    },
+    {
+     "text": "s\u0131f\u0131r",
+     "start": 31.66,
+     "end": 31.96
+    },
+    {
+     "text": "yenmi\u015fti.",
+     "start": 31.966,
+     "end": 32.266
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "text": "Seri \u00fc\u00e7 ma\u00e7 \u00fczerinden. Kazanan yoluna devam ediyor, kaybeden evine d\u00f6n\u00fcyor.",
+   "start": 32.273,
+   "end": 36.853,
+   "words": [
+    {
+     "text": "Seri",
+     "start": 32.273,
+     "end": 33.133
+    },
+    {
+     "text": "\u00fc\u00e7",
+     "start": 33.223,
+     "end": 33.313
+    },
+    {
+     "text": "ma\u00e7",
+     "start": 33.313,
+     "end": 33.593
+    },
+    {
+     "text": "\u00fczerinden.",
+     "start": 33.843,
+     "end": 34.093
+    },
+    {
+     "text": "Kazanan",
+     "start": 34.093,
+     "end": 34.673
+    },
+    {
+     "text": "yoluna",
+     "start": 34.673,
+     "end": 35.013
+    },
+    {
+     "text": "devam",
+     "start": 35.013,
+     "end": 35.213
+    },
+    {
+     "text": "ediyor,",
+     "start": 35.213,
+     "end": 35.573
+    },
+    {
+     "text": "kaybeden",
+     "start": 35.793,
+     "end": 36.253
+    },
+    {
+     "text": "evine",
+     "start": 36.253,
+     "end": 36.553
+    },
+    {
+     "text": "d\u00f6n\u00fcyor.",
+     "start": 36.553,
+     "end": 36.853
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "text": "Sizce HLE bu geceyi atlat\u0131r m\u0131, yoksa G2 r\u00f6van\u015f\u0131 al\u0131r m\u0131? Yorumlara yaz\u0131n.",
+   "start": 37.587,
+   "end": 41.907,
+   "words": [
+    {
+     "text": "Sizce",
+     "start": 37.587,
+     "end": 38.027
+    },
+    {
+     "text": "HLE",
+     "start": 38.137,
+     "end": 38.247
+    },
+    {
+     "text": "bu",
+     "start": 38.247,
+     "end": 38.447
+    },
+    {
+     "text": "geceyi",
+     "start": 38.447,
+     "end": 38.827
+    },
+    {
+     "text": "atlat\u0131r",
+     "start": 38.827,
+     "end": 39.267
+    },
+    {
+     "text": "m\u0131,",
+     "start": 39.267,
+     "end": 39.387
+    },
+    {
+     "text": "yoksa",
+     "start": 39.507,
+     "end": 39.847
+    },
+    {
+     "text": "G2",
+     "start": 39.847,
+     "end": 40.167
+    },
+    {
+     "text": "r\u00f6van\u015f\u0131",
+     "start": 40.381,
+     "end": 40.681
+    },
+    {
+     "text": "al\u0131r",
+     "start": 40.594,
+     "end": 40.807
+    },
+    {
+     "text": "m\u0131?",
+     "start": 40.807,
+     "end": 40.947
+    },
+    {
+     "text": "Yorumlara",
+     "start": 41.047,
+     "end": 41.487
+    },
+    {
+     "text": "yaz\u0131n.",
+     "start": 41.487,
+     "end": 41.907
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "text": "Takip etmeyi unutmay\u0131n.",
+   "start": 42.207,
+   "end": 43.347,
+   "words": [
+    {
+     "text": "Takip",
+     "start": 42.207,
+     "end": 42.587
+    },
+    {
+     "text": "etmeyi",
+     "start": 42.587,
+     "end": 42.947
+    },
+    {
+     "text": "unutmay\u0131n.",
+     "start": 42.947,
+     "end": 43.347
+    }
+   ]
+  }
+ ]
+}

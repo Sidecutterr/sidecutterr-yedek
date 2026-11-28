@@ -1,0 +1,19 @@
+# Short · 26.21 zayıflayan şampiyonlar · liste: Riot özet görseli (yama_notu/gorsel/26-21_tr_ozet.png) · sayılar: Kanal/yama_26.21.md
+# Satır 0 giriş, sonra şampiyon başına bir satır (Locke iki satır), src/Kisa.tsx CHAMPS sırası, sonra soru ve takip.
+# Yetenekler açık söylenir: "Q yeteneği", "pasifi", R için "ultisi". Final: ElevenLabs 1.2 + atempo 1.0417 = 1.25.
+===1
+Arkadaşlar, yirmi altı yirmi bir yamasında on bir şampiyon zayıfladı, hızlıca bakalım.
+Caitlyn aylardır çok seçiliyordu. Pasifi Tam Kafadan zayıfladı, buna karşılık Q yeteneği Piltover Silahı erken oyunda daha çok vuruyor.
+Jinx'in saldırı gücü büyümesi ve canı biraz azaldı.
+Lee Sin'in W yeteneği bir saniye geç doluyor, ultisinin hasarı düştü, E yeteneğindeki bir hata da düzeltildi.
+Locke'ta mana tarafı kısılmış, W yeteneğinin mana bedeli arttı, erken seviyede depoladığı gri can da azaldı.
+Karşılığında W yeteneğinin depoladığı can ve E yeteneğinin hasarı arttı, Q yeteneğinin yük iadesi de yeniden ayarlandı.
+Nidalee'nin W yeteneği daha az vuruyor, E yeteneğinin saldırı hızı düştü, Q yeteneğindeki bir hata da düzeltildi.
+Qiyana'nın Q yeteneğinde daha önce gelen güçlendirmenin bir kısmı geri alındı.
+Rammus'un W yeteneği Tortop artık daha az zırh ve büyü direnci veriyor.
+Tristana'nın Q yeteneği ilk seviyelerde daha az saldırı hızı veriyor.
+Viktor biraz yavaşladı, Q yeteneğinin kalkanı da azaldı.
+Wukong ormanda zayıfladı, pasifindeki zırh azaldı ama can yenilenmesi arttı.
+Yone'nin Q yeteneğinin hasar oranı biraz düştü.
+Sizin oynadığınız şampiyon bu listede mi? Değişikliği nasıl buldunuz, yorumlara yazın.
+Takip etmeyi unutmayın!

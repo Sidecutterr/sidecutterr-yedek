@@ -1,0 +1,61 @@
+{
+ "iddialar": [
+  {
+   "satir": 4,
+   "cumle": "2026'da bilgisayar neden bu kadar pahalı?",
+   "kaynak": "",
+   "durum": "görüş",
+   "not": "Kanca sorusu; cevabı sonraki satırlarda kaynaklı."
+  },
+  {
+   "satir": 5,
+   "cumle": "Popüler bir 32 gigabaytlık RAM kiti, tek başına net asgari ücretin 1,5 katından pahalı.",
+   "kaynak": "https://www.akakce.com/ram/en-ucuz-kingston-beast-rgb-32-gb-2x16-6000-mhz-cl30-kf560c30bbeak2-32tr-ddr5-fiyati,931280187.html",
+   "durum": "doğru",
+   "not": "Uzun video satır 5/63-64: Akakçe 13.11 en düşük 42.822 TL; net asgari ücret 28.075,50 TL (ÇSGB) → 1,5 kat üstü."
+  },
+  {
+   "satir": 6,
+   "cumle": "Orta seviye bir ekran kartı 6 ayda neredeyse 2 katına çıktı.",
+   "kaynak": "https://www.akakce.com/ekran-karti/en-ucuz-msi-rtx-5060-8g-ventus-2x-oc-g5060-8v2c-128-bit-gddr7-8-gb-fiyati,1049330153.html",
+   "durum": "doğru",
+   "not": "Uzun video satır 6/65: RTX 5060 Mayıs sonu ~18 bin → 19 Kas 32,5 bin TL (+%82)."
+  },
+  {
+   "satir": 7,
+   "cumle": "Suçlu oyunlar değil, yapay zekâ.",
+   "kaynak": "https://www.trendforce.com/presscenter/news/20260930-13258.html",
+   "durum": "doğru",
+   "not": "Uzun video satır 54: TrendForce, kapasite yapay zekâ sunucularına."
+  },
+  {
+   "satir": 8,
+   "cumle": "Bellek fabrikaları önceliği yapay zekâ sunucularına veriyor, rafa daha az RAM kalıyor.",
+   "kaynak": "https://www.trendforce.com/presscenter/news/20260930-13258.html",
+   "durum": "doğru",
+   "not": "Uzun video satır 55-57: TrendForce, üreticiler kapasiteyi sunucu belleğine kaydırıyor; tüketici belleğine az kalıyor."
+  },
+  {
+   "satir": 9,
+   "cumle": "Peki 2027'de düşecek mi? Üreticilerin söyledikleri pek iç açıcı değil.",
+   "kaynak": "https://news.skhynix.com/en/q3-2026-business-results/",
+   "durum": "doğru",
+   "not": "Uzun video satır 60-61, 98-99: SK hynix 2027-28 kapasitesinin yarısından fazlası sözleşmeli; Samsung 2027'de açık büyür; Microsoft 2027 sonbaharına kadar bir kez daha 2 kat; TrendForce 2027'de yüksek kalır. 'Pek iç açıcı değil' = bu açıklamaların özeti."
+  },
+  {
+   "satir": 10,
+   "cumle": "Cevabını ve bu fiyatlarla ne yapmanız gerektiğini YouTube'daki videoda anlattım.",
+   "kaynak": "",
+   "durum": "görüş",
+   "not": "Yönlendirme cümlesi; uzun video bunu anlatıyor (satır 98-113)."
+  },
+  {
+   "satir": 11,
+   "cumle": "Tamamı YouTube kanalımda, takip etmeyi unutma!",
+   "kaynak": "",
+   "durum": "görüş",
+   "not": "Kapanış (K-309)."
+  }
+ ],
+ "gorseller": []
+}

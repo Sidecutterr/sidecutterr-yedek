@@ -1,0 +1,7 @@
+Kapak (2026-11-20): sahne Codex görsel aracı (gpt-6-astra image_gen, maskot referansı sc_sasirma.png) — chatgpt.com yolu denendi, Terra'nın Chrome aracı (node_repl) iki koşuda açılmadı, yedek yol kullanıldı. Talimat kaynak/kapak/istem.txt, sahne kaynak/kapak/sahne.png → public/img/kapak_sahne.png. Yazı Claude: src/Kapak.tsx (Remotion still, Barlow Condensed italik 900) → cikti/kapak/v1.png → 00_SONUC/kapak.jpg. Uzun video: kapak videoya girmez (K-320), sadece YouTube küçük resmi.
+
+v2 A/B (2026-11-21, kullanıcı: "bu videoda maskot kullanmayalım, A/B için 3 kapak 3 başlık"): üç farklı tip, maskotsuz. Sahneler Codex image_gen (kaynak/kapak/istem_A/B/C.txt → sahne_A/B/C.png), yazı Claude (src/Kapak.tsx, Root KapakA/B/C).
+A = kuyumcu vitrini (ekran kartı/RAM/işlemci mücevher gibi) "OYUN PC'Sİ / NEDEN BU KADAR PAHALI?" → kapak.jpg
+B = müzayede sahnesi, kürsüde RGB oyun PC'si + tokmak "RAM VE EKRAN KARTI / FİYATLAR NEDEN PATLADI?" → kapak_B.jpg
+C = yapay zekâ sunucuları masadaki parçaları çekiyor "PC NEDEN PAHALI? / SUÇLU: YAPAY ZEKÂ" → kapak_C.jpg
+Eski maskotlu kapak: calisma/eski_kapak/kapak_maskotlu_v1.jpg

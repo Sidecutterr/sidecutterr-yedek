@@ -1,0 +1,399 @@
+{
+ "total": 26.739,
+ "lines": [
+  {
+   "part": 1,
+   "text": "TCL \u015fampiyonu olmak art\u0131k neden Worlds'e gitmek demek de\u011fil?",
+   "start": 0.2,
+   "end": 3.3,
+   "words": [
+    {
+     "text": "TCL",
+     "start": 0.2,
+     "end": 0.4
+    },
+    {
+     "text": "\u015fampiyonu",
+     "start": 0.4,
+     "end": 0.88
+    },
+    {
+     "text": "olmak",
+     "start": 0.88,
+     "end": 1.14
+    },
+    {
+     "text": "art\u0131k",
+     "start": 1.14,
+     "end": 1.64
+    },
+    {
+     "text": "neden",
+     "start": 1.64,
+     "end": 1.98
+    },
+    {
+     "text": "Worlds'e",
+     "start": 2.23,
+     "end": 2.48
+    },
+    {
+     "text": "gitmek",
+     "start": 2.48,
+     "end": 2.76
+    },
+    {
+     "text": "demek",
+     "start": 2.76,
+     "end": 2.96
+    },
+    {
+     "text": "de\u011fil?",
+     "start": 2.96,
+     "end": 3.3
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Kas\u0131m 2022'de Riot; Avrupa, T\u00fcrkiye ve \u00e7evresini tek b\u00f6lge yapt\u0131: EMEA.",
+   "start": 3.428,
+   "end": 8.727,
+   "words": [
+    {
+     "text": "Kas\u0131m",
+     "start": 3.428,
+     "end": 3.76
+    },
+    {
+     "text": "2022'de",
+     "start": 3.76,
+     "end": 4.72
+    },
+    {
+     "text": "Riot;",
+     "start": 4.72,
+     "end": 5.02
+    },
+    {
+     "text": "Avrupa,",
+     "start": 5.48,
+     "end": 5.88
+    },
+    {
+     "text": "T\u00fcrkiye",
+     "start": 6.18,
+     "end": 6.42
+    },
+    {
+     "text": "ve",
+     "start": 6.42,
+     "end": 6.7
+    },
+    {
+     "text": "\u00e7evresini",
+     "start": 6.7,
+     "end": 7.24
+    },
+    {
+     "text": "tek",
+     "start": 7.24,
+     "end": 7.52
+    },
+    {
+     "text": "b\u00f6lge",
+     "start": 7.52,
+     "end": 7.86
+    },
+    {
+     "text": "yapt\u0131:",
+     "start": 7.86,
+     "end": 8.26
+    },
+    {
+     "text": "EMEA.",
+     "start": 8.358,
+     "end": 8.727
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Eskiden kendi liginin \u015fampiyonu olunca do\u011frudan Worlds biletini al\u0131yordun.",
+   "start": 8.756,
+   "end": 12.576,
+   "words": [
+    {
+     "text": "Eskiden",
+     "start": 8.756,
+     "end": 9.136
+    },
+    {
+     "text": "kendi",
+     "start": 9.136,
+     "end": 9.496
+    },
+    {
+     "text": "liginin",
+     "start": 9.496,
+     "end": 9.836
+    },
+    {
+     "text": "\u015fampiyonu",
+     "start": 9.836,
+     "end": 10.436
+    },
+    {
+     "text": "olunca",
+     "start": 10.436,
+     "end": 10.816
+    },
+    {
+     "text": "do\u011frudan",
+     "start": 10.816,
+     "end": 11.436
+    },
+    {
+     "text": "Worlds",
+     "start": 11.556,
+     "end": 11.676
+    },
+    {
+     "text": "biletini",
+     "start": 11.676,
+     "end": 12.136
+    },
+    {
+     "text": "al\u0131yordun.",
+     "start": 12.136,
+     "end": 12.576
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "\u015eimdi \u015fampiyon olunca bilet de\u011fil, EMEA Masters'a davetiye al\u0131yorsun.",
+   "start": 12.625,
+   "end": 16.464,
+   "words": [
+    {
+     "text": "\u015eimdi",
+     "start": 12.625,
+     "end": 12.845
+    },
+    {
+     "text": "\u015fampiyon",
+     "start": 12.845,
+     "end": 13.345
+    },
+    {
+     "text": "olunca",
+     "start": 13.345,
+     "end": 13.765
+    },
+    {
+     "text": "bilet",
+     "start": 13.765,
+     "end": 14.185
+    },
+    {
+     "text": "de\u011fil,",
+     "start": 14.185,
+     "end": 14.365
+    },
+    {
+     "text": "EMEA",
+     "start": 14.664,
+     "end": 15.164
+    },
+    {
+     "text": "Masters'a",
+     "start": 15.344,
+     "end": 15.524
+    },
+    {
+     "text": "davetiye",
+     "start": 15.524,
+     "end": 16.104
+    },
+    {
+     "text": "al\u0131yorsun.",
+     "start": 16.104,
+     "end": 16.464
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Ve oradan da Worlds'e \u00e7\u0131k\u0131\u015f yok.",
+   "start": 16.624,
+   "end": 18.404,
+   "words": [
+    {
+     "text": "Ve",
+     "start": 16.624,
+     "end": 16.724
+    },
+    {
+     "text": "oradan",
+     "start": 16.724,
+     "end": 17.184
+    },
+    {
+     "text": "da",
+     "start": 17.184,
+     "end": 17.364
+    },
+    {
+     "text": "Worlds'e",
+     "start": 17.604,
+     "end": 17.844
+    },
+    {
+     "text": "\u00e7\u0131k\u0131\u015f",
+     "start": 17.844,
+     "end": 18.184
+    },
+    {
+     "text": "yok.",
+     "start": 18.184,
+     "end": 18.404
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Ama tek su\u00e7lu bu de\u011fil.",
+   "start": 18.577,
+   "end": 19.797,
+   "words": [
+    {
+     "text": "Ama",
+     "start": 18.577,
+     "end": 18.797
+    },
+    {
+     "text": "tek",
+     "start": 18.797,
+     "end": 19.097
+    },
+    {
+     "text": "su\u00e7lu",
+     "start": 19.097,
+     "end": 19.457
+    },
+    {
+     "text": "bu",
+     "start": 19.457,
+     "end": 19.597
+    },
+    {
+     "text": "de\u011fil.",
+     "start": 19.597,
+     "end": 19.797
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Para, izleyici ve oyuncu g\u00f6\u00e7\u00fcn\u00fc de YouTube'daki videoda tek tek anlatt\u0131k.",
+   "start": 20.002,
+   "end": 24.23,
+   "words": [
+    {
+     "text": "Para,",
+     "start": 20.002,
+     "end": 20.222
+    },
+    {
+     "text": "izleyici",
+     "start": 20.51,
+     "end": 21.01
+    },
+    {
+     "text": "ve",
+     "start": 21.01,
+     "end": 21.21
+    },
+    {
+     "text": "oyuncu",
+     "start": 21.21,
+     "end": 21.65
+    },
+    {
+     "text": "g\u00f6\u00e7\u00fcn\u00fc",
+     "start": 21.65,
+     "end": 22.01
+    },
+    {
+     "text": "de",
+     "start": 22.01,
+     "end": 22.17
+    },
+    {
+     "text": "YouTube'daki",
+     "start": 22.17,
+     "end": 22.81
+    },
+    {
+     "text": "videoda",
+     "start": 22.81,
+     "end": 23.19
+    },
+    {
+     "text": "tek",
+     "start": 23.19,
+     "end": 23.47
+    },
+    {
+     "text": "tek",
+     "start": 23.47,
+     "end": 23.67
+    },
+    {
+     "text": "anlatt\u0131k.",
+     "start": 23.67,
+     "end": 24.23
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Tamam\u0131 YouTube kanal\u0131mda, takip etmeyi unutma!",
+   "start": 24.283,
+   "end": 26.576,
+   "words": [
+    {
+     "text": "Tamam\u0131",
+     "start": 24.283,
+     "end": 24.74
+    },
+    {
+     "text": "YouTube",
+     "start": 24.74,
+     "end": 24.96
+    },
+    {
+     "text": "kanal\u0131mda,",
+     "start": 24.96,
+     "end": 25.56
+    },
+    {
+     "text": "takip",
+     "start": 25.676,
+     "end": 25.956
+    },
+    {
+     "text": "etmeyi",
+     "start": 25.956,
+     "end": 26.256
+    },
+    {
+     "text": "unutma!",
+     "start": 26.256,
+     "end": 26.576
+    }
+   ]
+  }
+ ]
+}

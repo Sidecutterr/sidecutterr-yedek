@@ -1,0 +1,129 @@
+{
+ "zaman": "2026-11-23T00:28:04",
+ "tur": "on",
+ "kaynak_mtime": 1795382846.026876,
+ "madde_sayisi": 32,
+ "maddeler": [
+  "G6 Türkçe videoda gömülü altyazı yok (altyazıyı bilerek gösteren demo: kaynağa 'qa:altyazi-demo' yorumu)",
+  "M3 Stok kaynak adı (Pixabay/Pexels) anlatımda ve açıklamada yok (siteyi bilerek anlatan video: metin.txt'de '# qa:stok-adi' yorumu, K-271)",
+  "M4 'Tarayıcıda gezinelim' gibi cümle yok",
+  "S3 Özel adlarda kesme işareti okunuş riski",
+  "G15 Sidecutterr: ekranda ve anlatımda kaynak/site adı yok",
+  "Y6 Sidecutterr açıklamasında kaynak yok",
+  "Y8 Shorts başlığı kısa (en fazla 65 karakter, kullanıcı 2026-10-28)",
+  "Y7 Instagram açıklamasında hashtag var",
+  "M9 Göreli tarih yok ('birkaç gün önce', 'geçen hafta', 'dün')",
+  "M12 Ölçüler ve rakamlar metinde sayıyla ('2,92 milyon', '48', '2,5 kat'), virgülle (K-289)",
+  "M11 Seste duygu etiketi yok, giriş cümlesi ünlemsiz (kullanıcı 2026-10-28)",
+  "G24 Anlatımda geçen her eşya ikonuyla ekranda",
+  "S8 Arka müzik var (kendi müziğimiz, kısık)",
+  "S2 Anlatım sırasında sesli klip yok",
+  "D1 Doğrulama: iddia kaynakları ve görsel eşleşmesi (K-316)",
+  "G37 Sahne geçişi önceki satırın son kelimesi bitmeden başlamıyor (K-292, final ses)",
+  "F3 Shorts süresi ≤ 180 sn",
+  "G1 Fare tıklaması hedefte",
+  "G2 Yazı/görsel kartından taşmıyor, çerçeve dışına çıkmıyor",
+  "G3 Yazılar üst üste binmiyor",
+  "G8 Marka adlarında büyük harf (İ) hatası yok",
+  "G7 Shorts güvenli alanı",
+  "G23 Görsel hiçbir yazının/kartın üstüne binmiyor",
+  "G5 Arka plan klibine/görseline karartma yok",
+  "G20 Yorum kartı tek başına sahne değil (data-qa-yorum)",
+  "G22 Model/şirket kartında gerçek logo (data-qa-model)",
+  "G31 Kısa yazı (≤3 kelime) satıra bölünmüyor",
+  "G32 Etiket bir şeklin kenarına binmiyor (ya içinde ya dışında)",
+  "G33 Büyük panel/pencere 1 sn'den uzun boş kalmıyor",
+  "G34 Görsel duvarının (kolaj) kenarında boş şerit yok",
+  "G22b Marka/model adı geçen kartta logo (işaretsiz kartlar da)",
+  "G19 Neredeyse boş ekran yok (sahne başında 2–3 sn bekleme, tek başlık)"
+ ],
+ "hatalar": [],
+ "uyarilar": [
+  "[S3] Kesme işaretli özel adlar (ElevenLabs farklı okuyabilir, okunuşunu dinlet): YouTube'daki",
+  "[S2] Sesi açık 2 klip var; anlatımla üst üste binmediğini dinleyerek doğrula."
+ ],
+ "bilgiler": [
+  "D1 doğrulama tamam: 8 satır, 0 görsel.",
+  "Sahne sayfaları: 13 kare, 4 sayfa, ~5960 token (eski 320 px özet: 7 kare, ~601 token)"
+ ],
+ "ozetler": [
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-21_SHORT_oyun-pc-pahali\\calisma\\kontrol_sahne_1.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-21_SHORT_oyun-pc-pahali\\calisma\\kontrol_sahne_2.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-21_SHORT_oyun-pc-pahali\\calisma\\kontrol_sahne_3.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-21_SHORT_oyun-pc-pahali\\calisma\\kontrol_sahne_4.jpg"
+ ],
+ "sahne_kareleri": [
+  {
+   "kare": 0,
+   "sn": 0.0,
+   "sayfa": "kontrol_sahne_1.jpg"
+  },
+  {
+   "kare": 75,
+   "sn": 2.5,
+   "sayfa": "kontrol_sahne_1.jpg"
+  },
+  {
+   "kare": 225,
+   "sn": 7.5,
+   "sayfa": "kontrol_sahne_1.jpg"
+  },
+  {
+   "kare": 240,
+   "sn": 8.0,
+   "sayfa": "kontrol_sahne_1.jpg"
+  },
+  {
+   "kare": 345,
+   "sn": 11.5,
+   "sayfa": "kontrol_sahne_2.jpg"
+  },
+  {
+   "kare": 360,
+   "sn": 12.0,
+   "sayfa": "kontrol_sahne_2.jpg"
+  },
+  {
+   "kare": 420,
+   "sn": 14.0,
+   "sayfa": "kontrol_sahne_2.jpg"
+  },
+  {
+   "kare": 555,
+   "sn": 18.5,
+   "sayfa": "kontrol_sahne_2.jpg"
+  },
+  {
+   "kare": 690,
+   "sn": 23.0,
+   "sayfa": "kontrol_sahne_3.jpg"
+  },
+  {
+   "kare": 705,
+   "sn": 23.5,
+   "sayfa": "kontrol_sahne_3.jpg"
+  },
+  {
+   "kare": 825,
+   "sn": 27.5,
+   "sayfa": "kontrol_sahne_3.jpg"
+  },
+  {
+   "kare": 900,
+   "sn": 30.0,
+   "sayfa": "kontrol_sahne_3.jpg"
+  },
+  {
+   "kare": 945,
+   "sn": 31.5,
+   "sayfa": "kontrol_sahne_4.jpg"
+  }
+ ],
+ "token": {
+  "yeni_token": 5960,
+  "eski_token": 601,
+  "kare": 13,
+  "sayfa": 4
+ },
+ "sure_sn": 38
+}

@@ -1,0 +1,9 @@
+﻿# Kaynaklar — Gen.G–IG yarı final önizlemesi (doğrulama 2026-11-07)
+- Maç 7 Kas 16:00 CST = 22:00 UTC = TR 8 Kas 01:00, Bo5, Allen (Teksas): https://www.strafe.com/news/read/ig-eliminate-tes-3-1-at-worlds-2026-return-to-semifinals-after-seven-years/ ; https://www.strafe.com/news/read/worlds-2026-playoffs-bracket-schedule-start-times-and-format/ ; kasa [[Worlds 2026]] (TR saati).
+- TheShy ve Rookie 2018 şampiyonu, IG'ye geri döndüler; IG 3-1 TES (3 Kas); son yarı final 2019, FPX eledi; Wei 3. oyunda Jayce, 4. oyunda Naafiri: strafe (yukarıdaki) ; https://earlygame.com/news/lol/worlds-2026-invictus-gaming-defeat-top-esports-to-reach-the-semifinals
+- Gen.G 3-0 LYON (4 Kas; 32, 27, 33 dk), İsviçre 3-0 (iG 1-0, HLE 1-0, LYON 2-1): https://esports-news.co.uk/2026/11/05/gen-g-sweep-lyon-in-worlds-2026-quarter-final-to-set-up-invictus-gaming-rematch/ ; https://dotesports.com/league-of-legends/news/worlds-2026-knockout-day-2-results
+- 1. tur Gen.G > iG (Bo1, 23 Eki): https://estnn.com/worlds-2026-results-standings-tracker/ ; esports-news (yukarıdaki).
+- "Kâğıt üstünde Gen.G önde" ve "rakibi şaşırtmayı seviyorlar" kanal yorumu; kaynak iddiası değil.
+- Final: 14 Kas 14:00 EST, Barclays Center, Brooklyn = TR 14 Kas 22:00: https://www.strafe.com/news/read/worlds-2026-playoffs-bracket-schedule-start-times-and-format/
+- Ekrandaki "23 EKİM" TR saatiyle de doğru (kontrol 2026-11-07): açılış maçı Gen.G–IG planı 23 Eki 12:00 CDT = 17:00 UTC = TR 20:00; sonuç Gen.G. Bir kaynak o tarihte sıralamanın kesinleşmediğini yazıyor, gün kesin: https://www.altchar.com/guides/lol-worlds-2026-schedule-and-start-times-full-tournament-guide-aNr4t3C7HfxM ; https://insider-gaming.com/lol-worlds-2026-start-times-and-full-schedule-revealed/ ; https://www.invenglobal.com/articles/27638/geng-overwhelms-ig-for-smooth-start-to-swiss-stage
+- FPX logosu: Wikimedia Commons, Kanal/varliklar/takim_logolari/KAYNAK.md.

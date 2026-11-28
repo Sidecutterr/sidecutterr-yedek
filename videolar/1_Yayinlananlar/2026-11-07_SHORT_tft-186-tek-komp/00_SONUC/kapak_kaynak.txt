@@ -1,0 +1,9 @@
+KAPAK: 2026-11-07 ~14:44 TR, chatgpt.com (Terra, tek deneme, Morgana ve Sentinel resmî görselleri referans).
+Fikir: "İlk saniyede TFT": gökte hex tahta, kalkan balonunda chibi Morgana + taş Gözcü, önde küçük efsaneler sevinçle zıplıyor, altınlar ve eşya küreleri; aydınlık, renkli.
+Başlık (Pillow, Segoe UI Black, kalın lacivert kontur): "TFT 18.6" sarı, "MORGANA + GÖZCÜ" beyaz; lacivert hap "%17 BİRİNCİLİK · %53 İLK 4".
+Doğruluk: oranlar metin.txt ile aynı, iki sitenin düşüğüne yuvarlı (18.6, Elmas+, notlar/kaynaklar.md). Yayın öncesi sayılar yeniden bakılmalı (18.6B 11 Kasım); değişirse hap değişir: calisma/kapak/birlestir.py.
+Takım yok, logo yok. Maskot/ampul yok.
+Kontrol: yazılar y 262-663; 3:4 kırpımda (y 240-1680) hepsi okunuyor; harf harf zoom yapıldı; sahnede uydurma yazı yok.
+Çıktı: calisma/kapak/k1.png -> 00_SONUC/kapak.jpg, public/img/kapak.jpg (ilk 4 kare, src/Kisa.tsx HAS_COVER=true, 2026-10-28 Korkabuk yöntemi).
+Prompt: _sistem/arastirma/codex_chrome/kapak_tft.txt
+2026-11-07 gece K-292: sahne %20 yakinlastirildi (yarim kureler kadraj disinda), baslik y 278, 3:4 sinir icinde. calisma/kapak/k2.png.

@@ -1,0 +1,1 @@
+2026-11-02 ~19:50 Studio: 'Videodan seç' penceresinde sadece 3 otomatik kare vardı, kapak karesi yoktu (video 62,6 sn; kullanıcı süre yüzünden olabilir diyor, doğrulanmadı). Bunun yerine Studio > Küçük resim > 00_SONUC/kapak.jpg dosya yükleme > Kaydet; yenileyince doğrulandı.

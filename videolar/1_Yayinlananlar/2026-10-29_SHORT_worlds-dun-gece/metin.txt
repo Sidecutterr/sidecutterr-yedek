@@ -1,0 +1,13 @@
+# Short · Worlds 2026 İsviçre aşaması 4. tur, 28 Ekim gecesi sonuçları. Yayın 29 Ekim 18:30.
+# Sonuçlar doğrulandı (notlar/kaynaklar.md): T1 2-0 Movistar KOI, Invictus Gaming 2-1 LYON.
+# Satır 0 kanca (ünlemsiz), 1-4 bilgi, 5 soru, 6 takip. Sahne sırası src/Short.tsx SCENES.
+===1
+Worlds'te 28 Ekim gecesi çeyrek final için iki seri oynandı.
+===2
+Önce T1 ile Movistar KOI. İkisi de iki galibiyetteydi ve kazanan çeyrek finale çıkacaktı.
+T1 seriyi iki sıfır aldı ve çeyrek finalde. Movistar KOI ise son şansa kaldı.
+Aynı gece LYON ile iG karşılaştı. Seri üçüncü maça gitti ve iG kazandı; o da çeyrek finalde.
+Böylece çeyrek finalde dört takım var: Gen.G, DK, T1 ve iG.
+===3
+Sizce bu yıl Worlds'ü kim alır? Yorumlara yazın.
+Takip etmeyi unutmayın.

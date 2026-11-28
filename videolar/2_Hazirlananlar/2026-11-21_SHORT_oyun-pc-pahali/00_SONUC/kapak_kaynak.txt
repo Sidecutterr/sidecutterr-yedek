@@ -1,0 +1,3 @@
+Kapak: uzun videonun (2026-11-20_UZUN_oyun-pahaliligi) YouTube kapağı public/img/uzun_kapak.jpg — sahne ChatGPT (chatgpt.com) üretimi, yazı Claude.
+Dikey kapak: Remotion'da 9:16'ya kırpıldı (bulanık zemin + karakterli vitrin kısmı), başlık "OYUN PC'Sİ NEDEN BU KADAR PAHALI?" Claude koydu (Barlow Condensed italik).
+Videonun ilk 4 karesi (src/Short.tsx Kapak); 00_SONUC/kapak.jpg = render.py --kare 0.

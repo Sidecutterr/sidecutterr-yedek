@@ -1,0 +1,13 @@
+KAPAK: 2026-11-08 TR, Claude (Pillow, calisma/kapak/kapak.py). ChatGPT/yapay zekâ sahnesi YOK, Chrome açılmadı, kişi fotoğrafı yok.
+Fikir: Valorant marka paletiyle düz renk grafik afiş (Valorant kırmızısı #FF4655 + koyu #0F1923 + kırık beyaz #ECE8E1): üstte soru başlığı ve Yücelik ikonu, sağda kırık beyaz eğik bloğun önünde resmî Jett, solda koyu eğik plakada şartlar, altta 2. eleme kaydı tarihi + resmî VCT Türkiye Kickoff rozeti.
+Ana yazı (Big Shoulders Display Black, lacivert + kırık beyaz, sert lacivert ofset gölge): RÜTBEN / YÜCELİK Mİ?
+Alt yazılar: TÜRKİYE / ELEMESİNE / SEN DE GİREBİLİRSİN; 17+ YAŞ; EN AZ 3 KİŞİ TÜRKİYE'DE; 2. ELEME KAYDI 11–15 KASIM (notlar/kaynaklar.md: Riot 15 Eki Türkiye sayfası + 5 Kas duyurusu; "Yücelik" Riot tr-tr).
+GÖRSELLER (hepsi Riot resmî, videonun public/ klasöründen):
+- Jett: playvalorant.com/en-us/agents (public/riot/jett.jpg); düz arka plan yerelde flood fill ile kesildi.
+- Yücelik 1 ikonu: Riot 5.0 yama notu özet görselinden kırpım (public/riot/yucelik1.png; kaynakta ~95 px, büyütülmüş, hafif yumuşak).
+- VALORANT logotipi: riotgames.com/en/press (public/logo/valorant_logotype_beyaz.png).
+- VCT "TURKIYE KICKOFF" rozeti: valorantesports.com Türkiye elemesi makalesi görselinden (public/logo/vct_turkiye_kickoff.png).
+Lisans: Riot Games resmî basın/oyun görselleri (Riot "Legal Jibber Jabber" hayran içeriği kullanımı); açıklamada atıf yazılmaz.
+Font: Big Shoulders Display 800/900 (Google Fonts, SIL OFL, ücretsiz) calisma/kapak/font/.
+Kontrol: yazılar y 290-1648; 3:4 kırpım calisma/kapak_34.jpg + 00_SONUC/kapak_34_kontrol.txt; harf harf zoom calisma/kapak/z_yazi.jpg.
+Çıktı: 00_SONUC/kapak.jpg, public/img/kapak.jpg (ilk 4 kare, src/Short.tsx HAS_COVER = true). render.py --dikey --kare 0 = kapakla piksel piksel aynı.

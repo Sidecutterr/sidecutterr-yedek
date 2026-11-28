@@ -1,0 +1,2 @@
+Sahne: chatgpt.com (Terra High, codex_chrome, 2026-11-14), talimat _sistem/arastirma/codex_chrome/sc_kapak_turkiye-worlds.txt. Yazı + gerçek Türk bayrağı (Wikimedia Commons SVG): Claude, Remotion still (src/Kapak.tsx).
+9:16 Reels kapağı (17 Kas 2026): 00_SONUC/kapak_916.jpg = aynı ChatGPT sahnesi + Claude yazı/bayrak, Remotion still src/Kapak.tsx Kapak916. IG'de sonradan web'den değişmiyor; kullanıcı telefondan takacak.

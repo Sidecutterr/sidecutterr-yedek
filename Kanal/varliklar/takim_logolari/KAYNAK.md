@@ -1,0 +1,40 @@
+# Takım logoları (Sidecutterr espor Shorts)
+- hle.svg, dk.svg, geng.svg, ig.png: Wikimedia Commons (29 Eki).
+- tl.png (Team Liquid 2024), g2.png (G2 Esports 2020), los.png (LOS, Brezilya), tes.png (Top Esports): Liquipedia commons (liquipedia.net/commons, takım sayfasındaki logo, 600 px), 2026-10-29.
+- blg.png, kc.svg, t1.svg, mkoi.webp: önceki Worlds Shorts klasörlerinden.
+Kural: uydurma logo çizilmez; burada yoksa önce Commons, sonra Liquipedia; bulunamazsa ad karosu. Videoda `public/logo/` + `LOGO` haritası.
+- lyon.png (LYON 2025 aslan amblemi, LCS/LTA North, Meksika kökenli; Liquipedia LYON sayfası, bayrak Meksika + Kuzey Amerika teyitli): liquipedia.net/commons/images/a/ae/LYON_2025_allmode.png, 600 px'ye küçültüldü, 2026-11-02.
+- Türk Valorant takımları (2026-11-03, Valorant "Tek bilet" karuseli): Liquipedia commons (liquipedia.net/commons, her takımın Liquipedia Valorant sayfasındaki infobox logosu, orijinal 3000 px → 600 px'ye küçültüldü).
+  - fut.png / fut_koyu.png = FUT Esports (Futbolist_2021_lightmode / _darkmode; açık zemine fut.png, koyu zemine fut_koyu.png)
+  - bbl.png / bbl_koyu.png = BBL Esports (BBL_Esports_2022_lightmode / _darkmode)
+  - ef.png = Eternal Fire (Eternal_Fire_2023_allmode)
+  - fireflux.png = Fire Flux Esports (Fire_Flux_Esports_allmode)
+  - misa.png = Misa Esports (Misa_Esports_2023_allmode)
+  - reborn.png / reborn_koyu.png = REBORN (Türkiye; REBORN_lightmode / _darkmode)
+- fpx.png (FunPlus Phoenix, 2021 FPX yazı logosu, LPL/Çin): Wikimedia Commons, File:FunPlus Phoenix (FPX) logo 2021.png (lisans etiketi: Public domain), 4509 px → 900 px'ye küçültüldü, 2026-11-07. Commons'un kaynak bağlantısı bozuk (Liquipedia'da başka bir takımın dosyasına gidiyor); görsel FPX'in tanınan logosu, Commons açıklaması takımı teyit ediyor.
+- CS2 (2026-11-08, Aurora–Legacy PGL Bükreş 2025 Short'u): Liquipedia commons, 600 px'ye küçültüldü.
+  - aurora.png = Aurora Gaming (CS2, Sırbistan/Türkiye kadrosu) amblemi: liquipedia.net/commons/images/1/1c/Aurora_Gaming_2025_allmode.png (Mart 2025'te yüklendi, Kasım 2025 finalinde geçerli; infobox'taki yazılı sürüm Aurora_Gaming_2025_full_allmode.png).
+  - legacy.png = Legacy (Brezilya CS2 takımı; lux, latto, n1ssim, dumau, saadzin): liquipedia.net/commons/images/3/34/Legacy_allmode.png. Aynı adlı başka takımla karışmasın: Liquipedia counterstrike/Legacy sayfası, bayrak Brezilya.
+- Riot / Valorant / VCT (2026-11-08, Valorant Yücelik elemesi Short'u; hepsi Riot'un resmî kaynağı):
+  - valorant_logomark_kirmizi.png / _beyaz.png, valorant_logotype_kirmizi.png / _beyaz.png = VALORANT logosu: Riot basın sayfası riotgames.com/en/press → "VALORANT Logos" .ZIP (riotgames.com/darkroom/original/529d413f…/valorant-logos.zip), boşluk kırpıldı, 1000 px.
+  - riot_games_beyaz.png / _kirmizi.png = Riot Games tek satır logo: aynı sayfa → "Riot Logos for Web" .ZIP (riot-games-rgb-logos-web.zip), 1000 px.
+  - vct_turkiye_kickoff.png (TURKIYE KICKOFF · VCT rozeti) ve vct_isaret.png (VCT X işareti): valorantesports.com/en-GB/news/2027-vct-emea-kickoff-qualifiers makalesindeki Riot görselinden kırpıldı (cmsassets.rgpub.io/…/news_live/2958417c2f7ae67debc3910f1d7880815a6af869-2560x1440.png).
+  - vct_berlin_kickoff.png (BERLIN KICKOFF · VCT rozeti = 2027 EMEA Kickoff): aynı makalenin yol haritası görselinden (…/news_live/59bcd6a67db02cfdcb97c4cac4b42d4734119125-3840x2160.png); Riot'un kendi görseli EMEA Kickoff'un Berlin'de olduğunu gösteriyor.
+  - Riot Vanguard'ın resmî logosu Riot sitelerinde (basın sayfası, destek sayfası) bulunamadı; topluluk ikon siteleri kullanılmadı.
+- LoL takım logoları (2026-11-14, Türk LoL / Worlds Shorts'ları): Liquipedia bu IP'yi 429 ile engelledi (CAPTCHA ister, aşılmadı); bu yüzden Wikimedia/Wikipedia dosyaları kullanıldı. Hepsi en uzun kenar ≤600 px PNG, boşluk kırpıldı, görselle teyit edildi.
+  - darkpassage.png = Dark Passage (Türkiye, kalkan + beyaz kaplan, "EST. 2003" 2014 dönemi amblemi): upload.wikimedia.org/wikipedia/tr/2/22/Darkpassage.png (tr.wikipedia Dark Passage sayfası). Yeni 2023 sürümü: .../tr/4/44/Dark_Passage.png (indirilmedi).
+  - fenerbahce.png = Fenerbahçe Esports (boğa + FENERBAHÇE): upload.wikimedia.org/wikipedia/en/b/b2/1907FBespor.png (en.wikipedia Fenerbahçe Esports, orijinal 298 px, büyütülmedi).
+  - supermassive.png = SuperMassive (mavi baykuş amblemi): upload.wikimedia.org/wikipedia/tr/6/6e/SuperMassivelogosquare.png (tr.wikipedia SuperMassive; Papara sürümü SupMas_Dark_Logo.png, Bahçeşehir sürümü SuperMassiveLogo.png de var, alınmadı).
+  - royalyouth.png = Royal Youth (taç): upload.wikimedia.org/wikipedia/tr/3/38/RoyalYouth.png (tr.wikipedia Royal Youth).
+  - wildcats.png = İstanbul Wildcats (2006, leopar; DenizBank sürümü değil, genel İstanbul Wildcats logosu): upload.wikimedia.org/wikipedia/tr/0/07/İstanbul_Wildcats_logo.png (tr.wikipedia).
+  - madlions.png = MAD Lions (altın aslan, taç + yıldızlar; 2020 dönemi tarzı altın sürüm, Wikipedia SVG'sinden 960 px render): upload.wikimedia.org/wikipedia/en/8/84/MAD_Lions_logo.svg
+  - vitality.png = Team Vitality (siyah arı): upload.wikimedia.org/wikipedia/en/4/49/Team_Vitality_logo.svg (960 px render). Koyu zeminde siyah okunmaz, ters çevirmek gerekir.
+  - navi.png = Natus Vincere (sarı NAVI, siyah paralelkenar): upload.wikimedia.org/wikipedia/commons/5/52/NAVI-Logo.svg (960 px render).
+  - Bulunamadı (Liquipedia engeli + Commons/Wikipedia'da yok): galatasaray, besiktas, ulf, boostgate, tsw (Team Secret Whales), mvk, bushido. Liquipedia dosya adları: Beşiktaş JK.png, Secret Whales full lightmode.png, Boostgate Esports full allmode.png, Galatasaray Esports allmode full.png; engel kalkınca liquipedia.net/commons/images/ üzerinden çekilebilir.
+- 2026-11-14 (Türkiye–Worlds uzun videosu; kullanıcının Chrome'unda, Liquipedia engelini kullanıcı kaldırdı): Liquipedia LoL takım sayfalarının infobox logosu, boşluk kırpıldı, en uzun kenar 600 px.
+  - besiktas.png = Beşiktaş Esports (liquipedia.net/commons/images/8/8f/Beşiktaş_Esports_2019_allmode.png)
+  - galatasaray.png = Galatasaray Esports (…/1/1d/Galatasaray_Esports_allmode_full.png)
+  - ulf.png = ULF Esports, Türkiye (…/4/45/ULF_Esports_lightmode.png)
+  - boostgate.png = Boostgate Esports, Türkiye (…/4/4f/Boostgate_Esports_full_allmode.png)
+  - tsw.png = Team Secret Whales, Vietnam/LCP (Liquipedia sayfa adı "Secret Whales"; …/a/a4/Secret_Whales_full_lightmode.png)
+  - mvk.png = MVK Esports, Vietnam (…/7/7f/MVK_Esports_full_allmode.png)

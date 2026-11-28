@@ -1,0 +1,92 @@
+{
+ "zaman": "2026-11-19T18:19:23",
+ "kaynak_mtime": 1795101348.6321461,
+ "fps": 30,
+ "kare": 808,
+ "genislik": 1080,
+ "yukseklik": 1920,
+ "sure_sn": 26.93,
+ "ses_ofset": 0,
+ "silme_onu": 0,
+ "gecisler": [
+  {
+   "ad": "S2 · satır 1",
+   "kare": 96,
+   "sn": 3.2,
+   "sahne_kare": 96
+  },
+  {
+   "ad": "S3 · satır 2",
+   "kare": 166,
+   "sn": 5.533,
+   "sahne_kare": 166
+  },
+  {
+   "ad": "S4 · satır 3",
+   "kare": 223,
+   "sn": 7.433,
+   "sahne_kare": 223
+  },
+  {
+   "ad": "S5 · satır 4",
+   "kare": 342,
+   "sn": 11.4,
+   "sahne_kare": 342
+  },
+  {
+   "ad": "S6 · satır 5",
+   "kare": 513,
+   "sn": 17.1,
+   "sahne_kare": 513
+  },
+  {
+   "ad": "S7 · satır 6",
+   "kare": 625,
+   "sn": 20.833,
+   "sahne_kare": 625
+  },
+  {
+   "ad": "S8 · satır 7",
+   "kare": 688,
+   "sn": 22.933,
+   "sahne_kare": 688
+  }
+ ],
+ "satirlar": [
+  {
+   "bas": 0.0,
+   "son": 3.16
+  },
+  {
+   "bas": 3.274,
+   "son": 5.494
+  },
+  {
+   "bas": 5.594,
+   "son": 7.374
+  },
+  {
+   "bas": 7.604,
+   "son": 11.344
+  },
+  {
+   "bas": 11.429,
+   "son": 17.049
+  },
+  {
+   "bas": 17.25,
+   "son": 20.77
+  },
+  {
+   "bas": 20.96,
+   "son": 22.9
+  },
+  {
+   "bas": 22.986,
+   "son": 25.259
+  }
+ ],
+ "hatalar": [],
+ "notlar": [],
+ "olcum_sn": 5.0
+}

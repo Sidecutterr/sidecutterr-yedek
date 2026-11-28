@@ -1,0 +1,1 @@
+{"total": 5, "lines": [{"part": 1, "text": "Template line.", "start": 0, "end": 2, "words": [{"text": "Template", "start": 0, "end": 1}, {"text": "line.", "start": 1, "end": 2}]}, {"part": 1, "text": "Second line.", "start": 2.5, "end": 4.5, "words": [{"text": "Second", "start": 2.5, "end": 3.5}, {"text": "line.", "start": 3.5, "end": 4.5}]}]}

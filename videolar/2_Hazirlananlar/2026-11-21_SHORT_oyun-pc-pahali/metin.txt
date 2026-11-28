@@ -1,0 +1,11 @@
+# Uzun videoya yönlendiren Short (K-315): 2026'da bilgisayar neden bu kadar pahalı? Uzun video: 2026-11-20_UZUN_oyun-pahaliligi
+# v2 (23 Kas, kullanıcı): "nasıl topladım" havası çıktı, odak "neden pahalı" + 2027 merakı. Sayılar uzun videonun doğrulanmış satırlarından (notlar/uzun_dogrulama.json): RAM kiti ~43 bin TL > 1,5 net asgari ücret (13 Kas), RTX 5060 18 bin → 32,5 bin TL (6 ay, %82), TrendForce: kapasite sunucuya; 2027: SK hynix 2027-28 kapasitesi sözleşmeli, Samsung 2027'de açık büyür, Microsoft 2027 sonbaharına kadar bir kez daha 2 kat, TrendForce 2027 yüksek kalır.
+===1
+2026'da bilgisayar neden bu kadar pahalı?
+Popüler bir 32 gigabaytlık RAM kiti, tek başına net asgari ücretin 1,5 katından pahalı.
+Orta seviye bir ekran kartı 6 ayda neredeyse 2 katına çıktı.
+Suçlu oyunlar değil, yapay zekâ.
+Bellek fabrikaları önceliği yapay zekâ sunucularına veriyor, rafa daha az RAM kalıyor.
+Peki 2027'de düşecek mi? Üreticilerin söyledikleri pek iç açıcı değil.
+Cevabını ve bu fiyatlarla ne yapmanız gerektiğini YouTube'daki videoda anlattım.
+Tamamı YouTube kanalımda, takip etmeyi unutma!

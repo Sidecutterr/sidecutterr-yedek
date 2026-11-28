@@ -1,0 +1,379 @@
+{
+ "total": 25.418,
+ "lines": [
+  {
+   "part": 1,
+   "text": "Ocak'ta League of Legends'ta herkes Demir IV'ten ba\u015fl\u0131yor.",
+   "start": 0.0,
+   "end": 3.16,
+   "words": [
+    {
+     "text": "Ocak'ta",
+     "start": 0.0,
+     "end": 0.48
+    },
+    {
+     "text": "League",
+     "start": 0.48,
+     "end": 0.68
+    },
+    {
+     "text": "of",
+     "start": 0.68,
+     "end": 0.88
+    },
+    {
+     "text": "Legends'ta",
+     "start": 1.15,
+     "end": 1.42
+    },
+    {
+     "text": "herkes",
+     "start": 1.42,
+     "end": 1.78
+    },
+    {
+     "text": "Demir",
+     "start": 1.78,
+     "end": 2.26
+    },
+    {
+     "text": "IV'ten",
+     "start": 2.46,
+     "end": 2.66
+    },
+    {
+     "text": "ba\u015fl\u0131yor.",
+     "start": 2.66,
+     "end": 3.16
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "\u015eampiyon da, Usta da, sen de.",
+   "start": 3.274,
+   "end": 5.494,
+   "words": [
+    {
+     "text": "\u015eampiyon",
+     "start": 3.274,
+     "end": 3.894
+    },
+    {
+     "text": "da,",
+     "start": 3.894,
+     "end": 4.054
+    },
+    {
+     "text": "Usta",
+     "start": 4.354,
+     "end": 4.734
+    },
+    {
+     "text": "da,",
+     "start": 4.734,
+     "end": 4.834
+    },
+    {
+     "text": "sen",
+     "start": 5.114,
+     "end": 5.274
+    },
+    {
+     "text": "de.",
+     "start": 5.274,
+     "end": 5.494
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Riot buna Dereceli H\u00fccumu diyor.",
+   "start": 5.594,
+   "end": 7.374,
+   "words": [
+    {
+     "text": "Riot",
+     "start": 5.594,
+     "end": 5.834
+    },
+    {
+     "text": "buna",
+     "start": 5.834,
+     "end": 6.174
+    },
+    {
+     "text": "Dereceli",
+     "start": 6.174,
+     "end": 6.834
+    },
+    {
+     "text": "H\u00fccumu",
+     "start": 6.834,
+     "end": 7.154
+    },
+    {
+     "text": "diyor.",
+     "start": 7.154,
+     "end": 7.374
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Ama panik yok, s\u0131f\u0131rlanan sadece rozetin, MMR'\u0131n ayn\u0131 kal\u0131yor.",
+   "start": 7.604,
+   "end": 11.344,
+   "words": [
+    {
+     "text": "Ama",
+     "start": 7.604,
+     "end": 7.704
+    },
+    {
+     "text": "panik",
+     "start": 7.704,
+     "end": 8.064
+    },
+    {
+     "text": "yok,",
+     "start": 8.064,
+     "end": 8.204
+    },
+    {
+     "text": "s\u0131f\u0131rlanan",
+     "start": 8.544,
+     "end": 9.024
+    },
+    {
+     "text": "sadece",
+     "start": 9.024,
+     "end": 9.304
+    },
+    {
+     "text": "rozetin,",
+     "start": 9.784,
+     "end": 10.084
+    },
+    {
+     "text": "MMR'\u0131n",
+     "start": 10.264,
+     "end": 10.564
+    },
+    {
+     "text": "ayn\u0131",
+     "start": 10.744,
+     "end": 10.904
+    },
+    {
+     "text": "kal\u0131yor.",
+     "start": 10.904,
+     "end": 11.344
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Yani rozetin Demir olsa da kendi seviyendeki oyuncularla e\u015fle\u015fip her galibiyette b\u00fcy\u00fck LP alacaks\u0131n.",
+   "start": 11.429,
+   "end": 17.049,
+   "words": [
+    {
+     "text": "Yani",
+     "start": 11.429,
+     "end": 11.649
+    },
+    {
+     "text": "rozetin",
+     "start": 11.959,
+     "end": 12.259
+    },
+    {
+     "text": "Demir",
+     "start": 12.269,
+     "end": 12.569
+    },
+    {
+     "text": "olsa",
+     "start": 12.569,
+     "end": 12.789
+    },
+    {
+     "text": "da",
+     "start": 12.789,
+     "end": 13.029
+    },
+    {
+     "text": "kendi",
+     "start": 13.029,
+     "end": 13.389
+    },
+    {
+     "text": "seviyendeki",
+     "start": 13.389,
+     "end": 14.029
+    },
+    {
+     "text": "oyuncularla",
+     "start": 14.029,
+     "end": 14.629
+    },
+    {
+     "text": "e\u015fle\u015fip",
+     "start": 14.629,
+     "end": 15.109
+    },
+    {
+     "text": "her",
+     "start": 15.109,
+     "end": 15.369
+    },
+    {
+     "text": "galibiyette",
+     "start": 15.369,
+     "end": 15.989
+    },
+    {
+     "text": "b\u00fcy\u00fck",
+     "start": 15.989,
+     "end": 16.289
+    },
+    {
+     "text": "LP",
+     "start": 16.459,
+     "end": 16.629
+    },
+    {
+     "text": "alacaks\u0131n.",
+     "start": 16.629,
+     "end": 17.049
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Peki bu ne kadar s\u00fcrecek, \u00f6d\u00fcl\u00fc ne, nelere dikkat etmelisin?",
+   "start": 17.25,
+   "end": 20.77,
+   "words": [
+    {
+     "text": "Peki",
+     "start": 17.25,
+     "end": 17.45
+    },
+    {
+     "text": "bu",
+     "start": 17.45,
+     "end": 17.71
+    },
+    {
+     "text": "ne",
+     "start": 17.71,
+     "end": 17.91
+    },
+    {
+     "text": "kadar",
+     "start": 17.91,
+     "end": 18.15
+    },
+    {
+     "text": "s\u00fcrecek,",
+     "start": 18.15,
+     "end": 18.67
+    },
+    {
+     "text": "\u00f6d\u00fcl\u00fc",
+     "start": 18.97,
+     "end": 19.31
+    },
+    {
+     "text": "ne,",
+     "start": 19.31,
+     "end": 19.45
+    },
+    {
+     "text": "nelere",
+     "start": 19.69,
+     "end": 19.99
+    },
+    {
+     "text": "dikkat",
+     "start": 19.99,
+     "end": 20.31
+    },
+    {
+     "text": "etmelisin?",
+     "start": 20.31,
+     "end": 20.77
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Hepsini YouTube'daki videoda anlatt\u0131k.",
+   "start": 20.96,
+   "end": 22.9,
+   "words": [
+    {
+     "text": "Hepsini",
+     "start": 20.96,
+     "end": 21.38
+    },
+    {
+     "text": "YouTube'daki",
+     "start": 21.38,
+     "end": 22.02
+    },
+    {
+     "text": "videoda",
+     "start": 22.02,
+     "end": 22.38
+    },
+    {
+     "text": "anlatt\u0131k.",
+     "start": 22.38,
+     "end": 22.9
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Tamam\u0131 YouTube kanal\u0131mda, takip etmeyi unutma!",
+   "start": 22.986,
+   "end": 25.259,
+   "words": [
+    {
+     "text": "Tamam\u0131",
+     "start": 22.986,
+     "end": 23.445
+    },
+    {
+     "text": "YouTube",
+     "start": 23.445,
+     "end": 23.645
+    },
+    {
+     "text": "kanal\u0131mda,",
+     "start": 23.645,
+     "end": 24.225
+    },
+    {
+     "text": "takip",
+     "start": 24.319,
+     "end": 24.639
+    },
+    {
+     "text": "etmeyi",
+     "start": 24.639,
+     "end": 24.939
+    },
+    {
+     "text": "unutma!",
+     "start": 24.939,
+     "end": 25.259
+    }
+   ]
+  }
+ ]
+}

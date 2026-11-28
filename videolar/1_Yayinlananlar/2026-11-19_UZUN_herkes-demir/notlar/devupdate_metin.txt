@@ -1,0 +1,243 @@
+00:00:00 Hey everyone, I'm Andrei,
+00:00:01 also known as Meddler.
+00:00:02 And I'm Paul, aka Pabro.
+00:00:04 Today is November 3,
+00:00:05 and we're here to talk about
+00:00:06 our roadmap for early next year
+00:00:08 and what you can expect
+00:00:09 when you log into League in January.
+00:00:11 Now, you may have just seen
+00:00:12 the New Dawn tease at Worlds.
+00:00:14 We can't share more quite yet,
+00:00:16 but we will be doing a full reveal
+00:00:18 in early January
+00:00:19 in place of the usual
+00:00:20 Season Start moment.
+00:00:21 Because New Dawn's launch
+00:00:22 will be the biggest moment
+00:00:24 of next year,
+00:00:24 we're going to pair the
+00:00:25 Season Start cinematic with that
+00:00:27 rather than in January.
+00:00:29 We'll also start
+00:00:30 broader playtesting shortly
+00:00:31 after that reveal
+00:00:32 so we can get more
+00:00:33 of your feedback
+00:00:33 to further improve New Dawn
+00:00:35 before launch.
+00:00:36 You can sign up to learn more about
+00:00:37 when and how
+00:00:39 you can be part of those playtests
+00:00:40 on the New Dawn website
+00:00:41 that's live now.
+00:00:42 All right,
+00:00:43 let's talk
+00:00:43 about what you can expect
+00:00:45 when you load into
+00:00:46 League in January.
+00:00:47 We've got a lot of gameplay changes
+00:00:50 in store for you in New Dawn,
+00:00:51 so we're focusing on making changes
+00:00:53 in January
+00:00:54 that are both good for current League
+00:00:56 and can be carried over
+00:00:57 when the update goes live.
+00:00:58 Let's start with some
+00:00:59 Summoner's Rift changes.
+00:01:00 First off,
+00:01:01 keystone runes.
+00:01:02 We want runes to support a
+00:01:03 wider range of playstyles.
+00:01:05 As part of that,
+00:01:05 we're adding
+00:01:06 two new keystones to fill in
+00:01:07 some of the current gaps.
+00:01:09 Kleptomancy is making a return
+00:01:11 with a new, unique loot reward
+00:01:13 that gives a small discount
+00:01:14 to all items in the shop
+00:01:15 for the rest of the game.
+00:01:16 We see Kleptomancy
+00:01:17 as a greedy keystone
+00:01:19 that is all about out-econ-ing
+00:01:20 your opponent
+00:01:21 rather than raw combat power.
+00:01:23 We're also adding a new keystone,
+00:01:25 Titanborn, that grants
+00:01:27 ramping armor and magic resist
+00:01:28 while in champion combat.
+00:01:30 Once you hit
+00:01:31 max stacks,
+00:01:32 you'll become
+00:01:32 Titanic, which grants
+00:01:34 increased size
+00:01:35 and periodically causes
+00:01:36 your next attack
+00:01:37 to unleash
+00:01:38 a shockwave that damages
+00:01:40 and slows enemies.
+00:01:41 Unlike Aftershock and Guardian,
+00:01:43 Titanborn is built to be most valuable
+00:01:45 in longer combat.
+00:01:46 Additionally, we've got some changes to items.
+00:01:49 First, there's a significant
+00:01:50 overhaul of the on-hit item system.
+00:01:52 This year has seen on-hit builds
+00:01:53 truly coming into their own,
+00:01:55 but the champions that use them
+00:01:56 often run out of things to build actually.
+00:01:58 Part of this
+00:01:59 is because there
+00:01:59 simply aren't enough on-hit items
+00:02:01 so that you can continue to invest
+00:02:02 into that build path.
+00:02:04 Another issue
+00:02:04 is that some of the older on-hit
+00:02:06 items have their power spread over
+00:02:08 many different effects.
+00:02:09 Terminus, Wit's End, and
+00:02:10 Blade of the Ruined King
+00:02:11 are all receiving adjustments
+00:02:13 to sharpen their gameplay.
+00:02:15 Terminus will become more clearly
+00:02:17 about piercing through foes
+00:02:18 rather than also
+00:02:19 granting armor and magic resist.
+00:02:21 Wit's End
+00:02:22 is being updated into a go-to
+00:02:24 move speed option
+00:02:25 against magical opponents.
+00:02:26 And finally,
+00:02:27 Blade of the Ruined King's
+00:02:28 percent-health damage is being buffed
+00:02:30 while its slow effect
+00:02:31 is being removed,
+00:02:32 so it can be focused
+00:02:34 solidly on taking down
+00:02:35 the biggest of giants.
+00:02:37 Now, if you play on-hit
+00:02:38 builds, though,
+00:02:38 don't worry,
+00:02:39 you'll still have access
+00:02:40 to a slowing effect.
+00:02:41 There's a new on-hit item
+00:02:42 called Fatetaker
+00:02:44 that grants attack speed, armor,
+00:02:46 and allows you to steal a piece
+00:02:47 of your opponent's soul through a—
+00:02:49 you guessed it—three-hit passive.
+00:02:51 It's inheriting
+00:02:52 Blade of the Ruined King's
+00:02:53 slow effect
+00:02:53 without a cooldown
+00:02:54 and will also deal damage and heal.
+00:02:57 We also have some changes
+00:02:58 to AP items, with a minor
+00:03:00 rework to Riftmaker's
+00:03:01 stats and uniques,
+00:03:03 and a new item called
+00:03:04 Lifebloom Crown that grants
+00:03:06 omnivamp and allows overhealing.
+00:03:08 We have some changes coming
+00:03:10 to Serpent's Fang
+00:03:11 that makes it less of an
+00:03:12 unconditional reduction
+00:03:13 to all shields,
+00:03:14 but instead
+00:03:15 more about amplifying
+00:03:16 your own damage against shields.
+00:03:19 We've also got a new lethality
+00:03:20 item called Gravescourge
+00:03:22 that summons Mistwraiths
+00:03:23 that chase down nearby enemies.
+00:03:25 Welcome back, spooky ghosts.
+00:03:26 Great to see ya.
+00:03:27 Outside of items,
+00:03:28 we’re also removing Faelights.
+00:03:30 Generally,
+00:03:31 we liked the idea
+00:03:31 of helping newer players learn
+00:03:33 where wards are most effective.
+00:03:34 But we felt that Faelights
+00:03:35 missed the mark,
+00:03:36 both contributing
+00:03:37 to an excess of vision
+00:03:38 in some circumstances
+00:03:39 and, for many players,
+00:03:41 feeling pretty heavy-handed.
+00:03:42 Finally, we have some adjustments
+00:03:44 to some role quests
+00:03:45 to better support
+00:03:46 a wider variety of
+00:03:47 team comps and champions
+00:03:48 in different positions.
+00:03:49 For Ranked,
+00:03:50 we're trying something
+00:03:51 pretty different in this period
+00:03:52 that leads up to New Dawn's launch.
+00:03:53 We're calling it
+00:03:54 “Ranked Rush.”
+00:03:55 In January,
+00:03:55 everyone's visible
+00:03:56 rank will start at Iron IV.
+00:03:58 Your MMR will still be the same,
+00:03:59 so Master players
+00:04:00 will still be playing against Master players,
+00:04:02 Gold versus Gold, and so on.
+00:04:03 But everyone will be climbing out
+00:04:05 of Iron IV together.
+00:04:06 Your LP gains
+00:04:07 will be massively increased,
+00:04:08 so you won't spend long there
+00:04:10 unless you actually are Iron IV, of course.
+00:04:12 Then, in recognition of your climb
+00:04:14 in this unusual period,
+00:04:16 you'll get to unlock
+00:04:17 Timeless Victorious skins,
+00:04:18 which are variants
+00:04:19 of previous Victorious skins.
+00:04:21 By playing in any Ranked queue,
+00:04:23 you'll earn Timeless Tokens
+00:04:24 that you can spend
+00:04:25 to unlock the
+00:04:25 Timeless Victorious skins immediately.
+00:04:28 No waiting
+00:04:28 until the end of the season.
+00:04:29 You can grab them
+00:04:30 whenever you have enough tokens.
+00:04:32 We'll also have an update
+00:04:33 coming to ARAM: Mayhem in January.
+00:04:35 That update will be about breaking
+00:04:37 even more
+00:04:37 of the normal rules of League.
+00:04:39 Augments can become overloaded
+00:04:41 and do things
+00:04:41 like increase your inventory size
+00:04:43 or level cap,
+00:04:43 or give you a fourth ability point
+00:04:45 to your ultimate.
+00:04:46 We've also seen a lot of you
+00:04:48 talk about Augments from
+00:04:49 past Mayhem runs that you miss
+00:04:51 and would love to see come back.
+00:04:52 So, we’re implementing a community
+00:04:54 voting system
+00:04:55 that lets you vote
+00:04:56 on which Augments
+00:04:57 you'd like to see return.
+00:04:58 The first vote will be live
+00:05:00 a few weeks after the Mayhem
+00:05:01 update drops.
+00:05:02 Okay.
+00:05:03 That wraps things up for today.
+00:05:04 So thank you so much
+00:05:05 for everything,
+00:05:06 we’ll be back in January
+00:05:07 to reveal everything
+00:05:08 coming to New Dawn.
+00:05:09 Until then, speculate away gamers!
+00:05:12 Have a happy holiday season
+00:05:13 and a great new year.
+00:05:15 We'll see you in 2027.
+00:05:16 Bye-bye.

@@ -1,0 +1,8 @@
+KAPAK: 2026-11-07 ~14:33 TR, chatgpt.com (Terra, tek deneme, Trundle splash referans).
+Fikir: "5 yasak işe yaramadı": KC'nin 5 yasağı 5 ormancıya gitti, Oner Trundle çıkardı; gece ormanında Trundle beş taş totemi parçalayarak hücum ediyor, önde arkadan Oner-Faker-Peyz ona bakıyor.
+Başlık (Pillow, Impact dikey %126 uzatılmış): "5 YASAK 5 ORMANCI" + T1 logosu levhada + "YİNE YARI FİNALDE". Altında gerçek KC logosu + yasaklanan 5 ormancının resmî ikonu (Vi, Qiyana, Nocturne, Xin Zhao, Wukong; Data Dragon, public/img) kırmızı çarpılı. Kaynak: notlar/kaynaklar.md (gol.gg 83710, 2. oyun yasakları; seri T1 3-1 KC).
+Oyuncu: GERÇEK fotoğraf, LoL Esports resmî Flickr 55614108836, adlar ceketlerin sırtında okunuyor; OpenCV GrabCut ile yerelde kesildi (calisma/kapak/uclu_kes.py). Fotoğraf başka maç gününden, sahneye montaj. Gerçek yüz yapay zekâya çizdirilmedi, yüz görünmüyor.
+Logolar: Kanal/varliklar/takim_logolari t1.svg, kc.svg'den kırpılmış PNG'ler (calisma/kapak/logo_png).
+Kontrol: başlık harf harf zoom (Ş yok, İ noktaları doğru), 3:4 kırpımda (y 240-1680) başlık, ikonlar ve ceket adları okunuyor; bütün yazılar y 268-704, ceket adları ~y 1400-1470. Sahnede uydurma yazı/logo yok.
+Çıktı: calisma/kapak/k1.png -> 00_SONUC/kapak.jpg, public/img/kapak.jpg (ilk 4 kare, src/Short.tsx HAS_COVER=true).
+Prompt: _sistem/arastirma/codex_chrome/kapak_t1kc.txt

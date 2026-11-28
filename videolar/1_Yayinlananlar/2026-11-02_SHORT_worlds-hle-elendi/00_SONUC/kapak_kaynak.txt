@@ -1,0 +1,8 @@
+Kapak: ChatGPT (Codex CLI 0.166, gpt-6-astra, built-in image_gen, sandbox read-only), 2026-11-02 19:51 TR.
+Kaynak: calisma/kapak/k1.png (prompt p1.txt, log k1.log). k2 (p2.txt, maskot dizlerinin üstünde elleri başında) seçilmedi: maskot referanstaki çizgi-3D tarzdan uzak, gerçekçi/şeytani çıktı.
+Fikir: "MSI şampiyonu düştü" - LoL'ün yenilgi anı: ortada kırmızı-turuncu parçalanan kristal Nexus, iki yanda yıkık kuleler ve inhibitör, önde yere devrilmiş, çatlamış altın kanatlı kupa (uydurma genel kupa, yazısız). Kızıl-turuncu alacakaranlık, LoL splash-art tarzı. Üstte düz beyaz "MSI ŞAMPİYONU" + düz kırmızı "ELENDİ" (parlama/neon/fırça yok). Maskot yok.
+Yerel düzeltmeler:
+1) k1'de ELENDİ'nin İ noktası üst satırdaki U harfine değiyordu -> Codex edit (p_edit.txt, k1_edit.log) -> k1_duz.png; zoom: nokta ayrı, Ş çengeli ve iki İ noktası net.
+2) Pillow (calisma/kapak/yerlestir.py): 1080x1920'ye büyütme; ChatGPT'nin ince plaketinin üstüne daha yüksek beyaz plaket (altın kenar, gölge, y 392-668); gerçek logolar: solda BLG (public/logo/blg.png), sağda HLE (hle.svg Chrome headless ile PNG -> logo_png/hle_kirp.png, yatay logo geniş alanda 400x221); ortada lacivert "2-0" + gri "WORLDS 2026" (Segoe UI Black). HLE logosuna beyaz kenarlı ince kırmızı çarpı (G36): logo ve "Hanwha Life Esports" yazısı okunuyor; "ELENDİ" logonun dışında (başlıkta). -> k1_logolu.png
+Kontrol: başlık harf harf zoom (M S I Ş A M P İ Y O N U / E L E N D İ), logolar şekil şekil, kupa/sancaklarda marka işareti ve yazı yok, karakter yok (ayakkabı riski yok), alt %20 sadece çatlak zemin, oyun kimliği: Nexus + kuleler + inhibitör.
+Videoda ilk ~0,13 sn tam ekran (public/kapak.png). 00_SONUC/kapak.jpg 581 KB.

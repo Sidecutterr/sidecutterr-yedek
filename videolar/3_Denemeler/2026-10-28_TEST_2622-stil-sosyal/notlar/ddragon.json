@@ -1,0 +1,117 @@
+{
+ "version": "16.21.1",
+ "Mel": {
+  "name": "Mel",
+  "title": "Ruhun Yansıması"
+ },
+ "AurelionSol": {
+  "name": "Aurelion Sol",
+  "title": "Yıldızların Hâkimi"
+ },
+ "Corki": {
+  "name": "Corki",
+  "title": "Gözüpek Bombacı"
+ },
+ "Kayle": {
+  "name": "Kayle",
+  "title": "Adaletin Kılıcı"
+ },
+ "Maokai": {
+  "name": "Maokai",
+  "title": "Çarpık Treant"
+ },
+ "Naafiri": {
+  "name": "Naafiri",
+  "title": "Yüz Çeneli Tazı"
+ },
+ "Rumble": {
+  "name": "Rumble",
+  "title": "Mekanize Bela"
+ },
+ "Shen": {
+  "name": "Shen",
+  "title": "Alacakaranlığın Gözü"
+ },
+ "Smolder": {
+  "name": "Smolder",
+  "title": "Yavru Alev"
+ },
+ "Viktor": {
+  "name": "Viktor",
+  "title": "Sihrin Elçisi"
+ },
+ "Zaahen": {
+  "name": "Zaahen",
+  "title": "Daimi"
+ },
+ "Locke": {
+  "name": "Locke",
+  "title": "Kefaretin Külleri"
+ },
+ "Thresh": {
+  "name": "Thresh",
+  "title": "Zincirli Gardiyan"
+ },
+ "Yasuo": {
+  "name": "Yasuo",
+  "title": "Günahkâr Kılıç"
+ },
+ "Aurora": {
+  "name": "Aurora",
+  "title": "Dünyalar Arasındaki Cadı"
+ },
+ "Renekton": {
+  "name": "Renekton",
+  "title": "Kumların Kasabı"
+ },
+ "MelW": {
+  "name": "Ret",
+  "img": "MelW.png"
+ },
+ "items": [
+  [
+   "1054",
+   "Doran'ın Kalkanı"
+  ],
+  [
+   "1055",
+   "Doran'ın Kılıcı"
+  ],
+  [
+   "1056",
+   "Doran'ın Yüzüğü"
+  ],
+  [
+   "1086",
+   "Doran'ın Yayı"
+  ],
+  [
+   "1120",
+   "Doran'ın Miğferi"
+  ],
+  [
+   "2501",
+   "Savaş Beyinin Kanzırhı"
+  ],
+  [
+   "3066",
+   "Kanatlı Ayzırhı"
+  ],
+  [
+   "447111",
+   "Savaş Beyinin Kanzırhı"
+  ],
+  [
+   "771054",
+   "Doran'ın Kalkanı"
+  ],
+  [
+   "771055",
+   "Doran'ın Kılıcı"
+  ],
+  [
+   "771056",
+   "Doran'ın Yüzüğü"
+  ]
+ ]
+}

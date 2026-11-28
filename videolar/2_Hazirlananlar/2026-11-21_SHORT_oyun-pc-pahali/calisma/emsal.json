@@ -1,0 +1,35 @@
+{
+ "zaman": "2026-11-21T15:22:27",
+ "emsal_sayisi": 33,
+ "ozellikler": {
+  "varlik": [
+   "bayrak",
+   "cizim",
+   "img",
+   "koridor",
+   "maskot",
+   "muzik",
+   "oyuncu",
+   "sfx"
+  ],
+  "kutuphane": [
+   "@remotion/google-fonts",
+   "react",
+   "remotion"
+  ],
+  "kapak_videoda": "hayır",
+  "kapanis_soru": "hayır",
+  "abone_kapanis": "hayır",
+  "sure_sn": 32.1,
+  "kelime": 83,
+  "baslik_uzunluk": 52,
+  "etiket_sayisi": 7
+ },
+ "bulgular": [
+  {
+   "seviye": "hata",
+   "anahtar": "varlik:cizim",
+   "mesaj": "kullanılan varlık türü (src staticFile klasörü/adı) 'cizim': yayındaki 33 videonun hiçbirinde yok"
+  }
+ ]
+}

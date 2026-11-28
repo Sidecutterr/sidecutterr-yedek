@@ -1,0 +1,220 @@
+{
+ "zaman": "2026-11-02T20:15:16",
+ "tur": "render_oncesi",
+ "kaynak_mtime": 1793643061.3653412,
+ "sayfalar": [
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\3_Denemeler\\2026-11-02_TEST_t1-harita-simulasyon\\calisma\\kontrol_sahne_1.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\3_Denemeler\\2026-11-02_TEST_t1-harita-simulasyon\\calisma\\kontrol_sahne_2.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\3_Denemeler\\2026-11-02_TEST_t1-harita-simulasyon\\calisma\\kontrol_sahne_3.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\3_Denemeler\\2026-11-02_TEST_t1-harita-simulasyon\\calisma\\kontrol_sahne_4.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\3_Denemeler\\2026-11-02_TEST_t1-harita-simulasyon\\calisma\\kontrol_sahne_5.jpg"
+ ],
+ "kural_sayisi": 46,
+ "cignenen": 10,
+ "bulgular": [
+  {
+   "kare": "0:38.0",
+   "sorun": "Kadim Ejderha sahnesinde başlık alanı boş: cümle 37.1'de başlamış, 'Kırkıncı dakika, T1 hâlâ iki bin altın önde' söyleniyor ama ekranda başlık yok (sadece maskot)",
+   "kural": "Kinetik başlık kelime zamanında girer (kurgu_lol espor paketi); G19 boş alan",
+   "oneri": "Bu cümlenin ilk yarısına başlık ekle (ör. '40. DAKİKA T1 +2.084'), 'Kadim Ejderha 18 saniye' ikinci yarıda gelsin",
+   "no": 1,
+   "durum": "duzeltildi",
+   "kanit": "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\3_Denemeler\\2026-11-02_TEST_t1-harita-simulasyon\\cikti\\kare_1140.png",
+   "guncelleme": "2026-11-02T20:22:52"
+  },
+  {
+   "kare": "0:12.5",
+   "sorun": "Cümle iki leşten bahsediyor (Faker/Anivia ve Smash/Kalista), öldürme şeridinde sadece Smash→Oner var; Faker'ın leşi şeritte yok",
+   "kural": "Anlatımda geçen her oyun öğesi o anda ekranda (kurgu_lol, G24)",
+   "oneri": "'Faker'ın Anivia'sı' kelimesinde ikinci şerit satırı Faker(Anivia)→[ölen DK oyuncusu] ekle ya da iki satır sırayla göster",
+   "no": 2,
+   "durum": "duzeltildi",
+   "kanit": "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\3_Denemeler\\2026-11-02_TEST_t1-harita-simulasyon\\cikti\\kare_375.png",
+   "guncelleme": "2026-11-02T20:22:52"
+  },
+  {
+   "kare": "0:52.5",
+   "sorun": "'T1 · 3-1 ÇEYREK FİNALDE' kartının sağ yarısı bomboş; kart altın harita çerçevesinden iki yana taşıyor",
+   "kural": "G33 boş panel; G2 öğe kendi çerçevesinin içinde",
+   "oneri": "Kartı içeriğe göre daralt ve ortala (çerçeve içinde kalsın) ya da sağ tarafa İsviçre 3-1 seri çizgisi/çeyrek final bracket'i koy",
+   "no": 3,
+   "durum": "duzeltildi",
+   "kanit": "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\3_Denemeler\\2026-11-02_TEST_t1-harita-simulasyon\\cikti\\kare_1575.png",
+   "guncelleme": "2026-11-02T20:22:52"
+  },
+  {
+   "kare": "0:53.5",
+   "sorun": "Aynı yarı boş, çerçeveden taşan kart",
+   "kural": "G33, G2",
+   "oneri": "0:52.5 ile aynı düzeltme",
+   "no": 4,
+   "durum": "duzeltildi",
+   "kanit": "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\3_Denemeler\\2026-11-02_TEST_t1-harita-simulasyon\\cikti\\kare_1575.png",
+   "guncelleme": "2026-11-02T20:22:52"
+  },
+  {
+   "kare": "0:55.0",
+   "sorun": "'+ TAKİP ET' düğmesi harita çerçevesinin üst kenarına yarım biniyor (yarısı içeride yarısı dışarıda); maskot da alt kenara yarım biniyor",
+   "kural": "G14/G32 etiket şeklin ya tamamen içinde ya tamamen dışında",
+   "oneri": "Düğmeyi çerçevenin tamamen üstüne (dışına) al ya da tamamen içine indir; maskotu çerçeve dışına ya da tamamen içine yerleştir (bilinçli 'çerçeveden taşan' tasarımsa kullanıcıya sor)",
+   "no": 5,
+   "durum": "duzeltildi",
+   "kanit": "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\3_Denemeler\\2026-11-02_TEST_t1-harita-simulasyon\\cikti\\kare_1650.png",
+   "guncelleme": "2026-11-02T20:22:52"
+  },
+  {
+   "kare": "0:20.5",
+   "sorun": "ShowMaker ve Oner isim etiketleri haritada birbirine biniyor",
+   "kural": "G3 yazılar birbirine binmez",
+   "oneri": "İkonları biraz ayır ya da etiketlerden birini ikonun üstüne al",
+   "no": 6,
+   "durum": "duzeltildi",
+   "kanit": "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\3_Denemeler\\2026-11-02_TEST_t1-harita-simulasyon\\cikti\\kare_615.png",
+   "guncelleme": "2026-11-02T20:22:53"
+  },
+  {
+   "kare": "0:17.5",
+   "sorun": "Haritadaki EJDER etiketi şampiyon ikonunun arkasında kalıyor ('EJ_ER')",
+   "kural": "G3 / G25 öğe başka öğenin arkasında kalmaz",
+   "oneri": "Harita etiketlerini ikonların üst katmanına al ya da ikonları etiketin yanına kaydır",
+   "no": 7,
+   "durum": "duzeltildi",
+   "kanit": "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\3_Denemeler\\2026-11-02_TEST_t1-harita-simulasyon\\cikti\\kare_525.png",
+   "guncelleme": "2026-11-02T20:22:53"
+  },
+  {
+   "kare": "0:43.0",
+   "sorun": "'KADİM EJDERHA' harita etiketi bir ikonun arkasında kalıyor ('KADİ' EJ'ERHA'); bu sahnenin ana yazısı",
+   "kural": "G3 / G25",
+   "oneri": "Etiketi en üst katmana al ya da DK beşlisini biraz aşağı/sola kaydır; aynı katman sorununu bütün sahnelerde ara (0:12.5 NEHİR, 0:47.5 EJDER çizgi altında)",
+   "no": 8,
+   "durum": "duzeltildi",
+   "kanit": "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\3_Denemeler\\2026-11-02_TEST_t1-harita-simulasyon\\cikti\\kare_1290.png",
+   "guncelleme": "2026-11-02T20:22:53"
+  },
+  {
+   "kare": "0:26.0",
+   "sorun": "Altın hapı +4.726, skor tablosu +4.727: aynı anda iki farklı sayı (0:25.5'te hap 2.307 sayarken tablo 4.727)",
+   "kural": "kuralda yok (tutarlılık)",
+   "oneri": "Hap sayacının son değeri skor tablosundaki değerle birebir aynı olsun (yuvarlama/son kare)",
+   "no": 9,
+   "durum": "duzeltildi",
+   "kanit": "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\3_Denemeler\\2026-11-02_TEST_t1-harita-simulasyon\\cikti\\kare_780.png",
+   "guncelleme": "2026-11-02T20:22:53"
+  },
+  {
+   "kare": "0:00.0",
+   "sorun": "İlk kare durgun: başlıkta yalnız T1 bandı, harita boş, skor 0:00; ilk cümlenin mesajı (40 dk önde) 3,5 sn'ye kadar görünmüyor",
+   "kural": "K3/K4 ilk saniye hareket + büyük yazı (şüpheli)",
+   "oneri": "Grafiği ya da '40 DAKİKA ÖNDE' yazısını ilk saniyeye çek; kapak finalde ilk kareye eklenecekse not düş",
+   "no": 10,
+   "durum": "duzeltildi",
+   "kanit": "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\3_Denemeler\\2026-11-02_TEST_t1-harita-simulasyon\\cikti\\kare_0.png",
+   "guncelleme": "2026-11-02T20:22:54"
+  },
+  {
+   "kare": "0:35.5",
+   "sorun": "Cümlede 'T1 dördüncü ejderle ejder ruhunu kapıyor' var, ekranda ruh görseli yok; skor tablosu bu karede hâlâ T1 EJDER 3 (çipte sadece 'RUH')",
+   "kural": "Anlatılan öğe ekranda (kurgu_lol) — şüpheli",
+   "oneri": "'ejder ruhu' kelimesinde ejder çukurunda 'EJDER RUHU T1' hapı ve skor tablosunda EJDER 4 güncellemesi",
+   "no": 11,
+   "durum": "duzeltildi",
+   "kanit": "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\3_Denemeler\\2026-11-02_TEST_t1-harita-simulasyon\\cikti\\kare_1065.png",
+   "guncelleme": "2026-11-02T20:22:54"
+  },
+  {
+   "kare": "0:12.5",
+   "sorun": "Haritanın içi siyah/koyu lacivert zemin geniş alan kaplıyor; kullanıcı 'karanlık olmasın' demişti (şüpheli, harita stili gereği olabilir)",
+   "kural": "Ne karanlık ne bembeyaz (kurgu_lol)",
+   "oneri": "Harita duvar/boş alan rengini bir ton aç ya da kullanıcıya sor",
+   "no": 12,
+   "durum": "duzeltildi",
+   "guncelleme": "2026-11-02T20:23:25",
+   "kanit": "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\3_Denemeler\\2026-11-02_TEST_t1-harita-simulasyon\\cikti\\kare_375.png"
+  },
+  {
+   "kare": "0:12.5–0:48.0 (harita içi siyah zemin; şüpheli)",
+   "sorun": "Kural çiğnenmiş: Ne karanlık ne bembeyaz",
+   "kural": "Ne karanlık ne bembeyaz",
+   "no": 13,
+   "durum": "duzeltildi",
+   "guncelleme": "2026-11-02T20:23:26",
+   "kanit": "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\3_Denemeler\\2026-11-02_TEST_t1-harita-simulasyon\\cikti\\kare_375.png"
+  },
+  {
+   "kare": "0:38.0, 0:52.5",
+   "sorun": "Kural çiğnenmiş: Test = final; ikon/görsel/düzen testte de tam",
+   "kural": "Test = final; ikon/görsel/düzen testte de tam",
+   "no": 14,
+   "durum": "duzeltildi",
+   "kanit": "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\3_Denemeler\\2026-11-02_TEST_t1-harita-simulasyon\\cikti\\kare_1140.png",
+   "guncelleme": "2026-11-02T20:22:54"
+  },
+  {
+   "kare": "0:52.5, 0:53.5",
+   "sorun": "Kural çiğnenmiş: G2 taşma: öğe kendi kartının/çerçevesinin içinde",
+   "kural": "G2 taşma: öğe kendi kartının/çerçevesinin içinde",
+   "no": 15,
+   "durum": "duzeltildi",
+   "kanit": "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\3_Denemeler\\2026-11-02_TEST_t1-harita-simulasyon\\cikti\\kare_1575.png",
+   "guncelleme": "2026-11-02T20:22:54"
+  },
+  {
+   "kare": "0:17.5, 0:20.5, 0:43.0",
+   "sorun": "Kural çiğnenmiş: G3 görünür yazılar birbirine binmez",
+   "kural": "G3 görünür yazılar birbirine binmez",
+   "no": 16,
+   "durum": "duzeltildi",
+   "kanit": "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\3_Denemeler\\2026-11-02_TEST_t1-harita-simulasyon\\cikti\\kare_1290.png",
+   "guncelleme": "2026-11-02T20:22:54"
+  },
+  {
+   "kare": "0:55.0, 0:56.5 (TAKİP ET düğmesi çerçeve kenarında)",
+   "sorun": "Kural çiğnenmiş: G14/G32 etiket şeklin ya tamamen içinde ya tamamen dışında",
+   "kural": "G14/G32 etiket şeklin ya tamamen içinde ya tamamen dışında",
+   "no": 17,
+   "durum": "duzeltildi",
+   "kanit": "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\3_Denemeler\\2026-11-02_TEST_t1-harita-simulasyon\\cikti\\kare_1650.png",
+   "guncelleme": "2026-11-02T20:22:55"
+  },
+  {
+   "kare": "0:17.5, 0:43.0 (harita etiketleri ikonların arkasında)",
+   "sorun": "Kural çiğnenmiş: G23/G25 görsel kartın üstüne/arkasına düşmez",
+   "kural": "G23/G25 görsel kartın üstüne/arkasına düşmez",
+   "no": 18,
+   "durum": "duzeltildi",
+   "kanit": "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\3_Denemeler\\2026-11-02_TEST_t1-harita-simulasyon\\cikti\\kare_1290.png",
+   "guncelleme": "2026-11-02T20:22:55"
+  },
+  {
+   "kare": "0:52.5, 0:53.5 (kartın sağ yarısı boş)",
+   "sorun": "Kural çiğnenmiş: G33 büyük panel boş kalmaz",
+   "kural": "G33 büyük panel boş kalmaz",
+   "no": 19,
+   "durum": "duzeltildi",
+   "kanit": "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\3_Denemeler\\2026-11-02_TEST_t1-harita-simulasyon\\cikti\\kare_1575.png",
+   "guncelleme": "2026-11-02T20:22:55"
+  },
+  {
+   "kare": "0:00.0 (sadece 'T1' bandı, harita boş; şüpheli, 0,2–1 sn makine ölçsün)",
+   "sorun": "Kural çiğnenmiş: K3 ilk saniye hareket, K4 ilk saniyede büyük yazı",
+   "kural": "K3 ilk saniye hareket, K4 ilk saniyede büyük yazı",
+   "no": 20,
+   "durum": "duzeltildi",
+   "kanit": "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\3_Denemeler\\2026-11-02_TEST_t1-harita-simulasyon\\cikti\\kare_0.png",
+   "guncelleme": "2026-11-02T20:22:55"
+  },
+  {
+   "no": 21,
+   "kare": "kare_1300.png",
+   "sorun": "kullanıcı: harita normal renklerine dönsün; takımların toplam altını da gösterilsin (gol.gg oyuncu altınları toplandı)",
+   "kural": "kullanıcı geri bildirimi",
+   "durum": "duzeltildi",
+   "kanit": [
+    "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\3_Denemeler\\2026-11-02_TEST_t1-harita-simulasyon\\cikti\\kare_1300.png"
+   ],
+   "guncelleme": "2026-11-02T21:13:04"
+  }
+ ],
+ "ajan_cevabi": "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\3_Denemeler\\2026-11-02_TEST_t1-harita-simulasyon\\calisma\\goz_kontrol_ajan.json"
+}

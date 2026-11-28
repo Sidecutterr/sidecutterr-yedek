@@ -1,0 +1,29 @@
+LoL VIDEO SABLONU
+=================
+
+Bu klasor, Fiddlestick videosunda kullanilan cerceveli item/run kartlarini
+ve aydinlatma ayarini iceren sablondur. Yeni videoda Claude'a bu klasoru
+gostermen yeterli.
+
+DOSYALAR
+--------
+render.py      -> Kartlari cizen ve zamanlayan kod (tasarim + animasyon).
+                  Item/run listeleri ve saniyeleri bu dosyanin icinde.
+bg.txt         -> Videoyu aydinlatan + siyah bosluklari bulanik arka planla
+                  dolduran ffmpeg ayari (1080x1920 dikey video icin).
+transkript.py  -> Ses kaydini yaziya doker, kelime kelime zamanlarini cikarir
+                  (kartlarin hangi saniyede gelecegini bulmak icin).
+icons/         -> Item, run ve sampiyon ikonlari (Riot Data Dragon'dan).
+videolar/      -> Her videoya ait ses dokumu ve veriler.
+  Fiddlestick/ -> Fiddlestick videosunun ses dokumu.
+
+GEREKENLER
+----------
+Python 3 (+ pillow, faster-whisper paketleri) ve ffmpeg. Bu bilgisayarda kurulu.
+
+YENI VIDEO ICIN
+---------------
+1. Videoyu ve ses kaydini Claude'a ver.
+2. Hangi sampiyon, hangi itemler/runler oldugunu soyle.
+3. Claude ikonlari indirir, render.py'deki listeleri ve saniyeleri gunceller,
+   videoyu cikarir.

@@ -1,0 +1,17 @@
+# Short · Worlds 2026 İsviçre 5. tur: BLG 2-0 HLE (1 Kas 02:00 TR). MSI şampiyonu HLE elendi.
+# Yayın önerisi 2 Kasım 18:30. Kaynaklar notlar/kaynaklar.md. Göreli tarih yok.
+# Satır 0 kanca (ünlemsiz), 1-8 hikâye, 9 soru, 10 takip. Sahne sırası src/Short.tsx SCENES.
+===1
+Temmuzda MSI'ı kazanan HLE, Worlds'e veda etti.
+===2
+Rakip tanıdık bir isimdi: BLG. MSI finalinde HLE onları üç ikiyle yenmişti.
+İki takım da iki galibiyet, iki mağlubiyetteydi. Kazanan çeyrek finale, kaybeden evine.
+İlk oyun kırk bir dakika sürdü ve HLE kazanmaya çok yakındı. Baron'u aldılar, BLG'nin üssüne girdiler.
+Ama son savaşta BLG'nin ormancısı Xun, HLE'nin dizilişini dağıttı. knight da Orianna'nın ultisini tam ortaya attı.
+BLG beş oyuncuyu da indirdi ve oyunu çevirdi.
+İkinci oyunda iş çabuk bitti. BLG on bin altın öne geçti, otuz iki dakikada on dörde üçle kazandı.
+HLE turnuvayı iki galibiyet, üç mağlubiyetle kapattı. MSI şampiyonu, çeyrek finali göremeden gidiyor.
+BLG ise rövanşını aldı. Çeyrek finalde rakibi Dplus KIA.
+===3
+Sizce BLG bu formla Dplus KIA'yı da geçer mi? Yorumlara yazın.
+Takip etmeyi unutmayın.

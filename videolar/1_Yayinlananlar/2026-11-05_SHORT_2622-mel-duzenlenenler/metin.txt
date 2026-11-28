@@ -1,0 +1,18 @@
+# Short · 26.22 Mel ve düzenlenenler (yama 4 Kasım 2026). Liste: Riot özet görseli (notlar/riot_ozet.png): DÜZENLENDİ Aurora, Mel (orta ölçekli), Renekton; SİSTEMLER Doran'ın Yayı, Savaş Beyinin Kanzırhı.
+# Aurora ve Renekton'un değişikliği notun "Giderilen Hatalar" bölümünde → hata düzeltmesi olduğu açık söylenir.
+# Satır = sahne (src/veri.ts): 0 giriş (ünlemsiz), 1 Mel W (yeni Ret), 2 Riot'un amacı, 3 Q+R, 4 E, 5 taban, 6 Aurora, 7 Renekton, 8 Doran'ın Yayı, 9 Kanzırhı, 10 soru, 11 takip.
+# 2026-11-05 kullanıcı istisnası (70 sn üstü): Mel'in alt değişiklikleri anlatıma eklendi (Q mana, E yavaşlatma, taban + seviye başı).
+# Mel Q adı: yama notu "Pırıltılı Yaylım Ateşi", Data Dragon 16.22.1 "Pırıltılı Salvo" → anlatımda sadece "Q yeteneği". Kanzırhı pasifi: not "Adaletin Yumruğu", Data Dragon "Öç" → anlatımda "pasifi".
+===1
+Yirmi altı yirmi iki yamasında Mel'in W yeteneği artık yansıtmıyor. Peki yerine ne geldi?
+Yeni W yeteneği Ret, etrafında genişleyen bir halka açıyor. Bu halka rakip mermileri ve kalkanları yok ediyor, içerideki takım arkadaşlarına da hareket hızı veriyor. Halka bitince yok ettiği mermilere misilleme yapıyor.
+Riot'a göre Mel, gücünün bir kısmını artık erken oyun yerine oyun ilerledikçe kazanacak.
+Q yeteneğinde hasar yeniden dağıtıldı, isabet edince bekleme süresinin bir kısmı geri geliyor, mana bedeli de düştü. Ultisi Altın Tutulma da daha sık geliyor.
+E yeteneği Güneş Kapanı'nın sabitleme süresi artık mesafeye göre değişiyor, yavaşlatması da seviyeyle artıyor.
+Taban değerleri düştü ama seviye başına can ve mana arttı; yani Mel geç oyunda toparlıyor.
+Hata düzeltmelerinde iki isim var. Aurora'nın ultisinin Samira'nın W yeteneğiyle engellenebildiği hata giderildi.
+Renekton'da da ultiyle kombo yapıp sağ tıklayınca yeteneklerin iptal olduğu hata düzeltildi.
+Eşyalarda Doran'ın Yayı'nın saldırı gücü sekizden yediye indi. Riot, nişancıların Doran'ın Kılıcı'nı da seçmesini istiyor.
+Savaş Beyinin Kanzırhı ise güçlendi; saldırı gücü otuzdan kırka çıktı, pasifindeki saldırı gücü artışı biraz azaldı.
+Yansıtma gitti, yerine yok etme ve misilleme geldi. Sizce Mel için iyi mi oldu? Yorumlara yazın.
+Takip etmeyi unutmayın.

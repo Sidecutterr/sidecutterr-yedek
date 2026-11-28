@@ -1,0 +1,48 @@
+SIDECUTTERR YAYIN PAKETİ v2 — HANGİSİ NE, NASIL KULLANILIR
+(22 Kasım 2026. Yeni maskot, örümcek ağı yok. Ölçüler eskisiyle aynı, OBS'deki yerlerin bozulmaz.)
+
+ÖNCE SEÇ: 2 karar var
+  1) Maskot: KILICLI (elinde parlayan kırmızı katana) mı, KILICSIZ mı?
+  2) Hareketli parçaları kim yapsın: Claude, Astra (GPT-6.2) ya da Neon (Gemini)?
+  Karar için: _Onizleme/kiyas_3model_kilicli.mp4 ve _Onizleme/kiyas_3model_kilicsiz.mp4 (üçü yan yana).
+  Seçtiğin set klasörüne gir (ör. TWITCH/KILICLI), hareketli klasörlerde seçtiğin modelin klasörünü kullan.
+  Karıştırmak serbest (ör. ekranlar Claude, uyarılar Astra); hepsi aynı ölçüde.
+
+KLASÖRLER
+  KICK/     Kick için (bit uyarısı yok; raid yerine "Host"; emote 500, rozet 72).
+  TWITCH/   Twitch için (bit ve raid var; emote 112/56/28, rozet 72/36/18).
+  Her birinde KILICLI/ ve KILICSIZ/ var; içleri aynı düzende:
+
+  1_Yayin_Ekranlari/<Model>/   Tam ekran hareketli sahneler, 10 sn kusursuz döngü, 2K (2560x1440).
+      1_Yayin_Basliyor.mp4  2_Kisa_Mola.mp4  3_Sohbet.mp4  4_Yayin_Bitti.mp4
+      Nasıl: OBS → Medya Kaynağı → dosya → "Döngü" işaretli → sağ tık → Dönüştür → Ekrana Sığdır.
+      Yerler (1920x1080 tuvale göre, eskisiyle aynı): sohbet kutusu x=1200 y=110 660x860
+      (650x850 sohbetin → x=1205 y=115). Sohbet ekranında kamera x=80 y=170 1080x608.
+
+  2_Gecis/<Model>/Stinger_gecis.webm
+      Sahne değişirken çıkan geçiş, 1,5 sn, arkası şeffaf. Kılıç kesiği ekranı yarar, kapanır, açılır.
+      Nasıl: OBS → Sahne Geçişleri → + → Stinger → bu dosya → Geçiş noktası: Zaman, 733 ms.
+      (Medya kaynağı olarak ekleme, o zaman bir kez oynar.)
+
+  3_Uyarilar/<Model>/   1200x500, arkası şeffaf.
+      Takip, bit, bağış, raid/host 5 sn; abone ve hediye abonelik 8 sn (adında _8sn yazıyor).
+      İsim alanı BOŞ ve eskisiyle aynı yerde: Streamlabs'teki ayarların (konum, yazı) aynen çalışır.
+      Streamlabs'te uyarı süresi = videonun süresi (5 ya da 8), metin gecikmesi 1 sn.
+      İsimli hali görmek için: _Onizleme/uyarilar_ornek_isimli/<Model>/
+
+  4_Oyun_Ustu/   Oyun oynarken üste konanlar (şeffaf PNG).
+      kamera_cercevesi_16x9 / 4x3 / kare: kameranın etrafına. bant_son_takipci / bant_son_abone: isim sağdaki boşluğa.
+
+  5_Kanal_Sayfasi/   Kick/Twitch sitesine yüklenenler.
+      kanal_afisi_kick.png (2560x1400; Kick sadece orta şeridi gösterir, yazı ve maskot o şeritte; kaydırıcıya dokunma)
+      kanal_afisi_twitch.png (2400x960)
+      offline_yayin_kapali.png (2560x1440)  profil_resmi.png (800x800)
+      paneller/ 9 panel, 1280x400 (Hakkımda, Yayın saatleri, Abone ol, Instagram, TikTok, YouTube, Kurallar, Komutlar, Discord)
+
+  6_Emote_ve_Rozet/   5 emote (gul, sok, selam, gg, hype) + abone rozeti. Kafa odaklı kesim (kılıç küçük boyda seçilmediği için iki sette aynı).
+
+  _Maskot/      12 maskot pozu, şeffaf PNG, 1254x1254 (kılıçlı 6 + kılıçsız 6: duruyor, selam, gosterme, gulme, sasirma, sirt).
+  _Onizleme/    Sadece bakmak için: karşılaştırma videoları, maskot pozları, statik özet.
+
+Not: Paneller, afişler, offline ve emote'lar tek tasarım (Claude); kılıçlı/kılıçsız farkı sadece maskotta.
+Kaynak kod ve denemeler: YOUTUBE KANALLARI\Sidecutterr\3_Denemeler\2026-11-22_YAYIN_PAKETI_v2

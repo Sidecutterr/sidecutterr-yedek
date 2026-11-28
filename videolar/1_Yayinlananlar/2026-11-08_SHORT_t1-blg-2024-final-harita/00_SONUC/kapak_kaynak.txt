@@ -1,0 +1,16 @@
+KAPAK: 2026-11-08 TR, Claude (Pillow, calisma/kapak/kapak.py). ChatGPT/yapay zekâ sahnesi YOK, Chrome açılmadı.
+Fikir: "Kupa ortada, iki takım iki yanda": finalden önce sahnede T1 (solda, Faker dahil) ve BLG (sağda) kollar kavuşturulmuş, ortada kaide üstünde Summoner's Cup. Kaidenin önünde seri skoru, altta 4. oyunun dönüm noktası; altta Sylas splash'ı (zincirli eller, çalınan mavi büyü) oyunu bağırtıyor.
+Ana yazı (Cinzel Black, beyaz + LoL altını): KUPAYA / 1 OYUN / KALMIŞTI.
+Skor plakası: gerçek T1 logosu · 1-2 · gerçek BLG logosu, "3. OYUNDAN SONRA SERİ" (BLG 1. ve 3. oyunu aldı; metin.txt + notlar/kaynaklar.md).
+Alt hap: Sylas ikonu + "4. OYUN" / "FAKER ULTİYİ ÇALDI" (Sylas, Rakan'ın ultisini çaldı; ONE Esports, notlar/kaynaklar.md).
+
+FOTOĞRAF (gerçek, Riot):
+- Sayfa: https://www.flickr.com/photos/lolesports/54114592933/
+- Başlık: "League of Legends World Championship 2024 - Finals"
+- Açıklama: "LONDON, UNITED KINGDOM - November 02: Bilibili Gaming and T1 are seen onstage at the League of Legends World Championship 2024 Finals ... (Photo by Colin Young-Wolff/Riot Games)"
+- Lisans: All rights reserved (Riot Games / LoL Esports resmî basın fotoğrafı). Açıklamada atıf yazılmaz (kullanıcı 2026-11-03).
+- Dosya: 3072x1728 (_3k), calisma/kapak/flickr_54114592933_3k.jpg; 0,82 ölçekle küçültüldü (büyütme yok, HD).
+Diğer görseller: Sylas splash + Sylas ikonu = Riot Data Dragon 16.22.1 (public/img). Logolar: Kanal/varliklar/takim_logolari t1.svg / blg.png'den kırpılmış PNG (calisma/kapak/t1_kirp.png, blg_kirp.png).
+Font: Cinzel 700/900 (Google Fonts, SIL OFL, ücretsiz) calisma/kapak/font/.
+Kontrol: yazılar y 272-1648; 3:4 kırpım calisma/kapak_34.jpg + 00_SONUC/kapak_34_kontrol.txt; harf harf zoom calisma/kapak/z_yazi.jpg.
+Çıktı: 00_SONUC/kapak.jpg, public/img/kapak.jpg (ilk 4 kare, src/Short.tsx HAS_COVER = true).

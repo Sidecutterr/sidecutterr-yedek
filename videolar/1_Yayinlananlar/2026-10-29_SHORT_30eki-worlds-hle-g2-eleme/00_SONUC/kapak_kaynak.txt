@@ -1,0 +1,4 @@
+Kapak: ChatGPT (Codex CLI, gpt-6-astra, image_gen), 2026-10-29 ~20:45 TR. Kaynak: calisma/kapak/k1.png (k2'de sol ayakkabıda Nike işareti vardı, seçilmedi).
+Yerel düzeltme: "ELENEBİLİR"deki iki İ noktası harfe yapışık/bulanıktı → calisma/kapak/k1_temiz.png (noktalar yeniden çizildi), 1080x1920.
+Fikir: açık buz mavisi grafik afiş, kum saati (turuncu kum, üstte batan küçük kupa), maskot cama dayanmış şaşkın; "MSI ŞAMPİYONU / ELENEBİLİR / HLE – G2 · WORLDS 2026". Son kapaklardan (karanlık arena, konfetili arena, altın plaket) bilerek farklı.
+Videoda ilk 4 kare (0,13 sn) tam ekran.

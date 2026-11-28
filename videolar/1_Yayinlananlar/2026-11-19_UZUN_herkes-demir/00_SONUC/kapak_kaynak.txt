@@ -1,0 +1,13 @@
+Sahne: chatgpt.com (Terra, 19 Kas 2026), kaynak/kapak/sahne_A_merdiven.png, sahne_B_tac.png, sahne_C_oda.png (C'de monitör çerçevesindeki uydurma logo OpenCV inpaint ile silindi → sahne_C_oda_temiz.png).
+Yazı + amblemler: Claude, Remotion src/Kapak.tsx (KapakA/B/C), font Russo One. Amblemler Riot Developer Portal resmî Ranked Emblems.
+A = kapak.jpg (HERKES DEMİR IV · OCAK 2027), B = kapak_B.jpg (ŞAMPİYON BİLE DEMİR IV), C = kapak_C.jpg (NE OLDU BANA?).
+2. set (19 Kas, kullanıcı: "aşırı yapay zekâ durmasın, gerçek LoL görseli hafif bulanık, maskot kullan, ChatGPT yaparsa yazısını da o yazsın"):
+D = kapak_D.jpg: arka plan Riot Data Dragon splash Orianna_8 (Şanlı Orianna), 2,5 px bulanık; maskot sc_gosterme (aynalı); amblemler Riot resmî Challenger + Iron; yazı Claude, Remotion src/Kapak.tsx KapakD, font Teko 700 (kanalda ilk). "OCAK 2027 / HERKES / DEMİR IV'TEN".
+E = kapak_E.jpg: arka plan Data Dragon splash Draven_68 (Şanlı Draven), 2,5 px bulanık; maskot sc_sasirma; çarpılı Challenger → Iron; yazı Claude, KapakE, font Kanit Black italik (kanalda ilk). "ROZETİN SIFIRLANIYOR / DEMİR IV".
+F = kapak_F.jpg: chatgpt.com (Terra, talimat _sistem/arastirma/codex_chrome/sc_demir_kapak_F.txt), maskot referansı sc_gulme; sahne + yazı tamamen ChatGPT ("OCAKTA / HERKES / DEMİR IV"), kaynak kaynak/kapak/sahne_F_kursu.png. İ noktalı, ayakkabıda marka yok (zoom).
+3. tur (19 Kas, kullanıcı: "bakınca LoL olduğu anlaşılmalı, kesme işaretiyle yap, 1-2 alternatif daha"):
+D, E: sol üste resmî League of Legends logosu (public/logo/g_lol.png) eklendi.
+F (yenilendi) = ChatGPT edit "OCAK'TA" (kaynak/kapak/sahne_F2_kursu.png) + resmî LoL logosu sol alt (Pillow).
+G = kapak_G.jpg: ChatGPT, Sihirdar Vadisi orta koridor, mavi kule + minyonlar, paslı taçlı somurtan maskot; yazı ChatGPT "SEN DE / DEMİR IV / OLACAKSIN" + resmî LoL logosu sol alt.
+H = kapak_H.jpg: ChatGPT, Baron çukuru yanında nehirde maskot, paslı demir kalkan + kristal küre; yazı ChatGPT "ROZET: / DEMİR IV / MMR: / AYNI" + resmî LoL logosu sağ üst.
+Talimat: _sistem/arastirma/codex_chrome/sc_demir_kapak_GH.txt. İ'ler noktalı, ayakkabılarda marka yok (zoom).

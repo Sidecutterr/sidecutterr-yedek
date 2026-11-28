@@ -1,0 +1,36 @@
+{"bakilan_sayfalar": ["kontrol_kucuk_1.jpg", "kontrol_kucuk_2.jpg", "kontrol_kucuk_3.jpg", "kontrol_kucuk_4.jpg", "kontrol_kucuk_5.jpg", "kontrol_kucuk_6.jpg", "kontrol_kucuk_7.jpg", "kontrol_kucuk_8.jpg", "kontrol_kucuk_9.jpg", "kontrol_kucuk_10.jpg", "ek: remotion still kareleri 9090, 9097, 9101, 9106 (TÜRK TAKIMI 0) ve 12340, 12350, 12358, 12364, 12368, 12374, 12395, 12410, 12422, 12431, 12438, 12445 (yol şeması) - scratchpad'e, kaynak koddan (00_SONUC/video.mp4 17:03 tarihli, düzeltmeden önceki)"],
+ "gozlem": [
+  {"kare": "5:00.5 k9014", "ne_var": "geçiş 27 +0,33: TÜRK TAKIMI kartı sahne başında, içi boş; 'bi(r çelişki)' el yazısı yazılıyor", "garip": "yok"},
+  {"kare": "5:02.8 k9085", "ne_var": "'Türk' okunuyor; kart boş, 0 yok", "garip": "yok"},
+  {"kare": "5:03.0 k9090", "ne_var": "'takımı' okunuyor; kart hâlâ boş", "garip": "yok"},
+  {"kare": "5:03.23 k9097", "ne_var": "'yok' tam başlıyor (303.22); kırmızı 0 soluk belirmeye başlamış", "garip": "yok"},
+  {"kare": "5:03.37 k9101", "ne_var": "0 tam kırmızı, oturmuş", "garip": "yok"},
+  {"kare": "5:06.1 k9184", "ne_var": "satır 82: TÜRK TAKIMI: 0 / TÜRK OYUNCU: HER YERDE çipleri + BrokenBlade kartı", "garip": "yok"},
+  {"kare": "6:46.3 k12189", "ne_var": "'Eğer': PRO OLMAK yazılıyor, bayrak çizginin solunda, duraklar yok", "garip": "yok"},
+  {"kare": "6:51.0 k12330", "ne_var": "'TCL'de': 1/TCL durağı çıkmış, bayrak TCL'de bekliyor", "garip": "yok"},
+  {"kare": "6:51.33 k12340", "ne_var": "'oynayıp': bayrak TCL'den ayrılmış, boş çizgide ilerliyor (2. durak henüz yok)", "garip": "hafif: bayrak ~1 sn görünmeyen bir hedefe gidiyor"},
+  {"kare": "6:51.93 k12358", "ne_var": "'EMEA' başlıyor: bayrak 2. durağa yaklaşıyor, durak henüz çıkmamış", "garip": "yok"},
+  {"kare": "6:52.27 k12368", "ne_var": "'Masters'a': EMEA MASTERS durağı belirmeye başlıyor", "garip": "yok"},
+  {"kare": "6:52.47 k12374", "ne_var": "bayrak 2/EMEA MASTERS durağında, etiket tam", "garip": "yok"},
+  {"kare": "6:53.17 k12395", "ne_var": "'çıkabilirsiniz' biter bitmez bayrak EMEA'dan ayrılmış, LEC'e gidiyor", "garip": "yok"},
+  {"kare": "6:54.37 k12431", "ne_var": "'LEC' okunuyor: bayrak sağ uca varmak üzere, 3. durak henüz yok", "garip": "yok"},
+  {"kare": "6:54.6 k12438", "ne_var": "bayrak 3/LEC durağında (altın), LEC etiketi çıkmış", "garip": "yok"},
+  {"kare": "6:56.9 k12506", "ne_var": "'LEC'de': üç durak tam, bayrak LEC'de, 'LEC'DE YERLİ OYUNCU' notu", "garip": "yok"},
+  {"kare": "4:50.8 / 4:58.4 / 6:44.5 / 7:15.0", "ne_var": "geçiş +0,17 karelerinde iki sahne üst üste (madeni para-terazi, grafik-paralar, PEKİ-zincir, bayrak-çubuk)", "garip": "K-307 kabul kalıbı (1-3 karelik binme), bulgu değil"},
+  {"kare": "7:36.9 k13708", "ne_var": "TÜRKİYE LOL KADROSU başlığı, solda soluk kesikli çerçeve (ilk kartın giriş animasyonu)", "garip": "yok (değişen sahne değil)"}
+ ],
+ "kurallar": [
+  {"kural": "Kart, sayı, takım adı sözden önce çıkmaz", "kaynak": "brief / K-292", "durum": "tamam", "kare": "5:03.23 k9097, 6:52.27 k12368, 6:54.6 k12438"},
+  {"kural": "Geçişte boş/siyah/flaş kare yok", "kaynak": "brief", "durum": "tamam", "kare": "geçiş 25-28, 31-33"},
+  {"kural": "1-3 karelik geçiş binmesi kabul", "kaynak": "K-307", "durum": "tamam", "kare": "geçiş +0,17 kareleri"}
+ ],
+ "amac": [
+  {"kare": "5:00.5-5:03.4", "gosteriyor_mu": "evet", "neden": "TÜRK TAKIMI kartı sahne başında, 0 tam 'yok' kelimesinde (303.22 sn) beliriyor"},
+  {"kare": "6:51.0", "gosteriyor_mu": "evet", "neden": "bayrak TCL'de, 'TCL'de' okunurken"},
+  {"kare": "6:51.9-6:52.5", "gosteriyor_mu": "evet", "neden": "EMEA MASTERS durağı 'Masters'a'da çıkıyor, bayrak 'Masters'a' biterken (~412.4) varıyor"},
+  {"kare": "6:54.3-6:54.6", "gosteriyor_mu": "evet", "neden": "bayrak 'LEC' kelimesi içinde (414.32-414.58) LEC'e varıyor, durak o an çıkıyor"},
+  {"kare": "6:56.9", "gosteriyor_mu": "evet", "neden": "'LEC'de yabancı sayılmıyorsunuz' - LEC'DE YERLİ OYUNCU notu"}
+ ],
+ "bulgular": [
+  {"kare": "6:51.3-6:52.3 (k12340-12368)", "sorun": "Şüpheli, küçük: bayrak 'oynayıp' sırasında TCL'den ayrılıp ~1 sn boş çizgide, henüz görünmeyen 2. durağa gidiyor; durak bayrak neredeyse vardığında çıkıyor. Göz hatası sayılmaz ama hedef belli değil.", "kural": "kuralda yok", "oneri": "İsteğe bağlı: durakların soluk boş halkası baştan görünsün, kelimede dolsun; ya da olduğu gibi kalsın (kabul edilebilir)."}
+ ]}

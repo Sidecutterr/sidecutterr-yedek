@@ -1,0 +1,7604 @@
+{
+ "total": 583.574,
+ "lines": [
+  {
+   "part": 1,
+   "text": "Ocak'ta League of Legends'ta herkes Demir IV olacak.",
+   "start": 0.0,
+   "end": 3.06,
+   "words": [
+    {
+     "text": "Ocak'ta",
+     "start": 0.0,
+     "end": 0.54
+    },
+    {
+     "text": "League",
+     "start": 0.54,
+     "end": 0.82
+    },
+    {
+     "text": "of",
+     "start": 0.82,
+     "end": 1.04
+    },
+    {
+     "text": "Legends'ta",
+     "start": 1.31,
+     "end": 1.58
+    },
+    {
+     "text": "herkes",
+     "start": 1.58,
+     "end": 2.0
+    },
+    {
+     "text": "Demir",
+     "start": 2.0,
+     "end": 2.44
+    },
+    {
+     "text": "IV",
+     "start": 2.54,
+     "end": 2.64
+    },
+    {
+     "text": "olacak.",
+     "start": 2.64,
+     "end": 3.06
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Alt\u0131n oyuncusu da, Elmas oyuncusu da, \u015eampiyon ligindeki en iyi oyuncular da.",
+   "start": 3.42,
+   "end": 8.26,
+   "words": [
+    {
+     "text": "Alt\u0131n",
+     "start": 3.42,
+     "end": 3.84
+    },
+    {
+     "text": "oyuncusu",
+     "start": 3.84,
+     "end": 4.34
+    },
+    {
+     "text": "da,",
+     "start": 4.34,
+     "end": 4.5
+    },
+    {
+     "text": "Elmas",
+     "start": 4.8,
+     "end": 5.08
+    },
+    {
+     "text": "oyuncusu",
+     "start": 5.08,
+     "end": 5.64
+    },
+    {
+     "text": "da,",
+     "start": 5.64,
+     "end": 5.8
+    },
+    {
+     "text": "\u015eampiyon",
+     "start": 6.1,
+     "end": 6.5
+    },
+    {
+     "text": "ligindeki",
+     "start": 6.5,
+     "end": 7.0
+    },
+    {
+     "text": "en",
+     "start": 7.0,
+     "end": 7.34
+    },
+    {
+     "text": "iyi",
+     "start": 7.34,
+     "end": 7.5
+    },
+    {
+     "text": "oyuncular",
+     "start": 7.5,
+     "end": 7.96
+    },
+    {
+     "text": "da.",
+     "start": 7.96,
+     "end": 8.26
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Hepsinin rozeti en alta inecek.",
+   "start": 8.64,
+   "end": 10.6,
+   "words": [
+    {
+     "text": "Hepsinin",
+     "start": 8.64,
+     "end": 9.02
+    },
+    {
+     "text": "rozeti",
+     "start": 9.02,
+     "end": 9.46
+    },
+    {
+     "text": "en",
+     "start": 9.46,
+     "end": 9.9
+    },
+    {
+     "text": "alta",
+     "start": 9.9,
+     "end": 10.2
+    },
+    {
+     "text": "inecek.",
+     "start": 10.2,
+     "end": 10.6
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Kula\u011fa korkun\u00e7 geliyor, de\u011fil mi?",
+   "start": 11.04,
+   "end": 12.36,
+   "words": [
+    {
+     "text": "Kula\u011fa",
+     "start": 11.04,
+     "end": 11.42
+    },
+    {
+     "text": "korkun\u00e7",
+     "start": 11.42,
+     "end": 11.82
+    },
+    {
+     "text": "geliyor,",
+     "start": 11.82,
+     "end": 11.98
+    },
+    {
+     "text": "de\u011fil",
+     "start": 11.98,
+     "end": 12.18
+    },
+    {
+     "text": "mi?",
+     "start": 12.18,
+     "end": 12.36
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Ama i\u015fin i\u00e7inde bir ayr\u0131nt\u0131 var: asl\u0131nda kimse ger\u00e7ekten d\u00fc\u015fm\u00fcyor.",
+   "start": 12.84,
+   "end": 16.62,
+   "words": [
+    {
+     "text": "Ama",
+     "start": 12.84,
+     "end": 13.0
+    },
+    {
+     "text": "i\u015fin",
+     "start": 13.0,
+     "end": 13.32
+    },
+    {
+     "text": "i\u00e7inde",
+     "start": 13.32,
+     "end": 13.52
+    },
+    {
+     "text": "bir",
+     "start": 13.52,
+     "end": 13.7
+    },
+    {
+     "text": "ayr\u0131nt\u0131",
+     "start": 13.7,
+     "end": 14.14
+    },
+    {
+     "text": "var:",
+     "start": 14.14,
+     "end": 14.28
+    },
+    {
+     "text": "asl\u0131nda",
+     "start": 14.7,
+     "end": 15.06
+    },
+    {
+     "text": "kimse",
+     "start": 15.06,
+     "end": 15.36
+    },
+    {
+     "text": "ger\u00e7ekten",
+     "start": 15.36,
+     "end": 16.02
+    },
+    {
+     "text": "d\u00fc\u015fm\u00fcyor.",
+     "start": 16.02,
+     "end": 16.62
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Peki bu nas\u0131l oluyor, Riot neden b\u00f6yle bir \u015fey yap\u0131yor ve Ocak'ta dereceliye girecek biri neye dikkat etmeli?",
+   "start": 17.0,
+   "end": 22.76,
+   "words": [
+    {
+     "text": "Peki",
+     "start": 17.0,
+     "end": 17.2
+    },
+    {
+     "text": "bu",
+     "start": 17.2,
+     "end": 17.38
+    },
+    {
+     "text": "nas\u0131l",
+     "start": 17.38,
+     "end": 17.6
+    },
+    {
+     "text": "oluyor,",
+     "start": 17.6,
+     "end": 18.0
+    },
+    {
+     "text": "Riot",
+     "start": 18.36,
+     "end": 18.54
+    },
+    {
+     "text": "neden",
+     "start": 18.54,
+     "end": 18.86
+    },
+    {
+     "text": "b\u00f6yle",
+     "start": 18.86,
+     "end": 19.18
+    },
+    {
+     "text": "bir",
+     "start": 19.18,
+     "end": 19.38
+    },
+    {
+     "text": "\u015fey",
+     "start": 19.38,
+     "end": 19.52
+    },
+    {
+     "text": "yap\u0131yor",
+     "start": 19.52,
+     "end": 19.9
+    },
+    {
+     "text": "ve",
+     "start": 19.9,
+     "end": 20.12
+    },
+    {
+     "text": "Ocak'ta",
+     "start": 20.12,
+     "end": 20.72
+    },
+    {
+     "text": "dereceliye",
+     "start": 20.98,
+     "end": 21.24
+    },
+    {
+     "text": "girecek",
+     "start": 21.24,
+     "end": 21.62
+    },
+    {
+     "text": "biri",
+     "start": 21.62,
+     "end": 21.76
+    },
+    {
+     "text": "neye",
+     "start": 21.76,
+     "end": 22.12
+    },
+    {
+     "text": "dikkat",
+     "start": 22.12,
+     "end": 22.38
+    },
+    {
+     "text": "etmeli?",
+     "start": 22.38,
+     "end": 22.76
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Bug\u00fcn hepsine tek tek bakaca\u011f\u0131z.",
+   "start": 23.12,
+   "end": 24.8,
+   "words": [
+    {
+     "text": "Bug\u00fcn",
+     "start": 23.12,
+     "end": 23.36
+    },
+    {
+     "text": "hepsine",
+     "start": 23.36,
+     "end": 23.98
+    },
+    {
+     "text": "tek",
+     "start": 23.98,
+     "end": 24.2
+    },
+    {
+     "text": "tek",
+     "start": 24.2,
+     "end": 24.38
+    },
+    {
+     "text": "bakaca\u011f\u0131z.",
+     "start": 24.38,
+     "end": 24.8
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Ben Furkan, Sidecutterr. Kanal\u0131ma ho\u015f geldiniz.",
+   "start": 25.26,
+   "end": 27.94,
+   "words": [
+    {
+     "text": "Ben",
+     "start": 25.26,
+     "end": 25.42
+    },
+    {
+     "text": "Furkan,",
+     "start": 25.42,
+     "end": 25.78
+    },
+    {
+     "text": "Sidecutterr.",
+     "start": 26.35,
+     "end": 26.65
+    },
+    {
+     "text": "Kanal\u0131ma",
+     "start": 26.92,
+     "end": 27.34
+    },
+    {
+     "text": "ho\u015f",
+     "start": 27.34,
+     "end": 27.52
+    },
+    {
+     "text": "geldiniz.",
+     "start": 27.52,
+     "end": 27.94
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "text": "\u00d6nce Riot tam olarak ne dedi, ona bakal\u0131m.",
+   "start": 28.572,
+   "end": 31.192,
+   "words": [
+    {
+     "text": "\u00d6nce",
+     "start": 28.572,
+     "end": 29.032
+    },
+    {
+     "text": "Riot",
+     "start": 29.032,
+     "end": 29.392
+    },
+    {
+     "text": "tam",
+     "start": 29.392,
+     "end": 29.692
+    },
+    {
+     "text": "olarak",
+     "start": 29.692,
+     "end": 29.932
+    },
+    {
+     "text": "ne",
+     "start": 29.932,
+     "end": 30.272
+    },
+    {
+     "text": "dedi,",
+     "start": 30.272,
+     "end": 30.472
+    },
+    {
+     "text": "ona",
+     "start": 30.752,
+     "end": 30.872
+    },
+    {
+     "text": "bakal\u0131m.",
+     "start": 30.872,
+     "end": 31.192
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "text": "16 Kas\u0131m'da Riot'un geli\u015ftiricileri 2027'nin ilk sezonunu anlatan bir video yay\u0131nlad\u0131.",
+   "start": 31.572,
+   "end": 36.952,
+   "words": [
+    {
+     "text": "16",
+     "start": 31.572,
+     "end": 31.892
+    },
+    {
+     "text": "Kas\u0131m'da",
+     "start": 31.892,
+     "end": 32.472
+    },
+    {
+     "text": "Riot'un",
+     "start": 32.722,
+     "end": 32.972
+    },
+    {
+     "text": "geli\u015ftiricileri",
+     "start": 32.972,
+     "end": 33.692
+    },
+    {
+     "text": "2027'nin",
+     "start": 34.302,
+     "end": 34.602
+    },
+    {
+     "text": "ilk",
+     "start": 34.912,
+     "end": 35.212
+    },
+    {
+     "text": "sezonunu",
+     "start": 35.212,
+     "end": 35.672
+    },
+    {
+     "text": "anlatan",
+     "start": 35.672,
+     "end": 36.112
+    },
+    {
+     "text": "bir",
+     "start": 36.112,
+     "end": 36.232
+    },
+    {
+     "text": "video",
+     "start": 36.232,
+     "end": 36.512
+    },
+    {
+     "text": "yay\u0131nlad\u0131.",
+     "start": 36.512,
+     "end": 36.952
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "text": "Videonun bir b\u00f6l\u00fcm\u00fcnde dereceli i\u00e7in yeni bir deneme duyurdular, ad\u0131 Dereceli H\u00fccumu.",
+   "start": 37.352,
+   "end": 42.112,
+   "words": [
+    {
+     "text": "Videonun",
+     "start": 37.352,
+     "end": 37.752
+    },
+    {
+     "text": "bir",
+     "start": 37.752,
+     "end": 37.912
+    },
+    {
+     "text": "b\u00f6l\u00fcm\u00fcnde",
+     "start": 37.912,
+     "end": 38.452
+    },
+    {
+     "text": "dereceli",
+     "start": 38.452,
+     "end": 39.072
+    },
+    {
+     "text": "i\u00e7in",
+     "start": 39.072,
+     "end": 39.272
+    },
+    {
+     "text": "yeni",
+     "start": 39.272,
+     "end": 39.572
+    },
+    {
+     "text": "bir",
+     "start": 39.572,
+     "end": 39.712
+    },
+    {
+     "text": "deneme",
+     "start": 39.712,
+     "end": 40.032
+    },
+    {
+     "text": "duyurdular,",
+     "start": 40.032,
+     "end": 40.552
+    },
+    {
+     "text": "ad\u0131",
+     "start": 40.832,
+     "end": 41.152
+    },
+    {
+     "text": "Dereceli",
+     "start": 41.152,
+     "end": 41.712
+    },
+    {
+     "text": "H\u00fccumu.",
+     "start": 41.712,
+     "end": 42.112
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "text": "Kural \u015fu: Ocak'ta herkesin g\u00f6r\u00fcnen derecesi Demir IV'e s\u0131f\u0131rlanacak.",
+   "start": 42.432,
+   "end": 46.932,
+   "words": [
+    {
+     "text": "Kural",
+     "start": 42.432,
+     "end": 42.732
+    },
+    {
+     "text": "\u015fu:",
+     "start": 42.752,
+     "end": 42.992
+    },
+    {
+     "text": "Ocak'ta",
+     "start": 43.432,
+     "end": 43.832
+    },
+    {
+     "text": "herkesin",
+     "start": 43.832,
+     "end": 44.412
+    },
+    {
+     "text": "g\u00f6r\u00fcnen",
+     "start": 44.412,
+     "end": 44.812
+    },
+    {
+     "text": "derecesi",
+     "start": 44.812,
+     "end": 45.432
+    },
+    {
+     "text": "Demir",
+     "start": 45.432,
+     "end": 45.812
+    },
+    {
+     "text": "IV'e",
+     "start": 46.032,
+     "end": 46.252
+    },
+    {
+     "text": "s\u0131f\u0131rlanacak.",
+     "start": 46.252,
+     "end": 46.932
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "text": "Ama MMR'lar ayn\u0131 kalacak.",
+   "start": 47.212,
+   "end": 49.072,
+   "words": [
+    {
+     "text": "Ama",
+     "start": 47.212,
+     "end": 47.452
+    },
+    {
+     "text": "MMR'lar",
+     "start": 47.852,
+     "end": 48.152
+    },
+    {
+     "text": "ayn\u0131",
+     "start": 48.252,
+     "end": 48.612
+    },
+    {
+     "text": "kalacak.",
+     "start": 48.612,
+     "end": 49.072
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "text": "Herkes Demir IV'ten birlikte t\u0131rmanacak, ve LP kazan\u00e7lar\u0131 \u00e7ok b\u00fcy\u00fck olacak.",
+   "start": 49.412,
+   "end": 53.992,
+   "words": [
+    {
+     "text": "Herkes",
+     "start": 49.412,
+     "end": 49.752
+    },
+    {
+     "text": "Demir",
+     "start": 49.752,
+     "end": 50.132
+    },
+    {
+     "text": "IV'ten",
+     "start": 50.342,
+     "end": 50.552
+    },
+    {
+     "text": "birlikte",
+     "start": 50.552,
+     "end": 50.772
+    },
+    {
+     "text": "t\u0131rmanacak,",
+     "start": 50.772,
+     "end": 51.492
+    },
+    {
+     "text": "ve",
+     "start": 51.492,
+     "end": 51.892
+    },
+    {
+     "text": "LP",
+     "start": 51.892,
+     "end": 52.332
+    },
+    {
+     "text": "kazan\u00e7lar\u0131",
+     "start": 52.332,
+     "end": 53.052
+    },
+    {
+     "text": "\u00e7ok",
+     "start": 53.052,
+     "end": 53.412
+    },
+    {
+     "text": "b\u00fcy\u00fck",
+     "start": 53.412,
+     "end": 53.652
+    },
+    {
+     "text": "olacak.",
+     "start": 53.652,
+     "end": 53.992
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "text": "Riot'un kendi c\u00fcmlesi de \u00e7ok ho\u015f: Demir IV'te uzun kalmayacaks\u0131n\u0131z, tabii ger\u00e7ekten Demir IV de\u011filseniz.",
+   "start": 54.392,
+   "end": 60.552,
+   "words": [
+    {
+     "text": "Riot'un",
+     "start": 54.392,
+     "end": 54.692
+    },
+    {
+     "text": "kendi",
+     "start": 54.792,
+     "end": 54.972
+    },
+    {
+     "text": "c\u00fcmlesi",
+     "start": 54.972,
+     "end": 55.492
+    },
+    {
+     "text": "de",
+     "start": 55.492,
+     "end": 55.592
+    },
+    {
+     "text": "\u00e7ok",
+     "start": 55.592,
+     "end": 55.812
+    },
+    {
+     "text": "ho\u015f:",
+     "start": 55.812,
+     "end": 55.972
+    },
+    {
+     "text": "Demir",
+     "start": 56.352,
+     "end": 56.632
+    },
+    {
+     "text": "IV'te",
+     "start": 56.802,
+     "end": 56.972
+    },
+    {
+     "text": "uzun",
+     "start": 56.972,
+     "end": 57.212
+    },
+    {
+     "text": "kalmayacaks\u0131n\u0131z,",
+     "start": 57.212,
+     "end": 58.012
+    },
+    {
+     "text": "tabii",
+     "start": 58.382,
+     "end": 58.682
+    },
+    {
+     "text": "ger\u00e7ekten",
+     "start": 58.752,
+     "end": 59.312
+    },
+    {
+     "text": "Demir",
+     "start": 59.312,
+     "end": 59.632
+    },
+    {
+     "text": "IV",
+     "start": 59.732,
+     "end": 59.832
+    },
+    {
+     "text": "de\u011filseniz.",
+     "start": 59.832,
+     "end": 60.552
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "text": "Bir de \u015fu var: bu, sonsuza kadar s\u00fcrecek bir sistem de\u011fil.",
+   "start": 60.652,
+   "end": 63.892,
+   "words": [
+    {
+     "text": "Bir",
+     "start": 60.652,
+     "end": 60.772
+    },
+    {
+     "text": "de",
+     "start": 60.772,
+     "end": 60.892
+    },
+    {
+     "text": "\u015fu",
+     "start": 60.892,
+     "end": 61.052
+    },
+    {
+     "text": "var:",
+     "start": 61.052,
+     "end": 61.272
+    },
+    {
+     "text": "bu,",
+     "start": 61.612,
+     "end": 61.772
+    },
+    {
+     "text": "sonsuza",
+     "start": 61.772,
+     "end": 62.492
+    },
+    {
+     "text": "kadar",
+     "start": 62.492,
+     "end": 62.712
+    },
+    {
+     "text": "s\u00fcrecek",
+     "start": 62.712,
+     "end": 63.172
+    },
+    {
+     "text": "bir",
+     "start": 63.172,
+     "end": 63.312
+    },
+    {
+     "text": "sistem",
+     "start": 63.312,
+     "end": 63.572
+    },
+    {
+     "text": "de\u011fil.",
+     "start": 63.572,
+     "end": 63.892
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "text": "Riot bunu, oyunun b\u00fcy\u00fck yenilemesi New Dawn \u00e7\u0131kana kadarki d\u00f6nem i\u00e7in denediklerini s\u00f6yl\u00fcyor.",
+   "start": 64.172,
+   "end": 69.212,
+   "words": [
+    {
+     "text": "Riot",
+     "start": 64.172,
+     "end": 64.432
+    },
+    {
+     "text": "bunu,",
+     "start": 64.432,
+     "end": 64.752
+    },
+    {
+     "text": "oyunun",
+     "start": 64.752,
+     "end": 65.332
+    },
+    {
+     "text": "b\u00fcy\u00fck",
+     "start": 65.332,
+     "end": 65.632
+    },
+    {
+     "text": "yenilemesi",
+     "start": 65.632,
+     "end": 66.312
+    },
+    {
+     "text": "New",
+     "start": 66.312,
+     "end": 66.632
+    },
+    {
+     "text": "Dawn",
+     "start": 66.752,
+     "end": 66.872
+    },
+    {
+     "text": "\u00e7\u0131kana",
+     "start": 66.872,
+     "end": 67.272
+    },
+    {
+     "text": "kadarki",
+     "start": 67.482,
+     "end": 67.692
+    },
+    {
+     "text": "d\u00f6nem",
+     "start": 67.692,
+     "end": 67.972
+    },
+    {
+     "text": "i\u00e7in",
+     "start": 67.972,
+     "end": 68.092
+    },
+    {
+     "text": "denediklerini",
+     "start": 68.092,
+     "end": 68.772
+    },
+    {
+     "text": "s\u00f6yl\u00fcyor.",
+     "start": 68.772,
+     "end": 69.212
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "text": "New Dawn ayr\u0131 ve \u00e7ok b\u00fcy\u00fck bir konu, ona bu videoda girmeyece\u011fiz.",
+   "start": 69.452,
+   "end": 73.172,
+   "words": [
+    {
+     "text": "New",
+     "start": 69.452,
+     "end": 69.652
+    },
+    {
+     "text": "Dawn",
+     "start": 69.782,
+     "end": 69.912
+    },
+    {
+     "text": "ayr\u0131",
+     "start": 69.912,
+     "end": 70.552
+    },
+    {
+     "text": "ve",
+     "start": 70.552,
+     "end": 70.692
+    },
+    {
+     "text": "\u00e7ok",
+     "start": 70.692,
+     "end": 71.012
+    },
+    {
+     "text": "b\u00fcy\u00fck",
+     "start": 71.012,
+     "end": 71.272
+    },
+    {
+     "text": "bir",
+     "start": 71.272,
+     "end": 71.432
+    },
+    {
+     "text": "konu,",
+     "start": 71.432,
+     "end": 71.852
+    },
+    {
+     "text": "ona",
+     "start": 71.892,
+     "end": 72.112
+    },
+    {
+     "text": "bu",
+     "start": 72.112,
+     "end": 72.272
+    },
+    {
+     "text": "videoda",
+     "start": 72.272,
+     "end": 72.612
+    },
+    {
+     "text": "girmeyece\u011fiz.",
+     "start": 72.612,
+     "end": 73.172
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "text": "\u015eimdi en \u00f6nemli k\u0131s\u0131m, MMR ile LP aras\u0131ndaki fark.",
+   "start": 73.914,
+   "end": 77.854,
+   "words": [
+    {
+     "text": "\u015eimdi",
+     "start": 73.914,
+     "end": 74.174
+    },
+    {
+     "text": "en",
+     "start": 74.174,
+     "end": 74.694
+    },
+    {
+     "text": "\u00f6nemli",
+     "start": 74.694,
+     "end": 74.954
+    },
+    {
+     "text": "k\u0131s\u0131m,",
+     "start": 74.954,
+     "end": 75.394
+    },
+    {
+     "text": "MMR",
+     "start": 75.794,
+     "end": 76.094
+    },
+    {
+     "text": "ile",
+     "start": 76.194,
+     "end": 76.474
+    },
+    {
+     "text": "LP",
+     "start": 76.474,
+     "end": 76.894
+    },
+    {
+     "text": "aras\u0131ndaki",
+     "start": 76.894,
+     "end": 77.514
+    },
+    {
+     "text": "fark.",
+     "start": 77.514,
+     "end": 77.854
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "text": "\u00c7\u00fcnk\u00fc bunu anlamadan bu haber ger\u00e7ekten korkutucu duruyor.",
+   "start": 78.294,
+   "end": 81.434,
+   "words": [
+    {
+     "text": "\u00c7\u00fcnk\u00fc",
+     "start": 78.294,
+     "end": 78.534
+    },
+    {
+     "text": "bunu",
+     "start": 78.534,
+     "end": 78.854
+    },
+    {
+     "text": "anlamadan",
+     "start": 78.854,
+     "end": 79.354
+    },
+    {
+     "text": "bu",
+     "start": 79.354,
+     "end": 79.694
+    },
+    {
+     "text": "haber",
+     "start": 79.694,
+     "end": 79.914
+    },
+    {
+     "text": "ger\u00e7ekten",
+     "start": 79.914,
+     "end": 80.434
+    },
+    {
+     "text": "korkutucu",
+     "start": 80.434,
+     "end": 81.174
+    },
+    {
+     "text": "duruyor.",
+     "start": 81.174,
+     "end": 81.434
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "text": "\u015e\u00f6yle d\u00fc\u015f\u00fcn\u00fcn arkada\u015flar: bir okulda herkesin karnesini s\u0131f\u0131rlad\u0131lar, ama kimsenin bilgisi silinmedi.",
+   "start": 81.854,
+   "end": 87.534,
+   "words": [
+    {
+     "text": "\u015e\u00f6yle",
+     "start": 81.854,
+     "end": 82.094
+    },
+    {
+     "text": "d\u00fc\u015f\u00fcn\u00fcn",
+     "start": 82.094,
+     "end": 82.474
+    },
+    {
+     "text": "arkada\u015flar:",
+     "start": 82.474,
+     "end": 82.754
+    },
+    {
+     "text": "bir",
+     "start": 83.414,
+     "end": 83.494
+    },
+    {
+     "text": "okulda",
+     "start": 83.494,
+     "end": 83.974
+    },
+    {
+     "text": "herkesin",
+     "start": 83.974,
+     "end": 84.554
+    },
+    {
+     "text": "karnesini",
+     "start": 84.554,
+     "end": 85.014
+    },
+    {
+     "text": "s\u0131f\u0131rlad\u0131lar,",
+     "start": 85.014,
+     "end": 85.674
+    },
+    {
+     "text": "ama",
+     "start": 85.674,
+     "end": 86.114
+    },
+    {
+     "text": "kimsenin",
+     "start": 86.114,
+     "end": 86.654
+    },
+    {
+     "text": "bilgisi",
+     "start": 86.654,
+     "end": 87.054
+    },
+    {
+     "text": "silinmedi.",
+     "start": 87.054,
+     "end": 87.534
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "text": "Karnede yazan not LP ve rozetiniz, kafan\u0131zdaki bilgi de MMR.",
+   "start": 87.994,
+   "end": 92.504,
+   "words": [
+    {
+     "text": "Karnede",
+     "start": 87.994,
+     "end": 88.354
+    },
+    {
+     "text": "yazan",
+     "start": 88.354,
+     "end": 88.734
+    },
+    {
+     "text": "not",
+     "start": 88.734,
+     "end": 88.934
+    },
+    {
+     "text": "LP",
+     "start": 88.934,
+     "end": 89.274
+    },
+    {
+     "text": "ve",
+     "start": 89.274,
+     "end": 89.774
+    },
+    {
+     "text": "rozetiniz,",
+     "start": 89.774,
+     "end": 90.334
+    },
+    {
+     "text": "kafan\u0131zdaki",
+     "start": 90.614,
+     "end": 91.194
+    },
+    {
+     "text": "bilgi",
+     "start": 91.194,
+     "end": 91.514
+    },
+    {
+     "text": "de",
+     "start": 91.514,
+     "end": 91.654
+    },
+    {
+     "text": "MMR.",
+     "start": 92.204,
+     "end": 92.504
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "text": "MMR, oyunun sizin ger\u00e7ek seviyeniz i\u00e7in tuttu\u011fu gizli bir puan.",
+   "start": 92.754,
+   "end": 96.554,
+   "words": [
+    {
+     "text": "MMR,",
+     "start": 92.754,
+     "end": 93.054
+    },
+    {
+     "text": "oyunun",
+     "start": 93.304,
+     "end": 93.604
+    },
+    {
+     "text": "sizin",
+     "start": 93.854,
+     "end": 93.994
+    },
+    {
+     "text": "ger\u00e7ek",
+     "start": 93.994,
+     "end": 94.474
+    },
+    {
+     "text": "seviyeniz",
+     "start": 94.474,
+     "end": 94.994
+    },
+    {
+     "text": "i\u00e7in",
+     "start": 94.994,
+     "end": 95.274
+    },
+    {
+     "text": "tuttu\u011fu",
+     "start": 95.274,
+     "end": 95.814
+    },
+    {
+     "text": "gizli",
+     "start": 95.814,
+     "end": 96.114
+    },
+    {
+     "text": "bir",
+     "start": 96.114,
+     "end": 96.254
+    },
+    {
+     "text": "puan.",
+     "start": 96.254,
+     "end": 96.554
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "text": "E\u015fle\u015fmeyi rozet de\u011fil, bu puan belirliyor.",
+   "start": 96.814,
+   "end": 99.134,
+   "words": [
+    {
+     "text": "E\u015fle\u015fmeyi",
+     "start": 96.814,
+     "end": 97.414
+    },
+    {
+     "text": "rozet",
+     "start": 97.414,
+     "end": 97.754
+    },
+    {
+     "text": "de\u011fil,",
+     "start": 97.754,
+     "end": 97.994
+    },
+    {
+     "text": "bu",
+     "start": 97.994,
+     "end": 98.334
+    },
+    {
+     "text": "puan",
+     "start": 98.334,
+     "end": 98.674
+    },
+    {
+     "text": "belirliyor.",
+     "start": 98.674,
+     "end": 99.134
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "text": "Riot da bunu a\u00e7\u0131k\u00e7a s\u00f6yl\u00fcyor: Usta oyuncular yine Usta oyuncularla, Alt\u0131nlar yine Alt\u0131nlarla oynayacak.",
+   "start": 99.494,
+   "end": 105.774,
+   "words": [
+    {
+     "text": "Riot",
+     "start": 99.494,
+     "end": 99.754
+    },
+    {
+     "text": "da",
+     "start": 99.754,
+     "end": 99.974
+    },
+    {
+     "text": "bunu",
+     "start": 99.974,
+     "end": 100.154
+    },
+    {
+     "text": "a\u00e7\u0131k\u00e7a",
+     "start": 100.154,
+     "end": 100.574
+    },
+    {
+     "text": "s\u00f6yl\u00fcyor:",
+     "start": 100.574,
+     "end": 101.014
+    },
+    {
+     "text": "Usta",
+     "start": 101.014,
+     "end": 101.614
+    },
+    {
+     "text": "oyuncular",
+     "start": 101.614,
+     "end": 102.134
+    },
+    {
+     "text": "yine",
+     "start": 102.134,
+     "end": 102.414
+    },
+    {
+     "text": "Usta",
+     "start": 102.414,
+     "end": 102.874
+    },
+    {
+     "text": "oyuncularla,",
+     "start": 102.874,
+     "end": 103.534
+    },
+    {
+     "text": "Alt\u0131nlar",
+     "start": 103.534,
+     "end": 104.334
+    },
+    {
+     "text": "yine",
+     "start": 104.334,
+     "end": 104.534
+    },
+    {
+     "text": "Alt\u0131nlarla",
+     "start": 104.534,
+     "end": 105.274
+    },
+    {
+     "text": "oynayacak.",
+     "start": 105.274,
+     "end": 105.774
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "text": "Yani Ocak'ta Demir IV rozetiyle ma\u00e7a girdi\u011finizde kar\u015f\u0131n\u0131zda ger\u00e7ek Demir oyuncular\u0131 olmayacak.",
+   "start": 106.074,
+   "end": 111.414,
+   "words": [
+    {
+     "text": "Yani",
+     "start": 106.074,
+     "end": 106.274
+    },
+    {
+     "text": "Ocak'ta",
+     "start": 106.274,
+     "end": 106.934
+    },
+    {
+     "text": "Demir",
+     "start": 106.934,
+     "end": 107.254
+    },
+    {
+     "text": "IV",
+     "start": 107.514,
+     "end": 107.814
+    },
+    {
+     "text": "rozetiyle",
+     "start": 107.774,
+     "end": 108.034
+    },
+    {
+     "text": "ma\u00e7a",
+     "start": 108.034,
+     "end": 108.274
+    },
+    {
+     "text": "girdi\u011finizde",
+     "start": 108.274,
+     "end": 108.994
+    },
+    {
+     "text": "kar\u015f\u0131n\u0131zda",
+     "start": 108.994,
+     "end": 109.734
+    },
+    {
+     "text": "ger\u00e7ek",
+     "start": 109.734,
+     "end": 110.034
+    },
+    {
+     "text": "Demir",
+     "start": 110.034,
+     "end": 110.434
+    },
+    {
+     "text": "oyuncular\u0131",
+     "start": 110.434,
+     "end": 110.934
+    },
+    {
+     "text": "olmayacak.",
+     "start": 110.934,
+     "end": 111.414
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "text": "Kendi seviyenizden insanlar olacak, sadece hepsinin rozeti Demir yazacak.",
+   "start": 111.674,
+   "end": 115.774,
+   "words": [
+    {
+     "text": "Kendi",
+     "start": 111.674,
+     "end": 111.914
+    },
+    {
+     "text": "seviyenizden",
+     "start": 111.914,
+     "end": 112.494
+    },
+    {
+     "text": "insanlar",
+     "start": 112.494,
+     "end": 112.814
+    },
+    {
+     "text": "olacak,",
+     "start": 112.814,
+     "end": 113.274
+    },
+    {
+     "text": "sadece",
+     "start": 113.614,
+     "end": 113.974
+    },
+    {
+     "text": "hepsinin",
+     "start": 113.974,
+     "end": 114.494
+    },
+    {
+     "text": "rozeti",
+     "start": 114.494,
+     "end": 114.874
+    },
+    {
+     "text": "Demir",
+     "start": 114.874,
+     "end": 115.354
+    },
+    {
+     "text": "yazacak.",
+     "start": 115.354,
+     "end": 115.774
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "text": "Peki eski yerinize nas\u0131l d\u00f6neceksiniz?",
+   "start": 116.074,
+   "end": 118.054,
+   "words": [
+    {
+     "text": "Peki",
+     "start": 116.074,
+     "end": 116.274
+    },
+    {
+     "text": "eski",
+     "start": 116.274,
+     "end": 116.874
+    },
+    {
+     "text": "yerinize",
+     "start": 116.874,
+     "end": 117.234
+    },
+    {
+     "text": "nas\u0131l",
+     "start": 117.234,
+     "end": 117.394
+    },
+    {
+     "text": "d\u00f6neceksiniz?",
+     "start": 117.394,
+     "end": 118.054
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "text": "Riot bunun nas\u0131l hesaplanaca\u011f\u0131n\u0131 s\u00f6ylemedi, ama oyunda bug\u00fcn zaten \u015f\u00f6yle bir kural var.",
+   "start": 118.474,
+   "end": 123.654,
+   "words": [
+    {
+     "text": "Riot",
+     "start": 118.474,
+     "end": 118.674
+    },
+    {
+     "text": "bunun",
+     "start": 118.824,
+     "end": 118.974
+    },
+    {
+     "text": "nas\u0131l",
+     "start": 118.974,
+     "end": 119.294
+    },
+    {
+     "text": "hesaplanaca\u011f\u0131n\u0131",
+     "start": 119.294,
+     "end": 120.134
+    },
+    {
+     "text": "s\u00f6ylemedi,",
+     "start": 120.134,
+     "end": 120.634
+    },
+    {
+     "text": "ama",
+     "start": 120.994,
+     "end": 121.154
+    },
+    {
+     "text": "oyunda",
+     "start": 121.154,
+     "end": 121.614
+    },
+    {
+     "text": "bug\u00fcn",
+     "start": 121.614,
+     "end": 121.854
+    },
+    {
+     "text": "zaten",
+     "start": 121.854,
+     "end": 122.174
+    },
+    {
+     "text": "\u015f\u00f6yle",
+     "start": 122.174,
+     "end": 122.534
+    },
+    {
+     "text": "bir",
+     "start": 122.534,
+     "end": 122.754
+    },
+    {
+     "text": "kural",
+     "start": 123.054,
+     "end": 123.354
+    },
+    {
+     "text": "var.",
+     "start": 123.354,
+     "end": 123.654
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "text": "Riot'un destek sayfas\u0131na g\u00f6re MMR'\u0131n\u0131z rozetinizden y\u00fcksekse, kazand\u0131\u011f\u0131n\u0131zda daha \u00e7ok LP al\u0131yorsunuz, kaybetti\u011finizde daha az kaybediyorsunuz.",
+   "start": 123.654,
+   "end": 132.274,
+   "words": [
+    {
+     "text": "Riot'un",
+     "start": 123.654,
+     "end": 123.954
+    },
+    {
+     "text": "destek",
+     "start": 123.954,
+     "end": 124.314
+    },
+    {
+     "text": "sayfas\u0131na",
+     "start": 124.314,
+     "end": 124.814
+    },
+    {
+     "text": "g\u00f6re",
+     "start": 124.814,
+     "end": 125.074
+    },
+    {
+     "text": "MMR'\u0131n\u0131z",
+     "start": 125.554,
+     "end": 125.854
+    },
+    {
+     "text": "rozetinizden",
+     "start": 126.034,
+     "end": 126.754
+    },
+    {
+     "text": "y\u00fcksekse,",
+     "start": 126.754,
+     "end": 127.434
+    },
+    {
+     "text": "kazand\u0131\u011f\u0131n\u0131zda",
+     "start": 127.434,
+     "end": 128.394
+    },
+    {
+     "text": "daha",
+     "start": 128.394,
+     "end": 128.614
+    },
+    {
+     "text": "\u00e7ok",
+     "start": 128.614,
+     "end": 128.834
+    },
+    {
+     "text": "LP",
+     "start": 128.834,
+     "end": 129.054
+    },
+    {
+     "text": "al\u0131yorsunuz,",
+     "start": 129.054,
+     "end": 129.974
+    },
+    {
+     "text": "kaybetti\u011finizde",
+     "start": 129.974,
+     "end": 130.814
+    },
+    {
+     "text": "daha",
+     "start": 130.814,
+     "end": 131.054
+    },
+    {
+     "text": "az",
+     "start": 131.054,
+     "end": 131.254
+    },
+    {
+     "text": "kaybediyorsunuz.",
+     "start": 131.254,
+     "end": 132.274
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "text": "Sistem sizi ger\u00e7ek yerinize itmeye \u00e7al\u0131\u015f\u0131yor.",
+   "start": 132.274,
+   "end": 134.794,
+   "words": [
+    {
+     "text": "Sistem",
+     "start": 132.274,
+     "end": 132.734
+    },
+    {
+     "text": "sizi",
+     "start": 132.734,
+     "end": 132.994
+    },
+    {
+     "text": "ger\u00e7ek",
+     "start": 132.994,
+     "end": 133.434
+    },
+    {
+     "text": "yerinize",
+     "start": 133.434,
+     "end": 133.974
+    },
+    {
+     "text": "itmeye",
+     "start": 133.974,
+     "end": 134.254
+    },
+    {
+     "text": "\u00e7al\u0131\u015f\u0131yor.",
+     "start": 134.254,
+     "end": 134.794
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "text": "Ocak'ta herkesin MMR'\u0131 rozetinin \u00e7ok \u00fcst\u00fcnde olacak, yani muhtemelen bu kural herkes i\u00e7in ayn\u0131 anda \u00e7al\u0131\u015facak.",
+   "start": 135.114,
+   "end": 141.534,
+   "words": [
+    {
+     "text": "Ocak'ta",
+     "start": 135.114,
+     "end": 135.574
+    },
+    {
+     "text": "herkesin",
+     "start": 135.574,
+     "end": 136.174
+    },
+    {
+     "text": "MMR'\u0131",
+     "start": 136.394,
+     "end": 136.614
+    },
+    {
+     "text": "rozetinin",
+     "start": 136.614,
+     "end": 137.114
+    },
+    {
+     "text": "\u00e7ok",
+     "start": 137.114,
+     "end": 137.354
+    },
+    {
+     "text": "\u00fcst\u00fcnde",
+     "start": 137.354,
+     "end": 137.774
+    },
+    {
+     "text": "olacak,",
+     "start": 137.774,
+     "end": 138.074
+    },
+    {
+     "text": "yani",
+     "start": 138.594,
+     "end": 138.614
+    },
+    {
+     "text": "muhtemelen",
+     "start": 138.614,
+     "end": 139.254
+    },
+    {
+     "text": "bu",
+     "start": 139.254,
+     "end": 139.494
+    },
+    {
+     "text": "kural",
+     "start": 139.664,
+     "end": 139.834
+    },
+    {
+     "text": "herkes",
+     "start": 139.834,
+     "end": 140.114
+    },
+    {
+     "text": "i\u00e7in",
+     "start": 140.114,
+     "end": 140.434
+    },
+    {
+     "text": "ayn\u0131",
+     "start": 140.434,
+     "end": 140.714
+    },
+    {
+     "text": "anda",
+     "start": 140.714,
+     "end": 140.954
+    },
+    {
+     "text": "\u00e7al\u0131\u015facak.",
+     "start": 140.954,
+     "end": 141.534
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "text": "Diyelim siz Alt\u0131n oyuncususunuz.",
+   "start": 141.794,
+   "end": 143.774,
+   "words": [
+    {
+     "text": "Diyelim",
+     "start": 141.794,
+     "end": 142.194
+    },
+    {
+     "text": "siz",
+     "start": 142.194,
+     "end": 142.434
+    },
+    {
+     "text": "Alt\u0131n",
+     "start": 142.434,
+     "end": 142.974
+    },
+    {
+     "text": "oyuncususunuz.",
+     "start": 143.474,
+     "end": 143.774
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "text": "Demir IV'te ba\u015fl\u0131yorsunuz ama Alt\u0131n oyuncular\u0131yla e\u015fle\u015fiyorsunuz, ve her galibiyette b\u00fcy\u00fck LP al\u0131yorsunuz.",
+   "start": 143.974,
+   "end": 150.154,
+   "words": [
+    {
+     "text": "Demir",
+     "start": 143.974,
+     "end": 144.334
+    },
+    {
+     "text": "IV'te",
+     "start": 144.514,
+     "end": 144.694
+    },
+    {
+     "text": "ba\u015fl\u0131yorsunuz",
+     "start": 144.694,
+     "end": 145.534
+    },
+    {
+     "text": "ama",
+     "start": 145.534,
+     "end": 145.674
+    },
+    {
+     "text": "Alt\u0131n",
+     "start": 145.674,
+     "end": 146.194
+    },
+    {
+     "text": "oyuncular\u0131yla",
+     "start": 146.194,
+     "end": 146.794
+    },
+    {
+     "text": "e\u015fle\u015fiyorsunuz,",
+     "start": 146.794,
+     "end": 147.734
+    },
+    {
+     "text": "ve",
+     "start": 147.814,
+     "end": 147.894
+    },
+    {
+     "text": "her",
+     "start": 147.894,
+     "end": 148.154
+    },
+    {
+     "text": "galibiyette",
+     "start": 148.154,
+     "end": 148.814
+    },
+    {
+     "text": "b\u00fcy\u00fck",
+     "start": 148.814,
+     "end": 149.114
+    },
+    {
+     "text": "LP",
+     "start": 149.114,
+     "end": 149.434
+    },
+    {
+     "text": "al\u0131yorsunuz.",
+     "start": 149.434,
+     "end": 150.154
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "text": "Riot'un dedi\u011fine g\u00f6re orada uzun kalm\u0131yorsunuz.",
+   "start": 150.464,
+   "end": 153.134,
+   "words": [
+    {
+     "text": "Riot'un",
+     "start": 150.464,
+     "end": 150.764
+    },
+    {
+     "text": "dedi\u011fine",
+     "start": 150.774,
+     "end": 151.154
+    },
+    {
+     "text": "g\u00f6re",
+     "start": 151.154,
+     "end": 151.374
+    },
+    {
+     "text": "orada",
+     "start": 151.374,
+     "end": 151.794
+    },
+    {
+     "text": "uzun",
+     "start": 151.794,
+     "end": 152.154
+    },
+    {
+     "text": "kalm\u0131yorsunuz.",
+     "start": 152.154,
+     "end": 153.134
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "text": "Ama tam olarak ka\u00e7 ma\u00e7 s\u00fcrece\u011fini, ma\u00e7 ba\u015f\u0131na ka\u00e7 LP verilece\u011fini Riot hen\u00fcz a\u00e7\u0131klamad\u0131.",
+   "start": 153.174,
+   "end": 158.534,
+   "words": [
+    {
+     "text": "Ama",
+     "start": 153.174,
+     "end": 153.354
+    },
+    {
+     "text": "tam",
+     "start": 153.354,
+     "end": 153.614
+    },
+    {
+     "text": "olarak",
+     "start": 153.614,
+     "end": 153.894
+    },
+    {
+     "text": "ka\u00e7",
+     "start": 153.894,
+     "end": 154.194
+    },
+    {
+     "text": "ma\u00e7",
+     "start": 154.194,
+     "end": 154.474
+    },
+    {
+     "text": "s\u00fcrece\u011fini,",
+     "start": 154.474,
+     "end": 155.074
+    },
+    {
+     "text": "ma\u00e7",
+     "start": 155.314,
+     "end": 155.534
+    },
+    {
+     "text": "ba\u015f\u0131na",
+     "start": 155.534,
+     "end": 155.874
+    },
+    {
+     "text": "ka\u00e7",
+     "start": 155.874,
+     "end": 156.134
+    },
+    {
+     "text": "LP",
+     "start": 156.134,
+     "end": 156.474
+    },
+    {
+     "text": "verilece\u011fini",
+     "start": 156.474,
+     "end": 157.234
+    },
+    {
+     "text": "Riot",
+     "start": 157.234,
+     "end": 157.554
+    },
+    {
+     "text": "hen\u00fcz",
+     "start": 157.554,
+     "end": 158.014
+    },
+    {
+     "text": "a\u00e7\u0131klamad\u0131.",
+     "start": 158.014,
+     "end": 158.534
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "text": "Bu haberi bu kadar komik yapan bir ayr\u0131nt\u0131 daha var.",
+   "start": 159.127,
+   "end": 161.847,
+   "words": [
+    {
+     "text": "Bu",
+     "start": 159.127,
+     "end": 159.327
+    },
+    {
+     "text": "haberi",
+     "start": 159.327,
+     "end": 159.707
+    },
+    {
+     "text": "bu",
+     "start": 159.707,
+     "end": 159.867
+    },
+    {
+     "text": "kadar",
+     "start": 159.867,
+     "end": 160.047
+    },
+    {
+     "text": "komik",
+     "start": 160.047,
+     "end": 160.427
+    },
+    {
+     "text": "yapan",
+     "start": 160.427,
+     "end": 160.687
+    },
+    {
+     "text": "bir",
+     "start": 160.687,
+     "end": 160.987
+    },
+    {
+     "text": "ayr\u0131nt\u0131",
+     "start": 160.987,
+     "end": 161.407
+    },
+    {
+     "text": "daha",
+     "start": 161.407,
+     "end": 161.587
+    },
+    {
+     "text": "var.",
+     "start": 161.587,
+     "end": 161.847
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "text": "Mart 2026'da Riot, Demir ligini fazla kalabal\u0131k buldu.",
+   "start": 162.247,
+   "end": 165.967,
+   "words": [
+    {
+     "text": "Mart",
+     "start": 162.247,
+     "end": 162.467
+    },
+    {
+     "text": "2026'da",
+     "start": 162.467,
+     "end": 163.507
+    },
+    {
+     "text": "Riot,",
+     "start": 163.507,
+     "end": 163.847
+    },
+    {
+     "text": "Demir",
+     "start": 164.16,
+     "end": 164.46
+    },
+    {
+     "text": "ligini",
+     "start": 164.474,
+     "end": 164.774
+    },
+    {
+     "text": "fazla",
+     "start": 164.787,
+     "end": 165.027
+    },
+    {
+     "text": "kalabal\u0131k",
+     "start": 165.027,
+     "end": 165.587
+    },
+    {
+     "text": "buldu.",
+     "start": 165.587,
+     "end": 165.967
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "text": "O tarihte d\u00fcnya genelinde oyuncular\u0131n yakla\u015f\u0131k y\u00fczde 14'\u00fc Demir'deydi.",
+   "start": 166.267,
+   "end": 170.607,
+   "words": [
+    {
+     "text": "O",
+     "start": 166.267,
+     "end": 166.407
+    },
+    {
+     "text": "tarihte",
+     "start": 166.407,
+     "end": 166.807
+    },
+    {
+     "text": "d\u00fcnya",
+     "start": 166.807,
+     "end": 167.307
+    },
+    {
+     "text": "genelinde",
+     "start": 167.307,
+     "end": 167.747
+    },
+    {
+     "text": "oyuncular\u0131n",
+     "start": 167.747,
+     "end": 168.407
+    },
+    {
+     "text": "yakla\u015f\u0131k",
+     "start": 168.407,
+     "end": 168.927
+    },
+    {
+     "text": "y\u00fczde",
+     "start": 169.274,
+     "end": 169.574
+    },
+    {
+     "text": "14'\u00fc",
+     "start": 169.62,
+     "end": 169.92
+    },
+    {
+     "text": "Demir'deydi.",
+     "start": 169.967,
+     "end": 170.607
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "text": "Riot da e\u015fle\u015fme tablosunu de\u011fi\u015ftirdi, deneyimli oyuncular\u0131 Demir'den Bronz'a, en \u00fcst Elmas'takileri de Usta'ya ta\u015f\u0131d\u0131.",
+   "start": 170.967,
+   "end": 177.747,
+   "words": [
+    {
+     "text": "Riot",
+     "start": 170.967,
+     "end": 171.227
+    },
+    {
+     "text": "da",
+     "start": 171.227,
+     "end": 171.487
+    },
+    {
+     "text": "e\u015fle\u015fme",
+     "start": 171.487,
+     "end": 171.967
+    },
+    {
+     "text": "tablosunu",
+     "start": 171.967,
+     "end": 172.447
+    },
+    {
+     "text": "de\u011fi\u015ftirdi,",
+     "start": 172.447,
+     "end": 172.947
+    },
+    {
+     "text": "deneyimli",
+     "start": 173.327,
+     "end": 173.707
+    },
+    {
+     "text": "oyuncular\u0131",
+     "start": 173.707,
+     "end": 174.247
+    },
+    {
+     "text": "Demir'den",
+     "start": 174.687,
+     "end": 174.987
+    },
+    {
+     "text": "Bronz'a,",
+     "start": 175.127,
+     "end": 175.427
+    },
+    {
+     "text": "en",
+     "start": 175.567,
+     "end": 175.687
+    },
+    {
+     "text": "\u00fcst",
+     "start": 175.687,
+     "end": 175.887
+    },
+    {
+     "text": "Elmas'takileri",
+     "start": 176.257,
+     "end": 176.557
+    },
+    {
+     "text": "de",
+     "start": 176.627,
+     "end": 176.847
+    },
+    {
+     "text": "Usta'ya",
+     "start": 176.847,
+     "end": 177.307
+    },
+    {
+     "text": "ta\u015f\u0131d\u0131.",
+     "start": 177.307,
+     "end": 177.747
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "text": "Ba\u011f\u0131ms\u0131z istatistiklere g\u00f6re A\u011fustos'ta Demir'deki oyuncu oran\u0131 y\u00fczde 3,4'e kadar indi.",
+   "start": 178.047,
+   "end": 183.707,
+   "words": [
+    {
+     "text": "Ba\u011f\u0131ms\u0131z",
+     "start": 178.047,
+     "end": 178.487
+    },
+    {
+     "text": "istatistiklere",
+     "start": 178.487,
+     "end": 179.247
+    },
+    {
+     "text": "g\u00f6re",
+     "start": 179.247,
+     "end": 179.487
+    },
+    {
+     "text": "A\u011fustos'ta",
+     "start": 179.807,
+     "end": 180.167
+    },
+    {
+     "text": "Demir'deki",
+     "start": 180.167,
+     "end": 180.807
+    },
+    {
+     "text": "oyuncu",
+     "start": 180.807,
+     "end": 181.267
+    },
+    {
+     "text": "oran\u0131",
+     "start": 181.267,
+     "end": 181.547
+    },
+    {
+     "text": "y\u00fczde",
+     "start": 182.08,
+     "end": 182.38
+    },
+    {
+     "text": "3,4'e",
+     "start": 182.614,
+     "end": 182.914
+    },
+    {
+     "text": "kadar",
+     "start": 183.147,
+     "end": 183.347
+    },
+    {
+     "text": "indi.",
+     "start": 183.347,
+     "end": 183.707
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "text": "Yani Riot 2026'da Demir'i k\u00fc\u00e7\u00fcltmek i\u00e7in u\u011fra\u015ft\u0131.",
+   "start": 183.987,
+   "end": 187.407,
+   "words": [
+    {
+     "text": "Yani",
+     "start": 183.987,
+     "end": 184.247
+    },
+    {
+     "text": "Riot",
+     "start": 184.247,
+     "end": 184.607
+    },
+    {
+     "text": "2026'da",
+     "start": 184.607,
+     "end": 185.807
+    },
+    {
+     "text": "Demir'i",
+     "start": 186.007,
+     "end": 186.207
+    },
+    {
+     "text": "k\u00fc\u00e7\u00fcltmek",
+     "start": 186.207,
+     "end": 186.647
+    },
+    {
+     "text": "i\u00e7in",
+     "start": 186.647,
+     "end": 186.907
+    },
+    {
+     "text": "u\u011fra\u015ft\u0131.",
+     "start": 186.907,
+     "end": 187.407
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "text": "Ocak'ta ise ba\u011f\u0131ms\u0131z verilere g\u00f6re bug\u00fcn Demir'de olmayan, a\u015fa\u011f\u0131 yukar\u0131 y\u00fczde 96'l\u0131k kesim, kendini Demir IV'te bulacak.",
+   "start": 187.407,
+   "end": 194.807,
+   "words": [
+    {
+     "text": "Ocak'ta",
+     "start": 187.407,
+     "end": 188.147
+    },
+    {
+     "text": "ise",
+     "start": 188.147,
+     "end": 188.367
+    },
+    {
+     "text": "ba\u011f\u0131ms\u0131z",
+     "start": 188.367,
+     "end": 188.947
+    },
+    {
+     "text": "verilere",
+     "start": 189.157,
+     "end": 189.367
+    },
+    {
+     "text": "g\u00f6re",
+     "start": 189.367,
+     "end": 189.587
+    },
+    {
+     "text": "bug\u00fcn",
+     "start": 189.847,
+     "end": 190.047
+    },
+    {
+     "text": "Demir'de",
+     "start": 190.047,
+     "end": 190.527
+    },
+    {
+     "text": "olmayan,",
+     "start": 190.527,
+     "end": 191.127
+    },
+    {
+     "text": "a\u015fa\u011f\u0131",
+     "start": 191.127,
+     "end": 191.527
+    },
+    {
+     "text": "yukar\u0131",
+     "start": 191.527,
+     "end": 191.847
+    },
+    {
+     "text": "y\u00fczde",
+     "start": 192.217,
+     "end": 192.517
+    },
+    {
+     "text": "96'l\u0131k",
+     "start": 192.587,
+     "end": 192.887
+    },
+    {
+     "text": "kesim,",
+     "start": 192.957,
+     "end": 193.257
+    },
+    {
+     "text": "kendini",
+     "start": 193.327,
+     "end": 193.807
+    },
+    {
+     "text": "Demir",
+     "start": 193.807,
+     "end": 194.107
+    },
+    {
+     "text": "IV'te",
+     "start": 194.277,
+     "end": 194.447
+    },
+    {
+     "text": "bulacak.",
+     "start": 194.447,
+     "end": 194.807
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "text": "Bence bu y\u00fczden herkes bu habere \u00f6nce g\u00fcl\u00fcyor, sonra \"bir dakika, nas\u0131l yani?\" diyor.",
+   "start": 195.087,
+   "end": 200.307,
+   "words": [
+    {
+     "text": "Bence",
+     "start": 195.087,
+     "end": 195.367
+    },
+    {
+     "text": "bu",
+     "start": 195.367,
+     "end": 195.587
+    },
+    {
+     "text": "y\u00fczden",
+     "start": 195.587,
+     "end": 195.867
+    },
+    {
+     "text": "herkes",
+     "start": 195.867,
+     "end": 196.287
+    },
+    {
+     "text": "bu",
+     "start": 196.287,
+     "end": 196.567
+    },
+    {
+     "text": "habere",
+     "start": 196.567,
+     "end": 196.907
+    },
+    {
+     "text": "\u00f6nce",
+     "start": 196.907,
+     "end": 197.147
+    },
+    {
+     "text": "g\u00fcl\u00fcyor,",
+     "start": 197.147,
+     "end": 197.687
+    },
+    {
+     "text": "sonra",
+     "start": 197.987,
+     "end": 198.207
+    },
+    {
+     "text": "\"bir",
+     "start": 198.207,
+     "end": 198.707
+    },
+    {
+     "text": "dakika,",
+     "start": 198.707,
+     "end": 198.947
+    },
+    {
+     "text": "nas\u0131l",
+     "start": 198.947,
+     "end": 199.487
+    },
+    {
+     "text": "yani?\"",
+     "start": 199.487,
+     "end": 199.867
+    },
+    {
+     "text": "diyor.",
+     "start": 199.867,
+     "end": 200.307
+    }
+   ]
+  },
+  {
+   "part": 5,
+   "text": "Peki Riot daha \u00f6nce b\u00f6yle \u015feyler denedi mi?",
+   "start": 200.908,
+   "end": 203.328,
+   "words": [
+    {
+     "text": "Peki",
+     "start": 200.908,
+     "end": 201.148
+    },
+    {
+     "text": "Riot",
+     "start": 201.148,
+     "end": 201.628
+    },
+    {
+     "text": "daha",
+     "start": 201.628,
+     "end": 201.988
+    },
+    {
+     "text": "\u00f6nce",
+     "start": 201.988,
+     "end": 202.228
+    },
+    {
+     "text": "b\u00f6yle",
+     "start": 202.228,
+     "end": 202.408
+    },
+    {
+     "text": "\u015feyler",
+     "start": 202.408,
+     "end": 202.788
+    },
+    {
+     "text": "denedi",
+     "start": 202.788,
+     "end": 203.088
+    },
+    {
+     "text": "mi?",
+     "start": 203.088,
+     "end": 203.328
+    }
+   ]
+  },
+  {
+   "part": 5,
+   "text": "Biraz geriye gidelim, \u00e7\u00fcnk\u00fc LoL'\u00fcn dereceli sistemi y\u0131llard\u0131r s\u00fcrekli de\u011fi\u015fiyor.",
+   "start": 203.728,
+   "end": 208.148,
+   "words": [
+    {
+     "text": "Biraz",
+     "start": 203.728,
+     "end": 203.948
+    },
+    {
+     "text": "geriye",
+     "start": 203.948,
+     "end": 204.308
+    },
+    {
+     "text": "gidelim,",
+     "start": 204.308,
+     "end": 204.688
+    },
+    {
+     "text": "\u00e7\u00fcnk\u00fc",
+     "start": 204.688,
+     "end": 205.088
+    },
+    {
+     "text": "LoL'\u00fcn",
+     "start": 205.348,
+     "end": 205.608
+    },
+    {
+     "text": "dereceli",
+     "start": 205.608,
+     "end": 206.068
+    },
+    {
+     "text": "sistemi",
+     "start": 206.068,
+     "end": 206.468
+    },
+    {
+     "text": "y\u0131llard\u0131r",
+     "start": 206.468,
+     "end": 207.148
+    },
+    {
+     "text": "s\u00fcrekli",
+     "start": 207.148,
+     "end": 207.628
+    },
+    {
+     "text": "de\u011fi\u015fiyor.",
+     "start": 207.628,
+     "end": 208.148
+    }
+   ]
+  },
+  {
+   "part": 5,
+   "text": "K\u0131saca: 2013'te bug\u00fcnk\u00fc lig sistemi geldi, 2019'da Demir ligi eklendi, 2023'te de terfi serileri kalkt\u0131.",
+   "start": 208.508,
+   "end": 216.308,
+   "words": [
+    {
+     "text": "K\u0131saca:",
+     "start": 208.508,
+     "end": 208.948
+    },
+    {
+     "text": "2013'te",
+     "start": 209.228,
+     "end": 210.008
+    },
+    {
+     "text": "bug\u00fcnk\u00fc",
+     "start": 210.008,
+     "end": 210.348
+    },
+    {
+     "text": "lig",
+     "start": 210.478,
+     "end": 210.608
+    },
+    {
+     "text": "sistemi",
+     "start": 210.608,
+     "end": 211.008
+    },
+    {
+     "text": "geldi,",
+     "start": 211.008,
+     "end": 211.328
+    },
+    {
+     "text": "2019'da",
+     "start": 211.748,
+     "end": 212.588
+    },
+    {
+     "text": "Demir",
+     "start": 212.918,
+     "end": 213.218
+    },
+    {
+     "text": "ligi",
+     "start": 213.248,
+     "end": 213.548
+    },
+    {
+     "text": "eklendi,",
+     "start": 213.578,
+     "end": 213.878
+    },
+    {
+     "text": "2023'te",
+     "start": 213.908,
+     "end": 214.888
+    },
+    {
+     "text": "de",
+     "start": 214.888,
+     "end": 214.968
+    },
+    {
+     "text": "terfi",
+     "start": 214.968,
+     "end": 215.388
+    },
+    {
+     "text": "serileri",
+     "start": 215.388,
+     "end": 215.768
+    },
+    {
+     "text": "kalkt\u0131.",
+     "start": 215.768,
+     "end": 216.308
+    }
+   ]
+  },
+  {
+   "part": 5,
+   "text": "Yani y\u00f6n hep ayn\u0131yd\u0131: dereceli daha az ac\u0131 versin.",
+   "start": 216.628,
+   "end": 219.948,
+   "words": [
+    {
+     "text": "Yani",
+     "start": 216.628,
+     "end": 216.868
+    },
+    {
+     "text": "y\u00f6n",
+     "start": 216.868,
+     "end": 217.168
+    },
+    {
+     "text": "hep",
+     "start": 217.168,
+     "end": 217.448
+    },
+    {
+     "text": "ayn\u0131yd\u0131:",
+     "start": 217.448,
+     "end": 218.028
+    },
+    {
+     "text": "dereceli",
+     "start": 218.288,
+     "end": 218.888
+    },
+    {
+     "text": "daha",
+     "start": 218.888,
+     "end": 219.148
+    },
+    {
+     "text": "az",
+     "start": 219.275,
+     "end": 219.528
+    },
+    {
+     "text": "ac\u0131",
+     "start": 219.401,
+     "end": 219.528
+    },
+    {
+     "text": "versin.",
+     "start": 219.528,
+     "end": 219.948
+    }
+   ]
+  },
+  {
+   "part": 5,
+   "text": "Sonra 2024 geldi, ve Riot bu sefer ters y\u00f6nde bir \u015fey denedi.",
+   "start": 220.288,
+   "end": 224.468,
+   "words": [
+    {
+     "text": "Sonra",
+     "start": 220.288,
+     "end": 220.548
+    },
+    {
+     "text": "2024",
+     "start": 220.548,
+     "end": 221.208
+    },
+    {
+     "text": "geldi,",
+     "start": 221.208,
+     "end": 221.788
+    },
+    {
+     "text": "ve",
+     "start": 221.788,
+     "end": 222.248
+    },
+    {
+     "text": "Riot",
+     "start": 222.248,
+     "end": 222.568
+    },
+    {
+     "text": "bu",
+     "start": 222.568,
+     "end": 222.848
+    },
+    {
+     "text": "sefer",
+     "start": 222.848,
+     "end": 223.168
+    },
+    {
+     "text": "ters",
+     "start": 223.168,
+     "end": 223.548
+    },
+    {
+     "text": "y\u00f6nde",
+     "start": 223.548,
+     "end": 223.808
+    },
+    {
+     "text": "bir",
+     "start": 223.808,
+     "end": 223.948
+    },
+    {
+     "text": "\u015fey",
+     "start": 223.948,
+     "end": 224.108
+    },
+    {
+     "text": "denedi.",
+     "start": 224.108,
+     "end": 224.468
+    }
+   ]
+  },
+  {
+   "part": 5,
+   "text": "Y\u0131lda 1 de\u011fil, 3 s\u0131f\u0131rlama yapt\u0131.",
+   "start": 224.788,
+   "end": 226.888,
+   "words": [
+    {
+     "text": "Y\u0131lda",
+     "start": 224.788,
+     "end": 225.108
+    },
+    {
+     "text": "1",
+     "start": 225.198,
+     "end": 225.288
+    },
+    {
+     "text": "de\u011fil,",
+     "start": 225.288,
+     "end": 225.528
+    },
+    {
+     "text": "3",
+     "start": 225.748,
+     "end": 225.968
+    },
+    {
+     "text": "s\u0131f\u0131rlama",
+     "start": 225.968,
+     "end": 226.428
+    },
+    {
+     "text": "yapt\u0131.",
+     "start": 226.428,
+     "end": 226.888
+    }
+   ]
+  },
+  {
+   "part": 5,
+   "text": "Gerek\u00e7e, dereceli y\u0131l boyunca anlaml\u0131 kals\u0131n, oyuncular y\u0131l\u0131n ortas\u0131nda da oynamaya devam etsin.",
+   "start": 227.168,
+   "end": 232.648,
+   "words": [
+    {
+     "text": "Gerek\u00e7e,",
+     "start": 227.168,
+     "end": 227.668
+    },
+    {
+     "text": "dereceli",
+     "start": 227.668,
+     "end": 228.488
+    },
+    {
+     "text": "y\u0131l",
+     "start": 228.488,
+     "end": 228.728
+    },
+    {
+     "text": "boyunca",
+     "start": 228.728,
+     "end": 229.108
+    },
+    {
+     "text": "anlaml\u0131",
+     "start": 229.108,
+     "end": 229.588
+    },
+    {
+     "text": "kals\u0131n,",
+     "start": 229.588,
+     "end": 229.968
+    },
+    {
+     "text": "oyuncular",
+     "start": 229.968,
+     "end": 230.588
+    },
+    {
+     "text": "y\u0131l\u0131n",
+     "start": 230.588,
+     "end": 230.988
+    },
+    {
+     "text": "ortas\u0131nda",
+     "start": 230.988,
+     "end": 231.408
+    },
+    {
+     "text": "da",
+     "start": 231.408,
+     "end": 231.548
+    },
+    {
+     "text": "oynamaya",
+     "start": 231.548,
+     "end": 231.908
+    },
+    {
+     "text": "devam",
+     "start": 231.908,
+     "end": 232.148
+    },
+    {
+     "text": "etsin.",
+     "start": 232.148,
+     "end": 232.648
+    }
+   ]
+  },
+  {
+   "part": 5,
+   "text": "Oyuncular\u0131n cevab\u0131 net oldu: yorulduk.",
+   "start": 232.928,
+   "end": 235.328,
+   "words": [
+    {
+     "text": "Oyuncular\u0131n",
+     "start": 232.928,
+     "end": 233.448
+    },
+    {
+     "text": "cevab\u0131",
+     "start": 233.448,
+     "end": 233.908
+    },
+    {
+     "text": "net",
+     "start": 233.908,
+     "end": 234.088
+    },
+    {
+     "text": "oldu:",
+     "start": 234.088,
+     "end": 234.368
+    },
+    {
+     "text": "yorulduk.",
+     "start": 234.788,
+     "end": 235.328
+    }
+   ]
+  },
+  {
+   "part": 5,
+   "text": "Riot da Kas\u0131m 2024'te bu geri bildirimi \u00e7ok net duyduklar\u0131n\u0131 s\u00f6yledi.",
+   "start": 235.768,
+   "end": 240.188,
+   "words": [
+    {
+     "text": "Riot",
+     "start": 235.768,
+     "end": 235.948
+    },
+    {
+     "text": "da",
+     "start": 235.948,
+     "end": 236.228
+    },
+    {
+     "text": "Kas\u0131m",
+     "start": 236.228,
+     "end": 236.628
+    },
+    {
+     "text": "2024'te",
+     "start": 236.628,
+     "end": 237.588
+    },
+    {
+     "text": "bu",
+     "start": 237.588,
+     "end": 237.808
+    },
+    {
+     "text": "geri",
+     "start": 237.808,
+     "end": 238.068
+    },
+    {
+     "text": "bildirimi",
+     "start": 238.068,
+     "end": 238.568
+    },
+    {
+     "text": "\u00e7ok",
+     "start": 238.568,
+     "end": 238.848
+    },
+    {
+     "text": "net",
+     "start": 238.848,
+     "end": 239.088
+    },
+    {
+     "text": "duyduklar\u0131n\u0131",
+     "start": 239.088,
+     "end": 239.688
+    },
+    {
+     "text": "s\u00f6yledi.",
+     "start": 239.688,
+     "end": 240.188
+    }
+   ]
+  },
+  {
+   "part": 5,
+   "text": "Kendi ifadeleriyle, dereceli s\u00fcrekli bir grind gibi hissettirmi\u015fti, t\u0131rmanmak daha az \u00f6d\u00fcllendirici gelmi\u015fti.",
+   "start": 240.488,
+   "end": 246.688,
+   "words": [
+    {
+     "text": "Kendi",
+     "start": 240.488,
+     "end": 240.728
+    },
+    {
+     "text": "ifadeleriyle,",
+     "start": 240.728,
+     "end": 241.508
+    },
+    {
+     "text": "dereceli",
+     "start": 241.508,
+     "end": 242.228
+    },
+    {
+     "text": "s\u00fcrekli",
+     "start": 242.228,
+     "end": 242.668
+    },
+    {
+     "text": "bir",
+     "start": 242.668,
+     "end": 242.768
+    },
+    {
+     "text": "grind",
+     "start": 242.768,
+     "end": 243.108
+    },
+    {
+     "text": "gibi",
+     "start": 243.108,
+     "end": 243.328
+    },
+    {
+     "text": "hissettirmi\u015fti,",
+     "start": 243.328,
+     "end": 244.208
+    },
+    {
+     "text": "t\u0131rmanmak",
+     "start": 244.468,
+     "end": 245.008
+    },
+    {
+     "text": "daha",
+     "start": 245.008,
+     "end": 245.268
+    },
+    {
+     "text": "az",
+     "start": 245.268,
+     "end": 245.468
+    },
+    {
+     "text": "\u00f6d\u00fcllendirici",
+     "start": 245.468,
+     "end": 246.128
+    },
+    {
+     "text": "gelmi\u015fti.",
+     "start": 246.128,
+     "end": 246.688
+    }
+   ]
+  },
+  {
+   "part": 5,
+   "text": "Ve 2025'te y\u0131lda tek s\u0131f\u0131rlamaya geri d\u00f6n\u00fcld\u00fc.",
+   "start": 246.928,
+   "end": 250.188,
+   "words": [
+    {
+     "text": "Ve",
+     "start": 246.928,
+     "end": 247.028
+    },
+    {
+     "text": "2025'te",
+     "start": 247.028,
+     "end": 248.128
+    },
+    {
+     "text": "y\u0131lda",
+     "start": 248.128,
+     "end": 248.648
+    },
+    {
+     "text": "tek",
+     "start": 248.648,
+     "end": 248.828
+    },
+    {
+     "text": "s\u0131f\u0131rlamaya",
+     "start": 248.828,
+     "end": 249.488
+    },
+    {
+     "text": "geri",
+     "start": 249.488,
+     "end": 249.708
+    },
+    {
+     "text": "d\u00f6n\u00fcld\u00fc.",
+     "start": 249.708,
+     "end": 250.188
+    }
+   ]
+  },
+  {
+   "part": 5,
+   "text": "Bir de Nisan 2026 var, bu k\u0131s\u0131m T\u00fcrkiye'yi de ilgilendiriyor.",
+   "start": 250.648,
+   "end": 254.388,
+   "words": [
+    {
+     "text": "Bir",
+     "start": 250.648,
+     "end": 250.768
+    },
+    {
+     "text": "de",
+     "start": 250.768,
+     "end": 250.968
+    },
+    {
+     "text": "Nisan",
+     "start": 251.138,
+     "end": 251.308
+    },
+    {
+     "text": "2026",
+     "start": 251.308,
+     "end": 252.068
+    },
+    {
+     "text": "var,",
+     "start": 252.328,
+     "end": 252.388
+    },
+    {
+     "text": "bu",
+     "start": 252.788,
+     "end": 252.828
+    },
+    {
+     "text": "k\u0131s\u0131m",
+     "start": 252.828,
+     "end": 253.088
+    },
+    {
+     "text": "T\u00fcrkiye'yi",
+     "start": 253.378,
+     "end": 253.668
+    },
+    {
+     "text": "de",
+     "start": 253.668,
+     "end": 253.728
+    },
+    {
+     "text": "ilgilendiriyor.",
+     "start": 253.728,
+     "end": 254.388
+    }
+   ]
+  },
+  {
+   "part": 5,
+   "text": "Riot 2026 sezon ba\u015f\u0131nda dereceli ayarlar\u0131nda bir dizi hata yapt\u0131\u011f\u0131n\u0131 kabul etti.",
+   "start": 254.388,
+   "end": 260.128,
+   "words": [
+    {
+     "text": "Riot",
+     "start": 254.388,
+     "end": 255.008
+    },
+    {
+     "text": "2026",
+     "start": 255.008,
+     "end": 256.008
+    },
+    {
+     "text": "sezon",
+     "start": 256.008,
+     "end": 256.528
+    },
+    {
+     "text": "ba\u015f\u0131nda",
+     "start": 256.528,
+     "end": 256.988
+    },
+    {
+     "text": "dereceli",
+     "start": 256.988,
+     "end": 257.528
+    },
+    {
+     "text": "ayarlar\u0131nda",
+     "start": 257.528,
+     "end": 258.148
+    },
+    {
+     "text": "bir",
+     "start": 258.148,
+     "end": 258.468
+    },
+    {
+     "text": "dizi",
+     "start": 258.468,
+     "end": 258.808
+    },
+    {
+     "text": "hata",
+     "start": 258.808,
+     "end": 259.088
+    },
+    {
+     "text": "yapt\u0131\u011f\u0131n\u0131",
+     "start": 259.088,
+     "end": 259.508
+    },
+    {
+     "text": "kabul",
+     "start": 259.508,
+     "end": 259.748
+    },
+    {
+     "text": "etti.",
+     "start": 259.748,
+     "end": 260.128
+    }
+   ]
+  },
+  {
+   "part": 5,
+   "text": "T\u00fcrkiye sunucusu dahil 6 b\u00f6lgede b\u00fct\u00fcn Usta, B\u00fcy\u00fck Usta ve \u015eampiyon oyuncular\u0131n\u0131n hem derecesi hem MMR'\u0131 Usta 0 LP'ye s\u0131f\u0131rland\u0131.",
+   "start": 260.468,
+   "end": 270.128,
+   "words": [
+    {
+     "text": "T\u00fcrkiye",
+     "start": 260.468,
+     "end": 260.828
+    },
+    {
+     "text": "sunucusu",
+     "start": 260.828,
+     "end": 261.428
+    },
+    {
+     "text": "dahil",
+     "start": 261.428,
+     "end": 261.848
+    },
+    {
+     "text": "6",
+     "start": 261.848,
+     "end": 262.168
+    },
+    {
+     "text": "b\u00f6lgede",
+     "start": 262.168,
+     "end": 262.828
+    },
+    {
+     "text": "b\u00fct\u00fcn",
+     "start": 262.828,
+     "end": 263.128
+    },
+    {
+     "text": "Usta,",
+     "start": 263.128,
+     "end": 263.788
+    },
+    {
+     "text": "B\u00fcy\u00fck",
+     "start": 263.988,
+     "end": 264.168
+    },
+    {
+     "text": "Usta",
+     "start": 264.168,
+     "end": 264.568
+    },
+    {
+     "text": "ve",
+     "start": 264.568,
+     "end": 264.668
+    },
+    {
+     "text": "\u015eampiyon",
+     "start": 264.668,
+     "end": 265.208
+    },
+    {
+     "text": "oyuncular\u0131n\u0131n",
+     "start": 265.208,
+     "end": 265.828
+    },
+    {
+     "text": "hem",
+     "start": 265.828,
+     "end": 266.088
+    },
+    {
+     "text": "derecesi",
+     "start": 266.088,
+     "end": 266.968
+    },
+    {
+     "text": "hem",
+     "start": 267.048,
+     "end": 267.188
+    },
+    {
+     "text": "MMR'\u0131",
+     "start": 267.578,
+     "end": 267.878
+    },
+    {
+     "text": "Usta",
+     "start": 267.968,
+     "end": 268.448
+    },
+    {
+     "text": "0",
+     "start": 268.761,
+     "end": 269.061
+    },
+    {
+     "text": "LP'ye",
+     "start": 269.075,
+     "end": 269.375
+    },
+    {
+     "text": "s\u0131f\u0131rland\u0131.",
+     "start": 269.388,
+     "end": 270.128
+    }
+   ]
+  },
+  {
+   "part": 5,
+   "text": "Yani o g\u00fcn ger\u00e7ekten bir \u015fey silindi.",
+   "start": 270.428,
+   "end": 272.568,
+   "words": [
+    {
+     "text": "Yani",
+     "start": 270.428,
+     "end": 270.588
+    },
+    {
+     "text": "o",
+     "start": 270.588,
+     "end": 270.828
+    },
+    {
+     "text": "g\u00fcn",
+     "start": 270.828,
+     "end": 271.028
+    },
+    {
+     "text": "ger\u00e7ekten",
+     "start": 271.028,
+     "end": 271.588
+    },
+    {
+     "text": "bir",
+     "start": 271.588,
+     "end": 271.928
+    },
+    {
+     "text": "\u015fey",
+     "start": 271.928,
+     "end": 272.108
+    },
+    {
+     "text": "silindi.",
+     "start": 272.108,
+     "end": 272.568
+    }
+   ]
+  },
+  {
+   "part": 5,
+   "text": "Dereceli H\u00fccumu'nun fark\u0131 tam burada: bu sefer rozet s\u0131f\u0131rlan\u0131yor, MMR'a hi\u00e7 dokunulmuyor.",
+   "start": 272.888,
+   "end": 278.528,
+   "words": [
+    {
+     "text": "Dereceli",
+     "start": 272.888,
+     "end": 273.408
+    },
+    {
+     "text": "H\u00fccumu'nun",
+     "start": 273.408,
+     "end": 273.848
+    },
+    {
+     "text": "fark\u0131",
+     "start": 273.848,
+     "end": 274.308
+    },
+    {
+     "text": "tam",
+     "start": 274.308,
+     "end": 274.448
+    },
+    {
+     "text": "burada:",
+     "start": 274.448,
+     "end": 274.808
+    },
+    {
+     "text": "bu",
+     "start": 275.228,
+     "end": 275.328
+    },
+    {
+     "text": "sefer",
+     "start": 275.328,
+     "end": 275.628
+    },
+    {
+     "text": "rozet",
+     "start": 275.628,
+     "end": 276.008
+    },
+    {
+     "text": "s\u0131f\u0131rlan\u0131yor,",
+     "start": 276.008,
+     "end": 276.628
+    },
+    {
+     "text": "MMR'a",
+     "start": 277.108,
+     "end": 277.408
+    },
+    {
+     "text": "hi\u00e7",
+     "start": 277.588,
+     "end": 277.828
+    },
+    {
+     "text": "dokunulmuyor.",
+     "start": 277.828,
+     "end": 278.528
+    }
+   ]
+  },
+  {
+   "part": 6,
+   "text": "Bu fikir sadece Riot'a ait de de\u011fil.",
+   "start": 279.08,
+   "end": 281.24,
+   "words": [
+    {
+     "text": "Bu",
+     "start": 279.08,
+     "end": 279.28
+    },
+    {
+     "text": "fikir",
+     "start": 279.28,
+     "end": 279.6
+    },
+    {
+     "text": "sadece",
+     "start": 279.6,
+     "end": 279.94
+    },
+    {
+     "text": "Riot'a",
+     "start": 280.26,
+     "end": 280.56
+    },
+    {
+     "text": "ait",
+     "start": 280.58,
+     "end": 280.84
+    },
+    {
+     "text": "de",
+     "start": 280.84,
+     "end": 281.02
+    },
+    {
+     "text": "de\u011fil.",
+     "start": 281.02,
+     "end": 281.24
+    }
+   ]
+  },
+  {
+   "part": 6,
+   "text": "Apex Legends 2023'te \u00e7ok benzer bir \u015fey yapt\u0131.",
+   "start": 281.7,
+   "end": 284.78,
+   "words": [
+    {
+     "text": "Apex",
+     "start": 281.7,
+     "end": 281.98
+    },
+    {
+     "text": "Legends",
+     "start": 281.98,
+     "end": 282.32
+    },
+    {
+     "text": "2023'te",
+     "start": 282.32,
+     "end": 283.38
+    },
+    {
+     "text": "\u00e7ok",
+     "start": 283.38,
+     "end": 283.64
+    },
+    {
+     "text": "benzer",
+     "start": 283.64,
+     "end": 284.06
+    },
+    {
+     "text": "bir",
+     "start": 284.06,
+     "end": 284.2
+    },
+    {
+     "text": "\u015fey",
+     "start": 284.2,
+     "end": 284.34
+    },
+    {
+     "text": "yapt\u0131.",
+     "start": 284.34,
+     "end": 284.78
+    }
+   ]
+  },
+  {
+   "part": 6,
+   "text": "Her sezon herkes en alttan, \u00c7aylak 4'ten ba\u015flad\u0131, e\u015fle\u015fme yine gizli bir puanla yap\u0131ld\u0131.",
+   "start": 285.18,
+   "end": 290.6,
+   "words": [
+    {
+     "text": "Her",
+     "start": 285.18,
+     "end": 285.34
+    },
+    {
+     "text": "sezon",
+     "start": 285.34,
+     "end": 285.68
+    },
+    {
+     "text": "herkes",
+     "start": 285.68,
+     "end": 286.16
+    },
+    {
+     "text": "en",
+     "start": 286.16,
+     "end": 286.52
+    },
+    {
+     "text": "alttan,",
+     "start": 286.52,
+     "end": 286.9
+    },
+    {
+     "text": "\u00c7aylak",
+     "start": 287.14,
+     "end": 287.4
+    },
+    {
+     "text": "4'ten",
+     "start": 287.4,
+     "end": 287.84
+    },
+    {
+     "text": "ba\u015flad\u0131,",
+     "start": 287.84,
+     "end": 288.26
+    },
+    {
+     "text": "e\u015fle\u015fme",
+     "start": 288.66,
+     "end": 289.08
+    },
+    {
+     "text": "yine",
+     "start": 289.08,
+     "end": 289.28
+    },
+    {
+     "text": "gizli",
+     "start": 289.28,
+     "end": 289.76
+    },
+    {
+     "text": "bir",
+     "start": 289.76,
+     "end": 289.88
+    },
+    {
+     "text": "puanla",
+     "start": 289.88,
+     "end": 290.26
+    },
+    {
+     "text": "yap\u0131ld\u0131.",
+     "start": 290.26,
+     "end": 290.6
+    }
+   ]
+  },
+  {
+   "part": 6,
+   "text": "Sonu\u00e7 biraz kaotik oldu.",
+   "start": 290.98,
+   "end": 292.52,
+   "words": [
+    {
+     "text": "Sonu\u00e7",
+     "start": 290.98,
+     "end": 291.42
+    },
+    {
+     "text": "biraz",
+     "start": 291.42,
+     "end": 291.72
+    },
+    {
+     "text": "kaotik",
+     "start": 291.72,
+     "end": 292.26
+    },
+    {
+     "text": "oldu.",
+     "start": 292.26,
+     "end": 292.52
+    }
+   ]
+  },
+  {
+   "part": 6,
+   "text": "Bir profesyonel oyuncunun iddias\u0131na g\u00f6re, Usta olan oyuncu say\u0131s\u0131 bir sezonda yakla\u015f\u0131k 20 binden 200 binin \u00fcst\u00fcne \u00e7\u0131kt\u0131.",
+   "start": 293.04,
+   "end": 300.06,
+   "words": [
+    {
+     "text": "Bir",
+     "start": 293.04,
+     "end": 293.18
+    },
+    {
+     "text": "profesyonel",
+     "start": 293.18,
+     "end": 293.78
+    },
+    {
+     "text": "oyuncunun",
+     "start": 293.78,
+     "end": 294.16
+    },
+    {
+     "text": "iddias\u0131na",
+     "start": 294.16,
+     "end": 294.64
+    },
+    {
+     "text": "g\u00f6re,",
+     "start": 294.64,
+     "end": 295.0
+    },
+    {
+     "text": "Usta",
+     "start": 295.0,
+     "end": 295.66
+    },
+    {
+     "text": "olan",
+     "start": 295.66,
+     "end": 295.82
+    },
+    {
+     "text": "oyuncu",
+     "start": 295.82,
+     "end": 296.18
+    },
+    {
+     "text": "say\u0131s\u0131",
+     "start": 296.18,
+     "end": 296.54
+    },
+    {
+     "text": "bir",
+     "start": 296.54,
+     "end": 296.82
+    },
+    {
+     "text": "sezonda",
+     "start": 296.82,
+     "end": 297.24
+    },
+    {
+     "text": "yakla\u015f\u0131k",
+     "start": 297.24,
+     "end": 297.86
+    },
+    {
+     "text": "20",
+     "start": 297.86,
+     "end": 298.16
+    },
+    {
+     "text": "binden",
+     "start": 298.4,
+     "end": 298.64
+    },
+    {
+     "text": "200",
+     "start": 298.64,
+     "end": 299.08
+    },
+    {
+     "text": "binin",
+     "start": 299.28,
+     "end": 299.48
+    },
+    {
+     "text": "\u00fcst\u00fcne",
+     "start": 299.48,
+     "end": 299.82
+    },
+    {
+     "text": "\u00e7\u0131kt\u0131.",
+     "start": 299.82,
+     "end": 300.06
+    }
+   ]
+  },
+  {
+   "part": 6,
+   "text": "Ayn\u0131 iddiaya g\u00f6re Usta, Alt\u0131n, Platin ve Elmas'tan daha kalabal\u0131k hale geldi.",
+   "start": 300.5,
+   "end": 305.44,
+   "words": [
+    {
+     "text": "Ayn\u0131",
+     "start": 300.5,
+     "end": 300.78
+    },
+    {
+     "text": "iddiaya",
+     "start": 300.78,
+     "end": 301.18
+    },
+    {
+     "text": "g\u00f6re",
+     "start": 301.18,
+     "end": 301.44
+    },
+    {
+     "text": "Usta,",
+     "start": 301.44,
+     "end": 302.16
+    },
+    {
+     "text": "Alt\u0131n,",
+     "start": 302.32,
+     "end": 302.82
+    },
+    {
+     "text": "Platin",
+     "start": 303.0,
+     "end": 303.38
+    },
+    {
+     "text": "ve",
+     "start": 303.38,
+     "end": 303.58
+    },
+    {
+     "text": "Elmas'tan",
+     "start": 303.58,
+     "end": 304.24
+    },
+    {
+     "text": "daha",
+     "start": 304.24,
+     "end": 304.5
+    },
+    {
+     "text": "kalabal\u0131k",
+     "start": 304.5,
+     "end": 305.02
+    },
+    {
+     "text": "hale",
+     "start": 305.02,
+     "end": 305.22
+    },
+    {
+     "text": "geldi.",
+     "start": 305.22,
+     "end": 305.44
+    }
+   ]
+  },
+  {
+   "part": 6,
+   "text": "Sonraki sezonlarda da sistemin b\u00fcy\u00fck k\u0131sm\u0131n\u0131n de\u011fi\u015ftirildi\u011fi s\u00f6yleniyor.",
+   "start": 305.44,
+   "end": 309.5,
+   "words": [
+    {
+     "text": "Sonraki",
+     "start": 305.44,
+     "end": 306.34
+    },
+    {
+     "text": "sezonlarda",
+     "start": 306.34,
+     "end": 306.86
+    },
+    {
+     "text": "da",
+     "start": 306.86,
+     "end": 307.06
+    },
+    {
+     "text": "sistemin",
+     "start": 307.06,
+     "end": 307.52
+    },
+    {
+     "text": "b\u00fcy\u00fck",
+     "start": 307.52,
+     "end": 307.82
+    },
+    {
+     "text": "k\u0131sm\u0131n\u0131n",
+     "start": 307.82,
+     "end": 308.26
+    },
+    {
+     "text": "de\u011fi\u015ftirildi\u011fi",
+     "start": 308.26,
+     "end": 308.98
+    },
+    {
+     "text": "s\u00f6yleniyor.",
+     "start": 308.98,
+     "end": 309.5
+    }
+   ]
+  },
+  {
+   "part": 6,
+   "text": "Bir de Marvel Rivals \u00f6rne\u011fi var.",
+   "start": 309.82,
+   "end": 311.5,
+   "words": [
+    {
+     "text": "Bir",
+     "start": 309.82,
+     "end": 309.96
+    },
+    {
+     "text": "de",
+     "start": 309.96,
+     "end": 310.12
+    },
+    {
+     "text": "Marvel",
+     "start": 310.12,
+     "end": 310.5
+    },
+    {
+     "text": "Rivals",
+     "start": 310.5,
+     "end": 310.94
+    },
+    {
+     "text": "\u00f6rne\u011fi",
+     "start": 310.94,
+     "end": 311.36
+    },
+    {
+     "text": "var.",
+     "start": 311.36,
+     "end": 311.5
+    }
+   ]
+  },
+  {
+   "part": 6,
+   "text": "\u015eubat 2025'te b\u00fct\u00fcn oyuncular\u0131 sezon ortas\u0131nda 4 basamak d\u00fc\u015f\u00fcrmeyi planlad\u0131lar.",
+   "start": 311.98,
+   "end": 316.78,
+   "words": [
+    {
+     "text": "\u015eubat",
+     "start": 311.98,
+     "end": 312.2
+    },
+    {
+     "text": "2025'te",
+     "start": 312.2,
+     "end": 313.22
+    },
+    {
+     "text": "b\u00fct\u00fcn",
+     "start": 313.22,
+     "end": 313.52
+    },
+    {
+     "text": "oyuncular\u0131",
+     "start": 313.52,
+     "end": 314.14
+    },
+    {
+     "text": "sezon",
+     "start": 314.14,
+     "end": 314.44
+    },
+    {
+     "text": "ortas\u0131nda",
+     "start": 314.44,
+     "end": 314.96
+    },
+    {
+     "text": "4",
+     "start": 315.15,
+     "end": 315.34
+    },
+    {
+     "text": "basamak",
+     "start": 315.34,
+     "end": 315.74
+    },
+    {
+     "text": "d\u00fc\u015f\u00fcrmeyi",
+     "start": 315.74,
+     "end": 316.2
+    },
+    {
+     "text": "planlad\u0131lar.",
+     "start": 316.2,
+     "end": 316.78
+    }
+   ]
+  },
+  {
+   "part": 6,
+   "text": "Tepki o kadar b\u00fcy\u00fck oldu ki yakla\u015f\u0131k 12 saat i\u00e7inde bu karar\u0131 geri \u00e7ektiler.",
+   "start": 317.16,
+   "end": 321.66,
+   "words": [
+    {
+     "text": "Tepki",
+     "start": 317.16,
+     "end": 317.54
+    },
+    {
+     "text": "o",
+     "start": 317.54,
+     "end": 317.7
+    },
+    {
+     "text": "kadar",
+     "start": 317.7,
+     "end": 317.96
+    },
+    {
+     "text": "b\u00fcy\u00fck",
+     "start": 317.96,
+     "end": 318.26
+    },
+    {
+     "text": "oldu",
+     "start": 318.26,
+     "end": 318.54
+    },
+    {
+     "text": "ki",
+     "start": 318.54,
+     "end": 318.76
+    },
+    {
+     "text": "yakla\u015f\u0131k",
+     "start": 319.0,
+     "end": 319.46
+    },
+    {
+     "text": "12",
+     "start": 319.46,
+     "end": 319.7
+    },
+    {
+     "text": "saat",
+     "start": 319.7,
+     "end": 320.0
+    },
+    {
+     "text": "i\u00e7inde",
+     "start": 320.0,
+     "end": 320.4
+    },
+    {
+     "text": "bu",
+     "start": 320.4,
+     "end": 320.66
+    },
+    {
+     "text": "karar\u0131",
+     "start": 320.66,
+     "end": 320.96
+    },
+    {
+     "text": "geri",
+     "start": 320.96,
+     "end": 321.2
+    },
+    {
+     "text": "\u00e7ektiler.",
+     "start": 321.2,
+     "end": 321.66
+    }
+   ]
+  },
+  {
+   "part": 6,
+   "text": "Bu iki \u00f6rnekten \u00e7\u0131kan ders \u015fu: oyuncu emek verdi\u011fi rozetin silinmesini sevmiyor, ve herkes \u00e7ok h\u0131zl\u0131 t\u0131rman\u0131rsa \u00fcst ligler \u015fi\u015febiliyor.",
+   "start": 322.0,
+   "end": 330.44,
+   "words": [
+    {
+     "text": "Bu",
+     "start": 322.0,
+     "end": 322.16
+    },
+    {
+     "text": "iki",
+     "start": 322.16,
+     "end": 322.36
+    },
+    {
+     "text": "\u00f6rnekten",
+     "start": 322.36,
+     "end": 322.82
+    },
+    {
+     "text": "\u00e7\u0131kan",
+     "start": 322.82,
+     "end": 323.18
+    },
+    {
+     "text": "ders",
+     "start": 323.18,
+     "end": 323.4
+    },
+    {
+     "text": "\u015fu:",
+     "start": 323.4,
+     "end": 323.72
+    },
+    {
+     "text": "oyuncu",
+     "start": 324.18,
+     "end": 324.68
+    },
+    {
+     "text": "emek",
+     "start": 324.68,
+     "end": 325.1
+    },
+    {
+     "text": "verdi\u011fi",
+     "start": 325.1,
+     "end": 325.5
+    },
+    {
+     "text": "rozetin",
+     "start": 325.5,
+     "end": 325.8
+    },
+    {
+     "text": "silinmesini",
+     "start": 325.8,
+     "end": 326.5
+    },
+    {
+     "text": "sevmiyor,",
+     "start": 326.5,
+     "end": 327.0
+    },
+    {
+     "text": "ve",
+     "start": 327.38,
+     "end": 327.48
+    },
+    {
+     "text": "herkes",
+     "start": 327.48,
+     "end": 327.9
+    },
+    {
+     "text": "\u00e7ok",
+     "start": 327.9,
+     "end": 328.18
+    },
+    {
+     "text": "h\u0131zl\u0131",
+     "start": 328.18,
+     "end": 328.48
+    },
+    {
+     "text": "t\u0131rman\u0131rsa",
+     "start": 328.48,
+     "end": 329.14
+    },
+    {
+     "text": "\u00fcst",
+     "start": 329.387,
+     "end": 329.687
+    },
+    {
+     "text": "ligler",
+     "start": 329.633,
+     "end": 329.88
+    },
+    {
+     "text": "\u015fi\u015febiliyor.",
+     "start": 329.88,
+     "end": 330.44
+    }
+   ]
+  },
+  {
+   "part": 6,
+   "text": "Riot'un bu riski nas\u0131l y\u00f6netece\u011fini Ocak'ta g\u00f6rece\u011fiz.",
+   "start": 330.92,
+   "end": 333.78,
+   "words": [
+    {
+     "text": "Riot'un",
+     "start": 330.92,
+     "end": 331.22
+    },
+    {
+     "text": "bu",
+     "start": 331.4,
+     "end": 331.56
+    },
+    {
+     "text": "riski",
+     "start": 331.56,
+     "end": 331.86
+    },
+    {
+     "text": "nas\u0131l",
+     "start": 331.86,
+     "end": 332.08
+    },
+    {
+     "text": "y\u00f6netece\u011fini",
+     "start": 332.08,
+     "end": 332.84
+    },
+    {
+     "text": "Ocak'ta",
+     "start": 332.84,
+     "end": 333.38
+    },
+    {
+     "text": "g\u00f6rece\u011fiz.",
+     "start": 333.38,
+     "end": 333.78
+    }
+   ]
+  },
+  {
+   "part": 7,
+   "text": "Peki oyuncular ne diyor?",
+   "start": 334.465,
+   "end": 335.865,
+   "words": [
+    {
+     "text": "Peki",
+     "start": 334.465,
+     "end": 334.745
+    },
+    {
+     "text": "oyuncular",
+     "start": 334.745,
+     "end": 335.445
+    },
+    {
+     "text": "ne",
+     "start": 335.445,
+     "end": 335.665
+    },
+    {
+     "text": "diyor?",
+     "start": 335.665,
+     "end": 335.865
+    }
+   ]
+  },
+  {
+   "part": 7,
+   "text": "Reddit'te ilk tepki mizah oldu.",
+   "start": 336.445,
+   "end": 338.185,
+   "words": [
+    {
+     "text": "Reddit'te",
+     "start": 336.445,
+     "end": 336.945
+    },
+    {
+     "text": "ilk",
+     "start": 336.945,
+     "end": 337.205
+    },
+    {
+     "text": "tepki",
+     "start": 337.205,
+     "end": 337.565
+    },
+    {
+     "text": "mizah",
+     "start": 337.565,
+     "end": 337.965
+    },
+    {
+     "text": "oldu.",
+     "start": 337.965,
+     "end": 338.185
+    }
+   ]
+  },
+  {
+   "part": 7,
+   "text": "Bir kullan\u0131c\u0131, ger\u00e7ek bir Demir IV oyuncusu olarak yazd\u0131: Demir IV olmak bir ya\u015fam tarz\u0131d\u0131r, hak edilmelidir.",
+   "start": 338.765,
+   "end": 344.865,
+   "words": [
+    {
+     "text": "Bir",
+     "start": 338.765,
+     "end": 338.805
+    },
+    {
+     "text": "kullan\u0131c\u0131,",
+     "start": 338.805,
+     "end": 339.325
+    },
+    {
+     "text": "ger\u00e7ek",
+     "start": 339.325,
+     "end": 339.805
+    },
+    {
+     "text": "bir",
+     "start": 339.805,
+     "end": 340.105
+    },
+    {
+     "text": "Demir",
+     "start": 340.105,
+     "end": 340.425
+    },
+    {
+     "text": "IV",
+     "start": 340.535,
+     "end": 340.645
+    },
+    {
+     "text": "oyuncusu",
+     "start": 340.645,
+     "end": 341.065
+    },
+    {
+     "text": "olarak",
+     "start": 341.065,
+     "end": 341.285
+    },
+    {
+     "text": "yazd\u0131:",
+     "start": 341.285,
+     "end": 341.765
+    },
+    {
+     "text": "Demir",
+     "start": 342.005,
+     "end": 342.345
+    },
+    {
+     "text": "IV",
+     "start": 342.455,
+     "end": 342.565
+    },
+    {
+     "text": "olmak",
+     "start": 342.565,
+     "end": 342.825
+    },
+    {
+     "text": "bir",
+     "start": 342.825,
+     "end": 343.045
+    },
+    {
+     "text": "ya\u015fam",
+     "start": 343.045,
+     "end": 343.425
+    },
+    {
+     "text": "tarz\u0131d\u0131r,",
+     "start": 343.425,
+     "end": 343.965
+    },
+    {
+     "text": "hak",
+     "start": 344.185,
+     "end": 344.285
+    },
+    {
+     "text": "edilmelidir.",
+     "start": 344.285,
+     "end": 344.865
+    }
+   ]
+  },
+  {
+   "part": 7,
+   "text": "Hemen ard\u0131ndan da ekledi: k\u00fclt\u00fcr\u00fcm\u00fcz sizin kost\u00fcm\u00fcn\u00fcz de\u011fil.",
+   "start": 345.305,
+   "end": 348.645,
+   "words": [
+    {
+     "text": "Hemen",
+     "start": 345.305,
+     "end": 345.505
+    },
+    {
+     "text": "ard\u0131ndan",
+     "start": 345.505,
+     "end": 345.925
+    },
+    {
+     "text": "da",
+     "start": 345.925,
+     "end": 346.125
+    },
+    {
+     "text": "ekledi:",
+     "start": 346.125,
+     "end": 346.585
+    },
+    {
+     "text": "k\u00fclt\u00fcr\u00fcm\u00fcz",
+     "start": 346.825,
+     "end": 347.345
+    },
+    {
+     "text": "sizin",
+     "start": 347.345,
+     "end": 347.765
+    },
+    {
+     "text": "kost\u00fcm\u00fcn\u00fcz",
+     "start": 347.765,
+     "end": 348.365
+    },
+    {
+     "text": "de\u011fil.",
+     "start": 348.365,
+     "end": 348.645
+    }
+   ]
+  },
+  {
+   "part": 7,
+   "text": "Bir ba\u015fkas\u0131, Riot dereceli proletaryas\u0131n\u0131 duydu, herkese e\u015fitlik, diye yazd\u0131.",
+   "start": 349.065,
+   "end": 354.025,
+   "words": [
+    {
+     "text": "Bir",
+     "start": 349.065,
+     "end": 349.185
+    },
+    {
+     "text": "ba\u015fkas\u0131,",
+     "start": 349.185,
+     "end": 349.725
+    },
+    {
+     "text": "Riot",
+     "start": 349.725,
+     "end": 350.265
+    },
+    {
+     "text": "dereceli",
+     "start": 350.265,
+     "end": 350.805
+    },
+    {
+     "text": "proletaryas\u0131n\u0131",
+     "start": 350.805,
+     "end": 351.585
+    },
+    {
+     "text": "duydu,",
+     "start": 351.585,
+     "end": 351.905
+    },
+    {
+     "text": "herkese",
+     "start": 352.295,
+     "end": 352.595
+    },
+    {
+     "text": "e\u015fitlik,",
+     "start": 352.685,
+     "end": 353.205
+    },
+    {
+     "text": "diye",
+     "start": 353.205,
+     "end": 353.545
+    },
+    {
+     "text": "yazd\u0131.",
+     "start": 353.545,
+     "end": 354.025
+    }
+   ]
+  },
+  {
+   "part": 7,
+   "text": "Bir kullan\u0131c\u0131 da sadece \u015funu yazd\u0131: ben zaten oraday\u0131m.",
+   "start": 354.345,
+   "end": 357.545,
+   "words": [
+    {
+     "text": "Bir",
+     "start": 354.345,
+     "end": 354.465
+    },
+    {
+     "text": "kullan\u0131c\u0131",
+     "start": 354.465,
+     "end": 354.945
+    },
+    {
+     "text": "da",
+     "start": 354.945,
+     "end": 355.105
+    },
+    {
+     "text": "sadece",
+     "start": 355.105,
+     "end": 355.505
+    },
+    {
+     "text": "\u015funu",
+     "start": 355.505,
+     "end": 355.865
+    },
+    {
+     "text": "yazd\u0131:",
+     "start": 355.865,
+     "end": 356.285
+    },
+    {
+     "text": "ben",
+     "start": 356.645,
+     "end": 356.825
+    },
+    {
+     "text": "zaten",
+     "start": 356.825,
+     "end": 357.125
+    },
+    {
+     "text": "oraday\u0131m.",
+     "start": 357.125,
+     "end": 357.545
+    }
+   ]
+  },
+  {
+   "part": 7,
+   "text": "Baz\u0131lar\u0131 da en \u00e7ok yay\u0131nc\u0131lar\u0131 izlemeyi bekliyor, \u00e7\u00fcnk\u00fc Ocak'ta \u00fcnl\u00fc yay\u0131nc\u0131lar\u0131n G\u00fcm\u00fc\u015f'ten \u00e7\u0131kmaya \u00e7al\u0131\u015fmas\u0131n\u0131 g\u00f6rmek komik olacak.",
+   "start": 357.845,
+   "end": 364.705,
+   "words": [
+    {
+     "text": "Baz\u0131lar\u0131",
+     "start": 357.845,
+     "end": 358.325
+    },
+    {
+     "text": "da",
+     "start": 358.325,
+     "end": 358.485
+    },
+    {
+     "text": "en",
+     "start": 358.485,
+     "end": 358.785
+    },
+    {
+     "text": "\u00e7ok",
+     "start": 358.785,
+     "end": 358.985
+    },
+    {
+     "text": "yay\u0131nc\u0131lar\u0131",
+     "start": 358.985,
+     "end": 359.525
+    },
+    {
+     "text": "izlemeyi",
+     "start": 359.525,
+     "end": 359.965
+    },
+    {
+     "text": "bekliyor,",
+     "start": 359.965,
+     "end": 360.305
+    },
+    {
+     "text": "\u00e7\u00fcnk\u00fc",
+     "start": 360.305,
+     "end": 360.825
+    },
+    {
+     "text": "Ocak'ta",
+     "start": 360.825,
+     "end": 361.445
+    },
+    {
+     "text": "\u00fcnl\u00fc",
+     "start": 361.445,
+     "end": 361.765
+    },
+    {
+     "text": "yay\u0131nc\u0131lar\u0131n",
+     "start": 361.765,
+     "end": 362.265
+    },
+    {
+     "text": "G\u00fcm\u00fc\u015f'ten",
+     "start": 362.265,
+     "end": 362.765
+    },
+    {
+     "text": "\u00e7\u0131kmaya",
+     "start": 362.765,
+     "end": 363.085
+    },
+    {
+     "text": "\u00e7al\u0131\u015fmas\u0131n\u0131",
+     "start": 363.085,
+     "end": 363.685
+    },
+    {
+     "text": "g\u00f6rmek",
+     "start": 363.685,
+     "end": 364.025
+    },
+    {
+     "text": "komik",
+     "start": 364.025,
+     "end": 364.405
+    },
+    {
+     "text": "olacak.",
+     "start": 364.405,
+     "end": 364.705
+    }
+   ]
+  },
+  {
+   "part": 7,
+   "text": "Ama ele\u015ftiri de az de\u011fil.",
+   "start": 365.085,
+   "end": 366.445,
+   "words": [
+    {
+     "text": "Ama",
+     "start": 365.085,
+     "end": 365.345
+    },
+    {
+     "text": "ele\u015ftiri",
+     "start": 365.345,
+     "end": 365.885
+    },
+    {
+     "text": "de",
+     "start": 365.885,
+     "end": 366.045
+    },
+    {
+     "text": "az",
+     "start": 366.045,
+     "end": 366.245
+    },
+    {
+     "text": "de\u011fil.",
+     "start": 366.245,
+     "end": 366.445
+    }
+   ]
+  },
+  {
+   "part": 7,
+   "text": "Bir kullan\u0131c\u0131 a\u00e7t\u0131\u011f\u0131 ba\u015fl\u0131kta bunun d\u00fcped\u00fcz kaz\u0131k oldu\u011funu, MMR de\u011fi\u015fmiyorsa eski rozeti geri almak i\u00e7in bo\u015funa ma\u00e7 oynat\u0131ld\u0131\u011f\u0131n\u0131 yazd\u0131.",
+   "start": 366.845,
+   "end": 374.825,
+   "words": [
+    {
+     "text": "Bir",
+     "start": 366.845,
+     "end": 366.985
+    },
+    {
+     "text": "kullan\u0131c\u0131",
+     "start": 366.985,
+     "end": 367.505
+    },
+    {
+     "text": "a\u00e7t\u0131\u011f\u0131",
+     "start": 367.505,
+     "end": 368.025
+    },
+    {
+     "text": "ba\u015fl\u0131kta",
+     "start": 368.025,
+     "end": 368.565
+    },
+    {
+     "text": "bunun",
+     "start": 368.565,
+     "end": 368.845
+    },
+    {
+     "text": "d\u00fcped\u00fcz",
+     "start": 368.845,
+     "end": 369.465
+    },
+    {
+     "text": "kaz\u0131k",
+     "start": 369.465,
+     "end": 369.805
+    },
+    {
+     "text": "oldu\u011funu,",
+     "start": 369.805,
+     "end": 370.205
+    },
+    {
+     "text": "MMR",
+     "start": 370.205,
+     "end": 370.885
+    },
+    {
+     "text": "de\u011fi\u015fmiyorsa",
+     "start": 370.885,
+     "end": 371.685
+    },
+    {
+     "text": "eski",
+     "start": 371.685,
+     "end": 372.145
+    },
+    {
+     "text": "rozeti",
+     "start": 372.295,
+     "end": 372.445
+    },
+    {
+     "text": "geri",
+     "start": 372.445,
+     "end": 372.665
+    },
+    {
+     "text": "almak",
+     "start": 372.665,
+     "end": 372.985
+    },
+    {
+     "text": "i\u00e7in",
+     "start": 372.985,
+     "end": 373.225
+    },
+    {
+     "text": "bo\u015funa",
+     "start": 373.225,
+     "end": 373.665
+    },
+    {
+     "text": "ma\u00e7",
+     "start": 373.665,
+     "end": 373.865
+    },
+    {
+     "text": "oynat\u0131ld\u0131\u011f\u0131n\u0131",
+     "start": 373.865,
+     "end": 374.425
+    },
+    {
+     "text": "yazd\u0131.",
+     "start": 374.425,
+     "end": 374.825
+    }
+   ]
+  },
+  {
+   "part": 7,
+   "text": "\"MMR ayn\u0131ysa neden s\u0131f\u0131rl\u0131yorsunuz?\" diye a\u00e7\u0131lan ba\u015fka bir ba\u015fl\u0131kta, bunun oyuncuya sahte bir ilerleme hissi vermek i\u00e7in yap\u0131ld\u0131\u011f\u0131n\u0131 d\u00fc\u015f\u00fcnenler vard\u0131.",
+   "start": 375.025,
+   "end": 383.065,
+   "words": [
+    {
+     "text": "\"MMR",
+     "start": 375.025,
+     "end": 375.425
+    },
+    {
+     "text": "ayn\u0131ysa",
+     "start": 375.425,
+     "end": 376.025
+    },
+    {
+     "text": "neden",
+     "start": 376.025,
+     "end": 376.185
+    },
+    {
+     "text": "s\u0131f\u0131rl\u0131yorsunuz?\"",
+     "start": 376.185,
+     "end": 377.425
+    },
+    {
+     "text": "diye",
+     "start": 377.445,
+     "end": 377.625
+    },
+    {
+     "text": "a\u00e7\u0131lan",
+     "start": 377.625,
+     "end": 377.965
+    },
+    {
+     "text": "ba\u015fka",
+     "start": 377.965,
+     "end": 378.245
+    },
+    {
+     "text": "bir",
+     "start": 378.245,
+     "end": 378.465
+    },
+    {
+     "text": "ba\u015fl\u0131kta,",
+     "start": 378.465,
+     "end": 379.025
+    },
+    {
+     "text": "bunun",
+     "start": 379.025,
+     "end": 379.405
+    },
+    {
+     "text": "oyuncuya",
+     "start": 379.405,
+     "end": 380.005
+    },
+    {
+     "text": "sahte",
+     "start": 380.005,
+     "end": 380.385
+    },
+    {
+     "text": "bir",
+     "start": 380.385,
+     "end": 380.525
+    },
+    {
+     "text": "ilerleme",
+     "start": 380.525,
+     "end": 380.885
+    },
+    {
+     "text": "hissi",
+     "start": 380.885,
+     "end": 381.245
+    },
+    {
+     "text": "vermek",
+     "start": 381.245,
+     "end": 381.525
+    },
+    {
+     "text": "i\u00e7in",
+     "start": 381.525,
+     "end": 381.745
+    },
+    {
+     "text": "yap\u0131ld\u0131\u011f\u0131n\u0131",
+     "start": 381.745,
+     "end": 382.245
+    },
+    {
+     "text": "d\u00fc\u015f\u00fcnenler",
+     "start": 382.245,
+     "end": 382.825
+    },
+    {
+     "text": "vard\u0131.",
+     "start": 382.825,
+     "end": 383.065
+    }
+   ]
+  },
+  {
+   "part": 7,
+   "text": "Bir kullan\u0131c\u0131 da az oynayanlar i\u00e7in bunun zor olaca\u011f\u0131n\u0131 yazd\u0131, \u00e7\u00fcnk\u00fc eski yerinize d\u00f6nmek i\u00e7in yine de ma\u00e7 oynaman\u0131z gerekiyor.",
+   "start": 383.465,
+   "end": 390.125,
+   "words": [
+    {
+     "text": "Bir",
+     "start": 383.465,
+     "end": 383.585
+    },
+    {
+     "text": "kullan\u0131c\u0131",
+     "start": 383.585,
+     "end": 384.065
+    },
+    {
+     "text": "da",
+     "start": 384.065,
+     "end": 384.225
+    },
+    {
+     "text": "az",
+     "start": 384.225,
+     "end": 384.625
+    },
+    {
+     "text": "oynayanlar",
+     "start": 384.625,
+     "end": 385.085
+    },
+    {
+     "text": "i\u00e7in",
+     "start": 385.085,
+     "end": 385.305
+    },
+    {
+     "text": "bunun",
+     "start": 385.305,
+     "end": 385.585
+    },
+    {
+     "text": "zor",
+     "start": 385.585,
+     "end": 385.845
+    },
+    {
+     "text": "olaca\u011f\u0131n\u0131",
+     "start": 385.845,
+     "end": 386.345
+    },
+    {
+     "text": "yazd\u0131,",
+     "start": 386.345,
+     "end": 386.745
+    },
+    {
+     "text": "\u00e7\u00fcnk\u00fc",
+     "start": 386.965,
+     "end": 387.245
+    },
+    {
+     "text": "eski",
+     "start": 387.245,
+     "end": 387.625
+    },
+    {
+     "text": "yerinize",
+     "start": 387.625,
+     "end": 388.005
+    },
+    {
+     "text": "d\u00f6nmek",
+     "start": 388.005,
+     "end": 388.305
+    },
+    {
+     "text": "i\u00e7in",
+     "start": 388.305,
+     "end": 388.585
+    },
+    {
+     "text": "yine",
+     "start": 388.585,
+     "end": 388.825
+    },
+    {
+     "text": "de",
+     "start": 388.825,
+     "end": 389.005
+    },
+    {
+     "text": "ma\u00e7",
+     "start": 389.005,
+     "end": 389.225
+    },
+    {
+     "text": "oynaman\u0131z",
+     "start": 389.225,
+     "end": 389.585
+    },
+    {
+     "text": "gerekiyor.",
+     "start": 389.585,
+     "end": 390.125
+    }
+   ]
+  },
+  {
+   "part": 7,
+   "text": "Savunanlar da var tabii.",
+   "start": 390.125,
+   "end": 391.585,
+   "words": [
+    {
+     "text": "Savunanlar",
+     "start": 390.125,
+     "end": 391.045
+    },
+    {
+     "text": "da",
+     "start": 391.045,
+     "end": 391.165
+    },
+    {
+     "text": "var",
+     "start": 391.165,
+     "end": 391.305
+    },
+    {
+     "text": "tabii.",
+     "start": 391.305,
+     "end": 391.585
+    }
+   ]
+  },
+  {
+   "part": 7,
+   "text": "Bir kullan\u0131c\u0131, sahte bile olsa t\u0131rmanacak bir \u015feyin olmas\u0131n\u0131 tercih etti\u011fini s\u00f6yledi.",
+   "start": 391.885,
+   "end": 396.285,
+   "words": [
+    {
+     "text": "Bir",
+     "start": 391.885,
+     "end": 392.005
+    },
+    {
+     "text": "kullan\u0131c\u0131,",
+     "start": 392.005,
+     "end": 392.565
+    },
+    {
+     "text": "sahte",
+     "start": 392.565,
+     "end": 393.145
+    },
+    {
+     "text": "bile",
+     "start": 393.145,
+     "end": 393.305
+    },
+    {
+     "text": "olsa",
+     "start": 393.305,
+     "end": 393.605
+    },
+    {
+     "text": "t\u0131rmanacak",
+     "start": 393.605,
+     "end": 394.185
+    },
+    {
+     "text": "bir",
+     "start": 394.185,
+     "end": 394.345
+    },
+    {
+     "text": "\u015feyin",
+     "start": 394.345,
+     "end": 394.585
+    },
+    {
+     "text": "olmas\u0131n\u0131",
+     "start": 394.585,
+     "end": 394.985
+    },
+    {
+     "text": "tercih",
+     "start": 394.985,
+     "end": 395.365
+    },
+    {
+     "text": "etti\u011fini",
+     "start": 395.365,
+     "end": 395.705
+    },
+    {
+     "text": "s\u00f6yledi.",
+     "start": 395.705,
+     "end": 396.285
+    }
+   ]
+  },
+  {
+   "part": 7,
+   "text": "Bir ba\u015fkas\u0131 da i\u015fi hi\u00e7 kafaya takmadan rahat oynamay\u0131 \u00f6nerdi.",
+   "start": 396.405,
+   "end": 399.785,
+   "words": [
+    {
+     "text": "Bir",
+     "start": 396.405,
+     "end": 396.465
+    },
+    {
+     "text": "ba\u015fkas\u0131",
+     "start": 396.465,
+     "end": 396.945
+    },
+    {
+     "text": "da",
+     "start": 396.945,
+     "end": 397.085
+    },
+    {
+     "text": "i\u015fi",
+     "start": 397.085,
+     "end": 397.425
+    },
+    {
+     "text": "hi\u00e7",
+     "start": 397.425,
+     "end": 397.725
+    },
+    {
+     "text": "kafaya",
+     "start": 397.725,
+     "end": 398.085
+    },
+    {
+     "text": "takmadan",
+     "start": 398.085,
+     "end": 398.565
+    },
+    {
+     "text": "rahat",
+     "start": 398.565,
+     "end": 398.825
+    },
+    {
+     "text": "oynamay\u0131",
+     "start": 398.825,
+     "end": 399.345
+    },
+    {
+     "text": "\u00f6nerdi.",
+     "start": 399.345,
+     "end": 399.785
+    }
+   ]
+  },
+  {
+   "part": 7,
+   "text": "Bir kullan\u0131c\u0131 da dereceliye hi\u00e7 girmeyip New Dawn'\u0131 bekleyece\u011fini yazd\u0131.",
+   "start": 400.025,
+   "end": 403.725,
+   "words": [
+    {
+     "text": "Bir",
+     "start": 400.025,
+     "end": 400.165
+    },
+    {
+     "text": "kullan\u0131c\u0131",
+     "start": 400.165,
+     "end": 400.665
+    },
+    {
+     "text": "da",
+     "start": 400.665,
+     "end": 400.825
+    },
+    {
+     "text": "dereceliye",
+     "start": 401.165,
+     "end": 401.465
+    },
+    {
+     "text": "hi\u00e7",
+     "start": 401.505,
+     "end": 401.725
+    },
+    {
+     "text": "girmeyip",
+     "start": 401.725,
+     "end": 402.245
+    },
+    {
+     "text": "New",
+     "start": 402.245,
+     "end": 402.445
+    },
+    {
+     "text": "Dawn'\u0131",
+     "start": 402.605,
+     "end": 402.765
+    },
+    {
+     "text": "bekleyece\u011fini",
+     "start": 402.765,
+     "end": 403.345
+    },
+    {
+     "text": "yazd\u0131.",
+     "start": 403.345,
+     "end": 403.725
+    }
+   ]
+  },
+  {
+   "part": 7,
+   "text": "K\u0131sacas\u0131 Reddit'teki yorumlar ikiye b\u00f6l\u00fcnm\u00fc\u015f durumda.",
+   "start": 403.925,
+   "end": 406.785,
+   "words": [
+    {
+     "text": "K\u0131sacas\u0131",
+     "start": 403.925,
+     "end": 404.545
+    },
+    {
+     "text": "Reddit'teki",
+     "start": 404.845,
+     "end": 405.145
+    },
+    {
+     "text": "yorumlar",
+     "start": 405.145,
+     "end": 405.625
+    },
+    {
+     "text": "ikiye",
+     "start": 405.625,
+     "end": 406.005
+    },
+    {
+     "text": "b\u00f6l\u00fcnm\u00fc\u015f",
+     "start": 406.005,
+     "end": 406.405
+    },
+    {
+     "text": "durumda.",
+     "start": 406.405,
+     "end": 406.785
+    }
+   ]
+  },
+  {
+   "part": 8,
+   "text": "Riot'un bu i\u015fe ba\u011flad\u0131\u011f\u0131 bir havu\u00e7 da var: Zamans\u0131z \u015eanl\u0131 kost\u00fcmler.",
+   "start": 407.589,
+   "end": 411.499,
+   "words": [
+    {
+     "text": "Riot'un",
+     "start": 407.589,
+     "end": 407.839
+    },
+    {
+     "text": "bu",
+     "start": 407.839,
+     "end": 408.019
+    },
+    {
+     "text": "i\u015fe",
+     "start": 408.019,
+     "end": 408.279
+    },
+    {
+     "text": "ba\u011flad\u0131\u011f\u0131",
+     "start": 408.279,
+     "end": 408.699
+    },
+    {
+     "text": "bir",
+     "start": 408.699,
+     "end": 408.859
+    },
+    {
+     "text": "havu\u00e7",
+     "start": 409.019,
+     "end": 409.319
+    },
+    {
+     "text": "da",
+     "start": 409.179,
+     "end": 409.339
+    },
+    {
+     "text": "var:",
+     "start": 409.339,
+     "end": 409.519
+    },
+    {
+     "text": "Zamans\u0131z",
+     "start": 410.019,
+     "end": 410.519
+    },
+    {
+     "text": "\u015eanl\u0131",
+     "start": 410.519,
+     "end": 410.919
+    },
+    {
+     "text": "kost\u00fcmler.",
+     "start": 410.919,
+     "end": 411.499
+    }
+   ]
+  },
+  {
+   "part": 8,
+   "text": "\u00d6nce \u015eanl\u0131 kost\u00fcmleri hat\u0131rlayal\u0131m.",
+   "start": 411.899,
+   "end": 413.699,
+   "words": [
+    {
+     "text": "\u00d6nce",
+     "start": 411.899,
+     "end": 412.219
+    },
+    {
+     "text": "\u015eanl\u0131",
+     "start": 412.219,
+     "end": 412.659
+    },
+    {
+     "text": "kost\u00fcmleri",
+     "start": 412.659,
+     "end": 413.159
+    },
+    {
+     "text": "hat\u0131rlayal\u0131m.",
+     "start": 413.159,
+     "end": 413.699
+    }
+   ]
+  },
+  {
+   "part": 8,
+   "text": "\u0130lki 2011'de Jarvan IV't\u00fc.",
+   "start": 414.119,
+   "end": 416.479,
+   "words": [
+    {
+     "text": "\u0130lki",
+     "start": 414.119,
+     "end": 414.479
+    },
+    {
+     "text": "2011'de",
+     "start": 414.479,
+     "end": 415.419
+    },
+    {
+     "text": "Jarvan",
+     "start": 415.419,
+     "end": 415.839
+    },
+    {
+     "text": "IV't\u00fc.",
+     "start": 416.179,
+     "end": 416.479
+    }
+   ]
+  },
+  {
+   "part": 8,
+   "text": "12 y\u0131l boyunca bu kost\u00fcm\u00fc alabilmek i\u00e7in sezon sonunda en az Alt\u0131n olman\u0131z gerekiyordu.",
+   "start": 416.519,
+   "end": 421.779,
+   "words": [
+    {
+     "text": "12",
+     "start": 416.519,
+     "end": 417.079
+    },
+    {
+     "text": "y\u0131l",
+     "start": 417.079,
+     "end": 417.479
+    },
+    {
+     "text": "boyunca",
+     "start": 417.479,
+     "end": 417.879
+    },
+    {
+     "text": "bu",
+     "start": 417.879,
+     "end": 418.039
+    },
+    {
+     "text": "kost\u00fcm\u00fc",
+     "start": 418.039,
+     "end": 418.419
+    },
+    {
+     "text": "alabilmek",
+     "start": 418.419,
+     "end": 418.879
+    },
+    {
+     "text": "i\u00e7in",
+     "start": 418.879,
+     "end": 419.159
+    },
+    {
+     "text": "sezon",
+     "start": 419.159,
+     "end": 419.539
+    },
+    {
+     "text": "sonunda",
+     "start": 419.539,
+     "end": 419.999
+    },
+    {
+     "text": "en",
+     "start": 419.999,
+     "end": 420.279
+    },
+    {
+     "text": "az",
+     "start": 420.279,
+     "end": 420.479
+    },
+    {
+     "text": "Alt\u0131n",
+     "start": 420.479,
+     "end": 420.879
+    },
+    {
+     "text": "olman\u0131z",
+     "start": 420.879,
+     "end": 421.259
+    },
+    {
+     "text": "gerekiyordu.",
+     "start": 421.259,
+     "end": 421.779
+    }
+   ]
+  },
+  {
+   "part": 8,
+   "text": "2025'ten beri ise \u015fart, sezonda 15 dereceli galibiyet.",
+   "start": 422.319,
+   "end": 425.979,
+   "words": [
+    {
+     "text": "2025'ten",
+     "start": 422.319,
+     "end": 423.119
+    },
+    {
+     "text": "beri",
+     "start": 423.119,
+     "end": 423.339
+    },
+    {
+     "text": "ise",
+     "start": 423.339,
+     "end": 423.579
+    },
+    {
+     "text": "\u015fart,",
+     "start": 423.579,
+     "end": 423.899
+    },
+    {
+     "text": "sezonda",
+     "start": 424.159,
+     "end": 424.539
+    },
+    {
+     "text": "15",
+     "start": 424.539,
+     "end": 424.999
+    },
+    {
+     "text": "dereceli",
+     "start": 424.999,
+     "end": 425.479
+    },
+    {
+     "text": "galibiyet.",
+     "start": 425.479,
+     "end": 425.979
+    }
+   ]
+  },
+  {
+   "part": 8,
+   "text": "Zamans\u0131z \u015eanl\u0131 kost\u00fcmler, eski \u015eanl\u0131 kost\u00fcmlerin yeni varyantlar\u0131.",
+   "start": 426.539,
+   "end": 430.199,
+   "words": [
+    {
+     "text": "Zamans\u0131z",
+     "start": 426.539,
+     "end": 426.939
+    },
+    {
+     "text": "\u015eanl\u0131",
+     "start": 426.939,
+     "end": 427.319
+    },
+    {
+     "text": "kost\u00fcmler,",
+     "start": 427.319,
+     "end": 427.919
+    },
+    {
+     "text": "eski",
+     "start": 428.159,
+     "end": 428.419
+    },
+    {
+     "text": "\u015eanl\u0131",
+     "start": 428.419,
+     "end": 428.739
+    },
+    {
+     "text": "kost\u00fcmlerin",
+     "start": 428.739,
+     "end": 429.299
+    },
+    {
+     "text": "yeni",
+     "start": 429.299,
+     "end": 429.559
+    },
+    {
+     "text": "varyantlar\u0131.",
+     "start": 429.559,
+     "end": 430.199
+    }
+   ]
+  },
+  {
+   "part": 8,
+   "text": "Herhangi bir dereceli s\u0131rada oynayarak Zamans\u0131z Jeton kazan\u0131yorsunuz.",
+   "start": 430.539,
+   "end": 434.279,
+   "words": [
+    {
+     "text": "Herhangi",
+     "start": 430.539,
+     "end": 430.999
+    },
+    {
+     "text": "bir",
+     "start": 430.999,
+     "end": 431.099
+    },
+    {
+     "text": "dereceli",
+     "start": 431.099,
+     "end": 431.519
+    },
+    {
+     "text": "s\u0131rada",
+     "start": 431.519,
+     "end": 431.799
+    },
+    {
+     "text": "oynayarak",
+     "start": 431.799,
+     "end": 432.339
+    },
+    {
+     "text": "Zamans\u0131z",
+     "start": 432.339,
+     "end": 432.919
+    },
+    {
+     "text": "Jeton",
+     "start": 432.919,
+     "end": 433.259
+    },
+    {
+     "text": "kazan\u0131yorsunuz.",
+     "start": 433.259,
+     "end": 434.279
+    }
+   ]
+  },
+  {
+   "part": 8,
+   "text": "Ve en g\u00fczel k\u0131sm\u0131: jetonunuz yetti\u011fi an kost\u00fcm\u00fc a\u00e7abiliyorsunuz, sezon sonunu beklemiyorsunuz.",
+   "start": 434.279,
+   "end": 439.999,
+   "words": [
+    {
+     "text": "Ve",
+     "start": 434.279,
+     "end": 434.479
+    },
+    {
+     "text": "en",
+     "start": 434.479,
+     "end": 434.719
+    },
+    {
+     "text": "g\u00fczel",
+     "start": 434.719,
+     "end": 434.959
+    },
+    {
+     "text": "k\u0131sm\u0131:",
+     "start": 434.959,
+     "end": 435.519
+    },
+    {
+     "text": "jetonunuz",
+     "start": 435.519,
+     "end": 436.279
+    },
+    {
+     "text": "yetti\u011fi",
+     "start": 436.279,
+     "end": 436.779
+    },
+    {
+     "text": "an",
+     "start": 436.779,
+     "end": 436.879
+    },
+    {
+     "text": "kost\u00fcm\u00fc",
+     "start": 436.879,
+     "end": 437.379
+    },
+    {
+     "text": "a\u00e7abiliyorsunuz,",
+     "start": 437.379,
+     "end": 438.279
+    },
+    {
+     "text": "sezon",
+     "start": 438.359,
+     "end": 438.639
+    },
+    {
+     "text": "sonunu",
+     "start": 438.639,
+     "end": 438.979
+    },
+    {
+     "text": "beklemiyorsunuz.",
+     "start": 438.979,
+     "end": 439.999
+    }
+   ]
+  },
+  {
+   "part": 8,
+   "text": "Yani eskiden ka\u00e7\u0131rd\u0131\u011f\u0131n\u0131z bir \u015eanl\u0131 kost\u00fcm varsa, onun yeni bir varyant\u0131n\u0131 alma \u015fans\u0131n\u0131z olabilir.",
+   "start": 440.039,
+   "end": 445.099,
+   "words": [
+    {
+     "text": "Yani",
+     "start": 440.039,
+     "end": 440.239
+    },
+    {
+     "text": "eskiden",
+     "start": 440.239,
+     "end": 440.779
+    },
+    {
+     "text": "ka\u00e7\u0131rd\u0131\u011f\u0131n\u0131z",
+     "start": 440.779,
+     "end": 441.399
+    },
+    {
+     "text": "bir",
+     "start": 441.399,
+     "end": 441.519
+    },
+    {
+     "text": "\u015eanl\u0131",
+     "start": 441.519,
+     "end": 441.859
+    },
+    {
+     "text": "kost\u00fcm",
+     "start": 441.859,
+     "end": 442.239
+    },
+    {
+     "text": "varsa,",
+     "start": 442.239,
+     "end": 442.539
+    },
+    {
+     "text": "onun",
+     "start": 442.539,
+     "end": 442.979
+    },
+    {
+     "text": "yeni",
+     "start": 442.979,
+     "end": 443.299
+    },
+    {
+     "text": "bir",
+     "start": 443.299,
+     "end": 443.499
+    },
+    {
+     "text": "varyant\u0131n\u0131",
+     "start": 443.499,
+     "end": 444.039
+    },
+    {
+     "text": "alma",
+     "start": 444.039,
+     "end": 444.219
+    },
+    {
+     "text": "\u015fans\u0131n\u0131z",
+     "start": 444.219,
+     "end": 444.739
+    },
+    {
+     "text": "olabilir.",
+     "start": 444.739,
+     "end": 445.099
+    }
+   ]
+  },
+  {
+   "part": 8,
+   "text": "Ama hangi kost\u00fcmlerin gelece\u011fi, ka\u00e7 jeton gerekti\u011fi ve bir derece \u015fart\u0131 olup olmad\u0131\u011f\u0131 hen\u00fcz a\u00e7\u0131klanmad\u0131.",
+   "start": 445.519,
+   "end": 451.379,
+   "words": [
+    {
+     "text": "Ama",
+     "start": 445.519,
+     "end": 445.679
+    },
+    {
+     "text": "hangi",
+     "start": 445.679,
+     "end": 446.059
+    },
+    {
+     "text": "kost\u00fcmlerin",
+     "start": 446.059,
+     "end": 446.599
+    },
+    {
+     "text": "gelece\u011fi,",
+     "start": 446.599,
+     "end": 447.199
+    },
+    {
+     "text": "ka\u00e7",
+     "start": 447.379,
+     "end": 447.519
+    },
+    {
+     "text": "jeton",
+     "start": 447.519,
+     "end": 447.939
+    },
+    {
+     "text": "gerekti\u011fi",
+     "start": 447.939,
+     "end": 448.499
+    },
+    {
+     "text": "ve",
+     "start": 448.499,
+     "end": 448.719
+    },
+    {
+     "text": "bir",
+     "start": 448.719,
+     "end": 448.939
+    },
+    {
+     "text": "derece",
+     "start": 448.939,
+     "end": 449.279
+    },
+    {
+     "text": "\u015fart\u0131",
+     "start": 449.279,
+     "end": 449.659
+    },
+    {
+     "text": "olup",
+     "start": 449.659,
+     "end": 449.879
+    },
+    {
+     "text": "olmad\u0131\u011f\u0131",
+     "start": 449.879,
+     "end": 450.439
+    },
+    {
+     "text": "hen\u00fcz",
+     "start": 450.439,
+     "end": 450.799
+    },
+    {
+     "text": "a\u00e7\u0131klanmad\u0131.",
+     "start": 450.799,
+     "end": 451.379
+    }
+   ]
+  },
+  {
+   "part": 9,
+   "text": "\u015eimdi d\u00fcr\u00fcst olal\u0131m, bilmedi\u011fimiz \u015feyler de var.",
+   "start": 451.95,
+   "end": 454.73,
+   "words": [
+    {
+     "text": "\u015eimdi",
+     "start": 451.95,
+     "end": 452.27
+    },
+    {
+     "text": "d\u00fcr\u00fcst",
+     "start": 452.27,
+     "end": 452.81
+    },
+    {
+     "text": "olal\u0131m,",
+     "start": 452.81,
+     "end": 453.17
+    },
+    {
+     "text": "bilmedi\u011fimiz",
+     "start": 453.49,
+     "end": 454.03
+    },
+    {
+     "text": "\u015feyler",
+     "start": 454.03,
+     "end": 454.25
+    },
+    {
+     "text": "de",
+     "start": 454.25,
+     "end": 454.51
+    },
+    {
+     "text": "var.",
+     "start": 454.51,
+     "end": 454.73
+    }
+   ]
+  },
+  {
+   "part": 9,
+   "text": "Dereceli H\u00fccumu'nun kesin ba\u015flang\u0131\u00e7 g\u00fcn\u00fc a\u00e7\u0131klanmad\u0131, sadece Ocak deniyor.",
+   "start": 455.13,
+   "end": 459.39,
+   "words": [
+    {
+     "text": "Dereceli",
+     "start": 455.13,
+     "end": 455.55
+    },
+    {
+     "text": "H\u00fccumu'nun",
+     "start": 455.55,
+     "end": 456.03
+    },
+    {
+     "text": "kesin",
+     "start": 456.03,
+     "end": 456.45
+    },
+    {
+     "text": "ba\u015flang\u0131\u00e7",
+     "start": 456.45,
+     "end": 457.01
+    },
+    {
+     "text": "g\u00fcn\u00fc",
+     "start": 457.01,
+     "end": 457.25
+    },
+    {
+     "text": "a\u00e7\u0131klanmad\u0131,",
+     "start": 457.25,
+     "end": 457.85
+    },
+    {
+     "text": "sadece",
+     "start": 458.17,
+     "end": 458.49
+    },
+    {
+     "text": "Ocak",
+     "start": 458.49,
+     "end": 459.01
+    },
+    {
+     "text": "deniyor.",
+     "start": 459.01,
+     "end": 459.39
+    }
+   ]
+  },
+  {
+   "part": 9,
+   "text": "Ne kadar s\u00fcrece\u011fi belli de\u011fil, New Dawn'a kadar deniyor ama New Dawn'\u0131n tarihi de yok.",
+   "start": 459.85,
+   "end": 464.53,
+   "words": [
+    {
+     "text": "Ne",
+     "start": 459.85,
+     "end": 459.97
+    },
+    {
+     "text": "kadar",
+     "start": 459.97,
+     "end": 460.19
+    },
+    {
+     "text": "s\u00fcrece\u011fi",
+     "start": 460.19,
+     "end": 460.69
+    },
+    {
+     "text": "belli",
+     "start": 460.69,
+     "end": 460.85
+    },
+    {
+     "text": "de\u011fil,",
+     "start": 460.85,
+     "end": 461.15
+    },
+    {
+     "text": "New",
+     "start": 461.437,
+     "end": 461.737
+    },
+    {
+     "text": "Dawn'a",
+     "start": 461.723,
+     "end": 462.01
+    },
+    {
+     "text": "kadar",
+     "start": 462.01,
+     "end": 462.21
+    },
+    {
+     "text": "deniyor",
+     "start": 462.21,
+     "end": 462.69
+    },
+    {
+     "text": "ama",
+     "start": 462.69,
+     "end": 463.07
+    },
+    {
+     "text": "New",
+     "start": 463.303,
+     "end": 463.603
+    },
+    {
+     "text": "Dawn'\u0131n",
+     "start": 463.537,
+     "end": 463.77
+    },
+    {
+     "text": "tarihi",
+     "start": 463.77,
+     "end": 464.17
+    },
+    {
+     "text": "de",
+     "start": 464.17,
+     "end": 464.33
+    },
+    {
+     "text": "yok.",
+     "start": 464.33,
+     "end": 464.53
+    }
+   ]
+  },
+  {
+   "part": 9,
+   "text": "Reddit'te 2 ile 3 ay s\u00fcrece\u011fini tahmin edenler var, ama bu sadece bir tahmin.",
+   "start": 464.91,
+   "end": 469.49,
+   "words": [
+    {
+     "text": "Reddit'te",
+     "start": 464.91,
+     "end": 465.45
+    },
+    {
+     "text": "2",
+     "start": 465.45,
+     "end": 465.75
+    },
+    {
+     "text": "ile",
+     "start": 465.75,
+     "end": 465.95
+    },
+    {
+     "text": "3",
+     "start": 465.95,
+     "end": 466.17
+    },
+    {
+     "text": "ay",
+     "start": 466.17,
+     "end": 466.33
+    },
+    {
+     "text": "s\u00fcrece\u011fini",
+     "start": 466.33,
+     "end": 466.79
+    },
+    {
+     "text": "tahmin",
+     "start": 466.79,
+     "end": 467.11
+    },
+    {
+     "text": "edenler",
+     "start": 467.11,
+     "end": 467.59
+    },
+    {
+     "text": "var,",
+     "start": 467.59,
+     "end": 467.77
+    },
+    {
+     "text": "ama",
+     "start": 467.77,
+     "end": 468.25
+    },
+    {
+     "text": "bu",
+     "start": 468.25,
+     "end": 468.51
+    },
+    {
+     "text": "sadece",
+     "start": 468.51,
+     "end": 468.89
+    },
+    {
+     "text": "bir",
+     "start": 468.89,
+     "end": 469.11
+    },
+    {
+     "text": "tahmin.",
+     "start": 469.11,
+     "end": 469.49
+    }
+   ]
+  },
+  {
+   "part": 9,
+   "text": "Ma\u00e7 ba\u015f\u0131na ka\u00e7 LP verilece\u011fi belli de\u011fil.",
+   "start": 469.87,
+   "end": 472.21,
+   "words": [
+    {
+     "text": "Ma\u00e7",
+     "start": 469.87,
+     "end": 470.11
+    },
+    {
+     "text": "ba\u015f\u0131na",
+     "start": 470.11,
+     "end": 470.45
+    },
+    {
+     "text": "ka\u00e7",
+     "start": 470.45,
+     "end": 470.73
+    },
+    {
+     "text": "LP",
+     "start": 470.73,
+     "end": 470.99
+    },
+    {
+     "text": "verilece\u011fi",
+     "start": 470.99,
+     "end": 471.71
+    },
+    {
+     "text": "belli",
+     "start": 471.71,
+     "end": 471.93
+    },
+    {
+     "text": "de\u011fil.",
+     "start": 471.93,
+     "end": 472.21
+    }
+   ]
+  },
+  {
+   "part": 9,
+   "text": "Yerle\u015ftirme ma\u00e7\u0131 olacak m\u0131, bilmiyoruz.",
+   "start": 472.65,
+   "end": 474.93,
+   "words": [
+    {
+     "text": "Yerle\u015ftirme",
+     "start": 472.65,
+     "end": 473.19
+    },
+    {
+     "text": "ma\u00e7\u0131",
+     "start": 473.19,
+     "end": 473.47
+    },
+    {
+     "text": "olacak",
+     "start": 473.47,
+     "end": 473.75
+    },
+    {
+     "text": "m\u0131,",
+     "start": 473.75,
+     "end": 474.03
+    },
+    {
+     "text": "bilmiyoruz.",
+     "start": 474.03,
+     "end": 474.93
+    }
+   ]
+  },
+  {
+   "part": 9,
+   "text": "Usta ve \u00fcst\u00fcne nas\u0131l \u00e7\u0131k\u0131laca\u011f\u0131 da belli de\u011fil.",
+   "start": 475.19,
+   "end": 477.51,
+   "words": [
+    {
+     "text": "Usta",
+     "start": 475.19,
+     "end": 475.47
+    },
+    {
+     "text": "ve",
+     "start": 475.47,
+     "end": 475.67
+    },
+    {
+     "text": "\u00fcst\u00fcne",
+     "start": 475.67,
+     "end": 476.07
+    },
+    {
+     "text": "nas\u0131l",
+     "start": 476.07,
+     "end": 476.31
+    },
+    {
+     "text": "\u00e7\u0131k\u0131laca\u011f\u0131",
+     "start": 476.31,
+     "end": 476.99
+    },
+    {
+     "text": "da",
+     "start": 476.99,
+     "end": 477.03
+    },
+    {
+     "text": "belli",
+     "start": 477.03,
+     "end": 477.25
+    },
+    {
+     "text": "de\u011fil.",
+     "start": 477.25,
+     "end": 477.51
+    }
+   ]
+  },
+  {
+   "part": 9,
+   "text": "Bug\u00fcnk\u00fc kurallarda B\u00fcy\u00fck Usta i\u00e7in en az 400, \u015eampiyon i\u00e7in en az 800 LP gerekiyor, ve T\u00fcrkiye'de tekli s\u0131rada 500 B\u00fcy\u00fck Usta, 200 \u015eampiyon koltu\u011fu var.",
+   "start": 477.51,
+   "end": 488.05,
+   "words": [
+    {
+     "text": "Bug\u00fcnk\u00fc",
+     "start": 477.51,
+     "end": 478.25
+    },
+    {
+     "text": "kurallarda",
+     "start": 478.25,
+     "end": 478.89
+    },
+    {
+     "text": "B\u00fcy\u00fck",
+     "start": 478.89,
+     "end": 479.29
+    },
+    {
+     "text": "Usta",
+     "start": 479.29,
+     "end": 479.55
+    },
+    {
+     "text": "i\u00e7in",
+     "start": 479.55,
+     "end": 479.77
+    },
+    {
+     "text": "en",
+     "start": 479.77,
+     "end": 480.07
+    },
+    {
+     "text": "az",
+     "start": 480.07,
+     "end": 480.27
+    },
+    {
+     "text": "400,",
+     "start": 480.27,
+     "end": 480.59
+    },
+    {
+     "text": "\u015eampiyon",
+     "start": 481.01,
+     "end": 481.51
+    },
+    {
+     "text": "i\u00e7in",
+     "start": 481.51,
+     "end": 481.67
+    },
+    {
+     "text": "en",
+     "start": 481.67,
+     "end": 481.99
+    },
+    {
+     "text": "az",
+     "start": 481.99,
+     "end": 482.17
+    },
+    {
+     "text": "800",
+     "start": 482.17,
+     "end": 482.57
+    },
+    {
+     "text": "LP",
+     "start": 482.57,
+     "end": 482.91
+    },
+    {
+     "text": "gerekiyor,",
+     "start": 482.91,
+     "end": 483.83
+    },
+    {
+     "text": "ve",
+     "start": 483.83,
+     "end": 484.01
+    },
+    {
+     "text": "T\u00fcrkiye'de",
+     "start": 484.01,
+     "end": 484.67
+    },
+    {
+     "text": "tekli",
+     "start": 484.67,
+     "end": 485.01
+    },
+    {
+     "text": "s\u0131rada",
+     "start": 485.01,
+     "end": 485.31
+    },
+    {
+     "text": "500",
+     "start": 485.31,
+     "end": 485.73
+    },
+    {
+     "text": "B\u00fcy\u00fck",
+     "start": 485.73,
+     "end": 486.13
+    },
+    {
+     "text": "Usta,",
+     "start": 486.13,
+     "end": 486.41
+    },
+    {
+     "text": "200",
+     "start": 486.41,
+     "end": 486.87
+    },
+    {
+     "text": "\u015eampiyon",
+     "start": 486.87,
+     "end": 487.51
+    },
+    {
+     "text": "koltu\u011fu",
+     "start": 487.51,
+     "end": 487.93
+    },
+    {
+     "text": "var.",
+     "start": 487.93,
+     "end": 488.05
+    }
+   ]
+  },
+  {
+   "part": 9,
+   "text": "Bu s\u0131n\u0131rlar\u0131n Ocak'ta ayn\u0131 kal\u0131p kalmayaca\u011f\u0131n\u0131 bilmiyoruz.",
+   "start": 488.43,
+   "end": 491.37,
+   "words": [
+    {
+     "text": "Bu",
+     "start": 488.43,
+     "end": 488.51
+    },
+    {
+     "text": "s\u0131n\u0131rlar\u0131n",
+     "start": 488.51,
+     "end": 488.99
+    },
+    {
+     "text": "Ocak'ta",
+     "start": 488.99,
+     "end": 489.53
+    },
+    {
+     "text": "ayn\u0131",
+     "start": 489.53,
+     "end": 489.73
+    },
+    {
+     "text": "kal\u0131p",
+     "start": 489.73,
+     "end": 490.05
+    },
+    {
+     "text": "kalmayaca\u011f\u0131n\u0131",
+     "start": 490.05,
+     "end": 490.73
+    },
+    {
+     "text": "bilmiyoruz.",
+     "start": 490.73,
+     "end": 491.37
+    }
+   ]
+  },
+  {
+   "part": 9,
+   "text": "Esnek s\u0131ran\u0131n da s\u0131f\u0131rlan\u0131p s\u0131f\u0131rlanmayaca\u011f\u0131 ayr\u0131ca s\u00f6ylenmedi.",
+   "start": 491.61,
+   "end": 494.89,
+   "words": [
+    {
+     "text": "Esnek",
+     "start": 491.61,
+     "end": 491.97
+    },
+    {
+     "text": "s\u0131ran\u0131n",
+     "start": 491.97,
+     "end": 492.33
+    },
+    {
+     "text": "da",
+     "start": 492.33,
+     "end": 492.49
+    },
+    {
+     "text": "s\u0131f\u0131rlan\u0131p",
+     "start": 492.49,
+     "end": 492.99
+    },
+    {
+     "text": "s\u0131f\u0131rlanmayaca\u011f\u0131",
+     "start": 492.99,
+     "end": 493.97
+    },
+    {
+     "text": "ayr\u0131ca",
+     "start": 493.97,
+     "end": 494.33
+    },
+    {
+     "text": "s\u00f6ylenmedi.",
+     "start": 494.33,
+     "end": 494.89
+    }
+   ]
+  },
+  {
+   "part": 9,
+   "text": "Riot ayr\u0131nt\u0131lar\u0131 payla\u015ft\u0131k\u00e7a bu k\u0131s\u0131mlar netle\u015fecek.",
+   "start": 495.19,
+   "end": 498.23,
+   "words": [
+    {
+     "text": "Riot",
+     "start": 495.19,
+     "end": 495.47
+    },
+    {
+     "text": "ayr\u0131nt\u0131lar\u0131",
+     "start": 495.47,
+     "end": 496.11
+    },
+    {
+     "text": "payla\u015ft\u0131k\u00e7a",
+     "start": 496.11,
+     "end": 496.89
+    },
+    {
+     "text": "bu",
+     "start": 496.89,
+     "end": 497.15
+    },
+    {
+     "text": "k\u0131s\u0131mlar",
+     "start": 497.15,
+     "end": 497.59
+    },
+    {
+     "text": "netle\u015fecek.",
+     "start": 497.59,
+     "end": 498.23
+    }
+   ]
+  },
+  {
+   "part": 10,
+   "text": "Peki bu sizin i\u00e7in ne demek, Ocak'ta dereceliye girerseniz neye dikkat etmelisiniz?",
+   "start": 498.841,
+   "end": 503.541,
+   "words": [
+    {
+     "text": "Peki",
+     "start": 498.841,
+     "end": 499.101
+    },
+    {
+     "text": "bu",
+     "start": 499.101,
+     "end": 499.501
+    },
+    {
+     "text": "sizin",
+     "start": 499.501,
+     "end": 499.801
+    },
+    {
+     "text": "i\u00e7in",
+     "start": 499.801,
+     "end": 500.041
+    },
+    {
+     "text": "ne",
+     "start": 500.041,
+     "end": 500.261
+    },
+    {
+     "text": "demek,",
+     "start": 500.261,
+     "end": 500.561
+    },
+    {
+     "text": "Ocak'ta",
+     "start": 500.881,
+     "end": 501.321
+    },
+    {
+     "text": "dereceliye",
+     "start": 501.571,
+     "end": 501.821
+    },
+    {
+     "text": "girerseniz",
+     "start": 501.821,
+     "end": 502.301
+    },
+    {
+     "text": "neye",
+     "start": 502.301,
+     "end": 502.721
+    },
+    {
+     "text": "dikkat",
+     "start": 502.721,
+     "end": 502.961
+    },
+    {
+     "text": "etmelisiniz?",
+     "start": 502.961,
+     "end": 503.541
+    }
+   ]
+  },
+  {
+   "part": 10,
+   "text": "Birincisi, ilk ma\u00e7lar kolay olacak sanmay\u0131n.",
+   "start": 504.081,
+   "end": 506.891,
+   "words": [
+    {
+     "text": "Birincisi,",
+     "start": 504.081,
+     "end": 504.581
+    },
+    {
+     "text": "ilk",
+     "start": 504.961,
+     "end": 505.081
+    },
+    {
+     "text": "ma\u00e7lar",
+     "start": 505.081,
+     "end": 505.501
+    },
+    {
+     "text": "kolay",
+     "start": 505.501,
+     "end": 505.721
+    },
+    {
+     "text": "olacak",
+     "start": 506.156,
+     "end": 506.456
+    },
+    {
+     "text": "sanmay\u0131n.",
+     "start": 506.591,
+     "end": 506.891
+    }
+   ]
+  },
+  {
+   "part": 10,
+   "text": "Rozetiniz Demir ama rakibiniz sizin ger\u00e7ek seviyenizde.",
+   "start": 507.026,
+   "end": 510.381,
+   "words": [
+    {
+     "text": "Rozetiniz",
+     "start": 507.026,
+     "end": 507.326
+    },
+    {
+     "text": "Demir",
+     "start": 507.461,
+     "end": 507.901
+    },
+    {
+     "text": "ama",
+     "start": 507.901,
+     "end": 508.261
+    },
+    {
+     "text": "rakibiniz",
+     "start": 508.261,
+     "end": 508.961
+    },
+    {
+     "text": "sizin",
+     "start": 508.961,
+     "end": 509.201
+    },
+    {
+     "text": "ger\u00e7ek",
+     "start": 509.201,
+     "end": 509.601
+    },
+    {
+     "text": "seviyenizde.",
+     "start": 509.601,
+     "end": 510.381
+    }
+   ]
+  },
+  {
+   "part": 10,
+   "text": "\u0130kincisi, tak\u0131m arkada\u015f\u0131n\u0131z\u0131n rozetine bak\u0131p yarg\u0131lamay\u0131n.",
+   "start": 510.801,
+   "end": 514.141,
+   "words": [
+    {
+     "text": "\u0130kincisi,",
+     "start": 510.801,
+     "end": 511.341
+    },
+    {
+     "text": "tak\u0131m",
+     "start": 511.681,
+     "end": 511.901
+    },
+    {
+     "text": "arkada\u015f\u0131n\u0131z\u0131n",
+     "start": 511.901,
+     "end": 512.601
+    },
+    {
+     "text": "rozetine",
+     "start": 512.821,
+     "end": 513.041
+    },
+    {
+     "text": "bak\u0131p",
+     "start": 513.041,
+     "end": 513.361
+    },
+    {
+     "text": "yarg\u0131lamay\u0131n.",
+     "start": 513.361,
+     "end": 514.141
+    }
+   ]
+  },
+  {
+   "part": 10,
+   "text": "Ocak'ta herkesin rozeti Demir olacak, yani rozet size hi\u00e7bir \u015fey anlatmayacak.",
+   "start": 514.341,
+   "end": 518.781,
+   "words": [
+    {
+     "text": "Ocak'ta",
+     "start": 514.341,
+     "end": 514.801
+    },
+    {
+     "text": "herkesin",
+     "start": 514.801,
+     "end": 515.341
+    },
+    {
+     "text": "rozeti",
+     "start": 515.501,
+     "end": 515.661
+    },
+    {
+     "text": "Demir",
+     "start": 515.661,
+     "end": 516.021
+    },
+    {
+     "text": "olacak,",
+     "start": 516.021,
+     "end": 516.281
+    },
+    {
+     "text": "yani",
+     "start": 516.641,
+     "end": 516.841
+    },
+    {
+     "text": "rozet",
+     "start": 517.091,
+     "end": 517.341
+    },
+    {
+     "text": "size",
+     "start": 517.341,
+     "end": 517.561
+    },
+    {
+     "text": "hi\u00e7bir",
+     "start": 517.561,
+     "end": 517.861
+    },
+    {
+     "text": "\u015fey",
+     "start": 517.861,
+     "end": 518.101
+    },
+    {
+     "text": "anlatmayacak.",
+     "start": 518.101,
+     "end": 518.781
+    }
+   ]
+  },
+  {
+   "part": 10,
+   "text": "\u00dc\u00e7\u00fcnc\u00fcs\u00fc, tilt olup seri kaybetmeyin.",
+   "start": 519.181,
+   "end": 521.641,
+   "words": [
+    {
+     "text": "\u00dc\u00e7\u00fcnc\u00fcs\u00fc,",
+     "start": 519.181,
+     "end": 519.821
+    },
+    {
+     "text": "tilt",
+     "start": 520.101,
+     "end": 520.261
+    },
+    {
+     "text": "olup",
+     "start": 520.261,
+     "end": 520.601
+    },
+    {
+     "text": "seri",
+     "start": 520.761,
+     "end": 520.921
+    },
+    {
+     "text": "kaybetmeyin.",
+     "start": 520.921,
+     "end": 521.641
+    }
+   ]
+  },
+  {
+   "part": 10,
+   "text": "S\u0131f\u0131rlanan \u015fey sadece rozet; kaybetti\u011finiz her ma\u00e7 ger\u00e7ek puan\u0131n\u0131z\u0131, yani MMR'\u0131n\u0131z\u0131 a\u015fa\u011f\u0131 \u00e7eker.",
+   "start": 521.941,
+   "end": 528.101,
+   "words": [
+    {
+     "text": "S\u0131f\u0131rlanan",
+     "start": 521.941,
+     "end": 522.501
+    },
+    {
+     "text": "\u015fey",
+     "start": 522.501,
+     "end": 522.681
+    },
+    {
+     "text": "sadece",
+     "start": 522.681,
+     "end": 523.061
+    },
+    {
+     "text": "rozet;",
+     "start": 523.501,
+     "end": 523.801
+    },
+    {
+     "text": "kaybetti\u011finiz",
+     "start": 523.941,
+     "end": 524.541
+    },
+    {
+     "text": "her",
+     "start": 524.541,
+     "end": 524.841
+    },
+    {
+     "text": "ma\u00e7",
+     "start": 524.841,
+     "end": 525.141
+    },
+    {
+     "text": "ger\u00e7ek",
+     "start": 525.141,
+     "end": 525.441
+    },
+    {
+     "text": "puan\u0131n\u0131z\u0131,",
+     "start": 525.441,
+     "end": 526.301
+    },
+    {
+     "text": "yani",
+     "start": 526.421,
+     "end": 526.621
+    },
+    {
+     "text": "MMR'\u0131n\u0131z\u0131",
+     "start": 527.041,
+     "end": 527.341
+    },
+    {
+     "text": "a\u015fa\u011f\u0131",
+     "start": 527.461,
+     "end": 527.721
+    },
+    {
+     "text": "\u00e7eker.",
+     "start": 527.721,
+     "end": 528.101
+    }
+   ]
+  },
+  {
+   "part": 10,
+   "text": "MMR d\u00fc\u015ferse b\u00fcy\u00fck LP kazan\u00e7lar\u0131n\u0131z da k\u00fc\u00e7\u00fcl\u00fcr.",
+   "start": 528.531,
+   "end": 531.681,
+   "words": [
+    {
+     "text": "MMR",
+     "start": 528.531,
+     "end": 528.831
+    },
+    {
+     "text": "d\u00fc\u015ferse",
+     "start": 528.961,
+     "end": 529.521
+    },
+    {
+     "text": "b\u00fcy\u00fck",
+     "start": 529.521,
+     "end": 529.901
+    },
+    {
+     "text": "LP",
+     "start": 529.901,
+     "end": 530.281
+    },
+    {
+     "text": "kazan\u00e7lar\u0131n\u0131z",
+     "start": 530.281,
+     "end": 531.041
+    },
+    {
+     "text": "da",
+     "start": 531.041,
+     "end": 531.221
+    },
+    {
+     "text": "k\u00fc\u00e7\u00fcl\u00fcr.",
+     "start": 531.221,
+     "end": 531.681
+    }
+   ]
+  },
+  {
+   "part": 10,
+   "text": "D\u00f6rd\u00fcnc\u00fcs\u00fc, kost\u00fcm istiyorsan\u0131z dereceli oynaman\u0131z yetiyor gibi g\u00f6r\u00fcn\u00fcyor, \u00e7\u00fcnk\u00fc jeton herhangi bir dereceli s\u0131rada kazan\u0131l\u0131yor.",
+   "start": 532.021,
+   "end": 538.741,
+   "words": [
+    {
+     "text": "D\u00f6rd\u00fcnc\u00fcs\u00fc,",
+     "start": 532.021,
+     "end": 532.741
+    },
+    {
+     "text": "kost\u00fcm",
+     "start": 532.921,
+     "end": 533.301
+    },
+    {
+     "text": "istiyorsan\u0131z",
+     "start": 533.301,
+     "end": 533.901
+    },
+    {
+     "text": "dereceli",
+     "start": 533.901,
+     "end": 534.461
+    },
+    {
+     "text": "oynaman\u0131z",
+     "start": 534.461,
+     "end": 534.861
+    },
+    {
+     "text": "yetiyor",
+     "start": 534.861,
+     "end": 535.241
+    },
+    {
+     "text": "gibi",
+     "start": 535.241,
+     "end": 535.441
+    },
+    {
+     "text": "g\u00f6r\u00fcn\u00fcyor,",
+     "start": 535.441,
+     "end": 535.941
+    },
+    {
+     "text": "\u00e7\u00fcnk\u00fc",
+     "start": 536.241,
+     "end": 536.381
+    },
+    {
+     "text": "jeton",
+     "start": 536.621,
+     "end": 536.861
+    },
+    {
+     "text": "herhangi",
+     "start": 536.861,
+     "end": 537.401
+    },
+    {
+     "text": "bir",
+     "start": 537.401,
+     "end": 537.481
+    },
+    {
+     "text": "dereceli",
+     "start": 537.481,
+     "end": 537.881
+    },
+    {
+     "text": "s\u0131rada",
+     "start": 537.881,
+     "end": 538.141
+    },
+    {
+     "text": "kazan\u0131l\u0131yor.",
+     "start": 538.141,
+     "end": 538.741
+    }
+   ]
+  },
+  {
+   "part": 10,
+   "text": "Ayr\u0131nt\u0131lar a\u00e7\u0131klan\u0131nca bunu netle\u015ftiririm.",
+   "start": 539.061,
+   "end": 541.181,
+   "words": [
+    {
+     "text": "Ayr\u0131nt\u0131lar",
+     "start": 539.061,
+     "end": 539.541
+    },
+    {
+     "text": "a\u00e7\u0131klan\u0131nca",
+     "start": 539.541,
+     "end": 540.201
+    },
+    {
+     "text": "bunu",
+     "start": 540.201,
+     "end": 540.441
+    },
+    {
+     "text": "netle\u015ftiririm.",
+     "start": 540.441,
+     "end": 541.181
+    }
+   ]
+  },
+  {
+   "part": 10,
+   "text": "Bence bu denemenin en do\u011fru karar\u0131 MMR'a dokunmamalar\u0131.",
+   "start": 541.481,
+   "end": 544.841,
+   "words": [
+    {
+     "text": "Bence",
+     "start": 541.481,
+     "end": 541.721
+    },
+    {
+     "text": "bu",
+     "start": 541.721,
+     "end": 541.921
+    },
+    {
+     "text": "denemenin",
+     "start": 541.921,
+     "end": 542.421
+    },
+    {
+     "text": "en",
+     "start": 542.421,
+     "end": 542.621
+    },
+    {
+     "text": "do\u011fru",
+     "start": 542.621,
+     "end": 542.821
+    },
+    {
+     "text": "karar\u0131",
+     "start": 542.821,
+     "end": 543.381
+    },
+    {
+     "text": "MMR'a",
+     "start": 543.751,
+     "end": 544.051
+    },
+    {
+     "text": "dokunmamalar\u0131.",
+     "start": 544.121,
+     "end": 544.841
+    }
+   ]
+  },
+  {
+   "part": 10,
+   "text": "Nisan 2026'daki gibi ger\u00e7ek puanlar silinseydi, Ocak'ta ma\u00e7lar tam bir kaos olurdu.",
+   "start": 545.211,
+   "end": 550.821,
+   "words": [
+    {
+     "text": "Nisan",
+     "start": 545.211,
+     "end": 545.511
+    },
+    {
+     "text": "2026'daki",
+     "start": 545.581,
+     "end": 546.681
+    },
+    {
+     "text": "gibi",
+     "start": 546.681,
+     "end": 546.901
+    },
+    {
+     "text": "ger\u00e7ek",
+     "start": 546.901,
+     "end": 547.241
+    },
+    {
+     "text": "puanlar",
+     "start": 547.241,
+     "end": 547.801
+    },
+    {
+     "text": "silinseydi,",
+     "start": 547.801,
+     "end": 548.521
+    },
+    {
+     "text": "Ocak'ta",
+     "start": 548.861,
+     "end": 549.181
+    },
+    {
+     "text": "ma\u00e7lar",
+     "start": 549.181,
+     "end": 549.561
+    },
+    {
+     "text": "tam",
+     "start": 549.561,
+     "end": 549.841
+    },
+    {
+     "text": "bir",
+     "start": 549.841,
+     "end": 550.081
+    },
+    {
+     "text": "kaos",
+     "start": 550.081,
+     "end": 550.421
+    },
+    {
+     "text": "olurdu.",
+     "start": 550.421,
+     "end": 550.821
+    }
+   ]
+  },
+  {
+   "part": 10,
+   "text": "B\u00f6yle olunca da Dereceli H\u00fccumu, New Dawn'a kadar oyuncuyu oyunda tutmak i\u00e7in e\u011flenceli bir etkinli\u011fe d\u00f6n\u00fcyor.",
+   "start": 551.161,
+   "end": 556.981,
+   "words": [
+    {
+     "text": "B\u00f6yle",
+     "start": 551.161,
+     "end": 551.361
+    },
+    {
+     "text": "olunca",
+     "start": 551.361,
+     "end": 551.821
+    },
+    {
+     "text": "da",
+     "start": 551.821,
+     "end": 551.981
+    },
+    {
+     "text": "Dereceli",
+     "start": 551.981,
+     "end": 552.541
+    },
+    {
+     "text": "H\u00fccumu,",
+     "start": 552.541,
+     "end": 552.941
+    },
+    {
+     "text": "New",
+     "start": 553.281,
+     "end": 553.401
+    },
+    {
+     "text": "Dawn'a",
+     "start": 553.591,
+     "end": 553.781
+    },
+    {
+     "text": "kadar",
+     "start": 553.781,
+     "end": 554.041
+    },
+    {
+     "text": "oyuncuyu",
+     "start": 554.041,
+     "end": 554.581
+    },
+    {
+     "text": "oyunda",
+     "start": 554.581,
+     "end": 554.941
+    },
+    {
+     "text": "tutmak",
+     "start": 554.941,
+     "end": 555.281
+    },
+    {
+     "text": "i\u00e7in",
+     "start": 555.281,
+     "end": 555.501
+    },
+    {
+     "text": "e\u011flenceli",
+     "start": 555.501,
+     "end": 556.121
+    },
+    {
+     "text": "bir",
+     "start": 556.121,
+     "end": 556.201
+    },
+    {
+     "text": "etkinli\u011fe",
+     "start": 556.201,
+     "end": 556.681
+    },
+    {
+     "text": "d\u00f6n\u00fcyor.",
+     "start": 556.681,
+     "end": 556.981
+    }
+   ]
+  },
+  {
+   "part": 10,
+   "text": "Tabii Apex'teki gibi \u00fcst ligler \u015fi\u015ferse ya da t\u0131rman\u0131\u015f \u00e7ok uzun s\u00fcrerse, bu fikir de\u011fi\u015febilir.",
+   "start": 557.341,
+   "end": 562.921,
+   "words": [
+    {
+     "text": "Tabii",
+     "start": 557.341,
+     "end": 557.641
+    },
+    {
+     "text": "Apex'teki",
+     "start": 557.701,
+     "end": 558.401
+    },
+    {
+     "text": "gibi",
+     "start": 558.401,
+     "end": 558.601
+    },
+    {
+     "text": "\u00fcst",
+     "start": 558.601,
+     "end": 558.861
+    },
+    {
+     "text": "ligler",
+     "start": 558.861,
+     "end": 559.241
+    },
+    {
+     "text": "\u015fi\u015ferse",
+     "start": 559.241,
+     "end": 559.921
+    },
+    {
+     "text": "ya",
+     "start": 559.921,
+     "end": 560.141
+    },
+    {
+     "text": "da",
+     "start": 560.141,
+     "end": 560.261
+    },
+    {
+     "text": "t\u0131rman\u0131\u015f",
+     "start": 560.261,
+     "end": 560.761
+    },
+    {
+     "text": "\u00e7ok",
+     "start": 560.761,
+     "end": 560.961
+    },
+    {
+     "text": "uzun",
+     "start": 560.961,
+     "end": 561.281
+    },
+    {
+     "text": "s\u00fcrerse,",
+     "start": 561.281,
+     "end": 561.841
+    },
+    {
+     "text": "bu",
+     "start": 561.841,
+     "end": 562.141
+    },
+    {
+     "text": "fikir",
+     "start": 562.141,
+     "end": 562.441
+    },
+    {
+     "text": "de\u011fi\u015febilir.",
+     "start": 562.441,
+     "end": 562.921
+    }
+   ]
+  },
+  {
+   "part": 11,
+   "text": "\u015eimdi s\u00f6z sizde arkada\u015flar.",
+   "start": 563.574,
+   "end": 565.174,
+   "words": [
+    {
+     "text": "\u015eimdi",
+     "start": 563.574,
+     "end": 563.974
+    },
+    {
+     "text": "s\u00f6z",
+     "start": 564.214,
+     "end": 564.514
+    },
+    {
+     "text": "sizde",
+     "start": 564.454,
+     "end": 564.694
+    },
+    {
+     "text": "arkada\u015flar.",
+     "start": 564.694,
+     "end": 565.174
+    }
+   ]
+  },
+  {
+   "part": 11,
+   "text": "Ocak'ta Demir IV'ten t\u0131rmanmaya girecek misiniz, yoksa New Dawn'\u0131 m\u0131 bekleyeceksiniz?",
+   "start": 565.714,
+   "end": 570.554,
+   "words": [
+    {
+     "text": "Ocak'ta",
+     "start": 565.714,
+     "end": 566.174
+    },
+    {
+     "text": "Demir",
+     "start": 566.174,
+     "end": 566.514
+    },
+    {
+     "text": "IV'ten",
+     "start": 566.734,
+     "end": 566.954
+    },
+    {
+     "text": "t\u0131rmanmaya",
+     "start": 566.954,
+     "end": 567.494
+    },
+    {
+     "text": "girecek",
+     "start": 567.494,
+     "end": 567.854
+    },
+    {
+     "text": "misiniz,",
+     "start": 567.854,
+     "end": 568.314
+    },
+    {
+     "text": "yoksa",
+     "start": 568.314,
+     "end": 568.974
+    },
+    {
+     "text": "New",
+     "start": 568.974,
+     "end": 569.254
+    },
+    {
+     "text": "Dawn'\u0131",
+     "start": 569.394,
+     "end": 569.674
+    },
+    {
+     "text": "m\u0131",
+     "start": 569.534,
+     "end": 569.674
+    },
+    {
+     "text": "bekleyeceksiniz?",
+     "start": 569.674,
+     "end": 570.554
+    }
+   ]
+  },
+  {
+   "part": 11,
+   "text": "Sizce bu s\u0131f\u0131rlama e\u011flenceli bir etkinlik mi, yoksa bo\u015funa ma\u00e7 oynatan bir grind m\u0131?",
+   "start": 570.874,
+   "end": 575.734,
+   "words": [
+    {
+     "text": "Sizce",
+     "start": 570.874,
+     "end": 571.254
+    },
+    {
+     "text": "bu",
+     "start": 571.254,
+     "end": 571.394
+    },
+    {
+     "text": "s\u0131f\u0131rlama",
+     "start": 571.394,
+     "end": 571.914
+    },
+    {
+     "text": "e\u011flenceli",
+     "start": 571.914,
+     "end": 572.614
+    },
+    {
+     "text": "bir",
+     "start": 572.614,
+     "end": 572.674
+    },
+    {
+     "text": "etkinlik",
+     "start": 572.674,
+     "end": 573.134
+    },
+    {
+     "text": "mi,",
+     "start": 573.134,
+     "end": 573.354
+    },
+    {
+     "text": "yoksa",
+     "start": 573.354,
+     "end": 573.974
+    },
+    {
+     "text": "bo\u015funa",
+     "start": 574.214,
+     "end": 574.514
+    },
+    {
+     "text": "ma\u00e7",
+     "start": 574.454,
+     "end": 574.694
+    },
+    {
+     "text": "oynatan",
+     "start": 574.694,
+     "end": 574.974
+    },
+    {
+     "text": "bir",
+     "start": 574.974,
+     "end": 575.154
+    },
+    {
+     "text": "grind",
+     "start": 575.154,
+     "end": 575.454
+    },
+    {
+     "text": "m\u0131?",
+     "start": 575.454,
+     "end": 575.734
+    }
+   ]
+  },
+  {
+   "part": 11,
+   "text": "Ocak'ta Riot ayr\u0131nt\u0131lar\u0131 a\u00e7\u0131klad\u0131k\u00e7a burada anlataca\u011f\u0131m, abone olmay\u0131 ve videoyu be\u011fenmeyi unutmay\u0131n.",
+   "start": 576.034,
+   "end": 581.334,
+   "words": [
+    {
+     "text": "Ocak'ta",
+     "start": 576.034,
+     "end": 576.554
+    },
+    {
+     "text": "Riot",
+     "start": 576.554,
+     "end": 576.794
+    },
+    {
+     "text": "ayr\u0131nt\u0131lar\u0131",
+     "start": 576.794,
+     "end": 577.434
+    },
+    {
+     "text": "a\u00e7\u0131klad\u0131k\u00e7a",
+     "start": 577.434,
+     "end": 578.094
+    },
+    {
+     "text": "burada",
+     "start": 578.094,
+     "end": 578.294
+    },
+    {
+     "text": "anlataca\u011f\u0131m,",
+     "start": 578.294,
+     "end": 578.934
+    },
+    {
+     "text": "abone",
+     "start": 579.154,
+     "end": 579.454
+    },
+    {
+     "text": "olmay\u0131",
+     "start": 579.454,
+     "end": 579.954
+    },
+    {
+     "text": "ve",
+     "start": 579.954,
+     "end": 580.054
+    },
+    {
+     "text": "videoyu",
+     "start": 580.054,
+     "end": 580.454
+    },
+    {
+     "text": "be\u011fenmeyi",
+     "start": 580.454,
+     "end": 580.934
+    },
+    {
+     "text": "unutmay\u0131n.",
+     "start": 580.934,
+     "end": 581.334
+    }
+   ]
+  },
+  {
+   "part": 11,
+   "text": "Bir sonraki videoda g\u00f6r\u00fc\u015fmek \u00fczere.",
+   "start": 581.674,
+   "end": 583.394,
+   "words": [
+    {
+     "text": "Bir",
+     "start": 581.674,
+     "end": 581.794
+    },
+    {
+     "text": "sonraki",
+     "start": 581.794,
+     "end": 582.194
+    },
+    {
+     "text": "videoda",
+     "start": 582.194,
+     "end": 582.574
+    },
+    {
+     "text": "g\u00f6r\u00fc\u015fmek",
+     "start": 582.574,
+     "end": 583.054
+    },
+    {
+     "text": "\u00fczere.",
+     "start": 583.054,
+     "end": 583.394
+    }
+   ]
+  }
+ ]
+}

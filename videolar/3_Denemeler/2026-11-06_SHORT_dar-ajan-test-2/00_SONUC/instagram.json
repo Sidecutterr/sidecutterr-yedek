@@ -1,0 +1,10 @@
+{
+  "platform": "instagram",
+  "hesap": "sidecutterrz",
+  "yontem": "Chrome, Oluştur > Gönderi, parça yöntemi (11 parça, SHA-256 eşleşti)",
+  "durum": "planlandi",
+  "yayin": "2026-11-07T23:40:00+03:00",
+  "aciklama_kaynagi": "00_SONUC/instagram.txt",
+  "dogrulama": "instagram.com/scheduled_content/ (Cts 7, 23:40, açıklama aynı)",
+  "not": "Token testi; kullanıcı silecek"
+}

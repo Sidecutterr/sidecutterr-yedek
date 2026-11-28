@@ -1,0 +1,9 @@
+Kapaklar (2026-11-18, SON): üç farklı tip, maskotlu (kullanıcı: "3 farklı tipte maskotu kullanarak").
+A = kalkış panosu (sahne chatgpt.com boş pano kaynak/kapak/sahne_1.png; harfler Claude eski font, ölçülen karolarda: src/Kapak.tsx + src/pano.ts) → 00_SONUC/kapak.jpg
+B = yol ayrımı PC / MOBİL / YAYIN (sahne chatgpt.com kaynak/kapak/sahne_yol.png, boş tabelalara yazı Claude; başlık "HANGİ YOL?") → kapak_B.jpg
+C = boş dev sahne, maskot kupayla, ekranda "HYPE BİTTİ Mİ?" (sahne chatgpt.com kaynak/kapak/sahne_bos.png) → kapak_C.jpg
+Terra talimatları: _sistem/arastirma/codex_chrome/sc_esporcu_kapak.txt, kapak3.txt, kapak4.txt. Eski sürümler calisma/kapak_v1..v3.
+
+v5 (2026-11-18, kullanıcı: 'yazılar altta üstte, küçük, orta solu kullan, 2026 okunmuyor'): yazı bloğu sol ortada, büyük (bant 112 px, başlık 172–210 px). A sahnesi yeniden kuruldu (kaynak/kapak/sahne_4.png: sol %35 boş; pano ölçümü pano_olcum_4.json → src/pano.ts D). B/C sahneleri sağa kaydırıldı (KapakV5 kay). Eski sürüm calisma/kapak_v4.
+v6 (2026-11-18, kullanıcı: 'yazı hizaları berbat, gerekirse tabloyu farklı yap'): A'daki pano artık Claude'un kendi çizimi (src/Kapak.tsx CizPano: önden düz split-flap tablo, 5 satır × 11 karo, her harf karonun tam ortasında), ChatGPT panosunun üstüne. A = cikti/kapak/v6_A.png → 00_SONUC/kapak.jpg.
+v7 (2026-11-18, kullanıcı: 'bırak düzeltmeyi, farklı kapak yap'): A = gece oyun odası, maskot koltukta telefon + mouse, duvarda kupa gölgesi (sahne chatgpt.com kaynak/kapak/sahne_oda.png, sahnede yazı yok), yazı sol ortada (KapakV5). Pano fikri bırakıldı. A=00_SONUC/kapak.jpg, B=yol, C=boş sahne.

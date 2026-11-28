@@ -1,0 +1,16 @@
+A_duz_s116_t1.mp3
+A_duz_s116_t2.mp3
+A_duz_s18_t1.mp3
+A_duz_s18_t2.mp3
+B_bosluklu_s116_t1.mp3
+B_bosluklu_s116_t2.mp3
+B_bosluklu_s18_t1.mp3
+B_bosluklu_s18_t2.mp3
+C_tireli_s116_t1.mp3
+C_tireli_s116_t2.mp3
+C_tireli_s18_t1.mp3
+C_tireli_s18_t2.mp3
+D_noktali_s116_t1.mp3
+D_noktali_s116_t2.mp3
+D_noktali_s18_t1.mp3
+D_noktali_s18_t2.mp3

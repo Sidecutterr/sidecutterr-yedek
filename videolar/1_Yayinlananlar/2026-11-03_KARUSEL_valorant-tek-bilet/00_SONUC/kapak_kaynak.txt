@@ -1,0 +1,5 @@
+Kapak (sayfa 1) sahnesi: ChatGPT (chatgpt.com, Claude in Chrome), 2026-11-03. Ham dosya: gorsel/tekbilet_kapak_v1.png (1122x1402, tek deneme, düzenleme gerekmedi).
+Referanslar: Sidecutterr maskotu (Kanal/varliklar/maskot/ref/ref_boy.png, ref_yuz.png) + resmî ajan görselleri (playvalorant.com ajan sayfaları; gorsel/ajan_ref.jpg: Jett, Phoenix, Sage, Omen, Reyna).
+Fikir: gece İstanbul silueti önünde dev beyaz-kırmızı kapı; sadece ortadaki dar kapı aralığı açık ve içinde tek parlayan bilet. Ajanlar o tek kapıya koşuyor, önde kurulmuş Spike; maskot kapı sütununda kronometreyle izliyor.
+Yazılar (TEK BİLET, alt başlık, KİM ALACAK? şeridi) ve takım logoları ChatGPT'ye çizdirilmedi; Remotion'da kondu (Montserrat). Logolar gerçek: Liquipedia commons (Kanal/varliklar/takim_logolari/KAYNAK.md).
+Kontrol (zoom): görselde yazı/rakam/marka yok, bilet boş, Spike ve maskot temiz, ayakkabılarda logo yok.

@@ -1,0 +1,9 @@
+KAPAK 3:4 KONTROLÜ — 2026-11-08
+Kırpım: 00_SONUC/kapak.jpg, y 240–1680 (1080x1440) -> calisma/kapak_34.jpg. Dosya Read ile açılıp bakıldı.
+Yazılar 9:16'da y ≈290–1648 arasında (kural 260–1660).
+3:4 kırpımda görünenler, hepsi tam ve okunuyor:
+- VALORANT logotipi (resmî) + RÜTBEN / YÜCELİK Mİ? (Ü noktaları, İ noktaları tam; ? kesik değil) + Yücelik ikonu.
+- Koyu plaka: TÜRKİYE / ELEMESİNE / SEN DE GİREBİLİRSİN; haplar 17+ YAŞ, EN AZ 3 KİŞİ TÜRKİYE'DE (Ş, İ doğru).
+- Alt bant: 2. ELEME KAYDI / 11–15 KASIM (KAYDI, KASIM noktasız I doğru) + resmî VCT "TURKIYE KICKOFF" rozeti (Riot'un kendi yazımı, dokunulmadı).
+Harf harf zoom: calisma/kapak/z_yazi.jpg. Uydurma yazı/logo yok; kişi fotoğrafı yok, yapay zekâ sahnesi yok.
+Kesilen: sadece üstte düz kırmızı ve altta Jett'in beli (yazı yok).

@@ -1,0 +1,141 @@
+# Türkiye neden Worlds'e gidemiyor? — Sidecutterr uzun video (kaynaklar: _sistem/bilgi/Konular/Türkiye LoL esporu (TCL).md)
+# Açı: dedektif + karşılaştırma. Kapanış: 2027 ENC umudu. Bir satır = bir sahne ipucu.
+===1
+14 Kasım'da New York'ta Worlds 2026 finali oynandı, ve kupayı BLG kaldırdı.
+BLG, finalde Gen.G'yi üç bir yendi.
+İlk oyunu Gen.G aldı, ama sonra BLG üst üste üç oyun kazandı.
+İkinci oyun tam 53 dakika sürdü, turnuvanın en uzun maçıydı.
+Finalin MVP'si orta koridorda oynayan Knight oldu.
+2024 finalinde T1'e kaybetmişti, bu sefer kupayı o kaldırdı.
+Böylece Kore liginin dört yıllık şampiyonluk serisi de bitti.
+Ama bir şey yine değişmedi.
+===2
+Worlds 2026 bitti arkadaşlar, ve bu sene de sahnede bir Türk takımı yoktu.
+Avrupa'yı G2, Movistar KOI ve Karmine Corp temsil etti.
+Peki biz neden yoktuk?
+Bugün bunu bir dedektif gibi çözeceğiz.
+Dört şüphelimiz var: kontenjan, para, izleyici ve göç.
+Her birini tek tek sorgulayacağız, sonunda da kendi cevabımı söyleyeceğim.
+Ama önce şunu hatırlayalım: Türkiye eskiden Worlds'teydi.
+2014'te Dark Passage oradaydı.
+2017'den 2022'ye kadar ise her yıl bir Türk takımı Worlds'e gitti.
+Fenerbahçe, SuperMassive, Royal Youth, Galatasaray ve İstanbul Wildcats.
+En güzel an da 2020'de geldi.
+SuperMassive, Avrupa'nın MAD Lions takımını ön elemede eledi.
+Bir Avrupa takımı Worlds'ün ön elemesinde ilk kez o gün elendi.
+Ve 2022'den sonra, bir anda, hiç Türk takımı yok.
+Peki o yıl ne oldu?
+===3
+İlk şüphelimiz: kontenjan.
+Kasım 2022'de Riot büyük bir karar açıkladı.
+Avrupa, Türkiye, Rusya ve çevresi, Orta Doğu ve Afrika tek bir bölge oldu: EMEA.
+Avrupa ligi LEC'nin adı da EMEA Şampiyonası oldu.
+Türkiye ligi TCL ise LEC'nin altındaki bölgesel liglerden biri yapıldı.
+Şöyle düşünün: eskiden kendi liginin şampiyonu olunca doğrudan Worlds biletini alıyordun.
+Şimdi şampiyon olunca bilet değil, bir üst turnuvaya davetiye alıyorsun.
+O turnuvanın adı EMEA Masters, ve oradan da Worlds'e çıkış yok.
+Yani 2023'ten beri TCL şampiyonu olmak Worlds'e gitmek demek değil.
+Riot o zaman şunu savundu: bu değişiklik TCL'yi güçlendirecek.
+Türk oyuncular artık LEC'de yabancı oyuncu sayılmayacaktı, bu da onların önünü açacaktı.
+Peki öyle oldu mu?
+Kontenjan kapıyı kapattı, bu kesin.
+Ama tek suçlu bu olsaydı, kapı kapandıktan sonra lig yine ayakta kalırdı.
+Kalmadı.
+O yüzden ikinci şüpheliye geçiyoruz.
+===4
+İkinci şüphelimiz: para.
+4 Kasım 2026'da yayımlanan bir espor analizi çarpıcı bir tablo çıkardı.
+Avrupa'nın bölgesel liglerinde oyuncusuna ayda ortalama en az 1.500 euro ödeyebilen takımlar sayıldı.
+2023 baharında bu takımlardan 60 tane vardı.
+2026 kışında 18 tane kaldı.
+Bu 18 takımın sadece 2'si TCL'deydi.
+Yıl sonunda sayı 16'ya düştü.
+Takımlar da tek tek gitti.
+İstanbul Wildcats Aralık 2023'te LoL'ü bıraktı.
+2026 sezonundan önce Beşiktaş, SuperMassive ve ULF Esports ligden çekildi.
+Ve belki de en acısı: MISA Esports, Haziran 2026'da TCL şampiyonu oldu.
+Yaklaşık iki hafta sonra da LoL takımını kapattı.
+Oyuncu tarafında durum daha da zor.
+Eski BoostGate oyuncuları, Ağustos 2026'da maaşlarının üçte ikisinin hâlâ ödenmediğini söyledi.
+ULF Esports için de birkaç aylık maaş borcu olduğu yazıldı, takımın kurucusu ise bunu reddetti.
+Şimdi Vitality'nin Türk destek oyuncusu Fleshy'yi dinleyelim.
+Nisan 2026'daki bir röportajında şunu söylüyor: TCL'deki takımların çoğu oyuncularına iyi ödeme yapmıyordu.
+İyi davranıyorlardı ama yönetimle konuşmak zordu, diyor.
+Peki bu sadece bizim sorunumuz mu?
+Değil.
+Aynı analize göre bütün Avrupa'da bölgesel ligler küçülüyor, ve Riot 2028'den önce büyük bir değişiklik beklenmediğini söylüyor.
+Ama en çok eriyen yerlerden biri biziz.
+===5
+Üçüncü şüphelimiz: izleyici.
+Burada rakamlar ilginç bir şey söylüyor.
+2022 yazında TCL'yi aynı anda en çok 89 bin kişi izledi.
+O sezonun şampiyonu Worlds'e gidecekti, heyecan vardı.
+Kontenjanın kalktığı 2023 yazında bu sayı 24 bine indi.
+Yani bilet kalkınca izleyicinin yaklaşık dörtte üçü gitti.
+2025'te 48 bine kadar toparlandı, 2026 yazında yine 26 bine düştü.
+Peki izleyici neden bu kadar önemli?
+Çünkü sponsor, izleyiciye para verir.
+Bu konuda Türkiye'nin en tanınmış ormancılarından Closer'ın sözü çok net.
+Kendi kanalında bu soruya şöyle cevap veriyor:
+İzlenmelerimiz düşük, bir de Türk izleyici firmalara para kazandırmıyor.
+Ona göre 15 bin kişinin izlediği bir Türk yayıncıdan, 3 bin kişinin izlediği İngiliz ya da Amerikalı bir yayıncı daha değerli görülüyor.
+Sebebi de ekonomik güç.
+Bu Closer'ın kendi görüşü, Riot'un resmî bir açıklaması değil.
+Ama bence önemli bir ipucu.
+Döviz kuru yükseldikçe, Türkiye'deki bir izleyicinin reklamcıya getirdiği para da küçülüyor.
+===6
+Dördüncü şüphelimiz: göç.
+Şimdi size bir çelişki göstereceğim.
+Türk takımı yok, ama Türk oyuncu her yerde.
+BrokenBlade bu sezon G2'nin üst koridorundaydı.
+Rhilech ve Parus, NAVI'de.
+Fleshy, Vitality'de.
+Hatta milli takım kurulduğunda, beş rolün dördüne LEC'de oynayan bir Türk koyabiliyoruz.
+Yani yetenek bitmedi.
+Yetenek, Türkiye'de kalmıyor.
+İyi oyuncu yükseldiğinde ya Avrupa'ya gidiyor, ya da önüne başka bir duvar çıkıyor: vize.
+Türk oyuncuların Almanya'da çalışma vizesi gecikebiliyor.
+Bir LEC yorumcusunun anlattığına göre Rhilech, denemelerde çok iyi oynamasına rağmen vize sorunları yüzünden bir dönem teklif alamadı.
+Bunu ikinci elden aktarıyorum, ama vize konusu haberlerde defalarca geçiyor.
+Peki karşılaştırınca durum ne?
+Vietnam'a bakalım.
+Vietnam ligi de 2025'te başka liglerle birleşti ve Pasifik ligi LCP'nin içine girdi.
+Yani onlar da bizim gibi kendi biletini kaybetti.
+Ama Worlds 2026'da 2 Vietnam takımı vardı: Team Secret Whales ve MVK Esports.
+Team Secret Whales, birleşik ligi üst üste 3. kez kazandı.
+Brezilya'ya bakalım.
+Riot, Mart 2026'da Brezilya'ya ikinci bir Worlds yeri verdi.
+Demek ki birleşme tek başına ölüm fermanı değil.
+Fark, birleşmeden sonra takımların ayakta kalıp kalmadığında.
+===7
+Peki dosyayı kapatalım. Suçlu kim?
+Bence tek bir suçlu yok, bir zincir var.
+Kontenjan kalktı, izleyici düştü.
+İzleyici düşünce sponsor azaldı.
+Sponsor azalınca takımlar maaş ödeyemedi, bazıları kapandı.
+Takımlar kapanınca da iyi oyuncular ya yurt dışına gitti ya da vizeye takıldı.
+Vietnam'da takımlar ayakta kaldı ve birleşik ligi kazanmaya başladı.
+Bizde zincir her halkada biraz daha sıkıştı.
+Peki bu sizin için ne demek?
+Eğer bugün Türkiye'de pro olmak isteyen bir oyuncuysanız, yol hâlâ açık.
+TCL'de oynayıp EMEA Masters'a çıkabilirsiniz, oradan da LEC takımlarının gözüne girebilirsiniz.
+LEC'de artık yabancı oyuncu sayılmıyorsunuz, bu büyük bir avantaj.
+Ama pasaport ve vize işini erkenden düşünün, çünkü en çok zaman kaybettiren şey o.
+Ve bir de şunu bilin: aynı anda birkaç bin kişi daha izlese, sponsorların bakışı değişir.
+Yani TCL'yi açıp izlemek bile bu zincire küçük bir destek.
+===8
+Şimdi kapanışı umutla yapalım.
+Worlds'te Türk takımı yoktu, ama Türk oyuncular dünya sahnesinden hiç gitmedi.
+Bir de milli takım meselesi var.
+Esports Nations Cup adında, ülkelerin yarıştığı yeni bir turnuva kuruldu.
+Aslında Kasım 2026'da Riyad'da yapılacaktı.
+Ama 18 Ağustos 2026'da Kasım 2027'ye ertelendi.
+Haberlere göre Türkiye'nin LoL kadrosunda BrokenBlade, Rhilech, Closer, Serin, Aetinoth, Parus ve Fleshy var.
+Kadro henüz resmî değil, ama bu isimler bir araya gelirse ortaya çok güçlü bir takım çıkar.
+BrokenBlade için de ilginç bir ayrıntı var: Almanya'yı da temsil edebilecekken Türkiye'yi seçtiği yazıldı.
+Yani kulüp olarak orada değildik, ama Kasım 2027'de bayrağımızla orada olabiliriz.
+Peki sizce asıl sorun hangisi?
+Kontenjan mı, para mı, izleyici mi, yoksa göç mü?
+Yorumlara yazın, en çok yazılan cevabı merak ediyorum.
+Videoyu beğendiyseniz beğenmeyi ve abone olmayı unutmayın.
+Bir sonraki videoda görüşmek üzere.

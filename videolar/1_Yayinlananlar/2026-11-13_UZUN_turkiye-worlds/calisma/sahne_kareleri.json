@@ -1,0 +1,382 @@
+[
+ {
+  "kare": 150,
+  "sn": 5.0,
+  "sayfa": "kontrol_sahne_1.jpg"
+ },
+ {
+  "kare": 330,
+  "sn": 11.0,
+  "sayfa": "kontrol_sahne_1.jpg"
+ },
+ {
+  "kare": 525,
+  "sn": 17.5,
+  "sayfa": "kontrol_sahne_1.jpg"
+ },
+ {
+  "kare": 765,
+  "sn": 25.5,
+  "sayfa": "kontrol_sahne_1.jpg"
+ },
+ {
+  "kare": 945,
+  "sn": 31.5,
+  "sayfa": "kontrol_sahne_2.jpg"
+ },
+ {
+  "kare": 1080,
+  "sn": 36.0,
+  "sayfa": "kontrol_sahne_2.jpg"
+ },
+ {
+  "kare": 1230,
+  "sn": 41.0,
+  "sayfa": "kontrol_sahne_2.jpg"
+ },
+ {
+  "kare": 1395,
+  "sn": 46.5,
+  "sayfa": "kontrol_sahne_2.jpg"
+ },
+ {
+  "kare": 1620,
+  "sn": 54.0,
+  "sayfa": "kontrol_sahne_3.jpg"
+ },
+ {
+  "kare": 1875,
+  "sn": 62.5,
+  "sayfa": "kontrol_sahne_3.jpg"
+ },
+ {
+  "kare": 2085,
+  "sn": 69.5,
+  "sayfa": "kontrol_sahne_3.jpg"
+ },
+ {
+  "kare": 2160,
+  "sn": 72.0,
+  "sayfa": "kontrol_sahne_3.jpg"
+ },
+ {
+  "kare": 2385,
+  "sn": 79.5,
+  "sayfa": "kontrol_sahne_4.jpg"
+ },
+ {
+  "kare": 2580,
+  "sn": 86.0,
+  "sayfa": "kontrol_sahne_4.jpg"
+ },
+ {
+  "kare": 2640,
+  "sn": 88.0,
+  "sayfa": "kontrol_sahne_4.jpg"
+ },
+ {
+  "kare": 2715,
+  "sn": 90.5,
+  "sayfa": "kontrol_sahne_4.jpg"
+ },
+ {
+  "kare": 2985,
+  "sn": 99.5,
+  "sayfa": "kontrol_sahne_5.jpg"
+ },
+ {
+  "kare": 3345,
+  "sn": 111.5,
+  "sayfa": "kontrol_sahne_5.jpg"
+ },
+ {
+  "kare": 3705,
+  "sn": 123.5,
+  "sayfa": "kontrol_sahne_5.jpg"
+ },
+ {
+  "kare": 3960,
+  "sn": 132.0,
+  "sayfa": "kontrol_sahne_5.jpg"
+ },
+ {
+  "kare": 4185,
+  "sn": 139.5,
+  "sayfa": "kontrol_sahne_6.jpg"
+ },
+ {
+  "kare": 4350,
+  "sn": 145.0,
+  "sayfa": "kontrol_sahne_6.jpg"
+ },
+ {
+  "kare": 4410,
+  "sn": 147.0,
+  "sayfa": "kontrol_sahne_6.jpg"
+ },
+ {
+  "kare": 4665,
+  "sn": 155.5,
+  "sayfa": "kontrol_sahne_6.jpg"
+ },
+ {
+  "kare": 5010,
+  "sn": 167.0,
+  "sayfa": "kontrol_sahne_7.jpg"
+ },
+ {
+  "kare": 5100,
+  "sn": 170.0,
+  "sayfa": "kontrol_sahne_7.jpg"
+ },
+ {
+  "kare": 5310,
+  "sn": 177.0,
+  "sayfa": "kontrol_sahne_7.jpg"
+ },
+ {
+  "kare": 5595,
+  "sn": 186.5,
+  "sayfa": "kontrol_sahne_7.jpg"
+ },
+ {
+  "kare": 5685,
+  "sn": 189.5,
+  "sayfa": "kontrol_sahne_8.jpg"
+ },
+ {
+  "kare": 5760,
+  "sn": 192.0,
+  "sayfa": "kontrol_sahne_8.jpg"
+ },
+ {
+  "kare": 6015,
+  "sn": 200.5,
+  "sayfa": "kontrol_sahne_8.jpg"
+ },
+ {
+  "kare": 6120,
+  "sn": 204.0,
+  "sayfa": "kontrol_sahne_8.jpg"
+ },
+ {
+  "kare": 6225,
+  "sn": 207.5,
+  "sayfa": "kontrol_sahne_9.jpg"
+ },
+ {
+  "kare": 6435,
+  "sn": 214.5,
+  "sayfa": "kontrol_sahne_9.jpg"
+ },
+ {
+  "kare": 6615,
+  "sn": 220.5,
+  "sayfa": "kontrol_sahne_9.jpg"
+ },
+ {
+  "kare": 6960,
+  "sn": 232.0,
+  "sayfa": "kontrol_sahne_9.jpg"
+ },
+ {
+  "kare": 7035,
+  "sn": 234.5,
+  "sayfa": "kontrol_sahne_10.jpg"
+ },
+ {
+  "kare": 7230,
+  "sn": 241.0,
+  "sayfa": "kontrol_sahne_10.jpg"
+ },
+ {
+  "kare": 7800,
+  "sn": 260.0,
+  "sayfa": "kontrol_sahne_10.jpg"
+ },
+ {
+  "kare": 7950,
+  "sn": 265.0,
+  "sayfa": "kontrol_sahne_10.jpg"
+ },
+ {
+  "kare": 8040,
+  "sn": 268.0,
+  "sayfa": "kontrol_sahne_11.jpg"
+ },
+ {
+  "kare": 8280,
+  "sn": 276.0,
+  "sayfa": "kontrol_sahne_11.jpg"
+ },
+ {
+  "kare": 8490,
+  "sn": 283.0,
+  "sayfa": "kontrol_sahne_11.jpg"
+ },
+ {
+  "kare": 8640,
+  "sn": 288.0,
+  "sayfa": "kontrol_sahne_11.jpg"
+ },
+ {
+  "kare": 8835,
+  "sn": 294.5,
+  "sayfa": "kontrol_sahne_12.jpg"
+ },
+ {
+  "kare": 8925,
+  "sn": 297.5,
+  "sayfa": "kontrol_sahne_12.jpg"
+ },
+ {
+  "kare": 8985,
+  "sn": 299.5,
+  "sayfa": "kontrol_sahne_12.jpg"
+ },
+ {
+  "kare": 9150,
+  "sn": 305.0,
+  "sayfa": "kontrol_sahne_12.jpg"
+ },
+ {
+  "kare": 9360,
+  "sn": 312.0,
+  "sayfa": "kontrol_sahne_13.jpg"
+ },
+ {
+  "kare": 9435,
+  "sn": 314.5,
+  "sayfa": "kontrol_sahne_13.jpg"
+ },
+ {
+  "kare": 9630,
+  "sn": 321.0,
+  "sayfa": "kontrol_sahne_13.jpg"
+ },
+ {
+  "kare": 10095,
+  "sn": 336.5,
+  "sayfa": "kontrol_sahne_13.jpg"
+ },
+ {
+  "kare": 10230,
+  "sn": 341.0,
+  "sayfa": "kontrol_sahne_14.jpg"
+ },
+ {
+  "kare": 10365,
+  "sn": 345.5,
+  "sayfa": "kontrol_sahne_14.jpg"
+ },
+ {
+  "kare": 10755,
+  "sn": 358.5,
+  "sayfa": "kontrol_sahne_14.jpg"
+ },
+ {
+  "kare": 10950,
+  "sn": 365.0,
+  "sayfa": "kontrol_sahne_14.jpg"
+ },
+ {
+  "kare": 11070,
+  "sn": 369.0,
+  "sayfa": "kontrol_sahne_15.jpg"
+ },
+ {
+  "kare": 11340,
+  "sn": 378.0,
+  "sayfa": "kontrol_sahne_15.jpg"
+ },
+ {
+  "kare": 11430,
+  "sn": 381.0,
+  "sayfa": "kontrol_sahne_15.jpg"
+ },
+ {
+  "kare": 11685,
+  "sn": 389.5,
+  "sayfa": "kontrol_sahne_15.jpg"
+ },
+ {
+  "kare": 11895,
+  "sn": 396.5,
+  "sayfa": "kontrol_sahne_16.jpg"
+ },
+ {
+  "kare": 12300,
+  "sn": 410.0,
+  "sayfa": "kontrol_sahne_16.jpg"
+ },
+ {
+  "kare": 12465,
+  "sn": 415.5,
+  "sayfa": "kontrol_sahne_16.jpg"
+ },
+ {
+  "kare": 12570,
+  "sn": 419.0,
+  "sayfa": "kontrol_sahne_16.jpg"
+ },
+ {
+  "kare": 13020,
+  "sn": 434.0,
+  "sayfa": "kontrol_sahne_17.jpg"
+ },
+ {
+  "kare": 13215,
+  "sn": 440.5,
+  "sayfa": "kontrol_sahne_17.jpg"
+ },
+ {
+  "kare": 13320,
+  "sn": 444.0,
+  "sayfa": "kontrol_sahne_17.jpg"
+ },
+ {
+  "kare": 13395,
+  "sn": 446.5,
+  "sayfa": "kontrol_sahne_17.jpg"
+ },
+ {
+  "kare": 13680,
+  "sn": 456.0,
+  "sayfa": "kontrol_sahne_18.jpg"
+ },
+ {
+  "kare": 13785,
+  "sn": 459.5,
+  "sayfa": "kontrol_sahne_18.jpg"
+ },
+ {
+  "kare": 13995,
+  "sn": 466.5,
+  "sayfa": "kontrol_sahne_18.jpg"
+ },
+ {
+  "kare": 14175,
+  "sn": 472.5,
+  "sayfa": "kontrol_sahne_18.jpg"
+ },
+ {
+  "kare": 14445,
+  "sn": 481.5,
+  "sayfa": "kontrol_sahne_19.jpg"
+ },
+ {
+  "kare": 14700,
+  "sn": 490.0,
+  "sayfa": "kontrol_sahne_19.jpg"
+ },
+ {
+  "kare": 14805,
+  "sn": 493.5,
+  "sayfa": "kontrol_sahne_19.jpg"
+ },
+ {
+  "kare": 14970,
+  "sn": 499.0,
+  "sayfa": "kontrol_sahne_19.jpg"
+ }
+]

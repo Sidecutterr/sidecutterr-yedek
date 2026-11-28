@@ -1,0 +1,17 @@
+{
+  "platform": "instagram",
+  "yontem": "chrome",
+  "tur": "reels",
+  "hesap": "sidecutterrz",
+  "durum": "planlandi",
+  "plan": "2026-11-07 23:30",
+  "saat_dilimi": "Europe/Istanbul",
+  "aciklama_kaynak": "00_SONUC/instagram.txt",
+  "oran": "orijinal",
+  "kapak": "ilk kare",
+  "ai_etiketi": false,
+  "trial": "seçenek ekranda yok",
+  "sha256": "6d3803e95a3baf5cfff6918589f386a1e0df523c97fc319091f3ad8fe9a1a3ca",
+  "dogrulama": "instagram.com/scheduled_content/ -> Cts 7, 23:30, açıklama eşleşti",
+  "not": "Token testi videosu; kullanıcı sonra silecek."
+}

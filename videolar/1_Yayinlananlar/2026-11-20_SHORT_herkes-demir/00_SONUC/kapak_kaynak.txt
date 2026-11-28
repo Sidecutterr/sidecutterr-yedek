@@ -1,0 +1,1 @@
+Sahne + yazı: chatgpt.com (Terra, 19 Kas, talimat _sistem/arastirma/codex_chrome/sc_demir_short_kapak.txt), uzun videonun G kapağından dikey; maskot ref sc_gulme. Yazı ChatGPT: OCAK'TA / HERKES / DEMİR IV (İ noktalı, kesme var, ayakkabıda marka yok). kaynak/kapak_sahne.png → public/img/kapak.jpg + 00_SONUC/kapak.jpg (1080x1920).

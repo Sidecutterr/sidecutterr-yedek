@@ -1,0 +1,2 @@
+2026-11-19 kullanıcı (metin v2 gördü): "bunu direkt 1080p final render alalım ... bütün sorunları bulguları düzeltir en son temiz sıfır hata ile 1080p render alırsın" → onay: Piper 480p test ATLANIR (sadece bu video), ElevenLabs final ses (--hiz 1.05) + göz turları + 1080p 30 fps final (kullanıcı 30 fps seçti).
+Thu Nov 19 06:04:52 TSS 2026 render izni: kullanıcı 'renderı başlat' (19 Kas gece)

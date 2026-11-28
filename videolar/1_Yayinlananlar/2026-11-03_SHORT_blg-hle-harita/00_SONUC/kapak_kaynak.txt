@@ -1,0 +1,16 @@
+KAPAK 2 (GEÇERLİ): 2026-11-03 TR. Kullanıcı kapak 1 için: 'kapaklar güzel ama arka plan daha çok League of Legends ile alakalı olmalı'. Yeni sahne calisma/kapak/sahne2.png (chatgpt.com, tek deneme): referans olarak Riot Data Dragon splash'ları verildi (calisma/kapak/ref: Orianna, LeeSin, Cassiopeia, JarvanIV, Corki _0.jpg; https://ddragon.leagueoflegends.com/cdn/img/champion/splash/<Ad>_0.jpg, sadece şampiyonlar tanınsın diye). Sahne: mavi takımın üssü (Nexus, iki Nexus kulesi, kırık inhibitör), maçın gerçek şampiyonları: HLE'nin Jarvan IV (sancak), Cassiopeia, Corki üsse dalmış; Orianna'nın şok dalgası hepsini topluyor, Lee Sin alevli Ejderin Öfkesi tekmesi; altın paralar ikincil. Kontrol z2_ust.jpg: yazı/harf/logo yok (Jarvan sancağındaki işaret oyunun kendi Demacia amblemi tarzı, harf değil). Yerleşim: sahne y=0, kartlar 370x450 (Orianna görünsün diye küçültüldü), birlestir.py (eski: birlestir_v1.py). Çıktı k2.png → public/kapak.png, 00_SONUC/kapak.jpg. Fotoğraflar ve logolar aşağıdaki gibi aynı.
+
+ESKİ KAPAK 1 (arka plan değişti):
+KAPAK: 2026-11-03 ~04:40 TR. Çalışma klasörü: calisma/kapak/ (birlestir.py, sahne1.png, k1.png).
+Fikir: "Altın dağı dağılıyor" — HLE'nin BLG üssünde biriktirdiği altın dağı, Orianna'nın şok dalgasıyla (Knight'ın Orianna ultisi, maçı çeviren an) her yöne saçılıyor; önde iki eğik oyuncu kartı: Gumayusi (HLE, KAYBETTİ, soluk renk) ve Knight (BLG, KAZANDI); üstte başlık + "HLE +5.201 ALTIN" hapı; altta skor şeridi BLG 2-0 HLE (HLE logosu kırmızı çarpılı, G36).
+Başlık: beyaz "5 BİN ALTIN ÖNDEYDİ" + kırmızı "NASIL KAYBETTİ?" (Montserrat Black, Pillow; parlama/neon yok, sadece gölge).
+
+Arka plan sahnesi: ChatGPT (chatgpt.com, Claude in Chrome, tek deneme), sahne1.png 1024x1536. Prompt: LoL splash-art; mavi taraf üssünde altın dağı, Orianna'nın topu elektrik-camgöbeği Shockwave patlatıyor, 5 kırmızı-turuncu zırhlı yüzsüz istilacı silüeti savruluyor, Orianna solda küçük; altın-amber vs camgöbeği; üst %30 koyu gökyüzü; yazı/harf/sayı/logo/gerçek yüz yok. Kontrol (z_orta.png): uydurma yazı/logo yok, sancaktaki desen genel amblem.
+
+Gerçek fotoğraflar (LoL Esports resmî Flickr, Riot Games; albüm "Worlds 2026 Swiss Stage - Day 8", 31 Ekim 2026 Allen TX = TR 1 Kasım; açıklamaya atıf YAZILMAZ, kullanıcı kararı 3 Kas):
+- 55624276899 "Gumayusi of Hanwha Life Esports reacts onstage" (Photo by Colin Young-Wolff/Riot Games) - https://www.flickr.com/photos/lolesports/55624276899/
+- 55624490910 "knight of Bilibili Gaming reacts onstage" (Photo by Colin Young-Wolff/Riot Games) - https://www.flickr.com/photos/lolesports/55624490910/
+Yapılan: kırpma, kontrast 1.06, Gumayusi doygunluk 0.75, alt koyu geçiş + isim yazısı, yuvarlak altın çerçeve, ±4° eğim. Yüzler değiştirilmedi, yapay zekâya verilmedi. Diğer adaylar calisma/kapak/hd/.
+Logolar: Kanal/varliklar/takim_logolari blg.png / hle.svg (kırpılmış PNG'ler HLE elendi kapağından, calisma/kapak/logo_png).
+Kontrol: z_baslik.png (BİN, ÖNDEYDİ, KAYBETTİ İ noktaları ayrı ve net; Ö iki noktalı), z_serit.png (logolar bozulmadan, çarpı HLE üstünde).
+Çıktı: public/kapak.png (1080x1920, videonun ilk 4 karesi, HAS_COVER=true), 00_SONUC/kapak.jpg.

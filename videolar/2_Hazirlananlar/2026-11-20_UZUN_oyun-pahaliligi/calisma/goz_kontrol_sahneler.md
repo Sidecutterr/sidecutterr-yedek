@@ -1,0 +1,360 @@
+# Sahne metinleri (sadece 3. adımda aç)
+
+Her bakılan karede o an okunan cümle (public/timeline.json):
+
+- kontrol_sahne_1.jpg · 0:00.0 · kare 0: Bir oyun bilgisayarı toplamaya kalktıysanız, son bir yılda ne olduğunu gördünüz.
+- kontrol_sahne_1.jpg · 0:11.5 · kare 345: Orta seviye bir ekran kartı 6 ayda neredeyse 2 katına çıktı.
+- kontrol_sahne_1.jpg · 0:21.5 · kare 645: Peki 2026'da oyun oynamak neden bu kadar pahalı?
+- kontrol_sahne_1.jpg · 0:27.5 · kare 825: Asgari ücrete göre bakınca oyunlar aslında pahalanmadı.
+- kontrol_sahne_2.jpg · 0:38.0 · kare 1140: Ama harçlıkla oynuyorsanız ya da maaşınız asgari ücret kadar artmadıysa, lira olarak her şey çok daha ağır geliyor.
+- kontrol_sahne_2.jpg · 0:41.5 · kare 1245: Videonun sonunda da bu fiyatlarla bir bilgisayarı nasıl toplarsınız, kendi yaptığım yolla birlikte anlatacağım.
+- kontrol_sahne_2.jpg · 0:50.0 · kare 1500: Ben Furkan, Sidecutterr. Kanalıma hoş geldiniz.
+- kontrol_sahne_2.jpg · 0:58.5 · kare 1755: 2020'de yeni nesil konsollarla birlikte 70 dolara çıktı.
+- kontrol_sahne_3.jpg · 1:06.5 · kare 1995: GTA 6 Amerika'da da 80 dolar.
+- kontrol_sahne_3.jpg · 1:11.0 · kare 2130: Şirketler fiyatı neden artırıyor?
+- kontrol_sahne_3.jpg · 1:18.0 · kare 2340: Sızan iç belgelere göre Spider-Man 2'nin yapımı yaklaşık 300 milyon dolara mal oldu.
+- kontrol_sahne_3.jpg · 1:24.5 · kare 2535: GTA 6'nın bütçesini Rockstar açıklamadı, analistler 1 ile 1,5 milyar dolar arasında tahmin ediyor.
+- kontrol_sahne_4.jpg · 1:35.0 · kare 2850: Yani enflasyona göre 80 dolarlık GTA 6, 2005'teki 60 dolarlık oyundan aslında daha ucuz.
+- kontrol_sahne_4.jpg · 1:39.0 · kare 2970: Yani enflasyona göre 80 dolarlık GTA 6, 2005'teki 60 dolarlık oyundan aslında daha ucuz.
+- kontrol_sahne_4.jpg · 1:44.0 · kare 3120: Peki bize neden bu kadar pahalı geliyor?
+- kontrol_sahne_4.jpg · 1:49.5 · kare 3285: Steam, 20 Kasım 2023'te Türkiye'de lirayı bıraktı ve fiyatları dolara geçirdi.
+- kontrol_sahne_5.jpg · 1:58.0 · kare 3540: O gün dolar 28,76 liraydı, 19 Kasım 2026'da 50,47 lira.
+- kontrol_sahne_5.jpg · 2:03.5 · kare 3705: Bir örnek vereyim: o dönemki haberlere göre Elden Ring, dolara geçişten önce Steam'de neredeyse 1.000 liraydı.
+- kontrol_sahne_5.jpg · 2:10.5 · kare 3915: Geçişten sonra Türkiye fiyatı 40 dolar oldu ve hâlâ aynı.
+- kontrol_sahne_5.jpg · 2:23.5 · kare 4305: Elden Ring Amerika'da 60 dolar, Baldur's Gate 3 de Türkiye'de 35 dolar, Amerika'da 60 dolar.
+- kontrol_sahne_6.jpg · 2:26.5 · kare 4395: Elden Ring Amerika'da 60 dolar, Baldur's Gate 3 de Türkiye'de 35 dolar, Amerika'da 60 dolar.
+- kontrol_sahne_6.jpg · 2:33.0 · kare 4590: PlayStation mağazasında ise büyük oyunlarda Türkiye'ye özel düşük fiyat neredeyse kalmadı.
+- kontrol_sahne_6.jpg · 2:41.0 · kare 4830: GTA 6'nın neredeyse 4.000 liralık fiyatı, 19 Kasım kuruyla yaklaşık 79 dolar ediyor, Amerika'da 80 dolar.
+- kontrol_sahne_6.jpg · 2:49.5 · kare 5085: O dönemki haberlere göre Demon's Souls, 2020'de yaklaşık 620 liraydı, bu asgari ücretin yüzde 27'si.
+- kontrol_sahne_7.jpg · 2:57.0 · kare 5310: GTA 6 bugün asgari ücretin yüzde 14'ü.
+- kontrol_sahne_7.jpg · 3:13.5 · kare 5805: Çünkü 2020'den 2026'ya dolar 6,6 kat arttı, net asgari ücret ise 12 kat.
+- kontrol_sahne_7.jpg · 3:19.5 · kare 5985: Ama maaşınız böyle artmadıysa ya da harçlıkla oynuyorsanız, 620 liradan 4.000 liraya çıkan bir fiyat gerçekten ağır.
+- kontrol_sahne_7.jpg · 3:22.5 · kare 6075: Ama maaşınız böyle artmadıysa ya da harçlıkla oynuyorsanız, 620 liradan 4.000 liraya çıkan bir fiyat gerçekten ağır.
+- kontrol_sahne_8.jpg · 3:24.5 · kare 6135: Oyun içi para da aynı yolda.
+- kontrol_sahne_8.jpg · 3:38.5 · kare 6555: Gerekçe olarak da lirada süren dalgalanmayı ve enflasyonu gösterdi.
+- kontrol_sahne_8.jpg · 3:40.0 · kare 6600: Gerekçe olarak da lirada süren dalgalanmayı ve enflasyonu gösterdi.
+- kontrol_sahne_8.jpg · 3:48.0 · kare 6840: Ve bunun sebebi oyunlar değil, yapay zekâ.
+- kontrol_sahne_9.jpg · 3:52.0 · kare 6960: Şöyle düşünün: bellek fabrikalarının kapasitesi sınırlı.
+- kontrol_sahne_9.jpg · 4:02.0 · kare 7260: Bellek piyasasını takip eden TrendForce da üreticilerin kapasiteyi sunucu ürünlerine ayırmaya devam ettiğini yazıyor.
+- kontrol_sahne_9.jpg · 4:11.5 · kare 7545: Micron, 29 yıllık tüketici markası Crucial'ı kapattı ve gerekçe olarak yapay zekâ veri merkezlerinin talebini gösterdi.
+- kontrol_sahne_9.jpg · 4:19.5 · kare 7785: SK hynix, 2027 ve 2028 kapasitesinin yarısından fazlasının uzun vadeli sözleşmelerle bağlandığını söylüyor.
+- kontrol_sahne_10.jpg · 4:27.0 · kare 8010: Samsung da 2027'de talebin arzı 2026'dakinden de fazla aşacağını açıkladı.
+- kontrol_sahne_10.jpg · 4:33.5 · kare 8205: Popüler bir 32 gigabaytlık DDR5 kit, 13 Kasım'da Türkiye'de en düşük yaklaşık 43 bin liraydı.
+- kontrol_sahne_10.jpg · 4:40.5 · kare 8415: Bu tek kit, 2026'nın net asgari ücretinin 1,5 katından fazla.
+- kontrol_sahne_10.jpg · 4:47.0 · kare 8610: Microsoft bile konsollardaki bellek ve depolama fiyatlarının 2,5 kattan fazla arttığını açıkça yazdı.
+- kontrol_sahne_11.jpg · 4:49.5 · kare 8685: Ekran kartları da bu krizden payını aldı, çünkü ekran kartlarının belleği de aynı üreticilerden geliyor.
+- kontrol_sahne_11.jpg · 5:05.0 · kare 9150: 6 ayda yüzde 82 artış.
+- kontrol_sahne_11.jpg · 5:13.0 · kare 9390: Ben geçen yıl ikinci el RTX 3090 ilanlarına bakmıştım, 30 bin lira civarındaydı.
+- kontrol_sahne_11.jpg · 5:22.5 · kare 9675: Bu kartın 24 gigabaytlık belleği var, bence yerel yapay zekâ modeli çalıştırmak isteyenlerin bu kartlara yönelmesi de fiyatı yukarı itiyor.
+- kontrol_sahne_12.jpg · 5:37.0 · kare 10110: Bu sadece kasanın içindeki parçalar, monitör, klavye, fare, işlemci soğutucusu ve Windows hariç 3,6 asgari ücret, ve bu tutarın yüzde 42'si sadece RAM.
+- kontrol_sahne_12.jpg · 5:43.0 · kare 10290: Bu sadece kasanın içindeki parçalar, monitör, klavye, fare, işlemci soğutucusu ve Windows hariç 3,6 asgari ücret, ve bu tutarın yüzde 42'si sadece RAM.
+- kontrol_sahne_12.jpg · 5:51.5 · kare 10545: PlayStation 2, 299 dolara çıktı, birkaç yıl içinde 199 dolara, sonra 99 dolara indi.
+- kontrol_sahne_12.jpg · 5:56.0 · kare 10680: PlayStation 2, 299 dolara çıktı, birkaç yıl içinde 199 dolara, sonra 99 dolara indi.
+- kontrol_sahne_13.jpg · 6:04.5 · kare 10935: PlayStation 5 ise ters yönde gitti: Amerika'da dijital PS5, 399 dolardan 600 dolara çıktı.
+- kontrol_sahne_13.jpg · 6:13.0 · kare 11190: O günkü haberlere göre PS5, 2020'de yaklaşık 8.300 liraya çıktı, bu 3,57 asgari ücretti, o yıl konsollara ek gümrük vergisi de vardı.
+- kontrol_sahne_13.jpg · 6:28.5 · kare 11655: 20 Kasım'da diskli PS5 Slim'in en düşük fiyatı yaklaşık 51 bin lira, yani 1,83 asgari ücret.
+- kontrol_sahne_13.jpg · 6:36.0 · kare 11880: Ama PS5 Pro öyle değil: o dönemki haberlere göre 2024'te neredeyse 50 bin liraya çıkmıştı, bu 2,94 asgari ücretti.
+- kontrol_sahne_14.jpg · 6:45.0 · kare 12150: 20 Kasım'da en düşük fiyatı yaklaşık 95 bin lira, yani 3,38 asgari ücret.
+- kontrol_sahne_14.jpg · 6:49.5 · kare 12285: 20 Kasım'da en düşük fiyatı yaklaşık 95 bin lira, yani 3,38 asgari ücret.
+- kontrol_sahne_14.jpg · 6:55.0 · kare 12450: Burada size bir ürün önermeyeceğim, yöntemden bahsedeceğim.
+- kontrol_sahne_14.jpg · 7:04.5 · kare 12735: Kredi kartıyla bilgisayar alımında 12 taksite kadar izin var, bu sınırı BDDK belirliyor.
+- kontrol_sahne_15.jpg · 7:08.0 · kare 12840: Bunu parça parça yapabilirsiniz.
+- kontrol_sahne_15.jpg · 7:10.0 · kare 12900: Ben kendi bilgisayarımı böyle topladım.
+- kontrol_sahne_15.jpg · 7:24.5 · kare 13335: Bilgisayarı toplamam 9-10 ay sürdü, ekran kartının taksitleri de ondan sonra 9 ay daha sürdü.
+- kontrol_sahne_15.jpg · 7:29.0 · kare 13470: Yalnız taksiti bütçenizi zorlayacak kadar uzatmayın, her ay ne ödeyeceğinizi baştan hesaplayın.
+- kontrol_sahne_16.jpg · 7:34.0 · kare 13620: İkincisi, sırayı fiyatı artması beklenen parçadan başlatın.
+- kontrol_sahne_16.jpg · 7:45.5 · kare 13965: TrendForce da 2027'de bellek fiyatlarının yüksek kalacağını yazıyor, Micron da artışın yavaşlayarak süreceğini söylüyor.
+- kontrol_sahne_16.jpg · 7:56.5 · kare 14295: Ekran kartı için net bir tahmin yok, sadece belleğinin aynı üreticilerden geldiğini biliyoruz.
+- kontrol_sahne_16.jpg · 7:58.5 · kare 14355: Ekran kartı için net bir tahmin yok, sadece belleğinin aynı üreticilerden geldiğini biliyoruz.
+- kontrol_sahne_17.jpg · 8:12.5 · kare 14775: Burada işinize yarayacak bir kural var: 1 Ağustos 2026'dan beri indirimde gösterilen eski fiyat, indirimden önceki son 10 günün en düşük fiyatı olmak zorunda.
+- kontrol_sahne_17.jpg · 8:20.5 · kare 15015: Burada işinize yarayacak bir kural var: 1 Ağustos 2026'dan beri indirimde gösterilen eski fiyat, indirimden önceki son 10 günün en düşük fiyatı olmak zorunda.
+- kontrol_sahne_17.jpg · 8:29.0 · kare 15270: Dördüncüsü, bütçeniz düşükse ikinci el.
+- kontrol_sahne_17.jpg · 8:38.5 · kare 15555: Faturası olan ürünü tercih edin ve garantinin kimde olduğuna bakın.
+- kontrol_sahne_18.jpg · 8:40.5 · kare 15615: Valorant oynuyorsanız bir risk daha var.
+- kontrol_sahne_18.jpg · 8:48.5 · kare 15855: Ekim'de bir oyuncu ikinci el işlemci aldı ve Valorant'ı açamadı. Anlattığına göre hesabı banlı değildi, ban işlemcinin önceki sahibinden kalmıştı. Bu haberlere çıktı ama Riot bu iddiayı pek olası bulmadı.
+- kontrol_sahne_18.jpg · 9:16.5 · kare 16695: Steam'in Ekim 2026 donanım anketinde en yaygın ekran kartlarından biri hâlâ RTX 3060, oyuncuların yarısı da 1080p ekranda oynuyor.
+- kontrol_sahne_18.jpg · 9:25.0 · kare 16950: League of Legends, Valorant ve Counter-Strike 2 için yeni nesil bir kart zaten şart değil.
+- kontrol_sahne_19.jpg · 9:40.5 · kare 17415: Ayrıca GTA 6'nın bilgisayar sürümü de henüz yok, internette dolaşan indirme dosyaları sahte, güvenlik araştırmacıları birinin içinden zararlı yazılım çıktığını yazdı.
+- kontrol_sahne_19.jpg · 9:46.0 · kare 17580: Ayrıca GTA 6'nın bilgisayar sürümü de henüz yok, internette dolaşan indirme dosyaları sahte, güvenlik araştırmacıları birinin içinden zararlı yazılım çıktığını yazdı.
+- kontrol_sahne_19.jpg · 9:50.5 · kare 17715: Asgari ücretle ölçünce oyunlar 2020'den daha pahalı değil.
+- kontrol_sahne_19.jpg · 10:03.0 · kare 18090: Gerçek patlama ise yapay zekâ yüzünden bellekte, ekran kartında ve bilgisayar toplamada.
+- kontrol_sahne_20.jpg · 10:08.0 · kare 18240: Bence en büyük değişiklik şu: eskiden bilgisayarı bir seferde toplamak normaldi, şimdi plan yapmak gerekiyor.
+- kontrol_sahne_20.jpg · 10:12.0 · kare 18360: Şimdi söz sizde arkadaşlar.
+- kontrol_sahne_20.jpg · 10:24.0 · kare 18720: Bir sonraki videoda görüşmek üzere.
+- kontrol_sahne_20.jpg · 10:26.0 · kare 18780: Bir sonraki videoda görüşmek üzere.
+
+## Geçiş ve satır başı kareleri: o an okunan kelime (K-292)
+
+Geçiş başlarken önceki satırın son kelimesi bitmiş mi; kart/yazı/logo sözle mi geliyor?
+
+- kontrol_gecis_1.jpg · 0:00.00 · kare 0 · açılış: okunuyor: 'Bir' (satır 1, kelime 0.00–0.18 sn)
+- kontrol_gecis_1.jpg · 0:00.10 · kare 3 · açılış: okunuyor: 'Bir' (satır 1, kelime 0.00–0.18 sn)
+- kontrol_gecis_1.jpg · 0:00.20 · kare 6 · açılış / satır 1 +0,2: okunuyor: 'oyun' (satır 1, kelime 0.18–0.40 sn)
+- kontrol_gecis_1.jpg · 0:04.90 · kare 147 · satır 2 +0,2: okunuyor: 'Popüler' (satır 2, kelime 4.69–5.04 sn)
+- kontrol_gecis_1.jpg · 0:11.23 · kare 337 · satır 3 +0,2: okunuyor: 'Orta' (satır 3, kelime 11.03–11.33 sn)
+- kontrol_gecis_1.jpg · 0:15.37 · kare 461 · satır 4 +0,2: okunuyor: 'Türkiye'de' (satır 4, kelime 15.16–15.57 sn)
+- kontrol_gecis_1.jpg · 0:19.07 · kare 572 · satır 5 +0,2: okunuyor: 'Peki' (satır 5, kelime 18.88–19.08 sn)
+- kontrol_gecis_1.jpg · 0:22.20 · kare 666 · geçiş 1 -0,10: okunuyor: 'pahalı?' (satır 5, kelime 21.76–22.18 sn)
+- kontrol_gecis_2.jpg · 0:22.37 · kare 671 · geçiş 1 +0,07: sessiz; son biten kelime 'pahalı?' 22.18 sn (satır 5)
+- kontrol_gecis_2.jpg · 0:22.47 · kare 674 · geçiş 1 +0,17: sessiz; son biten kelime 'pahalı?' 22.18 sn (satır 5)
+- kontrol_gecis_2.jpg · 0:22.63 · kare 679 · geçiş 1 +0,33: okunuyor: 'Cevabı' (satır 6, kelime 22.50–22.92 sn)
+- kontrol_gecis_2.jpg · 0:22.70 · kare 681 · satır 6 +0,2: okunuyor: 'Cevabı' (satır 6, kelime 22.50–22.92 sn)
+- kontrol_gecis_2.jpg · 0:26.57 · kare 797 · satır 7 +0,2: okunuyor: 'Asgari' (satır 7, kelime 26.38–26.84 sn)
+- kontrol_gecis_2.jpg · 0:29.53 · kare 886 · satır 8 +0,2: okunuyor: 'Asıl' (satır 8, kelime 29.34–30.00 sn)
+- kontrol_gecis_2.jpg · 0:33.97 · kare 1019 · satır 9 +0,2: okunuyor: 'Ama' (satır 9, kelime 33.78–33.96 sn)
+- kontrol_gecis_2.jpg · 0:40.87 · kare 1226 · satır 10 +0,2: okunuyor: 'Videonun' (satır 10, kelime 40.68–41.12 sn)
+- kontrol_gecis_3.jpg · 0:46.33 · kare 1390 · geçiş 2 -0,10: sessiz; son biten kelime 'anlatacağım.' 46.26 sn (satır 10)
+- kontrol_gecis_3.jpg · 0:46.50 · kare 1395 · geçiş 2 +0,07: sessiz; son biten kelime 'anlatacağım.' 46.26 sn (satır 10)
+- kontrol_gecis_3.jpg · 0:46.60 · kare 1398 · geçiş 2 +0,17: okunuyor: 'Ben' (satır 11, kelime 46.62–46.78 sn)
+- kontrol_gecis_3.jpg · 0:46.77 · kare 1403 · geçiş 2 +0,33: okunuyor: 'Ben' (satır 11, kelime 46.62–46.78 sn)
+- kontrol_gecis_3.jpg · 0:46.83 · kare 1405 · satır 11 +0,2: okunuyor: 'Furkan,' (satır 11, kelime 46.78–47.14 sn)
+- kontrol_gecis_3.jpg · 0:50.33 · kare 1510 · geçiş 3 -0,10: sessiz; son biten kelime 'geldiniz.' 49.58 sn (satır 11)
+- kontrol_gecis_3.jpg · 0:50.50 · kare 1515 · geçiş 3 +0,07: sessiz; son biten kelime 'geldiniz.' 49.58 sn (satır 11)
+- kontrol_gecis_3.jpg · 0:50.60 · kare 1518 · geçiş 3 +0,17 / geçiş 4 -0,10: sessiz; son biten kelime 'geldiniz.' 49.58 sn (satır 11)
+- kontrol_gecis_4.jpg · 0:50.77 · kare 1523 · geçiş 3 +0,33 / geçiş 4 +0,07: okunuyor: 'Önce' (satır 12, kelime 50.64–50.94 sn)
+- kontrol_gecis_4.jpg · 0:50.83 · kare 1525 · satır 12 +0,2: okunuyor: 'Önce' (satır 12, kelime 50.64–50.94 sn)
+- kontrol_gecis_4.jpg · 0:50.87 · kare 1526 · geçiş 4 +0,17: okunuyor: 'Önce' (satır 12, kelime 50.64–50.94 sn)
+- kontrol_gecis_4.jpg · 0:51.03 · kare 1531 · geçiş 4 +0,33: okunuyor: 'dünyaya' (satır 12, kelime 50.94–51.34 sn)
+- kontrol_gecis_4.jpg · 0:54.63 · kare 1639 · satır 13 +0,2: okunuyor: 'Uzun' (satır 13, kelime 54.42–54.72 sn)
+- kontrol_gecis_4.jpg · 0:57.90 · kare 1737 · satır 14 +0,2: okunuyor: '2020'de' (satır 14, kelime 57.70–58.38 sn)
+- kontrol_gecis_4.jpg · 1:01.90 · kare 1857 · satır 15 +0,2: okunuyor: '2025'te' (satır 15, kelime 61.70–62.38 sn)
+- kontrol_gecis_4.jpg · 1:05.77 · kare 1973 · satır 16 +0,2: okunuyor: 'GTA' (satır 16, kelime 65.55–65.93 sn)
+- kontrol_gecis_5.jpg · 1:08.40 · kare 2052 · geçiş 5 -0,10: sessiz; son biten kelime 'dolar.' 68.18 sn (satır 16)
+- kontrol_gecis_5.jpg · 1:08.57 · kare 2057 · geçiş 5 +0,07: sessiz; son biten kelime 'dolar.' 68.18 sn (satır 16)
+- kontrol_gecis_5.jpg · 1:08.67 · kare 2060 · geçiş 5 +0,17: sessiz; son biten kelime 'dolar.' 68.18 sn (satır 16)
+- kontrol_gecis_5.jpg · 1:08.83 · kare 2065 · geçiş 5 +0,33: okunuyor: 'Şirketler' (satır 17, kelime 68.70–69.34 sn)
+- kontrol_gecis_5.jpg · 1:08.90 · kare 2067 · satır 17 +0,2: okunuyor: 'Şirketler' (satır 17, kelime 68.70–69.34 sn)
+- kontrol_gecis_5.jpg · 1:11.20 · kare 2136 · satır 18 +0,2: okunuyor: 'Cevabın' (satır 18, kelime 71.00–71.42 sn)
+- kontrol_gecis_5.jpg · 1:13.60 · kare 2208 · satır 19 +0,2: okunuyor: 'Sızan' (satır 19, kelime 73.40–73.74 sn)
+- kontrol_gecis_5.jpg · 1:18.57 · kare 2357 · satır 20 +0,2: okunuyor: 'GTA' (satır 20, kelime 78.37–79.04 sn)
+- kontrol_gecis_6.jpg · 1:25.03 · kare 2551 · geçiş 6 -0,10: sessiz; son biten kelime 'ediyor.' 84.75 sn (satır 20)
+- kontrol_gecis_6.jpg · 1:25.20 · kare 2556 · geçiş 6 +0,07: sessiz; son biten kelime 'ediyor.' 84.75 sn (satır 20)
+- kontrol_gecis_6.jpg · 1:25.30 · kare 2559 · geçiş 6 +0,17: okunuyor: 'Ama' (satır 21, kelime 85.32–85.48 sn)
+- kontrol_gecis_6.jpg · 1:25.47 · kare 2564 · geçiş 6 +0,33: okunuyor: 'Ama' (satır 21, kelime 85.32–85.48 sn)
+- kontrol_gecis_6.jpg · 1:25.53 · kare 2566 · satır 21 +0,2: okunuyor: 'burada' (satır 21, kelime 85.48–85.78 sn)
+- kontrol_gecis_6.jpg · 1:28.67 · kare 2660 · satır 22 +0,2: okunuyor: '2005'te' (satır 22, kelime 88.46–89.18 sn)
+- kontrol_gecis_6.jpg · 1:34.53 · kare 2836 · satır 23 +0,2: okunuyor: 'Yani' (satır 23, kelime 94.35–94.62 sn)
+- kontrol_gecis_6.jpg · 1:41.53 · kare 3046 · satır 24 +0,2: okunuyor: 'Peki' (satır 24, kelime 101.32–101.54 sn)
+- kontrol_gecis_7.jpg · 1:44.27 · kare 3128 · geçiş 7 -0,10: sessiz; son biten kelime 'geliyor?' 103.46 sn (satır 24)
+- kontrol_gecis_7.jpg · 1:44.43 · kare 3133 · geçiş 7 +0,07: sessiz; son biten kelime 'geliyor?' 103.46 sn (satır 24)
+- kontrol_gecis_7.jpg · 1:44.53 · kare 3136 · geçiş 7 +0,17 / geçiş 8 -0,10: sessiz; son biten kelime 'geliyor?' 103.46 sn (satır 24)
+- kontrol_gecis_7.jpg · 1:44.70 · kare 3141 · geçiş 7 +0,33 / geçiş 8 +0,07: okunuyor: 'Çünkü' (satır 25, kelime 104.56–104.88 sn)
+- kontrol_gecis_7.jpg · 1:44.77 · kare 3143 · satır 25 +0,2: okunuyor: 'Çünkü' (satır 25, kelime 104.56–104.88 sn)
+- kontrol_gecis_7.jpg · 1:44.80 · kare 3144 · geçiş 8 +0,17: okunuyor: 'Çünkü' (satır 25, kelime 104.56–104.88 sn)
+- kontrol_gecis_7.jpg · 1:44.97 · kare 3149 · geçiş 8 +0,33: okunuyor: 'bizim' (satır 25, kelime 104.88–105.28 sn)
+- kontrol_gecis_7.jpg · 1:48.13 · kare 3244 · satır 26 +0,2: okunuyor: 'Steam,' (satır 26, kelime 107.92–108.14 sn)
+- kontrol_gecis_8.jpg · 1:53.73 · kare 3412 · satır 27 +0,2: okunuyor: 'gün' (satır 27, kelime 113.61–113.76 sn)
+- kontrol_gecis_8.jpg · 2:00.20 · kare 3606 · geçiş 9 -0,10: okunuyor: 'lira.' (satır 27, kelime 119.75–120.25 sn)
+- kontrol_gecis_8.jpg · 2:00.37 · kare 3611 · geçiş 9 +0,07: okunuyor: 'Bir' (satır 28, kelime 120.32–120.44 sn)
+- kontrol_gecis_8.jpg · 2:00.47 · kare 3614 · geçiş 9 +0,17: okunuyor: 'örnek' (satır 28, kelime 120.44–120.70 sn)
+- kontrol_gecis_8.jpg · 2:00.53 · kare 3616 · satır 28 +0,2: okunuyor: 'örnek' (satır 28, kelime 120.44–120.70 sn)
+- kontrol_gecis_8.jpg · 2:00.63 · kare 3619 · geçiş 9 +0,33: okunuyor: 'örnek' (satır 28, kelime 120.44–120.70 sn)
+- kontrol_gecis_8.jpg · 2:06.97 · kare 3809 · satır 29 +0,2: okunuyor: 'Geçişten' (satır 29, kelime 126.78–127.24 sn)
+- kontrol_gecis_8.jpg · 2:10.90 · kare 3927 · satır 30 +0,2: okunuyor: 'dolar,' (satır 30, kelime 130.88–131.30 sn)
+- kontrol_gecis_9.jpg · 2:14.13 · kare 4024 · satır 31 +0,2: okunuyor: 'Yani' (satır 31, kelime 133.92–134.42 sn)
+- kontrol_gecis_9.jpg · 2:18.53 · kare 4156 · geçiş 10 -0,10: okunuyor: 'çıkardı.' (satır 31, kelime 138.08–138.56 sn)
+- kontrol_gecis_9.jpg · 2:18.70 · kare 4161 · geçiş 10 +0,07: sessiz; son biten kelime 'çıkardı.' 138.56 sn (satır 31)
+- kontrol_gecis_9.jpg · 2:18.80 · kare 4164 · geçiş 10 +0,17: sessiz; son biten kelime 'çıkardı.' 138.56 sn (satır 31)
+- kontrol_gecis_9.jpg · 2:18.97 · kare 4169 · geçiş 10 +0,33: okunuyor: 'Yalnız' (satır 32, kelime 138.84–139.22 sn)
+- kontrol_gecis_9.jpg · 2:19.03 · kare 4171 · satır 32 +0,2: okunuyor: 'Yalnız' (satır 32, kelime 138.84–139.22 sn)
+- kontrol_gecis_9.jpg · 2:22.27 · kare 4268 · satır 33 +0,2: okunuyor: 'Elden' (satır 33, kelime 142.06–142.40 sn)
+- kontrol_gecis_9.jpg · 2:28.00 · kare 4440 · geçiş 11 -0,10: okunuyor: 'dolar.' (satır 33, kelime 147.58–148.06 sn)
+- kontrol_gecis_10.jpg · 2:28.17 · kare 4445 · geçiş 11 +0,07: sessiz; son biten kelime 'dolar.' 148.06 sn (satır 33)
+- kontrol_gecis_10.jpg · 2:28.27 · kare 4448 · geçiş 11 +0,17: okunuyor: 'PlayStation' (satır 34, kelime 148.26–148.68 sn)
+- kontrol_gecis_10.jpg · 2:28.43 · kare 4453 · geçiş 11 +0,33: okunuyor: 'PlayStation' (satır 34, kelime 148.26–148.68 sn)
+- kontrol_gecis_10.jpg · 2:28.47 · kare 4454 · satır 34 +0,2: okunuyor: 'PlayStation' (satır 34, kelime 148.26–148.68 sn)
+- kontrol_gecis_10.jpg · 2:33.80 · kare 4614 · satır 35 +0,2: okunuyor: 'GTA' (satır 35, kelime 153.60–154.03 sn)
+- kontrol_gecis_10.jpg · 2:41.13 · kare 4834 · geçiş 12 -0,10: okunuyor: 'dolar.' (satır 35, kelime 160.73–161.20 sn)
+- kontrol_gecis_10.jpg · 2:41.30 · kare 4839 · geçiş 12 +0,07: okunuyor: 'Peki' (satır 36, kelime 161.30–161.56 sn)
+- kontrol_gecis_10.jpg · 2:41.40 · kare 4842 · geçiş 12 +0,17 / geçiş 13 -0,10: okunuyor: 'Peki' (satır 36, kelime 161.30–161.56 sn)
+- kontrol_gecis_11.jpg · 2:41.50 · kare 4845 · satır 36 +0,2: okunuyor: 'Peki' (satır 36, kelime 161.30–161.56 sn)
+- kontrol_gecis_11.jpg · 2:41.57 · kare 4847 · geçiş 12 +0,33 / geçiş 13 +0,07: okunuyor: 'Peki' (satır 36, kelime 161.30–161.56 sn)
+- kontrol_gecis_11.jpg · 2:41.67 · kare 4850 · geçiş 13 +0,17: okunuyor: 'bunlar' (satır 36, kelime 161.56–162.06 sn)
+- kontrol_gecis_11.jpg · 2:41.83 · kare 4855 · geçiş 13 +0,33: okunuyor: 'bunlar' (satır 36, kelime 161.56–162.06 sn)
+- kontrol_gecis_11.jpg · 2:43.53 · kare 4906 · satır 37 +0,2: okunuyor: 'Lira' (satır 37, kelime 163.34–164.00 sn)
+- kontrol_gecis_11.jpg · 2:49.10 · kare 5073 · satır 38 +0,2: okunuyor: 'O' (satır 38, kelime 168.90–169.38 sn)
+- kontrol_gecis_11.jpg · 2:56.60 · kare 5298 · satır 39 +0,2: okunuyor: 'GTA' (satır 39, kelime 176.40–176.79 sn)
+- kontrol_gecis_11.jpg · 3:00.27 · kare 5408 · satır 40 +0,2: okunuyor: 'Elden' (satır 40, kelime 180.05–180.35 sn)
+- kontrol_gecis_12.jpg · 3:05.90 · kare 5577 · satır 41 +0,2: okunuyor: 'ölçüyle' (satır 41, kelime 185.83–186.27 sn)
+- kontrol_gecis_12.jpg · 3:08.53 · kare 5656 · geçiş 14 -0,10: okunuyor: 'ucuzladı.' (satır 41, kelime 188.13–188.61 sn)
+- kontrol_gecis_12.jpg · 3:08.70 · kare 5661 · geçiş 14 +0,07: sessiz; son biten kelime 'ucuzladı.' 188.61 sn (satır 41)
+- kontrol_gecis_12.jpg · 3:08.80 · kare 5664 · geçiş 14 +0,17: sessiz; son biten kelime 'ucuzladı.' 188.61 sn (satır 41)
+- kontrol_gecis_12.jpg · 3:08.97 · kare 5669 · geçiş 14 +0,33: okunuyor: 'Çünkü' (satır 42, kelime 188.83–189.16 sn)
+- kontrol_gecis_12.jpg · 3:09.03 · kare 5671 · satır 42 +0,2: okunuyor: 'Çünkü' (satır 42, kelime 188.83–189.16 sn)
+- kontrol_gecis_12.jpg · 3:15.97 · kare 5879 · satır 43 +0,2: okunuyor: 'Ama' (satır 43, kelime 195.77–195.97 sn)
+- kontrol_gecis_12.jpg · 3:23.00 · kare 6090 · geçiş 15 -0,10: okunuyor: 'ağır.' (satır 43, kelime 202.45–203.03 sn)
+- kontrol_gecis_13.jpg · 3:23.17 · kare 6095 · geçiş 15 +0,07: sessiz; son biten kelime 'ağır.' 203.03 sn (satır 43)
+- kontrol_gecis_13.jpg · 3:23.27 · kare 6098 · geçiş 15 +0,17: sessiz; son biten kelime 'ağır.' 203.03 sn (satır 43)
+- kontrol_gecis_13.jpg · 3:23.43 · kare 6103 · geçiş 15 +0,33: okunuyor: 'Oyun' (satır 44, kelime 203.31–203.55 sn)
+- kontrol_gecis_13.jpg · 3:23.50 · kare 6105 · satır 44 +0,2: okunuyor: 'Oyun' (satır 44, kelime 203.31–203.55 sn)
+- kontrol_gecis_13.jpg · 3:25.40 · kare 6162 · satır 45 +0,2: okunuyor: 'Riot,' (satır 45, kelime 205.21–205.49 sn)
+- kontrol_gecis_13.jpg · 3:35.83 · kare 6475 · satır 46 +0,2: okunuyor: 'Gerekçe' (satır 46, kelime 215.63–215.93 sn)
+- kontrol_gecis_13.jpg · 3:40.33 · kare 6610 · geçiş 16 -0,10: sessiz; son biten kelime 'gösterdi.' 219.63 sn (satır 46)
+- kontrol_gecis_13.jpg · 3:40.50 · kare 6615 · geçiş 16 +0,07: sessiz; son biten kelime 'gösterdi.' 219.63 sn (satır 46)
+- kontrol_gecis_14.jpg · 3:40.60 · kare 6618 · geçiş 16 +0,17 / geçiş 17 -0,10: sessiz; son biten kelime 'gösterdi.' 219.63 sn (satır 46)
+- kontrol_gecis_14.jpg · 3:40.77 · kare 6623 · geçiş 16 +0,33 / geçiş 17 +0,07: okunuyor: 'Şimdi' (satır 47, kelime 220.63–220.91 sn)
+- kontrol_gecis_14.jpg · 3:40.83 · kare 6625 · satır 47 +0,2: okunuyor: 'Şimdi' (satır 47, kelime 220.63–220.91 sn)
+- kontrol_gecis_14.jpg · 3:40.87 · kare 6626 · geçiş 17 +0,17: okunuyor: 'Şimdi' (satır 47, kelime 220.63–220.91 sn)
+- kontrol_gecis_14.jpg · 3:41.03 · kare 6631 · geçiş 17 +0,33: okunuyor: 'asıl' (satır 47, kelime 220.91–221.59 sn)
+- kontrol_gecis_14.jpg · 3:45.63 · kare 6769 · satır 48 +0,2: okunuyor: 'Ve' (satır 48, kelime 225.43–225.91 sn)
+- kontrol_gecis_14.jpg · 3:48.27 · kare 6848 · geçiş 18 -0,10: okunuyor: 'zekâ.' (satır 48, kelime 228.18–228.33 sn)
+- kontrol_gecis_14.jpg · 3:48.43 · kare 6853 · geçiş 18 +0,07: okunuyor: 'Şöyle' (satır 49, kelime 228.33–229.05 sn)
+- kontrol_gecis_15.jpg · 3:48.53 · kare 6856 · satır 49 +0,2 / geçiş 18 +0,17: okunuyor: 'Şöyle' (satır 49, kelime 228.33–229.05 sn)
+- kontrol_gecis_15.jpg · 3:48.70 · kare 6861 · geçiş 18 +0,33: okunuyor: 'Şöyle' (satır 49, kelime 228.33–229.05 sn)
+- kontrol_gecis_15.jpg · 3:52.13 · kare 6964 · satır 50 +0,2: okunuyor: 'Bu' (satır 50, kelime 231.93–232.35 sn)
+- kontrol_gecis_15.jpg · 3:57.67 · kare 7130 · satır 51 +0,2: okunuyor: 'Bellek' (satır 51, kelime 237.45–238.11 sn)
+- kontrol_gecis_15.jpg · 4:03.80 · kare 7314 · geçiş 19 -0,10: okunuyor: 'yazıyor.' (satır 51, kelime 243.47–243.87 sn)
+- kontrol_gecis_15.jpg · 4:03.97 · kare 7319 · geçiş 19 +0,07: okunuyor: 'Bunun' (satır 52, kelime 243.87–244.37 sn)
+- kontrol_gecis_15.jpg · 4:04.07 · kare 7322 · satır 52 +0,2 / geçiş 19 +0,17: okunuyor: 'Bunun' (satır 52, kelime 243.87–244.37 sn)
+- kontrol_gecis_15.jpg · 4:04.23 · kare 7327 · geçiş 19 +0,33: okunuyor: 'Bunun' (satır 52, kelime 243.87–244.37 sn)
+- kontrol_gecis_16.jpg · 4:06.07 · kare 7382 · satır 53 +0,2: okunuyor: 'Micron,' (satır 53, kelime 245.87–246.65 sn)
+- kontrol_gecis_16.jpg · 4:14.20 · kare 7626 · satır 54 +0,2: okunuyor: 'SK' (satır 54, kelime 253.99–254.29 sn)
+- kontrol_gecis_16.jpg · 4:22.17 · kare 7865 · satır 55 +0,2: okunuyor: 'Samsung' (satır 55, kelime 261.98–262.28 sn)
+- kontrol_gecis_16.jpg · 4:27.23 · kare 8017 · geçiş 20 -0,10: okunuyor: 'açıkladı.' (satır 55, kelime 266.85–267.31 sn)
+- kontrol_gecis_16.jpg · 4:27.40 · kare 8022 · geçiş 20 +0,07: okunuyor: 'Bu' (satır 56, kelime 267.31–267.73 sn)
+- kontrol_gecis_16.jpg · 4:27.50 · kare 8025 · satır 56 +0,2 / geçiş 20 +0,17: okunuyor: 'Bu' (satır 56, kelime 267.31–267.73 sn)
+- kontrol_gecis_16.jpg · 4:27.67 · kare 8030 · geçiş 20 +0,33: okunuyor: 'Bu' (satır 56, kelime 267.31–267.73 sn)
+- kontrol_gecis_16.jpg · 4:30.00 · kare 8100 · satır 57 +0,2: okunuyor: 'Popüler' (satır 57, kelime 269.79–270.21 sn)
+- kontrol_gecis_17.jpg · 4:36.70 · kare 8301 · satır 58 +0,2: okunuyor: 'Bu' (satır 58, kelime 276.51–276.70 sn)
+- kontrol_gecis_17.jpg · 4:41.17 · kare 8435 · geçiş 21 -0,10: okunuyor: 'fazla.' (satır 58, kelime 280.82–281.24 sn)
+- kontrol_gecis_17.jpg · 4:41.33 · kare 8440 · geçiş 21 +0,07: sessiz; son biten kelime 'fazla.' 281.24 sn (satır 58)
+- kontrol_gecis_17.jpg · 4:41.43 · kare 8443 · geçiş 21 +0,17: okunuyor: 'Microsoft' (satır 59, kelime 281.39–282.16 sn)
+- kontrol_gecis_17.jpg · 4:41.60 · kare 8448 · satır 59 +0,2 / geçiş 21 +0,33: okunuyor: 'Microsoft' (satır 59, kelime 281.39–282.16 sn)
+- kontrol_gecis_17.jpg · 4:47.87 · kare 8636 · geçiş 22 -0,10: sessiz; son biten kelime 'yazdı.' 287.77 sn (satır 59)
+- kontrol_gecis_17.jpg · 4:48.03 · kare 8641 · geçiş 22 +0,07: sessiz; son biten kelime 'yazdı.' 287.77 sn (satır 59)
+- kontrol_gecis_17.jpg · 4:48.13 · kare 8644 · geçiş 22 +0,17: sessiz; son biten kelime 'yazdı.' 287.77 sn (satır 59)
+- kontrol_gecis_18.jpg · 4:48.30 · kare 8649 · geçiş 22 +0,33: okunuyor: 'Ekran' (satır 60, kelime 288.17–288.67 sn)
+- kontrol_gecis_18.jpg · 4:48.37 · kare 8651 · satır 60 +0,2: okunuyor: 'Ekran' (satır 60, kelime 288.17–288.67 sn)
+- kontrol_gecis_18.jpg · 4:54.07 · kare 8822 · satır 61 +0,2: okunuyor: 'Bir' (satır 61, kelime 293.86–294.37 sn)
+- kontrol_gecis_18.jpg · 5:03.60 · kare 9108 · satır 62 +0,2: okunuyor: '6' (satır 62, kelime 303.39–303.93 sn)
+- kontrol_gecis_18.jpg · 5:05.80 · kare 9174 · geçiş 23 -0,10: okunuyor: 'artış.' (satır 62, kelime 305.25–305.85 sn)
+- kontrol_gecis_18.jpg · 5:05.97 · kare 9179 · geçiş 23 +0,07: okunuyor: 'İkinci' (satır 63, kelime 305.85–306.47 sn)
+- kontrol_gecis_18.jpg · 5:06.07 · kare 9182 · satır 63 +0,2 / geçiş 23 +0,17: okunuyor: 'İkinci' (satır 63, kelime 305.85–306.47 sn)
+- kontrol_gecis_18.jpg · 5:06.23 · kare 9187 · geçiş 23 +0,33: okunuyor: 'İkinci' (satır 63, kelime 305.85–306.47 sn)
+- kontrol_gecis_19.jpg · 5:07.70 · kare 9231 · satır 64 +0,2: okunuyor: 'Ben' (satır 64, kelime 307.51–308.05 sn)
+- kontrol_gecis_19.jpg · 5:13.33 · kare 9400 · satır 65 +0,2: okunuyor: 'Şimdi' (satır 65, kelime 313.13–313.51 sn)
+- kontrol_gecis_19.jpg · 5:16.97 · kare 9509 · satır 66 +0,2: okunuyor: 'Bu' (satır 66, kelime 316.77–316.99 sn)
+- kontrol_gecis_19.jpg · 5:24.50 · kare 9735 · geçiş 24 -0,10: okunuyor: 'itiyor.' (satır 66, kelime 324.19–324.55 sn)
+- kontrol_gecis_19.jpg · 5:24.67 · kare 9740 · geçiş 24 +0,07: okunuyor: 'Kendi' (satır 67, kelime 324.55–325.11 sn)
+- kontrol_gecis_19.jpg · 5:24.77 · kare 9743 · satır 67 +0,2 / geçiş 24 +0,17: okunuyor: 'Kendi' (satır 67, kelime 324.55–325.11 sn)
+- kontrol_gecis_19.jpg · 5:24.93 · kare 9748 · geçiş 24 +0,33: okunuyor: 'Kendi' (satır 67, kelime 324.55–325.11 sn)
+- kontrol_gecis_19.jpg · 5:31.57 · kare 9947 · satır 68 +0,2: okunuyor: 'Bu' (satır 68, kelime 331.36–331.81 sn)
+- kontrol_gecis_20.jpg · 5:43.20 · kare 10296 · geçiş 25 -0,10: sessiz; son biten kelime 'RAM.' 342.69 sn (satır 68)
+- kontrol_gecis_20.jpg · 5:43.37 · kare 10301 · geçiş 25 +0,07: sessiz; son biten kelime 'RAM.' 342.69 sn (satır 68)
+- kontrol_gecis_20.jpg · 5:43.47 · kare 10304 · geçiş 25 +0,17 / geçiş 26 -0,10: sessiz; son biten kelime 'RAM.' 342.69 sn (satır 68)
+- kontrol_gecis_20.jpg · 5:43.63 · kare 10309 · geçiş 25 +0,33 / geçiş 26 +0,07: okunuyor: 'Konsollarda' (satır 69, kelime 343.51–344.23 sn)
+- kontrol_gecis_20.jpg · 5:43.70 · kare 10311 · satır 69 +0,2: okunuyor: 'Konsollarda' (satır 69, kelime 343.51–344.23 sn)
+- kontrol_gecis_20.jpg · 5:43.73 · kare 10312 · geçiş 26 +0,17: okunuyor: 'Konsollarda' (satır 69, kelime 343.51–344.23 sn)
+- kontrol_gecis_20.jpg · 5:43.90 · kare 10317 · geçiş 26 +0,33: okunuyor: 'Konsollarda' (satır 69, kelime 343.51–344.23 sn)
+- kontrol_gecis_20.jpg · 5:46.63 · kare 10399 · satır 70 +0,2: okunuyor: 'Eskiden' (satır 70, kelime 346.43–346.85 sn)
+- kontrol_gecis_21.jpg · 5:49.60 · kare 10488 · satır 71 +0,2: okunuyor: 'PlayStation' (satır 71, kelime 349.41–349.69 sn)
+- kontrol_gecis_21.jpg · 5:56.57 · kare 10697 · geçiş 27 -0,10: sessiz; son biten kelime 'indi.' 356.45 sn (satır 71)
+- kontrol_gecis_21.jpg · 5:56.73 · kare 10702 · geçiş 27 +0,07: sessiz; son biten kelime 'indi.' 356.45 sn (satır 71)
+- kontrol_gecis_21.jpg · 5:56.83 · kare 10705 · geçiş 27 +0,17: sessiz; son biten kelime 'indi.' 356.45 sn (satır 71)
+- kontrol_gecis_21.jpg · 5:57.00 · kare 10710 · geçiş 27 +0,33: okunuyor: 'PlayStation' (satır 72, kelime 356.86–357.24 sn)
+- kontrol_gecis_21.jpg · 5:57.07 · kare 10712 · satır 72 +0,2: okunuyor: 'PlayStation' (satır 72, kelime 356.86–357.24 sn)
+- kontrol_gecis_21.jpg · 6:04.53 · kare 10936 · satır 73 +0,2: okunuyor: 'Xbox' (satır 73, kelime 364.33–364.68 sn)
+- kontrol_gecis_21.jpg · 6:07.83 · kare 11035 · geçiş 28 -0,10: sessiz; son biten kelime 'çıktı.' 367.69 sn (satır 73)
+- kontrol_gecis_22.jpg · 6:08.00 · kare 11040 · geçiş 28 +0,07: sessiz; son biten kelime 'çıktı.' 367.69 sn (satır 73)
+- kontrol_gecis_22.jpg · 6:08.10 · kare 11043 · geçiş 28 +0,17: sessiz; son biten kelime 'çıktı.' 367.69 sn (satır 73)
+- kontrol_gecis_22.jpg · 6:08.27 · kare 11048 · geçiş 28 +0,33: okunuyor: 'Türkiye'de' (satır 74, kelime 368.13–368.71 sn)
+- kontrol_gecis_22.jpg · 6:08.33 · kare 11050 · satır 74 +0,2: okunuyor: 'Türkiye'de' (satır 74, kelime 368.13–368.71 sn)
+- kontrol_gecis_22.jpg · 6:10.17 · kare 11105 · satır 75 +0,2: okunuyor: 'O' (satır 75, kelime 369.96–370.49 sn)
+- kontrol_gecis_22.jpg · 6:20.80 · kare 11424 · satır 76 +0,2: okunuyor: '20' (satır 76, kelime 380.62–380.88 sn)
+- kontrol_gecis_22.jpg · 6:28.63 · kare 11659 · satır 77 +0,2: okunuyor: 'Yani' (satır 77, kelime 388.42–388.70 sn)
+- kontrol_gecis_22.jpg · 6:34.27 · kare 11828 · satır 78 +0,2: okunuyor: 'Ama' (satır 78, kelime 394.08–394.29 sn)
+- kontrol_gecis_23.jpg · 6:43.47 · kare 12104 · satır 79 +0,2: okunuyor: '20' (satır 79, kelime 403.27–403.55 sn)
+- kontrol_gecis_23.jpg · 6:49.80 · kare 12294 · geçiş 29 -0,10: sessiz; son biten kelime 'ücret.' 409.31 sn (satır 79)
+- kontrol_gecis_23.jpg · 6:49.97 · kare 12299 · geçiş 29 +0,07: sessiz; son biten kelime 'ücret.' 409.31 sn (satır 79)
+- kontrol_gecis_23.jpg · 6:50.07 · kare 12302 · geçiş 29 +0,17 / geçiş 30 -0,10: sessiz; son biten kelime 'ücret.' 409.31 sn (satır 79)
+- kontrol_gecis_23.jpg · 6:50.23 · kare 12307 · geçiş 29 +0,33 / geçiş 30 +0,07: okunuyor: 'Peki' (satır 80, kelime 410.11–410.39 sn)
+- kontrol_gecis_23.jpg · 6:50.30 · kare 12309 · satır 80 +0,2: okunuyor: 'Peki' (satır 80, kelime 410.11–410.39 sn)
+- kontrol_gecis_23.jpg · 6:50.33 · kare 12310 · geçiş 30 +0,17: okunuyor: 'Peki' (satır 80, kelime 410.11–410.39 sn)
+- kontrol_gecis_23.jpg · 6:50.50 · kare 12315 · geçiş 30 +0,33: okunuyor: 'bu' (satır 80, kelime 410.39–410.81 sn)
+- kontrol_gecis_24.jpg · 6:54.27 · kare 12428 · satır 81 +0,2: okunuyor: 'size' (satır 81, kelime 414.25–414.53 sn)
+- kontrol_gecis_24.jpg · 6:57.27 · kare 12518 · geçiş 31 -0,10: sessiz; son biten kelime 'bahsedeceğim.' 417.13 sn (satır 81)
+- kontrol_gecis_24.jpg · 6:57.43 · kare 12523 · geçiş 31 +0,07: sessiz; son biten kelime 'bahsedeceğim.' 417.13 sn (satır 81)
+- kontrol_gecis_24.jpg · 6:57.53 · kare 12526 · geçiş 31 +0,17: sessiz; son biten kelime 'bahsedeceğim.' 417.13 sn (satır 81)
+- kontrol_gecis_24.jpg · 6:57.70 · kare 12531 · geçiş 31 +0,33: okunuyor: 'Birincisi,' (satır 82, kelime 417.57–418.05 sn)
+- kontrol_gecis_24.jpg · 6:57.77 · kare 12533 · satır 82 +0,2: okunuyor: 'Birincisi,' (satır 82, kelime 417.57–418.05 sn)
+- kontrol_gecis_24.jpg · 7:01.10 · kare 12633 · satır 83 +0,2: okunuyor: 'Kredi' (satır 83, kelime 420.91–421.22 sn)
+- kontrol_gecis_24.jpg · 7:07.00 · kare 12810 · satır 84 +0,2: okunuyor: 'Bunu' (satır 84, kelime 426.81–427.03 sn)
+- kontrol_gecis_25.jpg · 7:08.63 · kare 12859 · geçiş 32 -0,10: sessiz; son biten kelime 'yapabilirsiniz.' 428.43 sn (satır 84)
+- kontrol_gecis_25.jpg · 7:08.80 · kare 12864 · geçiş 32 +0,07: sessiz; son biten kelime 'yapabilirsiniz.' 428.43 sn (satır 84)
+- kontrol_gecis_25.jpg · 7:08.90 · kare 12867 · geçiş 32 +0,17: sessiz; son biten kelime 'yapabilirsiniz.' 428.43 sn (satır 84)
+- kontrol_gecis_25.jpg · 7:09.07 · kare 12872 · geçiş 32 +0,33: okunuyor: 'Ben' (satır 85, kelime 428.95–429.13 sn)
+- kontrol_gecis_25.jpg · 7:09.13 · kare 12874 · satır 85 +0,2: okunuyor: 'Ben' (satır 85, kelime 428.95–429.13 sn)
+- kontrol_gecis_25.jpg · 7:11.30 · kare 12939 · satır 86 +0,2: okunuyor: 'Önce' (satır 86, kelime 431.11–431.45 sn)
+- kontrol_gecis_25.jpg · 7:14.90 · kare 13047 · satır 87 +0,2: okunuyor: 'Taksitleri' (satır 87, kelime 434.69–435.23 sn)
+- kontrol_gecis_25.jpg · 7:18.20 · kare 13146 · satır 88 +0,2: okunuyor: 'Bilgisayarı' (satır 88, kelime 437.99–438.79 sn)
+- kontrol_gecis_26.jpg · 7:24.77 · kare 13343 · satır 89 +0,2: okunuyor: 'Yani' (satır 89, kelime 444.57–444.79 sn)
+- kontrol_gecis_26.jpg · 7:27.50 · kare 13425 · satır 90 +0,2: okunuyor: 'Yalnız' (satır 90, kelime 447.29–447.61 sn)
+- kontrol_gecis_26.jpg · 7:32.47 · kare 13574 · geçiş 33 -0,10: okunuyor: 'hesaplayın.' (satır 90, kelime 451.95–452.53 sn)
+- kontrol_gecis_26.jpg · 7:32.63 · kare 13579 · geçiş 33 +0,07: sessiz; son biten kelime 'hesaplayın.' 452.53 sn (satır 90)
+- kontrol_gecis_26.jpg · 7:32.73 · kare 13582 · geçiş 33 +0,17: okunuyor: 'İkincisi,' (satır 91, kelime 452.71–453.25 sn)
+- kontrol_gecis_26.jpg · 7:32.90 · kare 13587 · satır 91 +0,2 / geçiş 33 +0,33: okunuyor: 'İkincisi,' (satır 91, kelime 452.71–453.25 sn)
+- kontrol_gecis_26.jpg · 7:36.63 · kare 13699 · satır 92 +0,2: okunuyor: 'Microsoft,' (satır 92, kelime 456.45–456.95 sn)
+- kontrol_gecis_26.jpg · 7:43.93 · kare 13918 · satır 93 +0,2: okunuyor: 'TrendForce' (satır 93, kelime 463.73–464.03 sn)
+- kontrol_gecis_27.jpg · 7:51.50 · kare 14145 · satır 94 +0,2: okunuyor: 'Kesin' (satır 94, kelime 471.29–471.63 sn)
+- kontrol_gecis_27.jpg · 7:56.10 · kare 14283 · satır 95 +0,2: okunuyor: 'Ekran' (satır 95, kelime 475.91–476.21 sn)
+- kontrol_gecis_27.jpg · 8:01.10 · kare 14433 · geçiş 34 -0,10: okunuyor: 'biliyoruz.' (satır 95, kelime 480.55–481.13 sn)
+- kontrol_gecis_27.jpg · 8:01.27 · kare 14438 · geçiş 34 +0,07: sessiz; son biten kelime 'biliyoruz.' 481.13 sn (satır 95)
+- kontrol_gecis_27.jpg · 8:01.37 · kare 14441 · geçiş 34 +0,17: okunuyor: 'Üçüncüsü,' (satır 96, kelime 481.39–482.07 sn)
+- kontrol_gecis_27.jpg · 8:01.53 · kare 14446 · geçiş 34 +0,33: okunuyor: 'Üçüncüsü,' (satır 96, kelime 481.39–482.07 sn)
+- kontrol_gecis_27.jpg · 8:01.60 · kare 14448 · satır 96 +0,2: okunuyor: 'Üçüncüsü,' (satır 96, kelime 481.39–482.07 sn)
+- kontrol_gecis_27.jpg · 8:06.30 · kare 14589 · satır 97 +0,2: okunuyor: 'yıl' (satır 97, kelime 486.27–486.41 sn)
+- kontrol_gecis_28.jpg · 8:11.90 · kare 14757 · satır 98 +0,2: okunuyor: 'Burada' (satır 98, kelime 491.71–492.35 sn)
+- kontrol_gecis_28.jpg · 8:22.10 · kare 15063 · satır 99 +0,2: okunuyor: 'Yine' (satır 99, kelime 501.91–502.15 sn)
+- kontrol_gecis_28.jpg · 8:27.53 · kare 15226 · geçiş 35 -0,10: okunuyor: 'karşılaştırın.' (satır 99, kelime 506.73–507.53 sn)
+- kontrol_gecis_28.jpg · 8:27.70 · kare 15231 · geçiş 35 +0,07: sessiz; son biten kelime 'karşılaştırın.' 507.53 sn (satır 99)
+- kontrol_gecis_28.jpg · 8:27.80 · kare 15234 · geçiş 35 +0,17: sessiz; son biten kelime 'karşılaştırın.' 507.53 sn (satır 99)
+- kontrol_gecis_28.jpg · 8:27.97 · kare 15239 · geçiş 35 +0,33: okunuyor: 'Dördüncüsü,' (satır 100, kelime 507.85–508.57 sn)
+- kontrol_gecis_28.jpg · 8:28.03 · kare 15241 · satır 100 +0,2: okunuyor: 'Dördüncüsü,' (satır 100, kelime 507.85–508.57 sn)
+- kontrol_gecis_28.jpg · 8:31.00 · kare 15330 · satır 101 +0,2: okunuyor: 'İkinci' (satır 101, kelime 510.79–511.15 sn)
+- kontrol_gecis_29.jpg · 8:35.93 · kare 15478 · satır 102 +0,2: okunuyor: 'Faturası' (satır 102, kelime 515.75–516.21 sn)
+- kontrol_gecis_29.jpg · 8:39.07 · kare 15572 · geçiş 36 -0,10: okunuyor: 'bakın.' (satır 102, kelime 518.97–519.15 sn)
+- kontrol_gecis_29.jpg · 8:39.23 · kare 15577 · geçiş 36 +0,07: okunuyor: 'Valorant' (satır 103, kelime 519.15–519.97 sn)
+- kontrol_gecis_29.jpg · 8:39.33 · kare 15580 · satır 103 +0,2 / geçiş 36 +0,17: okunuyor: 'Valorant' (satır 103, kelime 519.15–519.97 sn)
+- kontrol_gecis_29.jpg · 8:39.50 · kare 15585 · geçiş 36 +0,33: okunuyor: 'Valorant' (satır 103, kelime 519.15–519.97 sn)
+- kontrol_gecis_29.jpg · 8:42.13 · kare 15664 · satır 104 +0,2: okunuyor: 'Riot,' (satır 104, kelime 521.95–522.21 sn)
+- kontrol_gecis_29.jpg · 8:47.73 · kare 15832 · satır 105 +0,2: okunuyor: 'Ekim'de' (satır 105, kelime 527.55–527.95 sn)
+- kontrol_gecis_29.jpg · 9:00.60 · kare 16218 · satır 106 +0,2: okunuyor: 'Riot'un' (satır 106, kelime 540.41–540.71 sn)
+- kontrol_gecis_30.jpg · 9:05.67 · kare 16370 · satır 107 +0,2: okunuyor: 'Yani' (satır 107, kelime 545.47–545.73 sn)
+- kontrol_gecis_30.jpg · 9:08.57 · kare 16457 · geçiş 37 -0,10: okunuyor: 'sorun.' (satır 107, kelime 548.19–548.63 sn)
+- kontrol_gecis_30.jpg · 9:08.73 · kare 16462 · geçiş 37 +0,07: okunuyor: 'Beşincisi,' (satır 108, kelime 548.63–549.57 sn)
+- kontrol_gecis_30.jpg · 9:08.83 · kare 16465 · satır 108 +0,2 / geçiş 37 +0,17: okunuyor: 'Beşincisi,' (satır 108, kelime 548.63–549.57 sn)
+- kontrol_gecis_30.jpg · 9:09.00 · kare 16470 · geçiş 37 +0,33: okunuyor: 'Beşincisi,' (satır 108, kelime 548.63–549.57 sn)
+- kontrol_gecis_30.jpg · 9:12.37 · kare 16571 · satır 109 +0,2: okunuyor: 'Steam'in' (satır 109, kelime 552.17–552.47 sn)
+- kontrol_gecis_30.jpg · 9:22.00 · kare 16860 · satır 110 +0,2: okunuyor: 'League' (satır 110, kelime 561.81–561.99 sn)
+- kontrol_gecis_30.jpg · 9:26.83 · kare 17005 · geçiş 38 -0,10: sessiz; son biten kelime 'değil.' 566.81 sn (satır 110)
+- kontrol_gecis_31.jpg · 9:27.00 · kare 17010 · geçiş 38 +0,07: sessiz; son biten kelime 'değil.' 566.81 sn (satır 110)
+- kontrol_gecis_31.jpg · 9:27.10 · kare 17013 · geçiş 38 +0,17: sessiz; son biten kelime 'değil.' 566.81 sn (satır 110)
+- kontrol_gecis_31.jpg · 9:27.27 · kare 17018 · geçiş 38 +0,33: okunuyor: 'Ve' (satır 111, kelime 567.13–567.29 sn)
+- kontrol_gecis_31.jpg · 9:27.33 · kare 17020 · satır 111 +0,2: okunuyor: 'son' (satır 111, kelime 567.29–567.53 sn)
+- kontrol_gecis_31.jpg · 9:29.87 · kare 17096 · satır 112 +0,2: okunuyor: 'VPN' (satır 112, kelime 569.67–570.07 sn)
+- kontrol_gecis_31.jpg · 9:36.57 · kare 17297 · satır 113 +0,2: okunuyor: 'Ayrıca' (satır 113, kelime 576.35–576.65 sn)
+- kontrol_gecis_31.jpg · 9:46.77 · kare 17603 · geçiş 39 -0,10: sessiz; son biten kelime 'yazdı.' 586.16 sn (satır 113)
+- kontrol_gecis_31.jpg · 9:46.93 · kare 17608 · geçiş 39 +0,07: sessiz; son biten kelime 'yazdı.' 586.16 sn (satır 113)
+- kontrol_gecis_32.jpg · 9:47.03 · kare 17611 · geçiş 39 +0,17 / geçiş 40 -0,10: sessiz; son biten kelime 'yazdı.' 586.16 sn (satır 113)
+- kontrol_gecis_32.jpg · 9:47.20 · kare 17616 · geçiş 39 +0,33 / geçiş 40 +0,07: okunuyor: 'Toparlayalım.' (satır 114, kelime 587.07–587.77 sn)
+- kontrol_gecis_32.jpg · 9:47.27 · kare 17618 · satır 114 +0,2: okunuyor: 'Toparlayalım.' (satır 114, kelime 587.07–587.77 sn)
+- kontrol_gecis_32.jpg · 9:47.30 · kare 17619 · geçiş 40 +0,17: okunuyor: 'Toparlayalım.' (satır 114, kelime 587.07–587.77 sn)
+- kontrol_gecis_32.jpg · 9:47.47 · kare 17624 · geçiş 40 +0,33: okunuyor: 'Toparlayalım.' (satır 114, kelime 587.07–587.77 sn)
+- kontrol_gecis_32.jpg · 9:48.40 · kare 17652 · satır 115 +0,2: okunuyor: 'Asgari' (satır 115, kelime 588.21–588.63 sn)
+- kontrol_gecis_32.jpg · 9:52.60 · kare 17778 · satır 116 +0,2: okunuyor: 'Ama' (satır 116, kelime 592.41–592.63 sn)
+- kontrol_gecis_32.jpg · 9:58.20 · kare 17946 · satır 117 +0,2: okunuyor: 'Gerçek' (satır 117, kelime 597.99–598.33 sn)
+- kontrol_gecis_33.jpg · 10:03.60 · kare 18108 · geçiş 41 -0,10: sessiz; son biten kelime 'toplamada.' 603.53 sn (satır 117)
+- kontrol_gecis_33.jpg · 10:03.77 · kare 18113 · geçiş 41 +0,07: sessiz; son biten kelime 'toplamada.' 603.53 sn (satır 117)
+- kontrol_gecis_33.jpg · 10:03.87 · kare 18116 · geçiş 41 +0,17: sessiz; son biten kelime 'toplamada.' 603.53 sn (satır 117)
+- kontrol_gecis_33.jpg · 10:04.03 · kare 18121 · geçiş 41 +0,33: okunuyor: 'Bence' (satır 118, kelime 603.91–604.19 sn)
+- kontrol_gecis_33.jpg · 10:04.10 · kare 18123 · satır 118 +0,2: okunuyor: 'Bence' (satır 118, kelime 603.91–604.19 sn)
+- kontrol_gecis_33.jpg · 10:10.37 · kare 18311 · geçiş 42 -0,10: sessiz; son biten kelime 'gerekiyor.' 610.29 sn (satır 118)
+- kontrol_gecis_33.jpg · 10:10.53 · kare 18316 · geçiş 42 +0,07: sessiz; son biten kelime 'gerekiyor.' 610.29 sn (satır 118)
+- kontrol_gecis_33.jpg · 10:10.63 · kare 18319 · geçiş 42 +0,17: sessiz; son biten kelime 'gerekiyor.' 610.29 sn (satır 118)
+- kontrol_gecis_34.jpg · 10:10.80 · kare 18324 · geçiş 42 +0,33: okunuyor: 'Şimdi' (satır 119, kelime 610.67–610.99 sn)
+- kontrol_gecis_34.jpg · 10:10.87 · kare 18326 · satır 119 +0,2: okunuyor: 'Şimdi' (satır 119, kelime 610.67–610.99 sn)
+- kontrol_gecis_34.jpg · 10:12.80 · kare 18384 · satır 120 +0,2: okunuyor: 'bilgisayarınızı' (satır 120, kelime 612.77–613.59 sn)
+- kontrol_gecis_34.jpg · 10:16.83 · kare 18505 · satır 121 +0,2: okunuyor: 'Yorumlara' (satır 121, kelime 616.63–617.35 sn)
+- kontrol_gecis_34.jpg · 10:18.17 · kare 18545 · satır 122 +0,2: okunuyor: 'tarz' (satır 122, kelime 618.05–618.29 sn)
+- kontrol_gecis_34.jpg · 10:22.27 · kare 18668 · satır 123 +0,2: okunuyor: 'sonraki' (satır 123, kelime 622.19–622.57 sn)
+- kontrol_gecis_34.jpg · 10:26.77 · kare 18803 · son kare: sessiz; son biten kelime 'üzere.' 623.61 sn (satır 123)

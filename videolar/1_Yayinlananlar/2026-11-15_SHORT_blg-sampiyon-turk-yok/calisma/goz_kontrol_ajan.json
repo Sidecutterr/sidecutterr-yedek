@@ -1,0 +1,31 @@
+{"bakilan_sayfalar": ["kontrol_kucuk_1.jpg", "kontrol_kucuk_2.jpg", "kontrol_kucuk_3.jpg", "kontrol_kucuk_4.jpg", "kontrol_kucuk_5.jpg", "goz_kontrol_sahneler.md"],
+ "gozlem": [
+  {"kare": "0:06.7", "ne_var": "S1 kalkmış, final polaroidi alttan eğik geliyor", "garip": "yok (1-3 karelik geçiş anı, K-307)"},
+  {"kare": "0:08.8", "ne_var": "S3 sandalye kartı alttan geliyor, başlık henüz yok", "garip": "yok; 'Sahnede' 8.87'de başlıyor, başlık 9.0'da geliyor"},
+  {"kare": "0:10.6", "ne_var": "S3 oturmuş: TÜRK TAKIMI, bayrak, büyük YOK damgası", "garip": "yok"},
+  {"kare": "0:10.8", "ne_var": "S4 başı: şeritler kayarak geliyor, 2017-2018 yılları şeritle birlikte soluk beliriyor, alttaki şeritler henüz boş", "garip": "yok; S3'ten artık yok, yıllar şeritle geliyor (yeni düzen)"},
+  {"kare": "0:11.0", "ne_var": "2017-2021 yıllı şeritler yerinde, 2022 şeridi gelişte", "garip": "yok"},
+  {"kare": "0:15.2", "ne_var": "S4 oturmuş: 2017→2022 başlık, 6 şerit takım logosu + ad + yeşil ✓, kırmızı nokta ve ip şeritlerin solunda dışarıda", "garip": "yok; ip/nokta artık şeridin üstüne binmiyor"},
+  {"kare": "0:15.6", "ne_var": "S5 başı: 3 kesik çizgili kutu belirmiş, S4 tamamen gitmiş", "garip": "yok"},
+  {"kare": "0:15.7", "ne_var": "4 kutu da yerinde, içleri boş (tire), yıl yok", "garip": "yok; kutular sahne başında hızlı geldi"},
+  {"kare": "0:17.4", "ne_var": "2023'TEN BERİ başlığı, kutularda 2023-2026, NE DEĞİŞTİ?", "garip": "yok"},
+  {"kare": "0:17.8", "ne_var": "S6 başı: kutularda ? işaretleri, üstte kontenjan polaroidinin ucu görünüyor", "garip": "yok (geçiş anı)"},
+  {"kare": "0:18.0", "ne_var": "KONTENJAN kartı ilk kutuya oturmuş", "garip": "yok; 'Kontenjan' sözüyle aynı anda"},
+  {"kare": "0:22.4", "ne_var": "S7 başı: TAMAMI soluk beliriyor, video kartı yerinde", "garip": "yok"},
+  {"kare": "0:25.8", "ne_var": "son kare: TAMAMI YOUTUBE KANALIMDA + TAKİP ET", "garip": "yok"}
+ ],
+ "kurallar": [
+  {"kural": "Geçişte iki sahne üst üste/boş/flaş kare olmasın (1-3 karelik binme kabul, K-307)", "kaynak": "render/kontrol kartı", "durum": "tamam", "kare": "0:10.8 / 0:15.6"},
+  {"kural": "Kart/sayı/yazı sözden önce çıkmasın", "kaynak": "K-292", "durum": "tamam", "kare": "0:18.0"}
+ ],
+ "amac": [
+  {"kare": "0:10.97", "gosteriyor_mu": "evet", "neden": "'Oysa' ile yıl şeritleri gelmeye başlıyor; sahne Türk takımlarının eskiden olduğu yılları kuruyor"},
+  {"kare": "0:15.23", "gosteriyor_mu": "evet", "neden": "'Worlds'teydi' anında 6 yılın hepsi takım + ✓ ile dolu"},
+  {"kare": "0:15.7", "gosteriyor_mu": "evet", "neden": "'Peki' ile boş kutular hemen geliyor, soru havası kuruluyor"},
+  {"kare": "0:17.43", "gosteriyor_mu": "evet", "neden": "'değişti?' anında 2023-2026 kutuları ve NE DEĞİŞTİ? yazısı ekranda"},
+  {"kare": "0:18.0", "gosteriyor_mu": "evet", "neden": "'Kontenjan' ile kontenjan kartı geliyor"},
+  {"kare": "0:22.6", "gosteriyor_mu": "evet", "neden": "'Tamamı' ile TAMAMI başlığı ve uzun video kartı"}
+ ],
+ "bulgular": [
+  {"kare": "0:11.1-0:15.2", "sorun": "S4'ün ara kareleri bu küçük turda yok; takım adlarının ve ✓ işaretlerinin tam kendi kelimeleriyle geldiği bu örneklemden doğrulanamadı (11.0'da yok, 15.2'de hepsi var — çelişki görmedim)", "kural": "K-292 (kart sözden önce çıkmasın)", "oneri": "Emin olmak istersen takım adı kelimelerinin başında birer kare daha çıkar; hata işareti değil, doğrulama boşluğu"}
+ ]}

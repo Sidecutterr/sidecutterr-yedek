@@ -1,0 +1,36 @@
+{
+ "zaman": "2026-10-28T03:30:33",
+ "tur": "on",
+ "kaynak_mtime": 1793147419.0084095,
+ "madde_sayisi": 16,
+ "maddeler": [
+  "G6 Türkçe videoda gömülü altyazı yok (altyazıyı bilerek gösteren demo: kaynağa 'qa:altyazi-demo' yorumu)",
+  "M3 Stok kaynak adı (Pixabay/Pexels) anlatımda ve açıklamada yok",
+  "M4 'Tarayıcıda gezinelim' gibi cümle yok",
+  "S3 Özel adlarda kesme işareti okunuş riski",
+  "G15 Sidecutterr: ekranda ve anlatımda kaynak/site adı yok",
+  "Y6 Sidecutterr açıklamasında kaynak yok",
+  "Y7 Instagram açıklamasında hashtag var",
+  "M9 Göreli tarih yok ('birkaç gün önce', 'geçen hafta', 'dün')",
+  "M11 Seste duygu etiketi yok, giriş cümlesi ünlemsiz (kullanıcı 2026-10-28)",
+  "S2 Anlatım sırasında sesli klip yok",
+  "G1 Fare tıklaması hedefte",
+  "G2 Yazı/görsel kartından taşmıyor, çerçeve dışına çıkmıyor",
+  "G3 Yazılar üst üste binmiyor",
+  "G8 Marka adlarında büyük harf (İ) hatası yok",
+  "G7 Shorts güvenli alanı",
+  "G19 Neredeyse boş ekran yok (sahne başında 2–3 sn bekleme, tek başlık)"
+ ],
+ "hatalar": [],
+ "uyarilar": [
+  "[S3] Kesme işaretli özel adlar (ElevenLabs farklı okuyabilir, okunuşunu dinlet): Doran'ın, Kayle'a, Mel'i, Mel'in, Shen'e, Thresh'e, Zaahen'e",
+  "[M11] Etiketli stil testi (YAYINLANMAZ.txt): [curious], [excited], [fast], [happy], [laughs], [sarcastic], [serious], [sighs]",
+  "[M11] Stil testi, giriş ünlemli (YAYINLANMAZ.txt)",
+  "[S2] Sesi açık 1 klip var; anlatımla üst üste binmediğini dinleyerek doğrula."
+ ],
+ "bilgiler": [],
+ "ozetler": [
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\3_Denemeler\\2026-10-28_TEST_2622-stil-sosyal\\calisma\\kontrol_ozet_1.jpg"
+ ],
+ "sure_sn": 14
+}

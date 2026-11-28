@@ -1,0 +1,11 @@
+KAPAK 3:4 KONTROLÜ — 2026-11-08
+Kırpım: 00_SONUC/kapak.jpg, y 240–1680 (1080x1440) -> calisma/kapak_34.jpg. Dosya Read ile açılıp bakıldı.
+Yazılar 9:16'da y ≈255–1650 arasında (kural 260–1660; "8.072" rakamlarının üst kenarı ~y 320).
+3:4 kırpımda görünenler, hepsi tam ve okunuyor:
+- 8.072 (altın) / ALTIN GERİDEN / DÖNDÜLER — ALTIN'da noktasız I doğru, GERİDEN'de İ noktalı, Ö Ü noktaları tam.
+- Altın farkı eğrisi: gerçek LOS logosu + "LOS +8.072" tepe noktasında, yazı eğriye binmiyor.
+- Alt plaka: gerçek LYON logosu + LYON KAZANDI / İSVİÇRE AŞAMASININ EN BÜYÜK DÖNÜŞÜ (İ, Ç, Ş, Ü doğru; AŞAMASININ noktasız I'lar doğru).
+Harf harf zoom: calisma/kapak/z_yazi.jpg. Uydurma yazı/logo yok; oyuncu yüzü gerçek fotoğraf, çizdirilmedi.
+Kesilen: üstte Yunara splash'ının tepesi, altta oyuncuların bacakları (yazı yok).
+
+GÜNCELLEME 2026-11-08 (final turu #6): başlık "DÖNDÜLER" -> "LYON DÖNDÜ"; eğri etiketi "LOS +8.072" -> koyu çerçeveli "LOS ÖNDEYDİ +8.072" (LOS logosuyla, tepe noktasının üstünde); eğri 50 px aşağı. 3:4 kırpım aynı aralık (y 240–1680) yeniden alındı, yazıların hepsi içinde.

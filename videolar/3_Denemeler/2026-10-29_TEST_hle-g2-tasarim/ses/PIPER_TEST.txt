@@ -1,0 +1,1 @@
+Bu klasördeki ses Piper test sesi. Yayınlanmaz. ses.py --hepsi ile ElevenLabs sesi alınınca silinir.

@@ -1,0 +1,115 @@
+// 7 · Hype (v4, kullanıcı 2026-11-18: kendi sözü + Worlds 2017 ejderha kesiti)
+export const H1: B = ({ s }) => {
+  const r = useLocal(s);
+  const f = useCurrentFrame();
+  const vin = interpolate(f, [r([99]) - 6, r([99]) + 8], [0, 1], clamp);
+  return (
+    <AbsoluteFill>
+      <Label text="KENDİ GÖZLEMİM" a={r([98])} x={0} y={420} w={1920} center size={70} color={D.gold} weight={900} />
+      {f >= r([99]) - 6 && (
+        <AbsoluteFill style={{ opacity: vin }}>
+          <OffthreadVideo src={staticFile("clips/ejderha2017.mp4")} muted startFrom={0} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+          <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(6,11,24,0.55) 0%, rgba(6,11,24,0) 30%, rgba(6,11,24,0) 70%, rgba(6,11,24,0.75) 100%)" }} />
+        </AbsoluteFill>
+      )}
+      <Head size={96} y={90} words={[{ t: "WORLDS", a: r([99, "worlds"]) }, { t: "2017", a: r([99, "2017"]), hi: D.red }]} />
+      <Pill text="PEKİN · FİNAL AÇILIŞI" a={r([100, "pekin"])} x={720} y={240} size={44} bg={D.blue} />
+      <Head size={84} y={860} words={[{ t: "FİNAL,", a: r([101, "final"]) }, { t: "GERÇEKTEN", a: r([101, "gerçekten"]) }, { t: "FİNAL GİBİYDİ", a: r([101, "gibiydi"]), hi: D.gold }]} />
+      <div style={{ position: "absolute", right: 30, bottom: 24, fontFamily: SANS, fontWeight: 700, fontSize: 24, color: "rgba(255,255,255,0.85)", opacity: fadeIn(f, r([99])) }}>Görüntü: LoL Esports · Worlds 2017 Finals Opening Ceremony</div>
+    </AbsoluteFill>
+  );
+};
+
+export const H2: B = ({ s }) => {
+  const r = useLocal(s);
+  return (
+    <AbsoluteFill>
+      <Head size={84} y={70} words={[{ t: "BUGÜN", a: r([102, "son"]) }, { t: "O HEYECAN", a: r([102, "heyecan"]), hi: D.red }, { t: "YOK", a: r([102, "vermiyor"]) }]} />
+      <Glass x={140} y={240} w={800} h={560} at={r([103])} accent={D.gold}>
+        <LogoPop id="g_pubgm" a={r([103, "pubg"])} x={210} y={36} size={150} />
+        <LogoPop id="s2g" a={r([103, "türk"])} x={440} y={36} size={150} plate />
+        <Label text="PARİS'TE DÜNYA ŞAMPİYONU" a={r([103, "paris'te"])} x={0} y={220} w={800} center size={50} color={D.gold} weight={900} />
+        <Label text="Bizim için çok büyük bir olay" a={r([104])} x={0} y={310} w={800} center size={42} color={D.text} weight={800} />
+        <Pill text="ORGANİZASYON ÇOK BASİT" a={r([106, "organizasyon"])} x={150} y={420} size={46} bg={D.red} rot={-2} />
+      </Glass>
+      <Glass x={980} y={240} w={800} h={560} at={r([107])} accent={D.red}>
+        <LogoPop id="g_lol" a={r([107, "worlds"])} x={325} y={36} size={150} />
+        <Label text="WORLDS 2026" a={r([107, "2026'da"])} x={0} y={220} w={800} center size={54} color={D.gold} weight={900} />
+        {["eski finallerin tadı yok", "sahneler küçülmüş", "final bile normal bir maç gibi"].map((t, i) => (
+          <Label key={t} text={`• ${t}`} a={r([108, ["tadı", "küçülmüş", "normal"][i]])} x={80} y={310 + i * 70} w={680} size={42} color={D.text} weight={800} />
+        ))}
+      </Glass>
+      <Label text="Sahneye bakınca o heyecanı göremiyorsun." a={r([105])} x={0} y={880} w={1920} center size={46} color={D.muted} weight={800} />
+    </AbsoluteFill>
+  );
+};
+
+export const H3: B = ({ s }) => {
+  const r = useLocal(s);
+  return (
+    <AbsoluteFill>
+      <Head size={76} y={60} words={[{ t: "BELKİ SADECE", a: r([109]) }, { t: "BANA ÖYLE?", a: r([109, "bana"]) }, { t: "TEK DEĞİLİM", a: r([110, "tek"]), hi: D.red }]} />
+      <Glass x={160} y={220} w={680} h={540} at={r([111])} accent={D.red}>
+        <Label text="WORLDS 2026 FİNALİ · ZİRVE İZLEYİCİ" a={r([111])} x={30} y={40} w={620} center size={36} color={D.muted} weight={900} />
+        <Big from={0} to={41} a={r([111, "41"])} x={0} y={130} w={680} size={210} fmt={(n) => `-%${n}`} color={D.red} />
+        <Label text="2025'e göre · Çin hariç" a={r([111, "2025'e"])} x={0} y={370} w={680} center size={38} color={D.text} />
+        <Pill text="FİNAL · 14 KASIM 2026" a={r([111, "14"])} x={140} y={440} size={40} bg={D.blue} />
+      </Glass>
+      <Reddit text="Son yılların en kötü Worlds prodüksiyonu." a={r([112, "başlığın"])} x={920} y={220} w={840} />
+      <Quote text="Bütçeyle değil, farklı bir yaratıcı yaklaşımla ilgili." who="Riot tarafı" a={r([113])} x={920} y={520} w={840} size={44} accent={D.muted} />
+    </AbsoluteFill>
+  );
+};
+
+export const H4: B = ({ s }) => {
+  const r = useLocal(s);
+  const f = useCurrentFrame();
+  const flow = interpolate(f, [r([117, "kayıyor"]), r([117, "kayıyor"]) + 30], [0, 1], clamp);
+  return (
+    <AbsoluteFill>
+      <Head size={80} y={50} words={[{ t: "AMA", a: r([114]) }, { t: "İLGİ BİTMİŞ", a: r([114, "ilgi"]) }, { t: "DEĞİL", a: r([114, "değil"]), hi: D.green }]} />
+      <Glass x={160} y={200} w={760} h={300} at={r([115])} accent={D.green}>
+        <Label text="WORLDS 2026 AÇILIŞ VİDEOSU" a={r([115])} x={0} y={30} w={760} center size={40} color={D.muted} weight={900} />
+        <Big from={0} to={166} a={r([115, "1,66"])} x={0} y={90} w={760} size={130} fmt={(n) => `${(n / 100).toLocaleString("tr-TR")} M`} color={D.green} />
+        <Label text="2 günde · YouTube" a={r([115, "günde"])} x={0} y={240} w={760} center size={34} />
+      </Glass>
+      <Glass x={1000} y={200} w={760} h={300} at={r([116])} accent={D.blue}>
+        <Label text="IEM KÖLN 2026 · CS" a={r([116])} x={0} y={30} w={760} center size={40} color={D.muted} weight={900} />
+        <Big from={0} to={275} a={r([116, "2,75"])} x={0} y={90} w={760} size={130} fmt={(n) => `${(n / 100).toLocaleString("tr-TR")} M+`} color={D.blue} />
+        <Label text="tarihin en çok izlenen CS turnuvası" a={r([116, "tarihin"])} x={0} y={240} w={760} center size={32} />
+      </Glass>
+      <Glass x={160} y={560} w={640} h={340} at={r([117])} accent={D.red}>
+        <Label text="İLGİ AZALAN" a={r([117])} x={0} y={30} w={640} center size={42} color={D.red} weight={900} />
+        <LogoPop id="g_lol" a={r([117, "LoL"])} x={150} y={120} size={150} />
+        <LogoPop id="g_valorant" a={r([117, "Valorant"])} x={340} y={120} size={150} />
+      </Glass>
+      <svg width={300} height={120} style={{ position: "absolute", left: 810, top: 670, opacity: flow }}><path d={`M10 60 H${10 + 230 * flow}`} stroke={D.gold} strokeWidth={16} strokeLinecap="round" /><path d="M240 25 L290 60 L240 95 Z" fill={D.gold} opacity={flow > 0.9 ? 1 : 0} /></svg>
+      <Glass x={1120} y={560} w={640} h={340} at={r([117, "kayıyor"])} accent={D.green}>
+        <Label text="İLGİ ARTAN" a={r([117, "kayıyor"])} x={0} y={30} w={640} center size={42} color={D.green} weight={900} />
+        <LogoPop id="g_cs2" a={r([117, "CS'ye"])} x={150} y={120} size={150} />
+        <LogoPop id="g_pubgm" a={r([117, "mobile"])} x={340} y={120} size={150} />
+      </Glass>
+    </AbsoluteFill>
+  );
+};
+
+export const H5: B = ({ s }) => {
+  const r = useLocal(s);
+  const f = useCurrentFrame();
+  const st = sp(f, r([120]), 9, 260);
+  return (
+    <AbsoluteFill>
+      <Label text="BENCE BİR ŞEY DAHA VAR" a={r([118])} x={0} y={90} w={1920} center size={56} color={D.gold} weight={900} />
+      <Glass x={460} y={220} w={1000} h={460} at={r([119])} accent={D.red}>
+        <div style={{ position: "absolute", left: 0, right: 0, top: 50, display: "flex", justifyContent: "center", opacity: fadeIn(f, r([119, "türk"])) }}><Flag id="turkey" w={260} wave /></div>
+        <Label text="O sahnede bir Türk takımı olsaydı…" a={r([119, "türk"])} x={0} y={260} w={1000} center size={50} color={D.text} weight={900} />
+        <Label text="o final bizim için bambaşka olurdu" a={r([119, "bambaşka"])} x={0} y={340} w={1000} center size={42} color={D.muted} weight={800} />
+      </Glass>
+      {f >= r([120]) && (
+        <div style={{ position: "absolute", left: 690, top: 700, rotate: "-4deg", scale: `${interpolate(st, [0, 1], [2.2, 1])}`, opacity: Math.min(1, st * 2.5), padding: "10px 40px",
+          border: `8px solid ${D.red}`, borderRadius: 14, color: D.red, fontFamily: COND, fontStyle: "italic", fontWeight: 900, fontSize: 80, background: "rgba(10,10,20,0.75)" }}>MAALESEF YOKUZ</div>
+      )}
+      <Label text="Hangi oyunu seçtiğin, hangi sahnede olacağını belirliyor." a={r([121])} x={0} y={920} w={1920} center size={46} color={D.gold} weight={900} />
+    </AbsoluteFill>
+  );
+};

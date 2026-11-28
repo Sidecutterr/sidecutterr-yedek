@@ -1,0 +1,46 @@
+{
+ "zaman": "2026-10-28T03:32:36",
+ "tur": "test",
+ "video": "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\3_Denemeler\\2026-10-28_TEST_2622-stil-sosyal\\cikti\\onizleme.mp4",
+ "video_mtime": 1793147476.1008704,
+ "madde_sayisi": 23,
+ "maddeler": [
+  "G6 Türkçe videoda gömülü altyazı yok (altyazıyı bilerek gösteren demo: kaynağa 'qa:altyazi-demo' yorumu)",
+  "M3 Stok kaynak adı (Pixabay/Pexels) anlatımda ve açıklamada yok",
+  "M4 'Tarayıcıda gezinelim' gibi cümle yok",
+  "S3 Özel adlarda kesme işareti okunuş riski",
+  "G15 Sidecutterr: ekranda ve anlatımda kaynak/site adı yok",
+  "Y6 Sidecutterr açıklamasında kaynak yok",
+  "Y7 Instagram açıklamasında hashtag var",
+  "M9 Göreli tarih yok ('birkaç gün önce', 'geçen hafta', 'dün')",
+  "M11 Seste duygu etiketi yok, giriş cümlesi ünlemsiz (kullanıcı 2026-10-28)",
+  "S2 Anlatım sırasında sesli klip yok",
+  "F1 Video dosyası güncel (kaynaktan yeni)",
+  "F2 Çözünürlük ve fps reçeteye uygun",
+  "F3 Shorts süresi ≤ 60 sn",
+  "G4 Siyah/boş ekran yok",
+  "G19 Neredeyse boş ekran yok (sahne başında 2–3 sn bekleme, tek başlık)",
+  "G9 Donmuş görüntü yok",
+  "S7 Anlatımda uzun sessizlik yok",
+  "G10 Shorts kapağı ilk karede",
+  "G1 Fare tıklaması hedefte",
+  "G2 Yazı/görsel kartından taşmıyor, çerçeve dışına çıkmıyor",
+  "G3 Yazılar üst üste binmiyor",
+  "G8 Marka adlarında büyük harf (İ) hatası yok",
+  "G7 Shorts güvenli alanı"
+ ],
+ "hatalar": [],
+ "uyarilar": [
+  "[S3] Kesme işaretli özel adlar (ElevenLabs farklı okuyabilir, okunuşunu dinlet): Doran'ın, Kayle'a, Mel'i, Mel'in, Shen'e, Thresh'e, Zaahen'e",
+  "[M11] Etiketli stil testi (YAYINLANMAZ.txt): [curious], [excited], [fast], [happy], [laughs], [sarcastic], [serious], [sighs]",
+  "[M11] Stil testi, giriş ünlemli (YAYINLANMAZ.txt)",
+  "[S2] Sesi açık 1 klip var; anlatımla üst üste binmediğini dinleyerek doğrula."
+ ],
+ "bilgiler": [
+  "Ekran ölçümü render öncesi yapıldı (2026-10-28T03:30:33), kaynak değişmedi: tekrar edilmedi."
+ ],
+ "ozetler": [
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\3_Denemeler\\2026-10-28_TEST_2622-stil-sosyal\\calisma\\kontrol_ozet_1.jpg"
+ ],
+ "sure_sn": 2
+}

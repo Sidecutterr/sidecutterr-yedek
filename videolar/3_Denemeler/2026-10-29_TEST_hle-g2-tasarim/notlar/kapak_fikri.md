@@ -1,0 +1,14 @@
+# Kapak fikri · MSI ŞAMPİYONU HLE ELENEBİLİR (30 Ekim 21:30)
+
+Son 6 kapak (Lee Sin/Nunu ikiye bölünmüş ÖNCE–NERF, TFT ve 26.22 altın plaketli fantastik çerçeve, 29 Eki karanlık boş arena + iki koltuk, 29 Eki konfetili arena + altın biletler) ya karanlık sahne ya altın-fantastik kalabalık. Bu kapak bilerek başka yön: **açık renkli, sade "grafik tasarım afişi", tek nesne metaforu: kum saati.**
+
+- Nesne metaforu: kocaman cam bir kum saati, içindeki kum HLE turuncusu; üst haznede küçük altın bir kupa (gerçek MSI kupası değil, genel bir kupa), kum neredeyse bitmek üzere → "zaman daralıyor, şampiyon düşebilir".
+- Maskot kum saatinin yanında, eliyle cama dayanmış, endişeli/şaşırmış bakıyor (sc_sasirma pozu gibi), küçük ve köşede değil, sahnenin ikinci öğesi.
+- Renk: açık buz mavisi–beyaz degrade fon, ince geometrik çizgiler; vurgu sadece turuncu (kum) ve lacivert (yazı). Altın plaket, konfeti, sahne ışığı, karanlık arena YOK.
+- Tipografi: sade, kalın geometrik sans (Montserrat ExtraBold gibi), düz lacivert; parlama/neon/fırça yok. Üst %40'ta: küçük satır "MSI ŞAMPİYONU", altında kocaman "ELENEBİLİR", en altta küçük "HLE – G2 · WORLDS 2026". Alt %20 boş.
+- Kontrol: yazılar harf harf zoom; maskotun ayakkabısında/kıyafetinde marka işareti olmamalı (Nike sorunu); takım logosu ÇİZDİRME (uydurma logo riski) — takım adı sadece yazıyla.
+
+## ChatGPT'ye tek paragraf prompt
+Vertical 9:16 YouTube Shorts cover, clean modern graphic-design poster style with soft 3D render, bright and airy: a pale ice-blue to white gradient background with a few thin geometric navy lines, no stage lights, no confetti, no dark arena. Center-right, a large elegant glass hourglass with a thin dark-navy frame; the sand inside is a vivid orange (#F3741B), the top chamber is almost empty and holds a small generic golden trophy that is sinking with the last grains of sand, so time is clearly running out. Standing next to the hourglass on the left, leaning one hand on the glass and looking at it with a shocked, worried expression, is our character exactly as in the reference images: hooded figure with a red mask with a black spiderweb pattern on the forehead, white sharp-toothed grin, black leather jacket with red details, cartoon-3D style, no weapons, no brand logos anywhere on shoes or clothes. Text only in the top 40%, flat dark-navy (#0B1F3A) bold geometric sans-serif (like Montserrat ExtraBold), no glow, no neon, no brush strokes, no ornaments: first a small line "MSI ŞAMPİYONU", under it a very large word "ELENEBİLİR", under that a small line "HLE – G2 · WORLDS 2026"; spell every Turkish letter exactly (Ş, İ). Keep the bottom 20% of the image empty background. No team logos, no Riot logos, no real trophy designs.
+
+Referanslar: `Kanal/varliklar/maskot/ref/` (ref_yuz, ref_boy) + `maskot/teslim/sc_sasirma.png`.

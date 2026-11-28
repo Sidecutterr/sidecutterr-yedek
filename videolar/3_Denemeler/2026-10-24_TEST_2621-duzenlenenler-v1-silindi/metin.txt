@@ -1,0 +1,16 @@
+# Short · 26.21 düzenlenen şampiyonlar · kaynak: Kanal/yama_26.21.md (Riot resmî yama notu, tr-tr + en-us ara yama), bütün değişiklikler
+# Her satır bir sahne ipucu. Test: Piper --hiz 1.15, 480p. Yetenekler açık söylenir: "Q yeteneği", "pasifi", R için "ultisi".
+===1
+Arkadaşlar, yirmi altı yirmi bir yamasında beş şampiyon düzenlendi, hızlıca bakalım.
+Önce Varus. Güç W yeteneğinden Q yeteneğine kaydırılmış; Q yeteneği Deşen Ok daha çok vuruyor, yoğunlaştırınca da daha fazla güçleniyor.
+W yeteneği Maraz Sadağı'nın isabet hasarı, yük hasarı ve eksik can hasarı düştü, bekleme azaltması da biraz kısıldı.
+Ama yeni Deşen Ok bir hatayla geldi, arkadaki hedeflere de tam hasar vuruyordu.
+İki gün sonra ara yamayla düzeltildi, Q yeteneğinin asgari hasarı ve pasifi de güçlendi.
+Locke'ta mana tarafı kısılmış, W yeteneğinin mana bedeli arttı, erken seviyede depoladığı gri can da azaldı.
+Karşılığında W yeteneğinin depoladığı can ve E yeteneğinin hasarı arttı, Q yeteneğinin yük iadesi de yeniden ayarlandı.
+Wukong ormanda biraz zayıfladı, pasifindeki zırh azaldı.
+Buna karşılık can yenilenmesi arttı, koridorda daha rahat.
+Taric'te sayılar aynı ama Q, E ve R yetenekleri artık hedef alınamayan dostuna boşa gitmiyor, E yeteneğinin açıklaması da güncellendi.
+Twisted Fate'in ultisi de artık hedef alınamayan rakipleri gösteriyor.
+Sizin oynadığınız şampiyon bu listede mi? Değişikliği nasıl buldunuz, yorumlara yazın.
+Takip etmeyi unutmayın!

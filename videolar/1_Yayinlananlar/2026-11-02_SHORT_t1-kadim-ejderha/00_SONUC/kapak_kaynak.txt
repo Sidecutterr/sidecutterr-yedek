@@ -1,0 +1,30 @@
+﻿YENİ KAPAK (kapak 3): 2026-11-03 01:30 TR. Çalışma klasörü: calisma/kapak3/ (birlestir.py, k3_a.png). Kapak 2 (Wikimedia Faker fotosu) reddedildi: kalitesiz; Riot/LoL Esports'un kendi HD fotoğrafları, iki takımdan oyuncular istendi.
+Fikir: "Kazanan ve kaybeden, arada Kadim Ejderha" - üstte eğik panelde DK sahnede kollarını kaldırıyor (KAZANDI rozeti), ortada panellerin arasında kükreyen Kadim Ejderha, altta eğik panelde T1 (Oner, Peyz, Faker sırtları) sahneden çıkıyor (KAYBETTİ rozeti); en altta skor şeridi T1 0-1 DK WORLDS 2026.
+Arka plan sahnesi: ChatGPT (chatgpt.com, Claude in Chrome, tek deneme), sahne1.png 1024x1536; yazı/logo/insan yok (zoom ile kontrol: z_orta.jpg). Prompt: Kadim Ejderha önden, kanatlar yatay, kozmik mor-camgöbeği ateş, üst ve alt %30 koyu duman.
+Gerçek fotoğraflar (LoL Esports resmî Flickr, Riot Games; "All rights reserved", Riot'un kendi basın/etkinlik fotoğrafları; açıklamaya atıf YAZILMAZ - kullanıcı kararı 3 Kas):
+- 55610261251 "Dplus Kia react onstage", Worlds 2026 Swiss Stage Day 2, 24 Ekim 2026 Allen TX (Photo by Colin Young-Wolff/Riot Games) - https://www.flickr.com/photos/lolesports/55610261251/
+- 55610283874 "T1 walk off stage", aynı gün (aynı maç günü) - https://www.flickr.com/photos/lolesports/55610283874/
+Yapılan: kırpma, kontrast 1.08, T1 renk doygunluğu 0.55 (kaybeden soğuk), kenar karartma, eğik çerçeve. Yüzler değiştirilmedi, yapay zekâya verilmedi.
+Yerel birleştirme (Pillow): Montserrat Black başlık beyaz "40 DAKİKA ÖNDEYDİ" + kırmızı "18 SANİYEDE BİTTİ"; logolar kapak/logo_png (t1, dk beyaz). Kontrol: z_baslik.png (İ noktaları ayrı), z_dk.png, z_t1.png, z_serit.png.
+Çıktı: public/kapak.png, 00_SONUC/kapak.jpg; video ilk kareler render.py --aralik 0-10 ile yenilendi.
+
+ESKİ KAPAK 2 (REDDEDİLDİ 3 Kas) bilgisi aşağıda:ESKİ KAPAK (2026-11-02 22:10, calisma/kapak/k1_logolu.png): REDDEDİLDİ (kullanıcı 3 Kas gecesi) - sebep: "ejderha ateş püskürtüyor, 4-5 silüet: basit, bomboş"; LoL'e ve konunun takım/oyuncularına bağlı, görkemli, merak uyandıran görsel isteniyor; takım logoları kalsın.
+
+YENİ KAPAK (kapak 2): 2026-11-02 23:15 TR. Çalışma klasörü: calisma/kapak2/ (seçilen: secilen_kapak.png = d1.png; yedek fikir d2_alternatif.png).
+Arka plan sahnesi: ChatGPT (Codex CLI 0.166, gpt-6-astra, built-in image_gen, --sandbox read-only --skip-git-repo-check), prompt ortak.txt + p1.txt (tam_p1.txt), log k1.log, çıktı k1.png (941x1672). Referans olarak Riot Data Dragon splash'ları verildi (sadece şampiyonlar tanınsın diye): ref/JarvanIV_0.jpg, ref/Kalista_0.jpg, ref/Anivia_0.jpg (https://ddragon.leagueoflegends.com/cdn/img/champion/splash/<Ad>_0.jpg, Riot "Legal Jibber Jabber" fan içeriği politikası). Sahnede yazı/logo/gerçek kişi YOK (ChatGPT'ye gerçek kişi ve logo çizdirilmedi).
+k2.png (p2.txt: Jarvan IV kayada sancak dikiyor, Kalista yanında) ikinci seçenek olarak üretildi, seçilmedi (Kalista küçük kaldı, k1 daha hareketli ve kontrastlı).
+
+Fikir: "Önde olan takım bir anda yıkıldı" - Sihirdar Vadisi'nde gece, ortada dev Kadim Ejderha; solda (T1 tarafı, kızıl duman) Faker'ın şampiyonu Anivia buz parçalarına ayrılıyor, sağda (DK tarafı) Kadim Ejderha'nın camgöbeği-mor gücüyle Lucid'in Jarvan IV'ü ve Smash'in Kalista'sı saldırıyor. Solda altın kenarlı yayın panelinde GERÇEK Faker fotoğrafı. LoL splash-art tarzı, gece laciverti + camgöbeği/mor, T1 tarafında kırmızı.
+
+Gerçek fotoğraf (tek):
+- "Faker, 2023 Worlds winning team interview.jpg" - Yazar: fomos esports (YouTube kanalı, kaynak video https://www.youtube.com/watch?v=3MvLEYrFYK0 , 35:20). Lisans: CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/). Commons lisans incelemesi YAPILMIŞ (inceleyen 0x0a, 8 Mart 2024). URL: https://commons.wikimedia.org/wiki/File:Faker,_2023_Worlds_winning_team_interview.jpg
+  Yapılan değişiklikler (CC BY gereği belirtilir): kırpıldı (üstteki "Worlds 23" yazısı ve sağdaki duvar yazısı dışarıda), renk tonu/kontrast ayarı, kenar karartma, alt kısma koyu kırmızı geçiş, eğik çerçeve. Yüz değiştirilmedi, yapay zekâya verilmedi.
+  Atıf satırı (açıklamaya eklenebilir): Faker fotoğrafı: fomos esports, CC BY 3.0, Wikimedia Commons.
+- Bakılan ama kullanılmayan: "Faker 2025 Worlds Final Post-Game.jpg" (CC BY 3.0 yazıyor ama Commons lisans incelemesi yok ve tarih/lisans sürümü uyuşmuyor -> belirsiz, kullanılmadı); "T1 Faker ... 2026 Interview.png" (kaynak Marie Claire, CC BY 4.0 iddiası şüpheli -> kullanılmadı). Lucid ve Smash için Commons'ta fotoğraf YOK -> bu iki oyuncu şampiyonlarıyla (Jarvan IV, Kalista) + isim yazısıyla temsil edildi.
+
+Yerel birleştirme (Pillow, calisma/kapak2/birlestir.py + c1.json): 941x1672 -> 1080x1920; üstte koyu geçiş; başlık Montserrat Black (Google Fonts, OFL): beyaz "40 DAKİKA ÖNDEYDİ" + kırmızı "18 SANİYEDE BİTTİ" (parlama/neon/fırça yok, sadece hafif gölge); altında yayın tarzı şerit: gerçek T1 logosu (public/logo/t1.svg -> kapak/logo_png/t1_kirp.png) · beyaz "0-1" + altın "WORLDS 2026" · gerçek DK logosu (dk.svg -> dk_kirp.png, koyu zeminde okunsun diye tek renk beyaza çevrildi, şekli değişmedi). Sıra: T1 solda (kaybeden, Faker tarafı), DK sağda. İsim yazıları: FAKER / T1 · ANIVIA (panelde), SMASH / DK · KALISTA (sağ üst), LUCID / DK · JARVAN IV (sağ alt).
+Doğruluk: DK 1-0 T1, Worlds 2026 İsviçre 2. tur; T1 maçın neredeyse tamamında önde (en fazla +4.727, 40. dk ~+2.000), Kadim Ejderha savaşında 18 sn'de ace (gol.gg 83652, notlar/kaynaklar.md). Şampiyonlar metin.txt ile aynı.
+Kontrol: başlık harf harf zoom (z_baslik.png): DAKİKA 1, ÖNDEYDİ 1, SANİYEDE 1, BİTTİ 2 İ noktası ayrı ve net; Ö iki noktalı; kırmızı satırın noktaları beyaz satıra değmiyor. Logolar şekil şekil bozulmadan. Sahnede uydurma logo / yazı / marka işareti yok (z_orta.jpg, z_alt.jpg); fotoğraftaki mikrofon üstünde gerçek Worlds işareti var (fotoğrafın kendisi). Alt %20 sadece nehir suyu, kaya ve sis. Oyun kimliği: Kadim Ejderha + Anivia/Jarvan IV/Kalista + Sihirdar Vadisi nehri + gerçek takım logoları.
+Çıktılar: public/kapak.png (1080x1920), 00_SONUC/kapak.jpg (~500 KB). NOT: 00_SONUC/video.mp4 eski kapakla render edilmişti; ilk ~0,13 sn'deki kapak için yeniden render gerekir.
+Codex çağrısı: 2 (k1, k2; paralel). Kota sorunu yok.
+

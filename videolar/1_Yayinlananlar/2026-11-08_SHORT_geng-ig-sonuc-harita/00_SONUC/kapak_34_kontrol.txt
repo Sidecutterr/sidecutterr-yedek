@@ -1,0 +1,8 @@
+KAPAK 3:4 KONTROLÜ — 2026-11-08
+Kırpım: 00_SONUC/kapak.jpg, y 240–1680 (1080x1440) -> calisma/kapak_34.jpg. Dosya Read ile açılıp bakıldı (calisma/kapak/z_yazi.jpg ile harf harf).
+Yazılar 9:16'da y ≈276–1652 arasında (kural 260–1660).
+3:4 kırpımda görünenler, hepsi tam ve okunuyor:
+- CANYON (altın) / EJDERİ (İ noktalı) / ÇALDI (Ç çengeli görünüyor, I noktasız, kırmızı bant).
+- Skor plakası: gerçek Gen.G logosu · 3-0 · gerçek IG logosu, IG'de tam kırmızı X (iki çapraz).
+- IG FİNALİ KAÇIRDI (altın; İ noktalı, Ç, I noktasız).
+Uydurma yazı/logo yok; Wukong splash ve harita Riot Data Dragon. Kesilen: sadece üst ve altta harita, yazı yok.

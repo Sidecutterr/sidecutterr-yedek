@@ -1,0 +1,49 @@
+{
+ "zaman": "2026-11-15T19:52:55",
+ "tur": "final_oncesi",
+ "kaynak_mtime": 1794761349.836793,
+ "sayfalar": [
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-15_SHORT_tcl-neden-worlds-yok\\calisma\\kontrol_sahne_1.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-15_SHORT_tcl-neden-worlds-yok\\calisma\\kontrol_sahne_2.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-15_SHORT_tcl-neden-worlds-yok\\calisma\\kontrol_sahne_3.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-15_SHORT_tcl-neden-worlds-yok\\calisma\\kontrol_sahne_4.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-15_SHORT_tcl-neden-worlds-yok\\calisma\\kontrol_gecis_1.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-15_SHORT_tcl-neden-worlds-yok\\calisma\\kontrol_gecis_2.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-15_SHORT_tcl-neden-worlds-yok\\calisma\\kontrol_gecis_3.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-15_SHORT_tcl-neden-worlds-yok\\calisma\\kontrol_gecis_4.jpg"
+ ],
+ "kural_sayisi": 28,
+ "cignenen": 1,
+ "bulgular": [
+  {
+   "kare": "tüm video",
+   "sorun": "Şüpheli, düşük öncelik: espor yayın paketinde sayılan maskot (sahneye göre poz, kelimeye tepki) bu videoda hiç yok. Dosya/pano tasarımı bilinçli olabilir (K-301 her videoda yeniden tasarım).",
+   "kural": "kurgu_lol.md espor yayın paketi: maskot sahneye göre poz değiştirir",
+   "oneri": "Bilinçliyse geç; değilse kapanışta ya da 'ŞÜPHELİLER' sahnesinde yazıya binmeyen bir maskot pozu eklenebilir.",
+   "no": 1,
+   "durum": "kabul",
+   "kullanici": "kanal.json shorts.maskot false; pano tasarımı bilinçli (uzun videoyla aynı dil)",
+   "guncelleme": "2026-11-15T19:52:55"
+  },
+  {
+   "kare": "tüm video (maskot yok)",
+   "sorun": "Kural çiğnenmiş: Maskot sahneye göre poz değiştirir, yazıya binmez",
+   "kural": "Maskot sahneye göre poz değiştirir, yazıya binmez",
+   "no": 2,
+   "durum": "kabul",
+   "kullanici": "kanal.json shorts.maskot false; pano tasarımı bilinçli (uzun videoyla aynı dil)",
+   "guncelleme": "2026-11-15T19:52:55"
+  }
+ ],
+ "ajan_cevabi": "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-15_SHORT_tcl-neden-worlds-yok\\calisma\\goz_kontrol_ajan.json",
+ "final_tur": {
+  "zaman": "2026-11-15T19:52:55",
+  "parmak": {
+   "metin": "83b5907f3a586a7c",
+   "ses": "1aafc0ee4d102652",
+   "kapak": "1f75252dfd80b2d3"
+  },
+  "kaynak_mtime": 1794761349.836793,
+  "kucuk_turlar": []
+ }
+}

@@ -1,0 +1,364 @@
+{
+ "total": 27.12,
+ "lines": [
+  {
+   "part": 1,
+   "text": "Worlds 2026'n\u0131n \u015fampiyonu belli oldu: BLG.",
+   "start": 0.46,
+   "end": 3.33,
+   "words": [
+    {
+     "text": "Worlds",
+     "start": 0.46,
+     "end": 0.76
+    },
+    {
+     "text": "2026'n\u0131n",
+     "start": 0.92,
+     "end": 1.22
+    },
+    {
+     "text": "\u015fampiyonu",
+     "start": 1.38,
+     "end": 1.68
+    },
+    {
+     "text": "belli",
+     "start": 1.84,
+     "end": 2.06
+    },
+    {
+     "text": "oldu:",
+     "start": 2.06,
+     "end": 2.42
+    },
+    {
+     "text": "BLG.",
+     "start": 3.03,
+     "end": 3.33
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Finalde Gen.G'yi \u00fc\u00e7 bir yendiler, MVP de Knight oldu.",
+   "start": 3.64,
+   "end": 7.02,
+   "words": [
+    {
+     "text": "Finalde",
+     "start": 3.64,
+     "end": 4.1
+    },
+    {
+     "text": "Gen.G'yi",
+     "start": 4.35,
+     "end": 4.65
+    },
+    {
+     "text": "\u00fc\u00e7",
+     "start": 4.6,
+     "end": 4.9
+    },
+    {
+     "text": "bir",
+     "start": 4.85,
+     "end": 5.1
+    },
+    {
+     "text": "yendiler,",
+     "start": 5.1,
+     "end": 5.56
+    },
+    {
+     "text": "MVP",
+     "start": 5.86,
+     "end": 6.16
+    },
+    {
+     "text": "de",
+     "start": 6.16,
+     "end": 6.46
+    },
+    {
+     "text": "Knight",
+     "start": 6.46,
+     "end": 6.76
+    },
+    {
+     "text": "oldu.",
+     "start": 6.76,
+     "end": 7.02
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Ama bu finalde de bir \u015fey eksikti.",
+   "start": 7.52,
+   "end": 9.4,
+   "words": [
+    {
+     "text": "Ama",
+     "start": 7.52,
+     "end": 7.72
+    },
+    {
+     "text": "bu",
+     "start": 7.72,
+     "end": 8.1
+    },
+    {
+     "text": "finalde",
+     "start": 8.31,
+     "end": 8.52
+    },
+    {
+     "text": "de",
+     "start": 8.52,
+     "end": 8.64
+    },
+    {
+     "text": "bir",
+     "start": 8.64,
+     "end": 8.76
+    },
+    {
+     "text": "\u015fey",
+     "start": 8.76,
+     "end": 8.9
+    },
+    {
+     "text": "eksikti.",
+     "start": 8.9,
+     "end": 9.4
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Sahnede yine bir T\u00fcrk tak\u0131m\u0131 yoktu.",
+   "start": 9.85,
+   "end": 11.64,
+   "words": [
+    {
+     "text": "Sahnede",
+     "start": 9.85,
+     "end": 10.15
+    },
+    {
+     "text": "yine",
+     "start": 10.3,
+     "end": 10.54
+    },
+    {
+     "text": "bir",
+     "start": 10.54,
+     "end": 10.74
+    },
+    {
+     "text": "T\u00fcrk",
+     "start": 10.74,
+     "end": 10.88
+    },
+    {
+     "text": "tak\u0131m\u0131",
+     "start": 10.88,
+     "end": 11.22
+    },
+    {
+     "text": "yoktu.",
+     "start": 11.22,
+     "end": 11.64
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Oysa 2017'den 2022'ye kadar her y\u0131l bir T\u00fcrk tak\u0131m\u0131 Worlds'teydi.",
+   "start": 11.98,
+   "end": 16.76,
+   "words": [
+    {
+     "text": "Oysa",
+     "start": 11.98,
+     "end": 12.32
+    },
+    {
+     "text": "2017'den",
+     "start": 12.44,
+     "end": 13.28
+    },
+    {
+     "text": "2022'ye",
+     "start": 13.77,
+     "end": 14.07
+    },
+    {
+     "text": "kadar",
+     "start": 14.26,
+     "end": 14.48
+    },
+    {
+     "text": "her",
+     "start": 14.48,
+     "end": 14.92
+    },
+    {
+     "text": "y\u0131l",
+     "start": 14.92,
+     "end": 15.18
+    },
+    {
+     "text": "bir",
+     "start": 15.18,
+     "end": 15.36
+    },
+    {
+     "text": "T\u00fcrk",
+     "start": 15.36,
+     "end": 15.58
+    },
+    {
+     "text": "tak\u0131m\u0131",
+     "start": 15.58,
+     "end": 15.96
+    },
+    {
+     "text": "Worlds'teydi.",
+     "start": 16.46,
+     "end": 16.76
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Peki 2023'ten beri ne de\u011fi\u015fti?",
+   "start": 16.96,
+   "end": 19.18,
+   "words": [
+    {
+     "text": "Peki",
+     "start": 16.96,
+     "end": 17.12
+    },
+    {
+     "text": "2023'ten",
+     "start": 17.5,
+     "end": 18.34
+    },
+    {
+     "text": "beri",
+     "start": 18.34,
+     "end": 18.58
+    },
+    {
+     "text": "ne",
+     "start": 18.58,
+     "end": 18.72
+    },
+    {
+     "text": "de\u011fi\u015fti?",
+     "start": 18.72,
+     "end": 19.18
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Kontenjan, para, izleyici ve g\u00f6\u00e7: d\u00f6rt \u015f\u00fcpheliyi tek tek sorgulad\u0131k.",
+   "start": 19.5,
+   "end": 24.24,
+   "words": [
+    {
+     "text": "Kontenjan,",
+     "start": 19.5,
+     "end": 20.1
+    },
+    {
+     "text": "para,",
+     "start": 20.4,
+     "end": 20.64
+    },
+    {
+     "text": "izleyici",
+     "start": 20.98,
+     "end": 21.5
+    },
+    {
+     "text": "ve",
+     "start": 21.5,
+     "end": 21.68
+    },
+    {
+     "text": "g\u00f6\u00e7:",
+     "start": 21.68,
+     "end": 22.1
+    },
+    {
+     "text": "d\u00f6rt",
+     "start": 22.453,
+     "end": 22.753
+    },
+    {
+     "text": "\u015f\u00fcpheliyi",
+     "start": 22.807,
+     "end": 23.107
+    },
+    {
+     "text": "tek",
+     "start": 23.16,
+     "end": 23.36
+    },
+    {
+     "text": "tek",
+     "start": 23.36,
+     "end": 23.6
+    },
+    {
+     "text": "sorgulad\u0131k.",
+     "start": 23.6,
+     "end": 24.24
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Tamam\u0131 YouTube kanal\u0131mda, takip etmeyi unutma!",
+   "start": 24.46,
+   "end": 26.9,
+   "words": [
+    {
+     "text": "Tamam\u0131",
+     "start": 24.46,
+     "end": 24.92
+    },
+    {
+     "text": "YouTube",
+     "start": 24.92,
+     "end": 25.14
+    },
+    {
+     "text": "kanal\u0131mda,",
+     "start": 25.14,
+     "end": 25.72
+    },
+    {
+     "text": "takip",
+     "start": 25.98,
+     "end": 26.28
+    },
+    {
+     "text": "etmeyi",
+     "start": 26.28,
+     "end": 26.58
+    },
+    {
+     "text": "unutma!",
+     "start": 26.58,
+     "end": 26.9
+    }
+   ]
+  }
+ ]
+}

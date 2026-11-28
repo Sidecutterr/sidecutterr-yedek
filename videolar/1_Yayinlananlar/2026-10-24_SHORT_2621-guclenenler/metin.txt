@@ -1,0 +1,18 @@
+# Short · 26.21 güçlenen şampiyonlar · kaynak: Kanal/yama_26.21.md (Riot resmî yama notu, tr-tr), bütün değişiklikler
+# Satır 0 giriş, sonra şampiyon başına bir satır (src/Kisa.tsx CHAMPS sırası), sonra soru ve takip. Test: Piper --hiz 1.15, 480p.
+# Yetenekler açık söylenir: "Q yeteneği", "pasifi", R için "ultisi".
+===1
+Arkadaşlar, yirmi altı yirmi bir yamasında on bir şampiyon güçlendi, hızlıca bakalım.
+Darius'un Q yeteneği Biçen Balta son seviyede artık dört saniyede bir geliyor.
+Sion'un canı arttı, ultisi ilk saniyelerde daha sert vuruyor, ultisinin açıklaması da düzeltildi.
+Nunu'nun ultisi Mutlak Sıfır son seviyede bin dört yüz elliye kadar vuruyor.
+Miss Fortune'un E yeteneği Kurşun Yağmuru ve ultisinin kritik hasarı güçlendi.
+Ryze'ın Q yeteneği daha çok hız veriyor, Akı hasarı ilk seviyede düştü ama son seviyede arttı, W yeteneği de daha çok vuruyor.
+Azir'in mana büyümesi kırktan elliye çıktı.
+Orianna'nın Q ve W yeteneklerinin hasar oranları biraz yükseldi.
+Taliyah'ın E yeteneği Toprak Bozumu ve patlama hasarı güçlendi, canavarlara da çok daha fazla vuruyor.
+Xin Zhao'nun Q yeteneği daha çok vuruyor, E yeteneğinin saldırı hızı ölçeklemesi de güçlendi.
+Vel'Koz'un pasifi daha çok hasar veriyor.
+Zyra'nın W yeteneğinde tohumlar daha hızlı doluyor.
+Sizin oynadığınız şampiyon bu listede mi? Değişikliği nasıl buldunuz, yorumlara yazın.
+Takip etmeyi unutmayın!

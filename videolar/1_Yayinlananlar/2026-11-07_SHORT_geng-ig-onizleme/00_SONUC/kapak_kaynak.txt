@@ -1,0 +1,9 @@
+KAPAK: 2026-11-07 ~14:36 TR, chatgpt.com (Terra, tek deneme, referans yok).
+Fikir: "Eski şampiyonlar geri dönüyor": sepya, eski tablo gibi solmuş iki şampiyon (Riven, LeBlanc) harap salonda merdiven çıkıyor; yolun tepesinde tek canlı renkli şey, siyah-altın dev muhafız (Gen.G renkleri), arkasında ışıkta Summoner's Cup. Kim kazanır yazmıyor, sadece karşılaşma. Şampiyonlar sembolik, TheShy/Rookie'nin oynadığı bir şampiyon iddiası yok.
+Başlık (Pillow, Palatino Linotype Bold dikey %136, taş yazıt havası; altın geçiş + beyaz): "2018 ŞAMPİYONLARI" / "GEN.G KARŞISINDA". Altında parşömen levha: gerçek IG logosu · THESHY + ROOKIE · YARI FİNAL · 8 KASIM 01:00 · gerçek Gen.G logosu.
+Doğruluk: 2018 şampiyonluğu, maç saati TR 8 Kasım 01:00: metin.txt + notlar/kaynaklar.md.
+Oyuncu fotoğrafı yok: TheShy/Rookie'nin kaliteli fotoğrafı yerelde yok, Flickr indirme izni kullanıcıda bekliyor; ad levhada yazılı. Gerçek yüz yapay zekâya çizdirilmedi.
+Logolar: Kanal/varliklar/takim_logolari ig.png, geng.svg'den kırpılmış PNG'ler (calisma/kapak/logo_png).
+Kontrol: yazılar y 1090-1628; 3:4 kırpımda (y 240-1680) hepsi okunuyor; harf harf zoom yapıldı; sahnede uydurma yazı/logo yok.
+Çıktı: calisma/kapak/k1.png -> 00_SONUC/kapak.jpg, public/img/kapak.jpg (ilk 4 kare, src/Short.tsx HAS_COVER=true).
+Prompt: _sistem/arastirma/codex_chrome/kapak_gengig.txt

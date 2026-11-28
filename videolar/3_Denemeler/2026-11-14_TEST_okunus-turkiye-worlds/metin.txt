@@ -1,0 +1,30 @@
+# Okunuş testi: Türkiye–Worlds uzun videosu. Her satırda önce yazıldığı gibi (A), sonra önerilen okunuş (B).
+===1
+Bir. A: BrokenBlade. B: Brokın Bleyd.
+İki. A: Rhilech. B: Rilek.
+Üç. A: Fleshy'yi dinleyelim. B: Fleşiyi dinleyelim.
+Dört. A: Parus ve Serin.
+Beş. A: Closer'ın sözü. B: Klozırın sözü.
+Altı. A: Aetinoth. B: Eytinot.
+Yedi. A: SuperMassive. B: Süpırmesiv.
+Sekiz. A: Royal Youth. B: Royıl Yut.
+Dokuz. A: İstanbul Wildcats. B: İstanbul Vayldkets.
+On. A: Dark Passage. B: Dark Pesıç.
+On bir. A: MAD Lions. B: Med Layıns.
+On iki. A: Movistar KOI. B: Movistar Koy.
+On üç. A: Karmine Corp.
+On dört. A: TCL'de. B: Ti Si Elde.
+On beş. A: LEC'de. B: El İ Side.
+On altı. A: EMEA Masters. B: İmiya Mastırs.
+On yedi. A: MVK Esports. B: Em Vi Key İspors.
+On sekiz. A: Team Secret Whales. B: Tim Sikrit Veyls.
+On dokuz. A: Vitality'nin. B: Vaytalitinin.
+Yirmi. A: NAVI'de. B: Navide.
+Yirmi bir. A: BoostGate. B: Bustgeyt.
+Yirmi iki. A: ULF Esports. B: Ulf İspors.
+Yirmi üç. A: MISA Esports. B: Misa İspors.
+Yirmi dört. A: Esports Nations Cup. B: İspors Neyşıns Kap.
+Yirmi beş. A: LCP'nin. B: El Si Pinin.
+Yirmi altı. A: Worlds'teydi. B: Vörldsteydi.
+Yirmi yedi. A: Riot'un kararı. B: Rayotun kararı.
+Yirmi sekiz. A: G2'nin üst koridoru.

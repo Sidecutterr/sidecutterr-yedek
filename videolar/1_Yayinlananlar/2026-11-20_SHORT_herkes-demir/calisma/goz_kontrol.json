@@ -1,0 +1,143 @@
+{
+ "zaman": "2026-11-19T18:14:41",
+ "tur": "final_oncesi",
+ "kaynak_mtime": 1795101323.7235825,
+ "sayfalar": [
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-20_SHORT_herkes-demir\\calisma\\kontrol_sahne_1.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-20_SHORT_herkes-demir\\calisma\\kontrol_sahne_2.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-20_SHORT_herkes-demir\\calisma\\kontrol_sahne_3.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-20_SHORT_herkes-demir\\calisma\\kontrol_sahne_4.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-20_SHORT_herkes-demir\\calisma\\kontrol_gecis_1.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-20_SHORT_herkes-demir\\calisma\\kontrol_gecis_2.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-20_SHORT_herkes-demir\\calisma\\kontrol_gecis_3.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-20_SHORT_herkes-demir\\calisma\\kontrol_gecis_4.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-20_SHORT_herkes-demir\\calisma\\kontrol_gecis_5.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-20_SHORT_herkes-demir\\calisma\\kontrol_kucuk_1.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-20_SHORT_herkes-demir\\calisma\\kontrol_kucuk_2.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-20_SHORT_herkes-demir\\calisma\\kontrol_kucuk_3.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-20_SHORT_herkes-demir\\calisma\\kontrol_kucuk_4.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-20_SHORT_herkes-demir\\calisma\\kontrol_kucuk_5.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-20_SHORT_herkes-demir\\calisma\\kontrol_kucuk_6.jpg"
+ ],
+ "kural_sayisi": 27,
+ "cignenen": 2,
+ "bulgular": [
+  {
+   "kare": "0:07.6 k228 (geçiş 3, k225-k232)",
+   "sorun": "Geçişte ~0,25 sn neredeyse boş, iki splash üst üste soluk ekran; 'Ama' okunurken yazı yok, AMA 7,77'de geliyor",
+   "kural": "G4/G19 boş kare (K-307 sınırı 0,1 sn'yi aşıyor olabilir)",
+   "oneri": "Yeni sahnenin 'AMA' kelimesi geçiş biter bitmez (kelime 7,60) tam opak gelsin ya da çapraz geçişi kısalt; sınır içindeyse K-307 kabul + teslim notunda ⚠️",
+   "no": 1,
+   "durum": "duzeltildi",
+   "kanit": "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-20_SHORT_herkes-demir\\calisma\\k_0228.jpg",
+   "guncelleme": "2026-11-19T18:17:27"
+  },
+  {
+   "kare": "0:17.27 k518 (geçiş 5)",
+   "sorun": "Boş, iki splash karışık kare; 'Peki' 17,25'te başlıyor, PEKİ? 17,43'te çıkıyor (~0,15 sn soluk)",
+   "kural": "G4 / K-307",
+   "oneri": "PEKİ? girişini kelime başına (17,25) çek ya da geçişi kısalt; değilse K-307 kabul",
+   "no": 2,
+   "durum": "duzeltildi",
+   "kanit": "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-20_SHORT_herkes-demir\\calisma\\k_0520.jpg",
+   "guncelleme": "2026-11-19T18:17:41"
+  },
+  {
+   "kare": "0:11.47 k344 (geçiş 4 +0,07)",
+   "sorun": "'YANİ' başlığı, sönmekte olan AMA PANİK YOK ve ROZET kartının üstüne biniyor (iki yazı üst üste)",
+   "kural": "G3 (kısa ise K-307)",
+   "oneri": "YANİ eski sahne tamamen sönünce girsin; ≤0,1 sn ise K-307 kabul",
+   "no": 3,
+   "durum": "kabul",
+   "kullanici": "K-307: geçişte 4-6 karelik çapraz binme, şablon gereği",
+   "guncelleme": "2026-11-19T18:17:42"
+  },
+  {
+   "kare": "0:11.6-11.7 k347-352",
+   "sorun": "Sahne 5 başında ekranda sadece YANİ var, gerisi boş splash; 'Yani'den sonra sessizlik. ROZETİN DEMİR IV kartının ne zaman geldiği bakılan karelerde görünmüyor — 1,5 sn'den uzunsa boş sahne",
+   "kural": "G19 (şüpheli)",
+   "oneri": "11,7–13 sn arası bir kare çekip bak; boşluk uzunsa rozet kartını 'rozetin' kelimesine bağla, YANİ'yi o boşlukta tek bırakma",
+   "no": 4,
+   "durum": "duzeltildi",
+   "kanit": "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-20_SHORT_herkes-demir\\calisma\\k_0350.jpg",
+   "guncelleme": "2026-11-19T18:17:41"
+  },
+  {
+   "kare": "0:20.9-21.0 k627-630 (geçiş 6)",
+   "sorun": "Soru kartları soluyor, HEPSİ hayalet gibi yarı saydam; kısa soluk an",
+   "kural": "K-307",
+   "oneri": "Büyük ihtimal 0,1 sn altı: K-307 kabul, teslim notunda ⚠️",
+   "no": 5,
+   "durum": "kabul",
+   "kullanici": "K-307: 0,1 sn altı soluk geçiş",
+   "guncelleme": "2026-11-19T18:17:42"
+  },
+  {
+   "kare": "0:22.5 / 0:25.0",
+   "sorun": "Uzun video küçük resminin sol altındaki League of Legends logosu çimenin arkasında yarım/okunmaz kalmış",
+   "kural": "kuralda yok (kesik logo)",
+   "oneri": "Küçük resim uzun videonun gerçek kapağıysa dokunma; değilse logoyu öne al ya da kırp",
+   "no": 6,
+   "durum": "duzeltildi",
+   "kanit": "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-20_SHORT_herkes-demir\\calisma\\k_0680.jpg",
+   "guncelleme": "2026-11-19T18:17:42"
+  },
+  {
+   "kare": "0:22.5 → 0:25.0",
+   "sorun": "Art arda iki sahnede aynı küçük resim gösteriliyor, 2. sahne yeni bir şey göstermiyor (metin de 'Hepsini YouTube'daki videoda' + 'Tamamı YouTube kanalımda' tekrarı)",
+   "kural": "kuralda yok (tekrar)",
+   "oneri": "Son sahnede küçük resim yerine kanal/abone vurgusu ya da maskot 'selam' pozu; metin tekrarını kullanıcıya sor",
+   "no": 7,
+   "durum": "kabul",
+   "kullanici": "Bilerek: 7. sahne 'videoda anlattık', 8. sahne 'kanalımda' aynı uzun videoyu gösteriyor (K-309 kapanışı)",
+   "guncelleme": "2026-11-19T18:17:42"
+  },
+  {
+   "kare": "0:11.47 k344 (geçişte YANİ eski yazıların üstünde, kısa)",
+   "sorun": "Kural çiğnenmiş: Görünür yazılar birbirine binmez",
+   "kural": "Görünür yazılar birbirine binmez",
+   "no": 8,
+   "durum": "kabul",
+   "kullanici": "K-307: aynı geçiş binmesi (#3 ile aynı)",
+   "guncelleme": "2026-11-19T18:17:42"
+  },
+  {
+   "kare": "0:07.6 k228, 0:17.27 k518 (kısa soluk geçiş)",
+   "sorun": "Kural çiğnenmiş: Boş/düz kare yok; sahne ana görseli ilk karede",
+   "kural": "Boş/düz kare yok; sahne ana görseli ilk karede",
+   "no": 9,
+   "durum": "duzeltildi",
+   "kanit": "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-20_SHORT_herkes-demir\\calisma\\k_0228.jpg",
+   "guncelleme": "2026-11-19T18:17:42"
+  },
+  {
+   "kare": "0:11.5 k344",
+   "sorun": "Geçiş 4'te yeni YANİ kartı, solan ROZET kartıyla aynı yere oturduğu için YANİ ve ROZET yazıları 1-2 kare üst üste okunuyor (şüpheli, küçük)",
+   "kural": "kuralda yok (geçişte iki sahne yarım yamalak üst üste)",
+   "oneri": "İstenirse eski sahnenin solmasını 2-3 kare hızlandır ya da YANİ'yi eski sahne %50'nin altına inince başlat; takılmazsa bırakılabilir",
+   "no": 10,
+   "durum": "kabul",
+   "tur": "final_kucuk",
+   "kullanici": "K-307: 1-2 karelik geçiş binmesi",
+   "guncelleme": "2026-11-19T18:19:21"
+  }
+ ],
+ "ajan_cevabi": "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-20_SHORT_herkes-demir\\calisma\\goz_kontrol_ajan.json",
+ "final_tur": {
+  "zaman": "2026-11-19T18:14:41",
+  "parmak": {
+   "metin": "d98915ef7368d04c",
+   "ses": "53106ab7a244bc11",
+   "kapak": "9cb35ba7994c4edd"
+  },
+  "kaynak_mtime": 1795101323.7235825,
+  "kucuk_turlar": [
+   {
+    "zaman": "2026-11-19T18:19:15",
+    "araliklar": "210-760",
+    "not": "AMA ve PEKİ? kelimeden 3 kare önce giriyor (boş geçiş kalmadı), sahne 5 kartı Yani ile çerçeve+YANİ, rozetin'de ROZETİN, uzun video kartlarının köşe yuvarlaklığı azaltıldı",
+    "bulgu": 1
+   }
+  ]
+ }
+}

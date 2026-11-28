@@ -1,0 +1,13 @@
+﻿# Kaynaklar — T1–BLG yarı final önizlemesi (doğrulama 2026-11-07)
+- Faker'ın sözü ("Unfortunately for them, BLG will probably regret meeting us in the semifinals"), 6 yıl üst üste yarı final, 3 yıl üst üste kupa: https://sports.khan.co.kr/en/article/202611071134007/
+- T1 3-1 KC; BLG 3-0 DK; T1–BLG yarı final; 2024 finali T1 3-2: https://www.hotspawn.com/league-of-legends/news/t1-karmine-corp-worlds-2026 ; https://www.gosugamers.net/lol/news/79481-t1-defeat-karmine-corp-to-advance-to-worlds-2026-semifinals
+- "T1, Worlds sahnesinde BLG'ye hiç kaybetmedi": https://www.invenglobal.com/articles/28301/oner-if-we-focus-on-the-victory-right-in-front-of-us-the-four-peat-will-follow
+- MSI 2026, 4 Temmuz, Daejeon: BLG 3-2 T1, T1 ilk oyunu aldı, alt tabloya düştü: https://www.invenglobal.com/articles/23439/t1-falls-2-3-to-blg-drops-to-lower-bracket ; https://www.invenglobal.com/articles/23434/why-the-world-goes-wild-for-t1-a-thrilling-game-1-victory-over-blg
+- EWC 2026, 16 Temmuz, Paris, Grup C kazananlar maçı: BLG kazandı: https://www.invenglobal.com/articles/23872/t1-falls-to-blg-again-set-to-face-gam-for-second-place-in-group
+- Hotspawn "MSI'da iki kez, biri T1 sweep" diyor; o sweep MSI 2025 (5 Tem 2025), 2026 değil. Videoda sadece 2026 maçları sayıldı.
+- BLG HLE'yi eledi (5. tur 2-0); HLE MSI 2026 şampiyonu: kasa [[Worlds 2026]], https://www.gosugamers.net/lol/news/79459-blg-avenge-msi-defeat-to-eliminate-hle-in-worlds-2026-swiss-stage
+- Maç 8 Kas 22:00 UTC = TR 9 Kas 01:00: https://www.strafe.com/news/read/worlds-2026-playoffs-bracket-schedule-start-times-and-format/ ; Sports Kyunghyang "9'unda" (KST).
+- "Üst üste dört kupa": T1'in 2023-24-25 üçlüsü rekor; gosugamers "historic fourth straight".
+- Görsel: Faker fotoğrafı LoL Esports resmî Flickr 55614357785 (Riot Games; açıklamaya atıf yazılmaz, kullanıcı 3 Kas). DK logosu Worlds 2026 formasıyla karşılaştırıldı (Flickr 55610668580).
+- Worlds'te T1–BLG ikinci kaynak (2026-11-07): 2023 İsviçre T1 2-0: https://gosugamers.net/lol/news/69840-t1-will-not-be-denied-a-knockout-stage-spot-at-worlds-2023 ; 2024 finali: https://www.sportskeeda.com/esports/t1-vs-bilibili-gaming-league-legends-worlds-2024-grand-final-prediction-livestream-details
+- EWC 2026 kazananlar maçı tek oyun (Bo1; "winners' matches will be best-of-one"): https://esportsworldcup.com/en/news/lol-at-ewc-26-survival-guide

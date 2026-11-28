@@ -1,0 +1,11 @@
+{
+  "platform": "tiktok",
+  "hesap": "sidecutterr",
+  "yontem": "Chrome, TikTok Studio, parça yöntemi (11 parça, SHA-256 eşleşti)",
+  "durum": "planlandi",
+  "yayin": "2026-11-07T23:50:00+03:00",
+  "sha256": "6d3803e95a3baf5cfff6918589f386a1e0df523c97fc319091f3ad8fe9a1a3ca",
+  "aciklama_kaynagi": "00_SONUC/instagram.txt",
+  "dogrulama": "tiktokstudio/content (mavi tarih rozeti: 7 Kas, 23:50 (GMT+3) Istanbul; açıklama aynı, tek kayıt)",
+  "not": "Token testi; kullanıcı silecek"
+}

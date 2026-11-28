@@ -1,0 +1,1 @@
+[0:v]eq=gamma=1.28:contrast=1.06:saturation=1.22:brightness=0.02,unsharp=5:5:0.4[base]

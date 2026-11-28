@@ -1,0 +1,14 @@
+"Bilgisayar parçası almaya giden genç bir oyuncu" konulu, animasyonlu bir SVG sahnesi yap. Bir YouTube videosunda (oyun donanımı neden bu kadar pahalandı) kullanılacak.
+
+- Tek dosya: magaza.svg. JavaScript YOK; animasyon sadece SVG'nin kendi animasyonu (SMIL) ya da SVG içindeki CSS ile.
+- Süre tam 12 saniye, DÖNGÜ YOK: animasyon bir kez oynar ve son karede durur (fill="freeze").
+- Boyut 1920x1080, viewBox="0 0 1920 1080".
+- Karakter (bundan sonraki sahnelerde de aynı olacak, çok net çiz): 18-20 yaşında genç bir oyuncu; koyu lacivert kapüşonlu sweatshirt, boynunda kırmızı kulaklık, kısa siyah saç, açık ten, kot pantolon, beyaz spor ayakkabı. Düz renkli, ince koyu konturlu, sıcak tonlu modern çizgi film tarzı.
+- Hikâye: 0-4 sn karakter soldan bir bilgisayar parçası mağazasına yürüyerek girer (bacak ve kollar gerçekten adım atar). Raflarda kutular, ekran kartı ve RAM kutuları var. 4-7 sn karakter RAM rafının önünde durur, bir RAM kutusunu eline alır, gülümser. 7-9 sn başını raftaki fiyat etiketine çevirir. 9-12 sn şaşırır: gözler büyür, kaşlar kalkar, ağzı açılır, kutuyu tutan eli hafifçe aşağı iner, başının üstünde küçük şaşkınlık çizgileri çıkar.
+- Fiyat etiketi: rafın yanında, ekranda x=1180..1520, y=380..560 arasında DÜZ BEYAZ, İÇİ BOŞ bir etiket kartı çiz (üstünde hiçbir yazı/rakam olmasın; rakamı sonra biz koyacağız). 7. saniyeden sonra etiket hafifçe parlasın ya da büyüsün ki göz oraya gitsin.
+- Mağazada marka adı, logo, okunabilir yazı YOK. Arka plan dolu ve sıcak renkli olsun (boş beyaz zemin yok), ama karakter ve etiket net seçilsin.
+- Hazır görsel ya da dış dosya kullanma, her şey SVG içinde çizilsin.
+
+İş bittiğinde aynı klasöre NOTLAR.md yaz: neler yaptın, neyi yapamadın.
+
+(Ortam notu: Komut çalıştırmana gerek yok ve komut izni yok. Klasördeki dosyaları okuma aracıyla okuyabilirsin; sadece istenen dosyaları yaz.)

@@ -1,0 +1,478 @@
+{
+ "zaman": "2026-11-21T14:48:22",
+ "tur": "on",
+ "kaynak_mtime": 1795261407.478887,
+ "madde_sayisi": 29,
+ "maddeler": [
+  "G6 Türkçe videoda gömülü altyazı yok (altyazıyı bilerek gösteren demo: kaynağa 'qa:altyazi-demo' yorumu)",
+  "M3 Stok kaynak adı (Pixabay/Pexels) anlatımda ve açıklamada yok (siteyi bilerek anlatan video: metin.txt'de '# qa:stok-adi' yorumu, K-271)",
+  "M4 'Tarayıcıda gezinelim' gibi cümle yok",
+  "S3 Özel adlarda kesme işareti okunuş riski",
+  "G15 Sidecutterr: ekranda ve anlatımda kaynak/site adı yok",
+  "Y6 Sidecutterr açıklamasında kaynak yok",
+  "Y7 Instagram açıklamasında hashtag var",
+  "M9 Göreli tarih yok ('birkaç gün önce', 'geçen hafta', 'dün')",
+  "M12 Ölçüler ve rakamlar metinde sayıyla ('2,92 milyon', '48', '2,5 kat'), virgülle (K-289)",
+  "M11 Seste duygu etiketi yok, giriş cümlesi ünlemsiz (kullanıcı 2026-10-28)",
+  "S2 Anlatım sırasında sesli klip yok",
+  "E1 Emsalsiz yapı yok (yayındaki aynı tür videolarda hiç görülmemiş şey)",
+  "D1 Doğrulama: iddia kaynakları ve görsel eşleşmesi (K-316)",
+  "G37 Sahne geçişi önceki satırın son kelimesi bitmeden başlamıyor (K-292, final ses)",
+  "F3 Uzun video en az 2.5 dk",
+  "G1 Fare tıklaması hedefte",
+  "G2 Yazı/görsel kartından taşmıyor, çerçeve dışına çıkmıyor",
+  "G3 Yazılar üst üste binmiyor",
+  "G8 Marka adlarında büyük harf (İ) hatası yok",
+  "G23 Görsel hiçbir yazının/kartın üstüne binmiyor",
+  "G5 Arka plan klibine/görseline karartma yok",
+  "G20 Yorum kartı tek başına sahne değil (data-qa-yorum)",
+  "G22 Model/şirket kartında gerçek logo (data-qa-model)",
+  "G31 Kısa yazı (≤3 kelime) satıra bölünmüyor",
+  "G32 Etiket bir şeklin kenarına binmiyor (ya içinde ya dışında)",
+  "G33 Büyük panel/pencere 1 sn'den uzun boş kalmıyor",
+  "G34 Görsel duvarının (kolaj) kenarında boş şerit yok",
+  "G22b Marka/model adı geçen kartta logo (işaretsiz kartlar da)",
+  "G19 Neredeyse boş ekran yok (sahne başında 2–3 sn bekleme, tek başlık)"
+ ],
+ "hatalar": [],
+ "uyarilar": [
+  "[S3] Kesme işaretli özel adlar (ElevenLabs farklı okuyabilir, okunuşunu dinlet): Amerika'da, Amerika'daki, Baldur's, Crucial'ı, Demon's, Ekim'de, Kart World'ü, Legends'ta, PS5 Slim'in, RAM'e, RAM'i, Ring Amerika'da",
+  "[S2] Sesi açık 2 klip var; anlatımla üst üste binmediğini dinleyerek doğrula."
+ ],
+ "bilgiler": [
+  "[E1] kullanılan varlık türü (src staticFile klasörü/adı) 'cizim': yayındaki 3 videonun hiçbirinde yok → KABUL (kullanıcı: Tamam kanka, bunlar gayet güzel olmuş. Bunları kullanılır yani. (2026-11-20, Astra SVG çizimleri; K-318))",
+  "D1 doğrulama tamam: 123 satır, 24 görsel.",
+  "Sahne sayfaları: 80 kare, 20 sayfa, ~30660 token (eski 320 px özet: 126 kare, ~5613 token)"
+ ],
+ "ozetler": [
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-20_UZUN_oyun-pahaliligi\\calisma\\kontrol_sahne_1.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-20_UZUN_oyun-pahaliligi\\calisma\\kontrol_sahne_2.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-20_UZUN_oyun-pahaliligi\\calisma\\kontrol_sahne_3.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-20_UZUN_oyun-pahaliligi\\calisma\\kontrol_sahne_4.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-20_UZUN_oyun-pahaliligi\\calisma\\kontrol_sahne_5.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-20_UZUN_oyun-pahaliligi\\calisma\\kontrol_sahne_6.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-20_UZUN_oyun-pahaliligi\\calisma\\kontrol_sahne_7.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-20_UZUN_oyun-pahaliligi\\calisma\\kontrol_sahne_8.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-20_UZUN_oyun-pahaliligi\\calisma\\kontrol_sahne_9.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-20_UZUN_oyun-pahaliligi\\calisma\\kontrol_sahne_10.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-20_UZUN_oyun-pahaliligi\\calisma\\kontrol_sahne_11.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-20_UZUN_oyun-pahaliligi\\calisma\\kontrol_sahne_12.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-20_UZUN_oyun-pahaliligi\\calisma\\kontrol_sahne_13.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-20_UZUN_oyun-pahaliligi\\calisma\\kontrol_sahne_14.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-20_UZUN_oyun-pahaliligi\\calisma\\kontrol_sahne_15.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-20_UZUN_oyun-pahaliligi\\calisma\\kontrol_sahne_16.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-20_UZUN_oyun-pahaliligi\\calisma\\kontrol_sahne_17.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-20_UZUN_oyun-pahaliligi\\calisma\\kontrol_sahne_18.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-20_UZUN_oyun-pahaliligi\\calisma\\kontrol_sahne_19.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-20_UZUN_oyun-pahaliligi\\calisma\\kontrol_sahne_20.jpg"
+ ],
+ "sahne_kareleri": [
+  {
+   "kare": 0,
+   "sn": 0.0,
+   "sayfa": "kontrol_sahne_1.jpg"
+  },
+  {
+   "kare": 345,
+   "sn": 11.5,
+   "sayfa": "kontrol_sahne_1.jpg"
+  },
+  {
+   "kare": 645,
+   "sn": 21.5,
+   "sayfa": "kontrol_sahne_1.jpg"
+  },
+  {
+   "kare": 825,
+   "sn": 27.5,
+   "sayfa": "kontrol_sahne_1.jpg"
+  },
+  {
+   "kare": 1140,
+   "sn": 38.0,
+   "sayfa": "kontrol_sahne_2.jpg"
+  },
+  {
+   "kare": 1245,
+   "sn": 41.5,
+   "sayfa": "kontrol_sahne_2.jpg"
+  },
+  {
+   "kare": 1500,
+   "sn": 50.0,
+   "sayfa": "kontrol_sahne_2.jpg"
+  },
+  {
+   "kare": 1755,
+   "sn": 58.5,
+   "sayfa": "kontrol_sahne_2.jpg"
+  },
+  {
+   "kare": 1995,
+   "sn": 66.5,
+   "sayfa": "kontrol_sahne_3.jpg"
+  },
+  {
+   "kare": 2130,
+   "sn": 71.0,
+   "sayfa": "kontrol_sahne_3.jpg"
+  },
+  {
+   "kare": 2340,
+   "sn": 78.0,
+   "sayfa": "kontrol_sahne_3.jpg"
+  },
+  {
+   "kare": 2535,
+   "sn": 84.5,
+   "sayfa": "kontrol_sahne_3.jpg"
+  },
+  {
+   "kare": 2850,
+   "sn": 95.0,
+   "sayfa": "kontrol_sahne_4.jpg"
+  },
+  {
+   "kare": 2970,
+   "sn": 99.0,
+   "sayfa": "kontrol_sahne_4.jpg"
+  },
+  {
+   "kare": 3120,
+   "sn": 104.0,
+   "sayfa": "kontrol_sahne_4.jpg"
+  },
+  {
+   "kare": 3285,
+   "sn": 109.5,
+   "sayfa": "kontrol_sahne_4.jpg"
+  },
+  {
+   "kare": 3540,
+   "sn": 118.0,
+   "sayfa": "kontrol_sahne_5.jpg"
+  },
+  {
+   "kare": 3705,
+   "sn": 123.5,
+   "sayfa": "kontrol_sahne_5.jpg"
+  },
+  {
+   "kare": 3915,
+   "sn": 130.5,
+   "sayfa": "kontrol_sahne_5.jpg"
+  },
+  {
+   "kare": 4305,
+   "sn": 143.5,
+   "sayfa": "kontrol_sahne_5.jpg"
+  },
+  {
+   "kare": 4395,
+   "sn": 146.5,
+   "sayfa": "kontrol_sahne_6.jpg"
+  },
+  {
+   "kare": 4590,
+   "sn": 153.0,
+   "sayfa": "kontrol_sahne_6.jpg"
+  },
+  {
+   "kare": 4830,
+   "sn": 161.0,
+   "sayfa": "kontrol_sahne_6.jpg"
+  },
+  {
+   "kare": 5085,
+   "sn": 169.5,
+   "sayfa": "kontrol_sahne_6.jpg"
+  },
+  {
+   "kare": 5310,
+   "sn": 177.0,
+   "sayfa": "kontrol_sahne_7.jpg"
+  },
+  {
+   "kare": 5805,
+   "sn": 193.5,
+   "sayfa": "kontrol_sahne_7.jpg"
+  },
+  {
+   "kare": 5985,
+   "sn": 199.5,
+   "sayfa": "kontrol_sahne_7.jpg"
+  },
+  {
+   "kare": 6075,
+   "sn": 202.5,
+   "sayfa": "kontrol_sahne_7.jpg"
+  },
+  {
+   "kare": 6135,
+   "sn": 204.5,
+   "sayfa": "kontrol_sahne_8.jpg"
+  },
+  {
+   "kare": 6555,
+   "sn": 218.5,
+   "sayfa": "kontrol_sahne_8.jpg"
+  },
+  {
+   "kare": 6600,
+   "sn": 220.0,
+   "sayfa": "kontrol_sahne_8.jpg"
+  },
+  {
+   "kare": 6840,
+   "sn": 228.0,
+   "sayfa": "kontrol_sahne_8.jpg"
+  },
+  {
+   "kare": 6960,
+   "sn": 232.0,
+   "sayfa": "kontrol_sahne_9.jpg"
+  },
+  {
+   "kare": 7260,
+   "sn": 242.0,
+   "sayfa": "kontrol_sahne_9.jpg"
+  },
+  {
+   "kare": 7545,
+   "sn": 251.5,
+   "sayfa": "kontrol_sahne_9.jpg"
+  },
+  {
+   "kare": 7785,
+   "sn": 259.5,
+   "sayfa": "kontrol_sahne_9.jpg"
+  },
+  {
+   "kare": 8010,
+   "sn": 267.0,
+   "sayfa": "kontrol_sahne_10.jpg"
+  },
+  {
+   "kare": 8205,
+   "sn": 273.5,
+   "sayfa": "kontrol_sahne_10.jpg"
+  },
+  {
+   "kare": 8415,
+   "sn": 280.5,
+   "sayfa": "kontrol_sahne_10.jpg"
+  },
+  {
+   "kare": 8610,
+   "sn": 287.0,
+   "sayfa": "kontrol_sahne_10.jpg"
+  },
+  {
+   "kare": 8685,
+   "sn": 289.5,
+   "sayfa": "kontrol_sahne_11.jpg"
+  },
+  {
+   "kare": 9150,
+   "sn": 305.0,
+   "sayfa": "kontrol_sahne_11.jpg"
+  },
+  {
+   "kare": 9390,
+   "sn": 313.0,
+   "sayfa": "kontrol_sahne_11.jpg"
+  },
+  {
+   "kare": 9675,
+   "sn": 322.5,
+   "sayfa": "kontrol_sahne_11.jpg"
+  },
+  {
+   "kare": 10110,
+   "sn": 337.0,
+   "sayfa": "kontrol_sahne_12.jpg"
+  },
+  {
+   "kare": 10290,
+   "sn": 343.0,
+   "sayfa": "kontrol_sahne_12.jpg"
+  },
+  {
+   "kare": 10545,
+   "sn": 351.5,
+   "sayfa": "kontrol_sahne_12.jpg"
+  },
+  {
+   "kare": 10680,
+   "sn": 356.0,
+   "sayfa": "kontrol_sahne_12.jpg"
+  },
+  {
+   "kare": 10935,
+   "sn": 364.5,
+   "sayfa": "kontrol_sahne_13.jpg"
+  },
+  {
+   "kare": 11190,
+   "sn": 373.0,
+   "sayfa": "kontrol_sahne_13.jpg"
+  },
+  {
+   "kare": 11655,
+   "sn": 388.5,
+   "sayfa": "kontrol_sahne_13.jpg"
+  },
+  {
+   "kare": 11880,
+   "sn": 396.0,
+   "sayfa": "kontrol_sahne_13.jpg"
+  },
+  {
+   "kare": 12150,
+   "sn": 405.0,
+   "sayfa": "kontrol_sahne_14.jpg"
+  },
+  {
+   "kare": 12285,
+   "sn": 409.5,
+   "sayfa": "kontrol_sahne_14.jpg"
+  },
+  {
+   "kare": 12450,
+   "sn": 415.0,
+   "sayfa": "kontrol_sahne_14.jpg"
+  },
+  {
+   "kare": 12735,
+   "sn": 424.5,
+   "sayfa": "kontrol_sahne_14.jpg"
+  },
+  {
+   "kare": 12840,
+   "sn": 428.0,
+   "sayfa": "kontrol_sahne_15.jpg"
+  },
+  {
+   "kare": 12900,
+   "sn": 430.0,
+   "sayfa": "kontrol_sahne_15.jpg"
+  },
+  {
+   "kare": 13335,
+   "sn": 444.5,
+   "sayfa": "kontrol_sahne_15.jpg"
+  },
+  {
+   "kare": 13470,
+   "sn": 449.0,
+   "sayfa": "kontrol_sahne_15.jpg"
+  },
+  {
+   "kare": 13620,
+   "sn": 454.0,
+   "sayfa": "kontrol_sahne_16.jpg"
+  },
+  {
+   "kare": 13965,
+   "sn": 465.5,
+   "sayfa": "kontrol_sahne_16.jpg"
+  },
+  {
+   "kare": 14295,
+   "sn": 476.5,
+   "sayfa": "kontrol_sahne_16.jpg"
+  },
+  {
+   "kare": 14355,
+   "sn": 478.5,
+   "sayfa": "kontrol_sahne_16.jpg"
+  },
+  {
+   "kare": 14775,
+   "sn": 492.5,
+   "sayfa": "kontrol_sahne_17.jpg"
+  },
+  {
+   "kare": 15015,
+   "sn": 500.5,
+   "sayfa": "kontrol_sahne_17.jpg"
+  },
+  {
+   "kare": 15270,
+   "sn": 509.0,
+   "sayfa": "kontrol_sahne_17.jpg"
+  },
+  {
+   "kare": 15555,
+   "sn": 518.5,
+   "sayfa": "kontrol_sahne_17.jpg"
+  },
+  {
+   "kare": 15615,
+   "sn": 520.5,
+   "sayfa": "kontrol_sahne_18.jpg"
+  },
+  {
+   "kare": 15855,
+   "sn": 528.5,
+   "sayfa": "kontrol_sahne_18.jpg"
+  },
+  {
+   "kare": 16695,
+   "sn": 556.5,
+   "sayfa": "kontrol_sahne_18.jpg"
+  },
+  {
+   "kare": 16950,
+   "sn": 565.0,
+   "sayfa": "kontrol_sahne_18.jpg"
+  },
+  {
+   "kare": 17415,
+   "sn": 580.5,
+   "sayfa": "kontrol_sahne_19.jpg"
+  },
+  {
+   "kare": 17580,
+   "sn": 586.0,
+   "sayfa": "kontrol_sahne_19.jpg"
+  },
+  {
+   "kare": 17715,
+   "sn": 590.5,
+   "sayfa": "kontrol_sahne_19.jpg"
+  },
+  {
+   "kare": 18090,
+   "sn": 603.0,
+   "sayfa": "kontrol_sahne_19.jpg"
+  },
+  {
+   "kare": 18240,
+   "sn": 608.0,
+   "sayfa": "kontrol_sahne_20.jpg"
+  },
+  {
+   "kare": 18360,
+   "sn": 612.0,
+   "sayfa": "kontrol_sahne_20.jpg"
+  },
+  {
+   "kare": 18720,
+   "sn": 624.0,
+   "sayfa": "kontrol_sahne_20.jpg"
+  },
+  {
+   "kare": 18780,
+   "sn": 626.0,
+   "sayfa": "kontrol_sahne_20.jpg"
+  }
+ ],
+ "token": {
+  "yeni_token": 30660,
+  "eski_token": 5613,
+  "kare": 80,
+  "sayfa": 20
+ },
+ "sure_sn": 295
+}

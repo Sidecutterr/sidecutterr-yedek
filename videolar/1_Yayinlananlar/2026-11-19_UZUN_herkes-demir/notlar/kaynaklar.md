@@ -1,0 +1,13 @@
+# Kaynaklar — LoL 2027 herkes Demir IV (19 Kas 2026)
+- Riot TL;DW Season 1 2027 (16.11.2026): https://www.leagueoflegends.com/tr-tr/news/dev/tldw-season-1-2027-dev-update---lol-website-article-lollol27-s1225r001/ (en-us aynı yol); video https://www.youtube.com/watch?v=rw98WDnsgkw (3:49–4:30, notlar/devupdate_metin.txt)
+- MMR/LP: https://support.riotgames.com/en-us/league-of-legends/gameplay/mmr-rank-and-lp
+- Apex eşik + TR koltuk: https://support.riotgames.com/en-us/league-of-legends/gameplay/master-grandmaster-and-challenger-the-apex-tiers
+- Demir %14, eşleme (02.03.2026): https://www.leagueoflegends.com/en-us/news/dev/dev-mmr-to-rank-distribution/
+- Dağılım %3,4 (3. taraf, 12.08.2026): https://esportstales.com/league-of-legends/rank-distribution-percentage-of-players-by-tier
+- 2013 lig sistemi (Engadget 16.01.2013); 2019 Demir/BU (GosuGamers); 2023 Zümrüt/terfi/5 yerleştirme: https://www.leagueoflegends.com/en-us/news/game-updates/what-s-next-for-ranked/
+- 2024 üç split: https://www.leagueoflegends.com/en-us/news/dev/dev-ranked-schedule-changes/ ; tek sıfırlamaya dönüş, yorgunluk (25.11.2024): https://www.leagueoflegends.com/en-us/news/dev/dev-ranked-update-season-one-2025/
+- Nisan 2026 Apex sıfırlama, "mistakes": https://www.leagueoflegends.com/en-us/news/dev/dev-apex-tier-ranked-reset
+- Apex Legends S17: https://www.ea.com/games/apex-legends/apex-legends/news/arsenal-ranked-update ; ImperialHal 200 bin iddiası: https://www.ggrecon.com/articles/imperialhal-slams-apex-legends-ranked-as-200000-hit-master
+- Marvel Rivals geri adım: https://www.gfinityesports.com/article/marvel-rivals-scraps-mid-season-rank-resets-after-player-backlash
+- Şanlı tarih: https://wiki.leagueoflegends.com/en-us/Universe:Victorious ; 15 galibiyet: https://www.leagueoflegends.com/en-us/news/game-updates/patch-25-s1-1-notes/
+- Reddit: r/leagueoflegends 1xys867 (gerçek Demir IV, ~+137), 1xxtqwm (TL;DW), r/LeagueUnfiltered 1xxx8d2 (+287 "scam"), 1xxyksa (+66), 1xy5dll (2-3 ay tahmini). Ayrıntı notlar/reddit_chatgpt.md, topluluk_tr.md.

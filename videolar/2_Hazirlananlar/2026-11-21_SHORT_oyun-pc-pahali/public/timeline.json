@@ -1,0 +1,439 @@
+{
+ "total": 30.791,
+ "lines": [
+  {
+   "part": 1,
+   "text": "2026'da bilgisayar neden bu kadar pahal\u0131?",
+   "start": 0.0,
+   "end": 2.86,
+   "words": [
+    {
+     "text": "2026'da",
+     "start": 0.0,
+     "end": 1.0
+    },
+    {
+     "text": "bilgisayar",
+     "start": 1.0,
+     "end": 1.72
+    },
+    {
+     "text": "neden",
+     "start": 1.72,
+     "end": 1.94
+    },
+    {
+     "text": "bu",
+     "start": 1.94,
+     "end": 2.22
+    },
+    {
+     "text": "kadar",
+     "start": 2.22,
+     "end": 2.44
+    },
+    {
+     "text": "pahal\u0131?",
+     "start": 2.44,
+     "end": 2.86
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Pop\u00fcler bir 32 gigabaytl\u0131k RAM kiti, tek ba\u015f\u0131na net asgari \u00fccretin 1,5 kat\u0131ndan pahal\u0131.",
+   "start": 2.983,
+   "end": 8.692,
+   "words": [
+    {
+     "text": "Pop\u00fcler",
+     "start": 2.983,
+     "end": 3.343
+    },
+    {
+     "text": "bir",
+     "start": 3.343,
+     "end": 3.523
+    },
+    {
+     "text": "32",
+     "start": 3.776,
+     "end": 4.076
+    },
+    {
+     "text": "gigabaytl\u0131k",
+     "start": 4.03,
+     "end": 4.283
+    },
+    {
+     "text": "RAM",
+     "start": 4.283,
+     "end": 4.903
+    },
+    {
+     "text": "kiti,",
+     "start": 5.123,
+     "end": 5.343
+    },
+    {
+     "text": "tek",
+     "start": 5.343,
+     "end": 5.592
+    },
+    {
+     "text": "ba\u015f\u0131na",
+     "start": 5.592,
+     "end": 6.012
+    },
+    {
+     "text": "net",
+     "start": 6.012,
+     "end": 6.332
+    },
+    {
+     "text": "asgari",
+     "start": 6.332,
+     "end": 6.792
+    },
+    {
+     "text": "\u00fccretin",
+     "start": 6.792,
+     "end": 7.212
+    },
+    {
+     "text": "1,5",
+     "start": 7.472,
+     "end": 7.732
+    },
+    {
+     "text": "kat\u0131ndan",
+     "start": 7.732,
+     "end": 8.212
+    },
+    {
+     "text": "pahal\u0131.",
+     "start": 8.212,
+     "end": 8.692
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Orta seviye bir ekran kart\u0131 6 ayda neredeyse 2 kat\u0131na \u00e7\u0131kt\u0131.",
+   "start": 8.723,
+   "end": 12.368,
+   "words": [
+    {
+     "text": "Orta",
+     "start": 8.723,
+     "end": 9.028
+    },
+    {
+     "text": "seviye",
+     "start": 9.028,
+     "end": 9.308
+    },
+    {
+     "text": "bir",
+     "start": 9.308,
+     "end": 9.468
+    },
+    {
+     "text": "ekran",
+     "start": 9.468,
+     "end": 9.748
+    },
+    {
+     "text": "kart\u0131",
+     "start": 9.748,
+     "end": 10.288
+    },
+    {
+     "text": "6",
+     "start": 10.288,
+     "end": 10.608
+    },
+    {
+     "text": "ayda",
+     "start": 10.608,
+     "end": 10.988
+    },
+    {
+     "text": "neredeyse",
+     "start": 10.988,
+     "end": 11.568
+    },
+    {
+     "text": "2",
+     "start": 11.568,
+     "end": 11.788
+    },
+    {
+     "text": "kat\u0131na",
+     "start": 11.788,
+     "end": 12.168
+    },
+    {
+     "text": "\u00e7\u0131kt\u0131.",
+     "start": 12.168,
+     "end": 12.368
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Su\u00e7lu oyunlar de\u011fil, yapay zek\u00e2.",
+   "start": 12.563,
+   "end": 14.593,
+   "words": [
+    {
+     "text": "Su\u00e7lu",
+     "start": 12.563,
+     "end": 12.963
+    },
+    {
+     "text": "oyunlar",
+     "start": 12.963,
+     "end": 13.383
+    },
+    {
+     "text": "de\u011fil,",
+     "start": 13.383,
+     "end": 13.603
+    },
+    {
+     "text": "yapay",
+     "start": 13.853,
+     "end": 14.133
+    },
+    {
+     "text": "zek\u00e2.",
+     "start": 14.493,
+     "end": 14.593
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Bellek fabrikalar\u0131 \u00f6nceli\u011fi yapay zek\u00e2 sunucular\u0131na veriyor, rafa daha az RAM kal\u0131yor.",
+   "start": 14.597,
+   "end": 19.248,
+   "words": [
+    {
+     "text": "Bellek",
+     "start": 14.597,
+     "end": 14.957
+    },
+    {
+     "text": "fabrikalar\u0131",
+     "start": 14.957,
+     "end": 15.537
+    },
+    {
+     "text": "\u00f6nceli\u011fi",
+     "start": 15.537,
+     "end": 16.137
+    },
+    {
+     "text": "yapay",
+     "start": 16.137,
+     "end": 16.497
+    },
+    {
+     "text": "zek\u00e2",
+     "start": 16.617,
+     "end": 16.737
+    },
+    {
+     "text": "sunucular\u0131na",
+     "start": 16.737,
+     "end": 17.437
+    },
+    {
+     "text": "veriyor,",
+     "start": 17.437,
+     "end": 17.777
+    },
+    {
+     "text": "rafa",
+     "start": 17.948,
+     "end": 18.148
+    },
+    {
+     "text": "daha",
+     "start": 18.148,
+     "end": 18.428
+    },
+    {
+     "text": "az",
+     "start": 18.428,
+     "end": 18.668
+    },
+    {
+     "text": "RAM",
+     "start": 18.668,
+     "end": 18.848
+    },
+    {
+     "text": "kal\u0131yor.",
+     "start": 18.848,
+     "end": 19.248
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Peki 2027'de d\u00fc\u015fecek mi? \u00dcreticilerin s\u00f6yledikleri pek i\u00e7 a\u00e7\u0131c\u0131 de\u011fil.",
+   "start": 19.303,
+   "end": 23.856,
+   "words": [
+    {
+     "text": "Peki",
+     "start": 19.303,
+     "end": 19.539
+    },
+    {
+     "text": "2027'de",
+     "start": 19.539,
+     "end": 20.719
+    },
+    {
+     "text": "d\u00fc\u015fecek",
+     "start": 20.719,
+     "end": 21.119
+    },
+    {
+     "text": "mi?",
+     "start": 21.119,
+     "end": 21.319
+    },
+    {
+     "text": "\u00dcreticilerin",
+     "start": 21.416,
+     "end": 22.056
+    },
+    {
+     "text": "s\u00f6yledikleri",
+     "start": 22.056,
+     "end": 22.716
+    },
+    {
+     "text": "pek",
+     "start": 22.716,
+     "end": 23.136
+    },
+    {
+     "text": "i\u00e7",
+     "start": 23.136,
+     "end": 23.316
+    },
+    {
+     "text": "a\u00e7\u0131c\u0131",
+     "start": 23.316,
+     "end": 23.656
+    },
+    {
+     "text": "de\u011fil.",
+     "start": 23.656,
+     "end": 23.856
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Cevab\u0131n\u0131 ve bu fiyatlarla ne yapman\u0131z gerekti\u011fini YouTube'daki videoda anlatt\u0131m.",
+   "start": 23.856,
+   "end": 28.379,
+   "words": [
+    {
+     "text": "Cevab\u0131n\u0131",
+     "start": 23.856,
+     "end": 24.679
+    },
+    {
+     "text": "ve",
+     "start": 24.679,
+     "end": 24.919
+    },
+    {
+     "text": "bu",
+     "start": 24.919,
+     "end": 25.139
+    },
+    {
+     "text": "fiyatlarla",
+     "start": 25.139,
+     "end": 25.739
+    },
+    {
+     "text": "ne",
+     "start": 25.739,
+     "end": 25.899
+    },
+    {
+     "text": "yapman\u0131z",
+     "start": 25.899,
+     "end": 26.299
+    },
+    {
+     "text": "gerekti\u011fini",
+     "start": 26.299,
+     "end": 26.879
+    },
+    {
+     "text": "YouTube'daki",
+     "start": 26.879,
+     "end": 27.519
+    },
+    {
+     "text": "videoda",
+     "start": 27.519,
+     "end": 27.879
+    },
+    {
+     "text": "anlatt\u0131m.",
+     "start": 27.879,
+     "end": 28.379
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Tamam\u0131 YouTube kanal\u0131mda, takip etmeyi unutma!",
+   "start": 28.382,
+   "end": 30.64,
+   "words": [
+    {
+     "text": "Tamam\u0131",
+     "start": 28.382,
+     "end": 28.819
+    },
+    {
+     "text": "YouTube",
+     "start": 28.819,
+     "end": 29.039
+    },
+    {
+     "text": "kanal\u0131mda,",
+     "start": 29.039,
+     "end": 29.639
+    },
+    {
+     "text": "takip",
+     "start": 29.704,
+     "end": 30.04
+    },
+    {
+     "text": "etmeyi",
+     "start": 30.04,
+     "end": 30.32
+    },
+    {
+     "text": "unutma!",
+     "start": 30.32,
+     "end": 30.64
+    }
+   ]
+  }
+ ]
+}

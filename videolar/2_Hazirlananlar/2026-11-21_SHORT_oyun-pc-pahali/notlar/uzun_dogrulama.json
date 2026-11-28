@@ -1,0 +1,1112 @@
+{
+ "iddialar": [
+  {
+   "satir": 4,
+   "cumle": "Bir oyun bilgisayarı toplamaya kalktıysanız, son bir yılda ne olduğunu gördünüz.",
+   "kaynak": "",
+   "durum": "görüş",
+   "not": "Kanca/giriş cümlesi; rakamlar sonraki satırlarda kaynaklı."
+  },
+  {
+   "satir": 5,
+   "cumle": "Popüler bir 32 gigabaytlık RAM kiti, tek başına net asgari ücretin 1,5 katından pahalı.",
+   "kaynak": "https://www.akakce.com/ram/en-ucuz-kingston-beast-rgb-32-gb-2x16-6000-mhz-cl30-kf560c30bbeak2-32tr-ddr5-fiyati,931280187.html",
+   "durum": "doğru",
+   "not": "Akakçe en düşük: Kingston Beast RGB 2×16 DDR5-6000, 42.822,62 TL (13.11.2026, 20.11'de aynı). Hesap: 42.822,62 / 28.075,50 (2026 net asgari ücret, ÇSGB) = 1,53 → '1,5 katından pahalı' doğru. Akakçe = piyasa fiyat toplayıcısı, resmî kurum değil."
+  },
+  {
+   "satir": 6,
+   "cumle": "Orta seviye bir ekran kartı 6 ayda neredeyse 2 katına çıktı.",
+   "kaynak": "https://www.akakce.com/ekran-karti/en-ucuz-msi-rtx-5060-8g-ventus-2x-oc-g5060-8v2c-128-bit-gddr7-8-gb-fiyati,1049330153.html",
+   "durum": "doğru",
+   "not": "Akakçe en düşük: MSI RTX 5060 8G Ventus 2X OC 17.899 TL (25.05.2026) → 32.499 TL (19.11.2026). Hesap: 32.499 / 17.899 = 1,82 kat → 'neredeyse 2 katı' kabul. Tek model, piyasa fiyatı."
+  },
+  {
+   "satir": 7,
+   "cumle": "Türkiye'de GTA 6 neredeyse 4.000 lira.",
+   "kaynak": "https://store.playstation.com/en-tr/concept/10000730",
+   "durum": "doğru",
+   "not": "Resmî PS Store TR: GTA 6 standart 3.999,00 TL (Ultimate 4.999 TL). | Seslendirmede yuvarlandı (kullanıcı 2026-11-20: ekranda mağaza fiyatı aynen, okurken yuvarlak); kaynak değeri aynı."
+  },
+  {
+   "satir": 8,
+   "cumle": "Peki 2026'da oyun oynamak neden bu kadar pahalı?",
+   "kaynak": "",
+   "durum": "görüş",
+   "not": "Soru cümlesi."
+  },
+  {
+   "satir": 9,
+   "cumle": "Cevabı baştan kısaca söyleyeyim, sonra rakamlarla tek tek göstereyim.",
+   "kaynak": "",
+   "durum": "görüş",
+   "not": "Videoyu anlatan cümle."
+  },
+  {
+   "satir": 10,
+   "cumle": "Asgari ücrete göre bakınca oyunlar aslında pahalanmadı.",
+   "kaynak": "https://csgb.gov.tr/cgm/haberler/23122025/",
+   "durum": "doğru",
+   "not": "Hesaplarla uyumlu: Demon's Souls 2020 %27 → GTA 6 2026 %14; Elden Ring %9 → %7. Not: farklı oyunlar kıyaslanıyor (yöntem 42. satırda açık)."
+  },
+  {
+   "satir": 11,
+   "cumle": "Asıl patlama bilgisayar parçalarında, bunun sebebi de yapay zekâ.",
+   "kaynak": "https://www.trendforce.com/presscenter/news/20260930-13258.html",
+   "durum": "doğru",
+   "not": "RAM 1,53 asgari ücret, RTX 5060 +%82 (Akakçe); sebep: üreticilerin kapasiteyi yapay zekâ sunucularına ayırması (TrendForce 30 Eyl 2026 resmî bülten, Micron 3 Ara 2025 resmî açıklama)."
+  },
+  {
+   "satir": 12,
+   "cumle": "Ama harçlıkla oynuyorsanız ya da maaşınız asgari ücret kadar artmadıysa, lira olarak her şey çok daha ağır geliyor.",
+   "kaynak": "",
+   "durum": "görüş",
+   "not": "Yorum."
+  },
+  {
+   "satir": 13,
+   "cumle": "Videonun sonunda da bu fiyatlarla bir bilgisayarı nasıl toplarsınız, kendi yaptığım yolla birlikte anlatacağım.",
+   "kaynak": "",
+   "durum": "görüş",
+   "not": "Videoyu anlatan cümle (kullanıcının kendi toplama yolu 93-97. satırlarda)."
+  },
+  {
+   "satir": 14,
+   "cumle": "Ben Furkan, Sidecutterr. Kanalıma hoş geldiniz.",
+   "kaynak": "",
+   "durum": "görüş",
+   "not": "Kanal sunucusu tanıtımı."
+  },
+  {
+   "satir": 16,
+   "cumle": "Önce dünyaya bakalım, çünkü oyun fiyatı sadece bizde artmadı.",
+   "kaynak": "",
+   "durum": "görüş",
+   "not": "Geçiş cümlesi; dünya fiyatları 17-20. satırlarda kaynaklı."
+  },
+  {
+   "satir": 17,
+   "cumle": "Uzun yıllar büyük bir oyunun fiyatı 60 dolardı.",
+   "kaynak": "https://www.techspot.com/news/88850-take-two-ceo-ready-70-video-games.html",
+   "durum": "doğru",
+   "not": "60 $ standardı 2005-2006'dan 2020'ye kadar (TechSpot; VGC)."
+  },
+  {
+   "satir": 18,
+   "cumle": "2020'de yeni nesil konsollarla birlikte 70 dolara çıktı.",
+   "kaynak": "https://www.videogameschronicle.com/news/the-first-priced-ps5-and-xbox-series-x-game-is-70-65/",
+   "durum": "doğru",
+   "not": "2020: NBA 2K21 69,99 $, Sony birinci parti PS5 oyunları (Demon's Souls vb.) 69,99 $. 69,99 → '70 dolar' yuvarlama."
+  },
+  {
+   "satir": 19,
+   "cumle": "2025'te Nintendo, Mario Kart World'ü 80 dolara sattı.",
+   "kaynak": "https://www.nintendo.com/us/store/products/mario-kart-world-switch-2/",
+   "durum": "doğru",
+   "not": "Resmî Nintendo ABD mağazası: Mario Kart World dijital 79,99 $; çıkış 5 Haz 2025. 79,99 → '80 dolar' yuvarlama."
+  },
+  {
+   "satir": 20,
+   "cumle": "GTA 6 Amerika'da da 80 dolar.",
+   "kaynak": "https://store.playstation.com/en-us/concept/10000730",
+   "durum": "doğru",
+   "not": "Resmî PS Store ABD: standart 79,99 $ → '80 dolar' yuvarlama."
+  },
+  {
+   "satir": 21,
+   "cumle": "Şirketler fiyatı neden artırıyor?",
+   "kaynak": "",
+   "durum": "görüş",
+   "not": "Soru cümlesi."
+  },
+  {
+   "satir": 22,
+   "cumle": "Cevabın bir kısmı oyunların maliyeti.",
+   "kaynak": "https://insider-gaming.com/aaa-game-development-costs-are-now-300-million-or-more-says-insider/",
+   "durum": "görüş",
+   "not": "Genel yorum; AAA bütçeleri 300 M $ üstü."
+  },
+  {
+   "satir": 23,
+   "cumle": "Sızan iç belgelere göre Spider-Man 2'nin yapımı yaklaşık 300 milyon dolara mal oldu.",
+   "kaynak": "https://kotaku.com/what-hacked-files-tell-us-about-the-studio-behind-spide-1851115233",
+   "durum": "doğru",
+   "not": "Resmî kaynak yok (sızıntı); 'Sızan iç belgelere göre' niteliği var. Insomniac sızıntısı (Ara 2023): ~300 M $ (Kotaku + The Verge vb.; bazı kaynaklar 315 M $) → 'yaklaşık' doğru."
+  },
+  {
+   "satir": 24,
+   "cumle": "GTA 6'nın bütçesini Rockstar açıklamadı, analistler 1 ile 1,5 milyar dolar arasında tahmin ediyor.",
+   "kaynak": "https://gamingbolt.com/grand-theft-auto-6-was-expensive-says-take-two-ceo-as-analysts-estimate-up-to-1-5-billion-cost",
+   "durum": "doğru",
+   "not": "Resmî rakam yok, cümle bunu söylüyor; 1-1,5 milyar $ analist tahmini (Business Insider aktarımı, GamingBolt)."
+  },
+  {
+   "satir": 25,
+   "cumle": "Ama burada bir itiraz var ve bence haklı bir itiraz.",
+   "kaynak": "",
+   "durum": "görüş",
+   "not": "Kişisel yorum ('bence')."
+  },
+  {
+   "satir": 26,
+   "cumle": "2005'te 60 dolar olan bir oyun, Amerika'daki enflasyonla bugün yaklaşık 104 dolar ediyor.",
+   "kaynak": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "durum": "doğru",
+   "not": "Resmî BLS CPI-U: Ekim 2026 337,511; 2005 yıllık ort. 195,3. Hesap: 60 × 337,511 / 195,3 = 103,7 $ ≈ 104."
+  },
+  {
+   "satir": 27,
+   "cumle": "Yani enflasyona göre 80 dolarlık GTA 6, 2005'teki 60 dolarlık oyundan aslında daha ucuz.",
+   "kaynak": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "durum": "doğru",
+   "not": "Hesap: 79,99 × 195,3 / 337,511 = 46,3 (2005 doları) < 60 $ → doğru."
+  },
+  {
+   "satir": 28,
+   "cumle": "Peki bize neden bu kadar pahalı geliyor?",
+   "kaynak": "",
+   "durum": "görüş",
+   "not": "Soru cümlesi."
+  },
+  {
+   "satir": 30,
+   "cumle": "Çünkü bizim hikâyemizde bir şey daha var: kur.",
+   "kaynak": "",
+   "durum": "görüş",
+   "not": "Geçiş cümlesi."
+  },
+  {
+   "satir": 31,
+   "cumle": "Steam, 20 Kasım 2023'te Türkiye'de lirayı bıraktı ve fiyatları dolara geçirdi.",
+   "kaynak": "https://help.steampowered.com/faqs/view/2720-4EC7-B95A-1D2A",
+   "durum": "doğru",
+   "not": "Resmî Steam Destek: 'New USD Pricing For Argentina and Turkey beginning November 20th'; Steamworks para birimi sayfası: Türkiye USD (MENA-USD). Yıl 2023 (Valve duyurusu Eki 2023; PC Gamer + Game Developer)."
+  },
+  {
+   "satir": 32,
+   "cumle": "O gün dolar 28,76 liraydı, 19 Kasım 2026'da 50,47 lira.",
+   "kaynak": "https://www.tcmb.gov.tr/kurlar/202611/19112026.xml",
+   "durum": "doğru",
+   "not": "Resmî TCMB: 20.11.2023 döviz satış 28,7568 → 28,76 (https://www.tcmb.gov.tr/kurlar/202311/20112023.xml); 19.11.2026 döviz satış 50,4694 → 50,47."
+  },
+  {
+   "satir": 33,
+   "cumle": "Bir örnek vereyim: o dönemki haberlere göre Elden Ring, dolara geçişten önce Steam'de neredeyse 1.000 liraydı.",
+   "kaynak": "https://www.webtekno.com/steam-dolar-gecti-oyun-fiyatlari-nasil-degisti-h138732.html",
+   "durum": "doğru",
+   "not": "Resmî Steam fiyat arşivi yok → 'o dönemki haberlere göre' niteliği var. Webtekno 21 Kas 2023 tablosu: 999 TL; Tamindir (Tem 2023 zammı 699→999) uyumlu. İki haber. | Seslendirmede yuvarlandı (kullanıcı 2026-11-20: ekranda mağaza fiyatı aynen, okurken yuvarlak); kaynak değeri aynı."
+  },
+  {
+   "satir": 34,
+   "cumle": "Geçişten sonra Türkiye fiyatı 40 dolar oldu ve hâlâ aynı.",
+   "kaynak": "https://store.steampowered.com/api/appdetails?appids=1245620,1174180,1086940&cc=tr&filters=price_overview",
+   "durum": "doğru",
+   "not": "Resmî Steam API cc=tr (20 Kas 2026): Elden Ring 39,99 $ indirimsiz; geçişteki fiyat da 39,99 $ (Webtekno). 39,99 → '40 dolar' yuvarlama."
+  },
+  {
+   "satir": 35,
+   "cumle": "40 dolar, 19 Kasım kuruyla yaklaşık 2 bin lira.",
+   "kaynak": "https://www.tcmb.gov.tr/kurlar/202611/19112026.xml",
+   "durum": "doğru",
+   "not": "Hesap: 39,99 × 50,4694 = 2.018,3 TL (40 × 50,4694 = 2.018,8) → 'yaklaşık 2.020' doğru. | Seslendirmede yuvarlandı (kullanıcı 2026-11-20: ekranda mağaza fiyatı aynen, okurken yuvarlak); kaynak değeri aynı."
+  },
+  {
+   "satir": 36,
+   "cumle": "Yani dolara geçiş ve kur birlikte, aynı oyunu size 2 katına çıkardı.",
+   "kaynak": "https://www.webtekno.com/steam-dolar-gecti-oyun-fiyatlari-nasil-degisti-h138732.html",
+   "durum": "doğru",
+   "not": "Hesap: 2.018 / 999 = 2,02 kat → '2 katına' doğru. Geçiş + kur birlikte söylendiği için doğru."
+  },
+  {
+   "satir": 37,
+   "cumle": "Yalnız Steam'de Türkiye hâlâ daha ucuz bir bölge.",
+   "kaynak": "https://store.steampowered.com/api/appdetails?appids=1245620,1174180,1086940&cc=us&filters=price_overview",
+   "durum": "doğru",
+   "not": "Resmî Steam API: MENA-USD fiyatı girilen oyunlarda TR fiyatı ABD'den düşük (38. satırdaki örnekler)."
+  },
+  {
+   "satir": 38,
+   "cumle": "Elden Ring Amerika'da 60 dolar, Baldur's Gate 3 de Türkiye'de 35 dolar, Amerika'da 60 dolar.",
+   "kaynak": "https://store.steampowered.com/api/appdetails?appids=1245620,1174180,1086940&cc=us&filters=price_overview",
+   "durum": "doğru",
+   "not": "Resmî Steam API (20 Kas 2026, indirimsiz): Elden Ring ABD 59,99 $; BG3 TR 34,99 $ (cc=tr), ABD 59,99 $. 59,99 → 60, 34,99 → 35 yuvarlama."
+  },
+  {
+   "satir": 39,
+   "cumle": "PlayStation mağazasında ise büyük oyunlarda Türkiye'ye özel düşük fiyat neredeyse kalmadı.",
+   "kaynak": "https://www.tamindir.com/haber/marvels-wolverine-turkiye-fiyati_109488/",
+   "durum": "doğru",
+   "not": "Resmî PS Store: GTA 6 3.999 TL ≈ 79,2 $ / ABD 79,99 $; Wolverine 3.449 TL ≈ 68,3 $ / 69,99 $ (Tamindir). İki örnekten genelleme, 'neredeyse' ile yumuşatılmış; kabul."
+  },
+  {
+   "satir": 40,
+   "cumle": "GTA 6'nın neredeyse 4.000 liralık fiyatı, 19 Kasım kuruyla yaklaşık 79 dolar ediyor, Amerika'da 80 dolar.",
+   "kaynak": "https://store.playstation.com/en-tr/concept/10000730",
+   "durum": "doğru",
+   "not": "Hesap: 3.999 / 50,4694 (TCMB 19.11.2026) = 79,24 $ → 'yaklaşık 79'; ABD 79,99 $ → '80 dolar' (resmî PS Store ABD). | Seslendirmede yuvarlandı (kullanıcı 2026-11-20: ekranda mağaza fiyatı aynen, okurken yuvarlak); kaynak değeri aynı."
+  },
+  {
+   "satir": 41,
+   "cumle": "Peki bunlar gerçekten pahalı mı?",
+   "kaynak": "",
+   "durum": "görüş",
+   "not": "Soru cümlesi."
+  },
+  {
+   "satir": 42,
+   "cumle": "Lira rakamları enflasyonla anlamını kaybettiği için tek bir ölçü kullanacağım: net asgari ücret.",
+   "kaynak": "",
+   "durum": "görüş",
+   "not": "Yöntem cümlesi."
+  },
+  {
+   "satir": 43,
+   "cumle": "O dönemki haberlere göre Demon's Souls, 2020'de yaklaşık 620 liraydı, bu asgari ücretin yüzde 27'si.",
+   "kaynak": "https://www.webtekno.com/playstation-5-oyunlarinin-turkiye-fiyatlari-ortaya-cikti-h101037.html",
+   "durum": "doğru",
+   "not": "Resmî PS Store fiyat arşivi yok → 'o dönemki haberlere göre' niteliği var; Webtekno 22 Eki 2020 (Demon's Souls 619 TL) + ikinci haber (önceki tur). Hesap: 619 / 2.324,71 (2020 net, ÇSGB tablo PDF https://csgb.gov.tr/Media/t2qlvwrg/asgari-%C3%BCcret-net-br%C3%BCt-i%C5%9Fverene-maliyet.pdf) = %26,6 ≈ %27. | Seslendirmede yuvarlandı (kullanıcı 2026-11-20: ekranda mağaza fiyatı aynen, okurken yuvarlak); kaynak değeri aynı."
+  },
+  {
+   "satir": 44,
+   "cumle": "GTA 6 bugün asgari ücretin yüzde 14'ü.",
+   "kaynak": "https://csgb.gov.tr/cgm/haberler/23122025/",
+   "durum": "doğru",
+   "not": "Hesap: 3.999 (resmî PS Store TR) / 28.075,50 (ÇSGB 2026 net) = %14,2 ≈ %14."
+  },
+  {
+   "satir": 45,
+   "cumle": "Elden Ring, Steam dolara geçmeden önce asgari ücretin yüzde 9'uydu, şimdi yüzde 7'si.",
+   "kaynak": "https://csgb.gov.tr/Media/t2qlvwrg/asgari-%C3%BCcret-net-br%C3%BCt-i%C5%9Fverene-maliyet.pdf",
+   "durum": "doğru",
+   "not": "Hesap: 999 / 11.402,32 (Tem-Ara 2023 net, ÇSGB) = %8,8 ≈ %9; 39,99 $ × 50,4694 = 2.018 TL / 28.075,50 = %7,2 ≈ %7."
+  },
+  {
+   "satir": 46,
+   "cumle": "Bu ölçüyle oyunlar pahalanmadı, hatta biraz ucuzladı.",
+   "kaynak": "https://csgb.gov.tr/cgm/haberler/23122025/",
+   "durum": "doğru",
+   "not": "Hesaplarla uyumlu (%27 → %14, %9 → %7). 2020/2026 örnekleri farklı oyunlar."
+  },
+  {
+   "satir": 47,
+   "cumle": "Çünkü 2020'den 2026'ya dolar 6,6 kat arttı, net asgari ücret ise 12 kat.",
+   "kaynak": "https://www.tcmb.gov.tr/kurlar/202011/19112020.xml",
+   "durum": "doğru",
+   "not": "Resmî TCMB: 19.11.2020 döviz satış 7,6837 → 19.11.2026 50,4694 = 6,57 ≈ 6,6 kat. Net asgari ücret 2.324,71 (2020) → 28.075,50 (2026) = 12,08 ≈ 12 kat (ÇSGB)."
+  },
+  {
+   "satir": 48,
+   "cumle": "Ama maaşınız böyle artmadıysa ya da harçlıkla oynuyorsanız, 620 liradan 4.000 liraya çıkan bir fiyat gerçekten ağır.",
+   "kaynak": "https://www.webtekno.com/playstation-5-oyunlarinin-turkiye-fiyatlari-ortaya-cikti-h101037.html",
+   "durum": "doğru",
+   "not": "619 TL (Demon's Souls, 2020) → 3.999 TL (GTA 6, 2026) = 6,46 kat. Not: farklı oyunlar ('büyük oyun fiyatı' anlamında kabul). Yorum kısmı görüş. | Seslendirmede yuvarlandı (kullanıcı 2026-11-20: ekranda mağaza fiyatı aynen, okurken yuvarlak); kaynak değeri aynı."
+  },
+  {
+   "satir": 49,
+   "cumle": "Oyun içi para da aynı yolda.",
+   "kaynak": "",
+   "durum": "görüş",
+   "not": "Geçiş cümlesi."
+  },
+  {
+   "satir": 50,
+   "cumle": "Riot, 30 Ekim 2025'te League of Legends'ta RP fiyatlarını ortalama yüzde 34, Valorant'ta VP fiyatlarını ortalama yüzde 26 artırdı.",
+   "kaynak": "https://www.leagueoflegends.com/tr-tr/news/trkiyede-lol/lor-bedel-deiiklikleri",
+   "durum": "doğru",
+   "not": "Resmî Riot (15 Eki 2025 duyurusu): '30 Ekim itibarıyla' LoL RP ortalama %34; Valorant VP ortalama %26 (https://playvalorant.com/tr-tr/news/announcements/trkiyede-valorant-bedel-deiiklikleri)."
+  },
+  {
+   "satir": 51,
+   "cumle": "Gerekçe olarak da lirada süren dalgalanmayı ve enflasyonu gösterdi.",
+   "kaynak": "https://www.leagueoflegends.com/tr-tr/news/trkiyede-lol/lor-bedel-deiiklikleri",
+   "durum": "doğru",
+   "not": "Resmî Riot gerekçesi: 'Türk lirasının ... süregelen hareketliliği ve enflasyonda görülen gelişmeler'."
+  },
+  {
+   "satir": 53,
+   "cumle": "Şimdi asıl büyük olaya gelelim, çünkü en sert zam oyunlarda değil, donanımda.",
+   "kaynak": "",
+   "durum": "görüş",
+   "not": "Geçiş cümlesi (RAM 1,53 asgari ücret ve RTX 5060 +%82'ye karşı oyunlar asgari ücrete göre ucuzladı; karşılaştırma tutarlı)."
+  },
+  {
+   "satir": 54,
+   "cumle": "Ve bunun sebebi oyunlar değil, yapay zekâ.",
+   "kaynak": "https://www.trendforce.com/presscenter/news/20260930-13258.html",
+   "durum": "doğru",
+   "not": "TrendForce resmî bülten (30 Eyl 2026) + Micron Crucial açıklaması + Xbox Wire: bellek fiyatlarının sebebi yapay zekâ/sunucu talebi."
+  },
+  {
+   "satir": 55,
+   "cumle": "Şöyle düşünün: bellek fabrikalarının kapasitesi sınırlı.",
+   "kaynak": "https://www.trendforce.com/presscenter/news/20260930-13258.html",
+   "durum": "doğru",
+   "not": "Açıklama cümlesi; TrendForce: üreticiler sınırlı kapasiteyi sunucu ürünlerine ayırıyor."
+  },
+  {
+   "satir": 56,
+   "cumle": "Bu fabrikalar önceliği yapay zekâ sunucularına veriyor, çünkü daha çok kazandıran taraf orası.",
+   "kaynak": "https://www.trendforce.com/presscenter/news/20260930-13258.html",
+   "durum": "doğru",
+   "not": "TrendForce resmî: 'DRAM suppliers continue to prioritize advanced-process capacity for high-performance server products in 4Q26'. 'Daha çok kazandıran' kısmı açıklayıcı yorum (sunucu/HBM marjı; Tom's Hardware 'HBM is eating your RAM'); kesin rakam verilmiyor, kabul."
+  },
+  {
+   "satir": 57,
+   "cumle": "Bellek piyasasını takip eden TrendForce da üreticilerin kapasiteyi sunucu ürünlerine ayırmaya devam ettiğini yazıyor.",
+   "kaynak": "https://www.trendforce.com/presscenter/news/20260930-13258.html",
+   "durum": "doğru",
+   "not": "TrendForce basın bülteni 30 Eyl 2026: tedarikçiler kapasiteyi sunucu ürünlerine öncelikli ayırıyor; PC belleği arzı 2027'de azalabilir."
+  },
+  {
+   "satir": 58,
+   "cumle": "Bunun en net örneği Micron.",
+   "kaynak": "",
+   "durum": "görüş",
+   "not": "Geçiş cümlesi."
+  },
+  {
+   "satir": 59,
+   "cumle": "Micron, 29 yıllık tüketici markası Crucial'ı kapattı ve gerekçe olarak yapay zekâ veri merkezlerinin talebini gösterdi.",
+   "kaynak": "https://investors.micron.com/news-releases/news-release-details/micron-announces-exit-crucial-consumer-business",
+   "durum": "doğru",
+   "not": "Resmî Micron (3 Ara 2025): Crucial tüketici işinden çıkış; 'for the last 29 years'; 'The AI-driven growth in the data center has led to a surge in demand'. 29 yıl doğru."
+  },
+  {
+   "satir": 60,
+   "cumle": "SK hynix, 2027 ve 2028 kapasitesinin yarısından fazlasının uzun vadeli sözleşmelerle bağlandığını söylüyor.",
+   "kaynak": "https://news.skhynix.com/en/q3-2026-business-results/",
+   "durum": "doğru",
+   "not": "Resmî SK hynix 3Ç26 bülteni (28 Eki 2026): 'LTA volume secured to date corresponds to more than 50% of total production capacity for 2027 and 2028'. Cümle bununla birebir uyumlu (v3'teki '2029'a kadar satıldı' ifadesi kaldırılmış)."
+  },
+  {
+   "satir": 61,
+   "cumle": "Samsung da 2027'de talebin arzı 2026'dakinden de fazla aşacağını açıkladı.",
+   "kaynak": "https://news.samsungsemiconductor.com/global/samsung-electronics-announces-third-quarter-2026-results/",
+   "durum": "doğru",
+   "not": "Resmî Samsung 3Ç26 bülteni (29 Eki 2026): 2027 için 'increasing AI-driven demand will far exceed the industry supply in comparison with 2026'. Uyumlu; resmî metin talebi 'yapay zekâ kaynaklı' diye niteliyor."
+  },
+  {
+   "satir": 62,
+   "cumle": "Bu da raftaki RAM'e böyle yansıdı.",
+   "kaynak": "",
+   "durum": "görüş",
+   "not": "Geçiş cümlesi."
+  },
+  {
+   "satir": 63,
+   "cumle": "Popüler bir 32 gigabaytlık DDR5 kit, 13 Kasım'da Türkiye'de en düşük yaklaşık 43 bin liraydı.",
+   "kaynak": "https://www.akakce.com/ram/en-ucuz-kingston-beast-rgb-32-gb-2x16-6000-mhz-cl30-kf560c30bbeak2-32tr-ddr5-fiyati,931280187.html",
+   "durum": "doğru",
+   "not": "Akakçe en düşük satıcı: 42.822,62 TL, son değişim 13.11.2026 (20.11'de aynı) → '42.823' doğru. Piyasa fiyatı, resmî kurum değil. | Seslendirmede yuvarlandı (kullanıcı 2026-11-20: ekranda mağaza fiyatı aynen, okurken yuvarlak); kaynak değeri aynı."
+  },
+  {
+   "satir": 64,
+   "cumle": "Bu tek kit, 2026'nın net asgari ücretinin 1,5 katından fazla.",
+   "kaynak": "https://csgb.gov.tr/cgm/haberler/23122025/",
+   "durum": "doğru",
+   "not": "Hesap: 42.822,62 / 28.075,50 = 1,525 → '1,5 katından fazla' doğru. 2026 net asgari ücret ÇSGB resmî; Temmuz ara zammı yapılmadı (Habertürk; ÇSGB sayfası açılamadı)."
+  },
+  {
+   "satir": 65,
+   "cumle": "Microsoft bile konsollardaki bellek ve depolama fiyatlarının 2,5 kattan fazla arttığını açıkça yazdı.",
+   "kaynak": "https://news.xbox.com/en-us/2026/06/25/xbox-console-price-update/",
+   "durum": "doğru",
+   "not": "Resmî Xbox Wire (25 Haz 2026): 'console storage and memory prices have increased by more than 2.5x'."
+  },
+  {
+   "satir": 66,
+   "cumle": "Ekran kartları da bu krizden payını aldı, çünkü ekran kartlarının belleği de aynı üreticilerden geliyor.",
+   "kaynak": "https://www.pcgameshardware.de/Grafikkarten-Grafikkarte-97980/News/Geforce-Preise-dritte-Erhoehung-30-Prozent-Speicherkrise-1549517/",
+   "durum": "doğru",
+   "not": "Ekran kartı belleği (GDDR7) de Samsung, SK hynix, Micron'dan geliyor; GPU fiyatlarına bellek krizi zammı (PCGH). 'Aynı üreticilerden' ifadesi doğru."
+  },
+  {
+   "satir": 67,
+   "cumle": "Bir RTX 5060 ekran kartı Mayıs 2026'nın sonunda en düşük yaklaşık 18 bin liraydı, 19 Kasım'da 32,5 bin lira.",
+   "kaynak": "https://www.akakce.com/ekran-karti/en-ucuz-msi-rtx-5060-8g-ventus-2x-oc-g5060-8v2c-128-bit-gddr7-8-gb-fiyati,1049330153.html",
+   "durum": "doğru",
+   "not": "Akakçe en düşük: MSI RTX 5060 8G Ventus 2X OC 25.05.2026 17.899 TL → 19.11.2026 32.499 TL. Fiyat oynak (18.11'de 25.711 TL), tarih sabit verilmiş. | Seslendirmede yuvarlandı (kullanıcı 2026-11-20: ekranda mağaza fiyatı aynen, okurken yuvarlak); kaynak değeri aynı."
+  },
+  {
+   "satir": 68,
+   "cumle": "6 ayda yüzde 82 artış.",
+   "kaynak": "https://www.akakce.com/ekran-karti/en-ucuz-msi-rtx-5060-8g-ventus-2x-oc-g5060-8v2c-128-bit-gddr7-8-gb-fiyati,1049330153.html",
+   "durum": "doğru",
+   "not": "Hesap: 32.499 / 17.899 = 1,816 → %81,6 ≈ %82. Süre 25 May → 19 Kas ≈ 6 ay."
+  },
+  {
+   "satir": 69,
+   "cumle": "İkinci elde bile durum aynı.",
+   "kaynak": "",
+   "durum": "görüş",
+   "not": "Geçiş cümlesi."
+  },
+  {
+   "satir": 70,
+   "cumle": "Ben geçen yıl ikinci el RTX 3090 ilanlarına bakmıştım, 30 bin lira civarındaydı.",
+   "kaynak": "",
+   "durum": "görüş",
+   "not": "Kullanıcının kendi gözlemi/deneyimi, 2026-11-20 sohbet. Türkiye için doğrulanabilir kaynak yok (sahibinden 403, Akakçe 0 sonuç); cümle 'ben ... bakmıştım' diye kişisel gözlem olarak kurulmuş."
+  },
+  {
+   "satir": 71,
+   "cumle": "Şimdi baktığımda 60 bin lira civarında ilanlar görüyorum.",
+   "kaynak": "",
+   "durum": "görüş",
+   "not": "Kullanıcının kendi gözlemi/deneyimi, 2026-11-20 sohbet. Bugünkü ilan fiyatı bağımsız doğrulanamadı; mümkünse ekranda tarihli ilan görüntüsü."
+  },
+  {
+   "satir": 72,
+   "cumle": "Bu kartın 24 gigabaytlık belleği var, bence yerel yapay zekâ modeli çalıştırmak isteyenlerin bu kartlara yönelmesi de fiyatı yukarı itiyor.",
+   "kaynak": "https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3090-3090ti/",
+   "durum": "görüş",
+   "not": "24 GB bellek doğru (NVIDIA resmî). Talep yorumu 'bence' ile görüş; destek yalnız blog/rehber siteleri (ABD eBay ortalaması 90 günde ≈%29 arttı, fiyat takip siteleri, ayrışıyor)."
+  },
+  {
+   "satir": 73,
+   "cumle": "Kendi hesabımı da yaptım: 20 Kasım fiyatlarıyla orta seviye bir oyun bilgisayarı yaklaşık 101 bin lira tutuyor.",
+   "kaynak": "https://www.akakce.com/ram/en-ucuz-kingston-beast-rgb-32-gb-2x16-6000-mhz-cl30-kf560c30bbeak2-32tr-ddr5-fiyati,931280187.html",
+   "durum": "doğru",
+   "not": "Örnek sepet (Akakçe en düşük, 20 Kas 2026 okuma): Ryzen 5 7600 kutusuz 7.727,08 + B650M 4.418,35 + 32 GB DDR5 42.822,62 + RTX 5060 32.499 + 1 TB NVMe 7.953,03 + 650 W PSU 3.264,36 + kasa 2.199,90 = 100.884,34 TL ≈ 100.900. Not: işlemci kutusuz, sepette işlemci soğutucusu yok. | Seslendirmede yuvarlandı (kullanıcı 2026-11-20: ekranda mağaza fiyatı aynen, okurken yuvarlak); kaynak değeri aynı."
+  },
+  {
+   "satir": 74,
+   "cumle": "Bu sadece kasanın içindeki parçalar, monitör, klavye, fare, işlemci soğutucusu ve Windows hariç 3,6 asgari ücret, ve bu tutarın yüzde 42'si sadece RAM.",
+   "kaynak": "https://csgb.gov.tr/cgm/haberler/23122025/",
+   "durum": "doğru",
+   "not": "Hesap: 100.884,34 / 28.075,50 = 3,59 → 3,6; RAM 42.822,62 / 100.884,34 = %42,4 → %42. UYARI: sepette monitör ve klavyenin yanında fare, Windows ve işlemci soğutucusu da yok (işlemci kutusuz); 'monitör ve klavye hariç' eksik. | v4 düzeltme (doğrulama ajanı önerisi uygulandı)."
+  },
+  {
+   "satir": 76,
+   "cumle": "Konsollarda da alışık olmadığımız bir şey oluyor.",
+   "kaynak": "https://www.tomshardware.com/video-games/console-gaming/gaming-consoles-are-becoming-more-expensive-as-they-age-for-the-first-time-in-history-gamers-blame-tariffs-for-playstation-xbox-and-switch-price-increases",
+   "durum": "doğru",
+   "not": "Resmî kaynak yok; iki haber: Tom's Hardware ('for the first time in history') + Engadget ('zamanla pahalanan ilk Sony konsolu'). UYARI: metinde haber/uzman niteliği yok, 'ilk kez' kesin söyleniyor. | v4 düzeltme (doğrulama ajanı önerisi uygulandı)."
+  },
+  {
+   "satir": 77,
+   "cumle": "Eskiden konsollar yaşlandıkça ucuzlardı.",
+   "kaynak": "https://sony.mediaroom.com/2002-05-14-Sony-Computer-Entertainment-America-Expands-the-Market-With-Aggressive-New-Pricing-Structure",
+   "durum": "doğru",
+   "not": "Genel tarihsel bilgi; PS2 (Sony 2002) ve PS4 399 → Slim 299 $ örnekleri."
+  },
+  {
+   "satir": 78,
+   "cumle": "PlayStation 2, 299 dolara çıktı, birkaç yıl içinde 199 dolara, sonra 99 dolara indi.",
+   "kaynak": "https://sony.mediaroom.com/2002-05-14-Sony-Computer-Entertainment-America-Expands-the-Market-With-Aggressive-New-Pricing-Structure",
+   "durum": "doğru",
+   "not": "Resmî Sony basın bülteni: 299 $ → 199 $ (14 May 2002); 99 $ (2009, GameSpot: https://gamespot.com/articles/sony-dropping-ps2-price-to-9999/1100-6207106/)."
+  },
+  {
+   "satir": 79,
+   "cumle": "PlayStation 5 ise ters yönde gitti: Amerika'da dijital PS5, 399 dolardan 600 dolara çıktı.",
+   "kaynak": "https://blog.playstation.com/2026/03/27/new-price-changes-for-ps5-ps5-pro-and-playstation-portal-remote-player/",
+   "durum": "doğru",
+   "not": "Resmî PlayStation Blog: 2 Nis 2026'dan PS5 Digital 599,99 $ → '600' yuvarlama; çıkış 399,99 $ (2020). Hesap: +%50."
+  },
+  {
+   "satir": 80,
+   "cumle": "Xbox Series X de 500 dolardan 800 dolara çıktı.",
+   "kaynak": "https://news.xbox.com/en-us/2026/06/25/xbox-console-price-update/",
+   "durum": "doğru",
+   "not": "Çıkış 499,99 $ (2020). Resmî Xbox Wire: 1 Ağu 2026'dan 1 TB modellere +150 $ (son fiyatı yazmıyor); taban 649,99 $ (Eki 2025) HABER: Tom's Hardware; TechRadar 'çıkıştan 300 $ pahalı' → 799,99 $ → '800' yuvarlama. İki haber + resmî zam tutarı uyumlu."
+  },
+  {
+   "satir": 81,
+   "cumle": "Türkiye'de ise ilginç bir durum var.",
+   "kaynak": "",
+   "durum": "görüş",
+   "not": "Geçiş cümlesi."
+  },
+  {
+   "satir": 82,
+   "cumle": "O günkü haberlere göre PS5, 2020'de yaklaşık 8.300 liraya çıktı, bu 3,57 asgari ücretti, o yıl konsollara ek gümrük vergisi de vardı.",
+   "kaynak": "https://www.birgun.net/haber/playstation-5-in-turkiye-satis-fiyati-8-bin-tl-nin-uzerinde-319534",
+   "durum": "doğru",
+   "not": "Resmî kaynak yok → 'o günkü haberlere göre' niteliği var; BirGün + Ekonomist (19 Kas 2020): 8.299 TL. Hesap: 8.299 / 2.324,71 = 3,57. Ek gümrük vergisi: konsollara ilave %50, 18 Nis 2020 – 1 Oca 2021 (BloombergHT + Webtekno; Cumhurbaşkanı Kararı açılmadı). UYARI: 'çünkü' 3,57'yi tek sebebe bağlıyor; vergi fiyatı yükselten etkenlerden biri. | v4 düzeltme (doğrulama ajanı önerisi uygulandı). | Seslendirmede yuvarlandı (kullanıcı 2026-11-20: ekranda mağaza fiyatı aynen, okurken yuvarlak); kaynak değeri aynı."
+  },
+  {
+   "satir": 83,
+   "cumle": "20 Kasım'da diskli PS5 Slim'in en düşük fiyatı yaklaşık 51 bin lira, yani 1,83 asgari ücret.",
+   "kaynak": "https://www.akakce.com/ps5/en-ucuz-slim-standart-edition-1-tb-ssd-oyun-konsolu-fiyati,321436654.html",
+   "durum": "doğru",
+   "not": "Akakçe 20.11.2026 en düşük 51.299,05 TL (ithalatçı garantili). Hesap: / 28.075,50 = 1,827 → 1,83. Çok oynak (13.11'de 43.165 TL). | Seslendirmede yuvarlandı (kullanıcı 2026-11-20: ekranda mağaza fiyatı aynen, okurken yuvarlak); kaynak değeri aynı."
+  },
+  {
+   "satir": 84,
+   "cumle": "Yani asgari ücrete göre standart PS5 bugün 2020'den daha ulaşılabilir.",
+   "kaynak": "https://www.akakce.com/ps5/en-ucuz-slim-standart-edition-1-tb-ssd-oyun-konsolu-fiyati,321436654.html",
+   "durum": "doğru",
+   "not": "3,57 > 1,83; resmî distribütör fiyatıyla (Slim dijital 56.999 TL = 2,03) bile sonuç değişmiyor."
+  },
+  {
+   "satir": 85,
+   "cumle": "Ama PS5 Pro öyle değil: o dönemki haberlere göre 2024'te neredeyse 50 bin liraya çıkmıştı, bu 2,94 asgari ücretti.",
+   "kaynak": "https://www.webtekno.com/playstation-5-pro-turkiye-on-siparise-acildi-fiyati-h151518.html",
+   "durum": "doğru",
+   "not": "Resmî kaynak yok; iki haber: Webtekno + Tamindir (7 Kas 2024 ön sipariş 49.999 TL). Hesap: 49.999 / 17.002,12 (2024 net, ÇSGB) = 2,94. UYARI: metinde 'haberlere göre' niteliği yok (82. satırda var). | v4 düzeltme (doğrulama ajanı önerisi uygulandı). | Seslendirmede yuvarlandı (kullanıcı 2026-11-20: ekranda mağaza fiyatı aynen, okurken yuvarlak); kaynak değeri aynı."
+  },
+  {
+   "satir": 86,
+   "cumle": "20 Kasım'da en düşük fiyatı yaklaşık 95 bin lira, yani 3,38 asgari ücret.",
+   "kaynak": "https://www.akakce.com/ps5/en-ucuz-pro-2-tb-oyun-konsolu-fiyati,760463233.html",
+   "durum": "doğru",
+   "not": "Akakçe 20.11.2026 en düşük 94.899 TL. Hesap: / 28.075,50 = 3,38. | Seslendirmede yuvarlandı (kullanıcı 2026-11-20: ekranda mağaza fiyatı aynen, okurken yuvarlak); kaynak değeri aynı."
+  },
+  {
+   "satir": 88,
+   "cumle": "Peki bu fiyatlarla bir oyun bilgisayarını nasıl toplarsınız?",
+   "kaynak": "",
+   "durum": "görüş",
+   "not": "Soru cümlesi."
+  },
+  {
+   "satir": 89,
+   "cumle": "Burada size bir ürün önermeyeceğim, yöntemden bahsedeceğim.",
+   "kaynak": "",
+   "durum": "görüş",
+   "not": "Yöntem cümlesi (K-318: ürün önerisi yok)."
+  },
+  {
+   "satir": 90,
+   "cumle": "Birincisi, hepsini bir anda almak zorunda değilsiniz.",
+   "kaynak": "",
+   "durum": "görüş",
+   "not": "Tavsiye."
+  },
+  {
+   "satir": 91,
+   "cumle": "Kredi kartıyla bilgisayar alımında 12 taksite kadar izin var, bu sınırı BDDK belirliyor.",
+   "kaynak": "https://www.bddk.org.tr/Mevzuat/DokumanGetir/16",
+   "durum": "doğru",
+   "not": "Resmî BDDK 'Kredi Kartı Taksit Sınırları' (Kurul kararı 25.02.2019/8261): tablet hariç bilgisayar alımında 12 taksit, tutar sınırı yok."
+  },
+  {
+   "satir": 92,
+   "cumle": "Bunu parça parça yapabilirsiniz.",
+   "kaynak": "",
+   "durum": "görüş",
+   "not": "Tavsiye. Not: parça alımı BDDK belgesinde ayrıca yazmıyor; uygulamada mağazalar ekran kartında 12 taksite kadar gösteriyor (Vatan RTX 5070 sayfası)."
+  },
+  {
+   "satir": 93,
+   "cumle": "Ben kendi bilgisayarımı böyle topladım.",
+   "kaynak": "",
+   "durum": "görüş",
+   "not": "Kullanıcının kendi gözlemi/deneyimi, 2026-11-20 sohbet."
+  },
+  {
+   "satir": 94,
+   "cumle": "Önce anakartı, RAM'i ve işlemciyi taksitle aldım.",
+   "kaynak": "",
+   "durum": "görüş",
+   "not": "Kullanıcının kendi gözlemi/deneyimi, 2026-11-20 sohbet."
+  },
+  {
+   "satir": 95,
+   "cumle": "Taksitleri bitince ekran kartını aldım, sonra da soğutucuyu.",
+   "kaynak": "",
+   "durum": "görüş",
+   "not": "Kullanıcının kendi gözlemi/deneyimi, 2026-11-20 sohbet."
+  },
+  {
+   "satir": 96,
+   "cumle": "Bilgisayarı toplamam 9-10 ay sürdü, ekran kartının taksitleri de ondan sonra 9 ay daha sürdü.",
+   "kaynak": "",
+   "durum": "görüş",
+   "not": "Kullanıcının kendi gözlemi/deneyimi, 2026-11-20 sohbet."
+  },
+  {
+   "satir": 97,
+   "cumle": "Yani toplamda 18 ay gibi bir süre.",
+   "kaynak": "",
+   "durum": "görüş",
+   "not": "Kullanıcının kendi gözlemi/deneyimi, 2026-11-20 sohbet. Hesap: 9-10 ay + 9 ay = 18-19 ay → '18 ay gibi' tutarlı."
+  },
+  {
+   "satir": 98,
+   "cumle": "Yalnız taksiti bütçenizi zorlayacak kadar uzatmayın, her ay ne ödeyeceğinizi baştan hesaplayın.",
+   "kaynak": "",
+   "durum": "görüş",
+   "not": "Tavsiye."
+  },
+  {
+   "satir": 99,
+   "cumle": "İkincisi, sırayı fiyatı artması beklenen parçadan başlatın.",
+   "kaynak": "",
+   "durum": "görüş",
+   "not": "Tavsiye."
+  },
+  {
+   "satir": 100,
+   "cumle": "Microsoft, bellek ve depolama fiyatlarının 2027 sonbaharına kadar bir kez daha ikiye katlanmasını beklediğini söylüyor.",
+   "kaynak": "https://news.xbox.com/en-us/2026/06/25/xbox-console-price-update/",
+   "durum": "doğru",
+   "not": "Resmî Xbox Wire (25 Haz 2026): 'we expect another doubling by the fall of 2027' (bellek ve depolama fiyatları bağlamında)."
+  },
+  {
+   "satir": 101,
+   "cumle": "TrendForce da 2027'de bellek fiyatlarının yüksek kalacağını yazıyor, Micron da artışın yavaşlayarak süreceğini söylüyor.",
+   "kaynak": "https://www.trendforce.com/presscenter/news/20260825-13198.html",
+   "durum": "doğru",
+   "not": "Resmî TrendForce (25 Ağu 2026): 'memory contract prices to remain broadly elevated in 2027'; HBM 2027'de +%70-140; bazı LTA'larda fiyat tavanı. UYARI: 'artışın yavaşlayarak süreceği' TrendForce'un 2027 için yazdığı bir şey değil; yavaşlama TrendForce News'te 2026 çeyrekleri için (2Ç %80 → 4Ç %20), 2027 için 'more moderate rate' Micron'un sözü (30 Eyl 2026). | v4 düzeltme (doğrulama ajanı önerisi uygulandı)."
+  },
+  {
+   "satir": 102,
+   "cumle": "Kesin bir şey yok, ama bu tabloda RAM'i ertelemek bence pek mantıklı değil.",
+   "kaynak": "",
+   "durum": "görüş",
+   "not": "Kişisel yorum ('bence'), 'kesin bir şey yok' ile çekince konmuş."
+  },
+  {
+   "satir": 103,
+   "cumle": "Ekran kartı için net bir tahmin yok, sadece belleğinin aynı üreticilerden geldiğini biliyoruz.",
+   "kaynak": "https://www.trendforce.com/presscenter/news/20260930-13258.html",
+   "durum": "doğru",
+   "not": "Araştırma: 2027 tüketici ekran kartı fiyatı için NVIDIA/AMD/TrendForce birincil tahmini bulunamadı; GDDR belleği aynı üreticilerden. Cümle bunu söylüyor."
+  },
+  {
+   "satir": 104,
+   "cumle": "Üçüncüsü, büyük bütçeniz varsa hazır sistem kampanyalarını bekleyebilirsiniz.",
+   "kaynak": "",
+   "durum": "görüş",
+   "not": "Tavsiye."
+  },
+  {
+   "satir": 105,
+   "cumle": "Bu yıl Black Friday 27 Kasım'da, ama Türkiye'de mağazalar kendi adları ve tarihleriyle indirim yapıyor.",
+   "kaynak": "https://www.timeanddate.com/holidays/us/black-friday",
+   "durum": "doğru",
+   "not": "Takvim: ABD Şükran Günü 26 Kas 2026 Perşembe → Black Friday 27 Kas 2026 Cuma. Türkiye'de resmî tarih yok; mağazalar 'Efsane Cuma' vb. adlarla kendi tarihlerini belirliyor (haber)."
+  },
+  {
+   "satir": 106,
+   "cumle": "Burada işinize yarayacak bir kural var: 1 Ağustos 2026'dan beri indirimde gösterilen eski fiyat, indirimden önceki son 10 günün en düşük fiyatı olmak zorunda.",
+   "kaynak": "https://ticaret.gov.tr/haberler/aldaticici-reklam-ve-haksiz-ticari-uygulamalarla-mucadelede-yeni-donem-basliyor",
+   "durum": "doğru",
+   "not": "Resmî Ticaret Bakanlığı: 1 Tem 2026 tarihli 33297 sayılı RG, yürürlük 1 Ağu 2026; indirim öncesi fiyat olarak 'indirimin başlangıç tarihinden önceki son on gün içinde uygulanan en düşük fiyat' gösterilebilir (çabuk bozulan mallar ve hizmetler hariç). Not: araştırma notuna göre eski kural 30 gündü (bu turda doğrulanmadı); öyleyse süre kısaldı, 'işinize yarayacak yeni kural' sunumu tartışmalı. | v4 düzeltme (doğrulama ajanı önerisi uygulandı)."
+  },
+  {
+   "satir": 107,
+   "cumle": "Yine de almadan önce hazır sistemin fiyatını, içindeki parçaların tek tek toplamıyla karşılaştırın.",
+   "kaynak": "",
+   "durum": "görüş",
+   "not": "Tavsiye."
+  },
+  {
+   "satir": 108,
+   "cumle": "Dördüncüsü, bütçeniz düşükse ikinci el.",
+   "kaynak": "",
+   "durum": "görüş",
+   "not": "Tavsiye."
+  },
+  {
+   "satir": 109,
+   "cumle": "İkinci elde uygun fiyatlı sistem toplayanlar var, ama burada dikkatli olmanız lazım.",
+   "kaynak": "",
+   "durum": "görüş",
+   "not": "Genel gözlem/uyarı."
+  },
+  {
+   "satir": 110,
+   "cumle": "Faturası olan ürünü tercih edin ve garantinin kimde olduğuna bakın.",
+   "kaynak": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6502&MevzuatTur=1&MevzuatTertip=5",
+   "durum": "görüş",
+   "not": "Tavsiye; faturalı satış ve garanti (6502, yasal garanti en az 2 yıl) bağlamıyla uyumlu."
+  },
+  {
+   "satir": 111,
+   "cumle": "Valorant oynuyorsanız bir risk daha var.",
+   "kaynak": "",
+   "durum": "görüş",
+   "not": "Geçiş cümlesi."
+  },
+  {
+   "satir": 112,
+   "cumle": "Riot, ağır hile vakalarında sadece hesabı değil, bilgisayarın parçalarını da banlayabiliyor.",
+   "kaynak": "https://support.riotgames.com/en-us/riot/penalties/understanding-hardware-id-hwid-bans",
+   "durum": "doğru",
+   "not": "Resmî Riot Destek (31 May 2026): üçüncü taraf araç/hile, ağır taciz ve tehdit vakalarında 'the physical components of that computer' banlanıyor; HWID banı Riot platform ve oyunlarına erişimi kapatıyor."
+  },
+  {
+   "satir": 113,
+   "cumle": "Ekim'de bir oyuncu ikinci el işlemci aldı ve Valorant'ı açamadı. Anlattığına göre hesabı banlı değildi, ban işlemcinin önceki sahibinden kalmıştı. Bu haberlere çıktı ama Riot bu iddiayı pek olası bulmadı.",
+   "kaynak": "https://www.dexerto.com/valorant/riot-responds-after-valorant-player-claims-a-used-cpu-got-them-banned-3415806/",
+   "durum": "doğru",
+   "not": "HABER: Dexerto (5 Eki 2026) + PC Gamer, TechSpot, Cybernews. UYARI: haberler bunu oyuncunun İDDİASI olarak veriyor (başlık: 'player claims a used CPU got them banned'); Riot'un hile karşıtı yöneticisi eşleşen destek kaydı bulamadığını söyleyip anlatımı 'pretty unlikely' buldu. Metin vakayı gerçekleşmiş gibi anlatıyor. | v4 düzeltme (doğrulama ajanı önerisi uygulandı)."
+  },
+  {
+   "satir": 114,
+   "cumle": "Riot'un hile karşıtı sistem yöneticisine göre bu banlar en fazla 4 ay sürüyor.",
+   "kaynak": "https://www.dexerto.com/valorant/riot-responds-after-valorant-player-claims-a-used-cpu-got-them-banned-3415806/",
+   "durum": "doğru",
+   "not": "Kaynak Phillip Koskinas'ın X gönderileri (X açılamadı), Dexerto + PC Gamer aktarımı; 'yöneticisine göre' niteliği var. UYARI: resmî Riot destek sayfası HWID banının 'any account on a Riot platform or game' erişimini kapattığını yazıyor → 'sadece o oyunda' ile AYRIŞIYOR; 4 ay süresi de resmî sayfada yok, yalnız Koskinas'ın sözü. | v4 düzeltme (doğrulama ajanı önerisi uygulandı)."
+  },
+  {
+   "satir": 115,
+   "cumle": "Yani ikinci el parça alırken satıcıya mutlaka sorun.",
+   "kaynak": "",
+   "durum": "görüş",
+   "not": "Tavsiye."
+  },
+  {
+   "satir": 116,
+   "cumle": "Beşincisi, ihtiyacınız yoksa yükseltmeyin.",
+   "kaynak": "",
+   "durum": "görüş",
+   "not": "Tavsiye."
+  },
+  {
+   "satir": 117,
+   "cumle": "Steam'in Ekim 2026 donanım anketinde en yaygın ekran kartlarından biri hâlâ RTX 3060, oyuncuların yarısı da 1080p ekranda oynuyor.",
+   "kaynak": "https://store.steampowered.com/hwsurvey/",
+   "durum": "doğru",
+   "not": "Resmî Steam Donanım Anketi Ekim 2026: özet sayfada en yaygın kart RTX 3060 (%3,62); ekran kartı sayfasında RTX 3060 ve RTX 5070 %3,78 başa baş → 'en yaygınlardan biri' doğru. 1920×1080 %50,23 → 'yarısı' doğru."
+  },
+  {
+   "satir": 118,
+   "cumle": "League of Legends, Valorant ve Counter-Strike 2 için yeni nesil bir kart zaten şart değil.",
+   "kaynak": "https://store.steampowered.com/app/730/CounterStrike_2/",
+   "durum": "doğru",
+   "not": "Resmî en düşük gereksinimler: CS2 1 GB VRAM, DX11 (Steam); Valorant Intel HD 4000 / Radeon R5 220 (https://support.riotgames.com/valorant/support-tools/minimum-recommended-pc-specs); LoL DX11 (Riot Destek)."
+  },
+  {
+   "satir": 119,
+   "cumle": "Ve son olarak, yapmamanız gerekenler.",
+   "kaynak": "",
+   "durum": "görüş",
+   "not": "Geçiş cümlesi."
+  },
+  {
+   "satir": 120,
+   "cumle": "VPN ile başka ülkeden ucuza oyun almak Steam'in kullanıcı sözleşmesinde açıkça yasak, hesabınız kapatılabilir.",
+   "kaynak": "https://store.steampowered.com/subscriber_agreement/",
+   "durum": "doğru",
+   "not": "Resmî Steam Abone Sözleşmesi md. 3.A: IP proxy vb. ile ikamet gizlemek yasak; 'If you do this, Valve may terminate your access to your Account.'"
+  },
+  {
+   "satir": 121,
+   "cumle": "Ayrıca GTA 6'nın bilgisayar sürümü de henüz yok, internette dolaşan indirme dosyaları sahte, güvenlik araştırmacıları birinin içinden zararlı yazılım çıktığını yazdı.",
+   "kaynak": "https://www.teknoblog.com/gta-6-sahte-dosya-zararli-yazilim/",
+   "durum": "doğru",
+   "not": "GTA 6 yalnız PS5 ve Xbox Series X|S (Rockstar resmî: https://www.rockstargames.com/VI); PC sürümü duyurulmadı. Teknoblog 11 Eyl 2026 (güvenlik araştırmacıları / TechRadar analizi: 113 GB sahte ISO içinde ~50 KB zararlı kod) + Donanım Haber 27 May 2026. İki haber."
+  },
+  {
+   "satir": 123,
+   "cumle": "Toparlayalım.",
+   "kaynak": "",
+   "durum": "görüş",
+   "not": "Geçiş cümlesi."
+  },
+  {
+   "satir": 124,
+   "cumle": "Asgari ücretle ölçünce oyunlar 2020'den daha pahalı değil.",
+   "kaynak": "https://csgb.gov.tr/cgm/haberler/23122025/",
+   "durum": "doğru",
+   "not": "Özet; asgari ücret hesaplarıyla uyumlu (oyun %27 → %14, %9 → %7)."
+  },
+  {
+   "satir": 125,
+   "cumle": "Ama lirayla bakınca, maaşı ya da harçlığı bu kadar artmayan herkes için çok daha pahalı.",
+   "kaynak": "",
+   "durum": "görüş",
+   "not": "Yorum."
+  },
+  {
+   "satir": 126,
+   "cumle": "Gerçek patlama ise yapay zekâ yüzünden bellekte, ekran kartında ve bilgisayar toplamada.",
+   "kaynak": "https://www.trendforce.com/presscenter/news/20260930-13258.html",
+   "durum": "görüş",
+   "not": "Özet; donanım satırlarının kaynakları yukarıda."
+  },
+  {
+   "satir": 127,
+   "cumle": "Bence en büyük değişiklik şu: eskiden bilgisayarı bir seferde toplamak normaldi, şimdi plan yapmak gerekiyor.",
+   "kaynak": "",
+   "durum": "görüş",
+   "not": "Kişisel yorum ('bence')."
+  },
+  {
+   "satir": 128,
+   "cumle": "Şimdi söz sizde arkadaşlar.",
+   "kaynak": "",
+   "durum": "görüş",
+   "not": "CTA."
+  },
+  {
+   "satir": 129,
+   "cumle": "Siz bilgisayarınızı bir seferde mi topladınız, yoksa siz de parça parça mı?",
+   "kaynak": "",
+   "durum": "görüş",
+   "not": "Soru/CTA."
+  },
+  {
+   "satir": 130,
+   "cumle": "Yorumlara yazın.",
+   "kaynak": "",
+   "durum": "görüş",
+   "not": "CTA."
+  },
+  {
+   "satir": 131,
+   "cumle": "Bu tarz hesapları sevdiyseniz abone olmayı ve videoyu beğenmeyi unutmayın.",
+   "kaynak": "",
+   "durum": "görüş",
+   "not": "CTA."
+  },
+  {
+   "satir": 132,
+   "cumle": "Bir sonraki videoda görüşmek üzere.",
+   "kaynak": "",
+   "durum": "görüş",
+   "not": "Kapanış."
+  }
+ ],
+ "gorseller": [
+  {
+   "dosya": "public/logo/apex.png",
+   "kim": "apex",
+   "ekranda": "Ücretsiz oyunlar",
+   "kaynak": "https://commons.wikimedia.org/ (public/logo/KAYNAK.md)",
+   "eslesme": "evet"
+  },
+  {
+   "dosya": "public/logo/crucial.png",
+   "kim": "crucial",
+   "ekranda": "Crucial kapanışında",
+   "kaynak": "https://commons.wikimedia.org/ (public/logo/KAYNAK.md)",
+   "eslesme": "evet"
+  },
+  {
+   "dosya": "public/logo/dota2.png",
+   "kim": "dota2",
+   "ekranda": "Ücretsiz oyunlar",
+   "kaynak": "https://commons.wikimedia.org/ (public/logo/KAYNAK.md)",
+   "eslesme": "evet"
+  },
+  {
+   "dosya": "public/logo/epic.png",
+   "kim": "epic",
+   "ekranda": "Epic ücretsiz oyun satırında",
+   "kaynak": "https://commons.wikimedia.org/ (public/logo/KAYNAK.md)",
+   "eslesme": "evet"
+  },
+  {
+   "dosya": "public/logo/g_cs2.png",
+   "kim": "g_cs2",
+   "ekranda": "CS2 oyuncu sayısı ve sistem gereksinimi",
+   "kaynak": "https://commons.wikimedia.org/ (public/logo/KAYNAK.md)",
+   "eslesme": "evet"
+  },
+  {
+   "dosya": "public/logo/g_lol.png",
+   "kim": "g_lol",
+   "ekranda": "LoL RP zammı ve sistem gereksinimi",
+   "kaynak": "https://commons.wikimedia.org/ (public/logo/KAYNAK.md)",
+   "eslesme": "evet"
+  },
+  {
+   "dosya": "public/logo/g_valorant.png",
+   "kim": "g_valorant",
+   "ekranda": "Valorant VP zammı ve sistem gereksinimi",
+   "kaynak": "https://commons.wikimedia.org/ (public/logo/KAYNAK.md)",
+   "eslesme": "evet"
+  },
+  {
+   "dosya": "public/logo/gamepass.png",
+   "kim": "gamepass",
+   "ekranda": "Game Pass fiyat satırlarında",
+   "kaynak": "https://commons.wikimedia.org/ (public/logo/KAYNAK.md)",
+   "eslesme": "evet"
+  },
+  {
+   "dosya": "public/logo/geforcenow.png",
+   "kim": "geforcenow",
+   "ekranda": "GeForce NOW satırında",
+   "kaynak": "https://commons.wikimedia.org/ (public/logo/KAYNAK.md)",
+   "eslesme": "evet"
+  },
+  {
+   "dosya": "public/logo/marvelrivals.png",
+   "kim": "marvelrivals",
+   "ekranda": "Ücretsiz oyunlar",
+   "kaynak": "https://commons.wikimedia.org/ (public/logo/KAYNAK.md)",
+   "eslesme": "evet"
+  },
+  {
+   "dosya": "public/logo/micron.png",
+   "kim": "micron",
+   "ekranda": "Micron açıklamasında",
+   "kaynak": "https://commons.wikimedia.org/ (public/logo/KAYNAK.md)",
+   "eslesme": "evet"
+  },
+  {
+   "dosya": "public/logo/nintendo.png",
+   "kim": "nintendo",
+   "ekranda": "Mario Kart World 80 $ satırında",
+   "kaynak": "https://commons.wikimedia.org/ (public/logo/KAYNAK.md)",
+   "eslesme": "evet"
+  },
+  {
+   "dosya": "public/logo/nvidia.png",
+   "kim": "nvidia",
+   "ekranda": "ekranda kullanılmıyor (yalnız kit2 LOGO haritasında)",
+   "kaynak": "https://commons.wikimedia.org/ (public/logo/KAYNAK.md)",
+   "eslesme": "evet"
+  },
+  {
+   "dosya": "public/logo/playstation.png",
+   "kim": "playstation",
+   "ekranda": "PlayStation markası, PS Store/PS bulut satırlarında",
+   "kaynak": "https://commons.wikimedia.org/ (public/logo/KAYNAK.md)",
+   "eslesme": "evet"
+  },
+  {
+   "dosya": "public/logo/ps5.png",
+   "kim": "ps5",
+   "ekranda": "PS5 fiyat satırında",
+   "kaynak": "https://commons.wikimedia.org/ (public/logo/KAYNAK.md)",
+   "eslesme": "evet"
+  },
+  {
+   "dosya": "public/logo/psplus.png",
+   "kim": "psplus",
+   "ekranda": "PS Plus zam tablosunda",
+   "kaynak": "https://commons.wikimedia.org/ (public/logo/KAYNAK.md)",
+   "eslesme": "evet"
+  },
+  {
+   "dosya": "public/logo/riot.png",
+   "kim": "riot",
+   "ekranda": "Riot RP/VP zammında",
+   "kaynak": "https://commons.wikimedia.org/ (public/logo/KAYNAK.md)",
+   "eslesme": "evet"
+  },
+  {
+   "dosya": "public/logo/samsung.png",
+   "kim": "samsung",
+   "ekranda": "Samsung tahmininde",
+   "kaynak": "https://commons.wikimedia.org/ (public/logo/KAYNAK.md)",
+   "eslesme": "evet"
+  },
+  {
+   "dosya": "public/logo/skhynix.png",
+   "kim": "skhynix",
+   "ekranda": "SK hynix açıklamasında",
+   "kaynak": "https://commons.wikimedia.org/ (public/logo/KAYNAK.md)",
+   "eslesme": "evet"
+  },
+  {
+   "dosya": "public/logo/steam.png",
+   "kim": "steam",
+   "ekranda": "Steam satırlarında",
+   "kaynak": "https://commons.wikimedia.org/ (public/logo/KAYNAK.md)",
+   "eslesme": "evet"
+  },
+  {
+   "dosya": "public/logo/switch2.png",
+   "kim": "switch2",
+   "ekranda": "ekranda kullanılmıyor (yalnız kit2 LOGO haritasında)",
+   "kaynak": "https://commons.wikimedia.org/ (public/logo/KAYNAK.md)",
+   "eslesme": "evet"
+  },
+  {
+   "dosya": "public/logo/ubisoft.png",
+   "kim": "ubisoft",
+   "ekranda": "Ubisoft 2015 anahtar iptalinde",
+   "kaynak": "https://commons.wikimedia.org/ (public/logo/KAYNAK.md)",
+   "eslesme": "evet"
+  },
+  {
+   "dosya": "public/logo/valve.png",
+   "kim": "valve",
+   "ekranda": "ekranda kullanılmıyor (yalnız kit2 LOGO haritasında)",
+   "kaynak": "https://commons.wikimedia.org/ (public/logo/KAYNAK.md)",
+   "eslesme": "evet"
+  },
+  {
+   "dosya": "public/logo/xbox.png",
+   "kim": "xbox",
+   "ekranda": "Xbox/Microsoft satırlarında",
+   "kaynak": "https://commons.wikimedia.org/ (public/logo/KAYNAK.md)",
+   "eslesme": "evet"
+  },
+  {
+   "dosya": "public/logo/msi.png",
+   "kim": "MSI",
+   "ekranda": "RTX 5060 MSI modeli fiyat satırında (Akakçe MSI Ventus 2X OC)",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Micro-Star_International_logo2020.svg",
+   "eslesme": "evet"
+  },
+  {
+   "dosya": "public/foto/ps5.jpg",
+   "kim": "PlayStation 5 (standart, diskli)",
+   "ekranda": "KULLANILMIYOR (K-318, atıflı lisans) → svg_astra çizimi (konsol.svg)",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:PlayStation_5_and_DualSense.jpg",
+   "eslesme": "evet"
+  },
+  {
+   "dosya": "public/foto/ps2.jpg",
+   "kim": "PlayStation 2 (ilk model + Slim)",
+   "ekranda": "\"PlayStation 2, 299 dolardan 99 dolara indi\" yanında",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:PS2-Versions.jpg",
+   "eslesme": "evet"
+  },
+  {
+   "dosya": "public/foto/rtx5060.jpg",
+   "kim": "PNY GeForce RTX 5060 (Computex 2025)",
+   "ekranda": "KULLANILMIYOR (K-318, atıflı lisans) → svg_astra çizimi (ekran_karti.svg)",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:PNY_RTX_5060_at_Computex_2025.jpg",
+   "eslesme": "evet"
+  },
+  {
+   "dosya": "public/foto/gpu3060.jpg",
+   "kim": "Zotac GeForce RTX 3060",
+   "ekranda": "KULLANILMIYOR (K-318, atıflı lisans) → svg_astra çizimi (ekran_karti.svg)",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Zotac_GeForce_RTX_3060_12GB_VRAM_LHR_video_card.jpg",
+   "eslesme": "evet"
+  },
+  {
+   "dosya": "public/foto/ddr5_masaustu.jpg",
+   "kim": "Crucial CT16G48C40U5, 16 GB DDR5-4800 UDIMM (masaüstü), iki modül; foto: Smial, Wikimedia Commons, Free Art License (FAL) — eski ram.jpg (Kingston SO-DIMM dizüstü) sık kare tur 2 orta bulgusuyla değişti",
+   "ekranda": "KULLANILMIYOR (K-318, atıflı lisans) → svg_astra çizimi (ram.svg)",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:DDR5_SDRAM_IMGP6304_smial_wp.jpg",
+   "eslesme": "evet"
+  },
+  {
+   "dosya": "public/foto/xboxx.jpg",
+   "kim": "Xbox Series X",
+   "ekranda": "KULLANILMIYOR (logolu karta geçildi)",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Xbox_Series_X_2.jpg",
+   "eslesme": "evet"
+  },
+  {
+   "dosya": "calisma/svg_astra/konsol.svg",
+   "kim": "Astra SVG çizimi, ürün temsili, markasız",
+   "ekranda": "PS5 / konsol fiyat sahneleri (ps5.jpg yerine)",
+   "kaynak": "Kendi çizimimiz (Codex gpt-6-astra, calisma/svg_astra/NOTLAR.md); yazısız ve logosuz",
+   "eslesme": "evet"
+  },
+  {
+   "dosya": "calisma/svg_astra/ekran_karti.svg",
+   "kim": "Astra SVG çizimi, ürün temsili, markasız",
+   "ekranda": "Ekran kartı fiyat sahneleri: RTX 5060, RTX 3090 ikinci el, Steam anketi RTX 3060 (rtx5060.jpg ve gpu3060.jpg yerine)",
+   "kaynak": "Kendi çizimimiz (Codex gpt-6-astra, calisma/svg_astra/NOTLAR.md); yazısız ve logosuz",
+   "eslesme": "evet"
+  },
+  {
+   "dosya": "calisma/svg_astra/ram.svg",
+   "kim": "Astra SVG çizimi, ürün temsili, markasız",
+   "ekranda": "32 GB DDR5 kit fiyat sahnesi (ddr5_masaustu.jpg yerine)",
+   "kaynak": "Kendi çizimimiz (Codex gpt-6-astra, calisma/svg_astra/NOTLAR.md); yazısız ve logosuz",
+   "eslesme": "evet"
+  },
+  {
+   "dosya": "calisma/svg_astra/islemci.svg",
+   "kim": "Astra SVG çizimi, ürün temsili, markasız",
+   "ekranda": "Bilgisayar toplama / sepet ve ikinci el işlemci (Riot HWID) sahneleri",
+   "kaynak": "Kendi çizimimiz (Codex gpt-6-astra, calisma/svg_astra/NOTLAR.md); yazısız ve logosuz",
+   "eslesme": "evet"
+  }
+ ]
+}

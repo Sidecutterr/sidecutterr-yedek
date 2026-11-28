@@ -1,0 +1,8 @@
+Kapak: ChatGPT (Codex CLI 0.166, gpt-6-astra, built-in image_gen, sandbox read-only), 2026-11-02 18:58 TR. Maskot referansları: Kanal/varliklar/maskot/ref/ref_yuz.png + ref_boy.png.
+Kaynak: calisma/kapak/k1.png (prompt p1.txt, log k1.log). k2 (maskot kule üstünde kollar bağlı) seçilmedi.
+Fikir: "8 takım kaldı" - güneşli, elle boyanmış Sihirdar Vadisi kuşbakışı (koridorlar, nehir, kuleler, mavi nexus, sağ üstte iki şampiyon silueti); üstte lacivert bant, beyaz "ÇEYREK FİNAL" + altın "WORLDS 2026" (düz, parlamasız); ortada 4 beyaz maç kartı (VS); sağda maskot kuleye yaslanmış kartları gösteriyor. Alt %20 sadece harita.
+Yerel düzeltmeler:
+1) k1'de iki ayakkabıda Nike benzeri kıvrım vardı -> Codex edit "remove logo" (p_edit.txt, k1_edit.log) -> k1_temiz.png; zoom ile kontrol: işaret yok.
+2) Pillow (calisma/kapak/yerlestir.py): 1080x1920'ye büyütme; 8 gerçek logo (public/logo; geng/dk/t1/kc SVG'leri Chrome headless ile PNG'ye çevrildi -> calisma/kapak/logo_png) kartlara alan-eşit ölçekle: TES-IG, GEN.G-LYON, DK-BLG, T1-KC; VS altına "4/5/6/7 KAS" (Segoe UI Black, gri). -> k1_logolu.png
+Kontrol: başlık harf harf (Ç çengeli, İ noktası ayrı ve net), logolar şekil şekil, marka işareti yok, oyun kimliği açık (Sihirdar Vadisi).
+Videoda ilk ~0,13 sn tam ekran (src/Short.tsx -> public/kapak.png).

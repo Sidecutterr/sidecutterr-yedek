@@ -1,0 +1,13 @@
+# Short · 26.21 düzenlenen şampiyonlar (v2) · liste: Riot özet görseli (yama_notu/gorsel/26-21_tr_ozet.png) · sayılar: Kanal/yama_26.21.md
+# Her satır bir sahne ipucu. Final: ElevenLabs 1.2 + atempo 1.0417 = 1.25. Yetenekler açık söylenir.
+===1
+Arkadaşlar, yirmi altı yirmi bir yamasında dört şampiyon düzenlendi, hızlıca bakalım.
+Önce Varus. Güç W yeteneğinden Q yeteneğine kaydırılmış; Q yeteneği Deşen Ok daha çok vuruyor, yoğunlaştırınca da daha fazla güçleniyor.
+W yeteneği Maraz Sadağı'nın isabet hasarı, yük hasarı ve eksik can hasarı düştü, bekleme azaltması da biraz kısıldı.
+Ama yeni Deşen Ok bir hatayla geldi, arkadaki hedeflere de tam hasar vuruyordu.
+İki gün sonra ara yamayla düzeltildi, Q yeteneğinin asgari hasarı ve pasifi de güçlendi.
+Taric'te sayılar aynı ama Q, E ve R yetenekleri artık hedef alınamayan dostuna boşa gitmiyor, E yeteneğinin açıklaması da güncellendi.
+Twisted Fate'in ultisi de artık hedef alınamayan rakipleri gösteriyor.
+Zaahen'de de sayılar aynı, Q yeteneği Darkin Mızrağı saldırının ortasında dirilince artık yarım kalmıyor.
+Sizin oynadığınız şampiyon bu listede mi? Değişikliği nasıl buldunuz, yorumlara yazın.
+Takip etmeyi unutmayın!

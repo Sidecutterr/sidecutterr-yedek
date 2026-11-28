@@ -1,0 +1,8 @@
+KAPAK: 2026-11-08 TR, Claude (Pillow, calisma/kapak/kapak.py). ChatGPT/yapay zekâ sahnesi YOK, Chrome açılmadı.
+Fikir: çaprazlanmış sahne panosu + kırmızı bant: CANYON / EJDERİ / ÇALDI; alt plakada skor ve IG'nin elenmesi. Arkada Sihirdar Vadisi haritası (LoL kimliği).
+Görseller: Wukong splash ve Sihirdar Vadisi haritası = Riot Data Dragon (public/img/Wukong_splash.jpg, map11.png). Oyuncu fotoğrafı yok, oyuncu yüzü ve sponsor yok.
+Logolar: gerçek Gen.G (geng.svg, Remotion karesinden kırpıldı: calisma/kapak/geng_kirp.png), gerçek IG (Kanal/varliklar/takim_logolari/ig.png); IG'de tam kırmızı X (iki çapraz, beyaz kenarlı).
+Doğruluk: 30:18 Canyon (Wukong) ruh için başlanan ejderi çaldı (gol.gg 83715, Inven, Sports Khan); seri 3-0, IG yarı finalde elendi. notlar/kaynaklar.md.
+Font: Anton (Google Fonts, SIL OFL, ücretsiz) calisma/kapak/font/Anton.ttf.
+Kontrol: yazılar y 276-1652; 3:4 kırpım calisma/kapak_34.jpg + 00_SONUC/kapak_34_kontrol.txt; harf zoom calisma/kapak/z_yazi.jpg.
+Çıktı: 00_SONUC/kapak.jpg, public/img/kapak.jpg (ilk 4 kare, src/Short.tsx HAS_COVER = true). render.py --kare 0 kapakla piksel piksel aynı (fark 0).

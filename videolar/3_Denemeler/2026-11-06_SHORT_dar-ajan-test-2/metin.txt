@@ -1,0 +1,18 @@
+# Short · 26.22 güçlenenler (yama 4 Kasım 2026). Liste: Riot özet görseli (notlar/riot_ozet.png), 10 şampiyon, görseldeki sırayla.
+# Sayılar ve resmî Türkçe adlar: Kanal/araclar/yama_notu/ham/26-22_tr-tr.txt + Data Dragon 16.22.1 tr_TR. Ara yama yok.
+# Satır = sahne (src/veri.ts SCENES): 0 giriş (ünlemsiz), 1-10 şampiyonlar, 11 soru, 12 takip.
+# Smolder W adı "Hapşuu!": ElevenLabs adı okurken gerçekten hapşırdı (kullanıcı 2026-11-05) → anlatımda yok, sadece ekranda.
+===1
+Yirmi altı yirmi iki yamasında tam on şampiyon güçlendi. Hızlıca bakalım.
+Ve ilk isim, Aurelion Sol. E yeteneği Çekim Kuvveti'nin hasarı ve yetenek gücü oranı arttı.
+Corki'de ultisi Füze Salvosu güçlendi; hem normal füze hem iri füze daha çok vuruyor.
+Kayle'ın Q yeteneği Işığın Hükmü ve ultisi Yüce Adalet ilk seviyelerde daha sık geliyor.
+Maokai'nin Q yeteneği Diken Vuruşu, hedefin canına göre daha fazla hasar veriyor.
+Naafiri'nin Q yeteneği Darkin Hançerleri daha çok iyileştiriyor, W yeteneği Sürünün Çağrısı da daha fazla saldırı gücü veriyor.
+Rumble'da ultisi Dengeleyici'nin yetenek gücü oranları arttı.
+Shen'in Q yeteneği Alacakaranlık Saldırısı canavarlara daha çok vuruyor; Riot onu ormanda yeniden görmek istiyor.
+Smolder'ın W yeteneği her seviyede on beş daha fazla vuruyor.
+Viktor'un seviye başına canı arttı, ultisi Sihir Fırtınası'nın yetenek gücü oranı da yükseldi.
+Ve son isim Zaahen. Q yeteneği Darkin Mızrağı ilk seviyelerde daha sık kullanılıyor.
+Sizin oynadığınız şampiyon bu listede mi? Hangisi en çok güçlendi sizce? Yorumlara yazın.
+Takip etmeyi unutmayın.

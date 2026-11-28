@@ -1,0 +1,141 @@
+# LoL 2027: herkes Demir IV'e düşüyor — Sidecutterr uzun video v2, 19 Kas (Reis bulguları işlendi; v1 notlar/metin_v1_yedek.txt) (kaynaklar: notlar/arastirma_dereceli.md, arastirma_newdawn.md §3, reddit_chatgpt.md, topluluk_tr.md, devupdate_metin.txt)
+# Akış: kanca → Riot ne dedi → MMR ve LP → neden şaşırtıcı (Demir'in hikâyesi) → sıfırlama tarihi → başka oyunlar → topluluk → ödül → bilinmeyenler → Ocak'ta ne yapmalı + bence → kapanış. Bir satır = bir sahne ipucu.
+===1
+Ocak'ta League of Legends'ta herkes Demir IV olacak.
+Altın oyuncusu da, Elmas oyuncusu da, Şampiyon ligindeki en iyi oyuncular da.
+Hepsinin rozeti en alta inecek.
+Kulağa korkunç geliyor, değil mi?
+Ama işin içinde bir ayrıntı var: aslında kimse gerçekten düşmüyor.
+Peki bu nasıl oluyor, Riot neden böyle bir şey yapıyor ve Ocak'ta dereceliye girecek biri neye dikkat etmeli?
+Bugün hepsine tek tek bakacağız.
+Ben Furkan, Sidecutterr. Kanalıma hoş geldiniz.
+===2
+Önce Riot tam olarak ne dedi, ona bakalım.
+16 Kasım'da Riot'un geliştiricileri 2027'nin ilk sezonunu anlatan bir video yayınladı.
+Videonun bir bölümünde dereceli için yeni bir deneme duyurdular, adı Dereceli Hücumu.
+Kural şu: Ocak'ta herkesin görünen derecesi Demir IV'e sıfırlanacak.
+Ama MMR'lar aynı kalacak.
+Herkes Demir IV'ten birlikte tırmanacak, ve LP kazançları çok büyük olacak.
+Riot'un kendi cümlesi de çok hoş: Demir IV'te uzun kalmayacaksınız, tabii gerçekten Demir IV değilseniz.
+Bir de şu var: bu, sonsuza kadar sürecek bir sistem değil.
+Riot bunu, oyunun büyük yenilemesi New Dawn çıkana kadarki dönem için denediklerini söylüyor.
+New Dawn ayrı ve çok büyük bir konu, ona bu videoda girmeyeceğiz.
+===3
+Şimdi en önemli kısım, MMR ile LP arasındaki fark.
+Çünkü bunu anlamadan bu haber gerçekten korkutucu duruyor.
+Şöyle düşünün arkadaşlar: bir okulda herkesin karnesini sıfırladılar, ama kimsenin bilgisi silinmedi.
+Karnede yazan not LP ve rozetiniz, kafanızdaki bilgi de MMR.
+MMR, oyunun sizin gerçek seviyeniz için tuttuğu gizli bir puan.
+Eşleşmeyi rozet değil, bu puan belirliyor.
+Riot da bunu açıkça söylüyor: Usta oyuncular yine Usta oyuncularla, Altınlar yine Altınlarla oynayacak.
+Yani Ocak'ta Demir IV rozetiyle maça girdiğinizde karşınızda gerçek Demir oyuncuları olmayacak.
+Kendi seviyenizden insanlar olacak, sadece hepsinin rozeti Demir yazacak.
+Peki eski yerinize nasıl döneceksiniz?
+Riot bunun nasıl hesaplanacağını söylemedi, ama oyunda bugün zaten şöyle bir kural var.
+Riot'un destek sayfasına göre MMR'ınız rozetinizden yüksekse, kazandığınızda daha çok LP alıyorsunuz, kaybettiğinizde daha az kaybediyorsunuz.
+Sistem sizi gerçek yerinize itmeye çalışıyor.
+Ocak'ta herkesin MMR'ı rozetinin çok üstünde olacak, yani muhtemelen bu kural herkes için aynı anda çalışacak.
+Diyelim siz Altın oyuncususunuz.
+Demir IV'te başlıyorsunuz ama Altın oyuncularıyla eşleşiyorsunuz, ve her galibiyette büyük LP alıyorsunuz.
+Riot'un dediğine göre orada uzun kalmıyorsunuz.
+Ama tam olarak kaç maç süreceğini, maç başına kaç LP verileceğini Riot henüz açıklamadı.
+===4
+Bu haberi bu kadar komik yapan bir ayrıntı daha var.
+Mart 2026'da Riot, Demir ligini fazla kalabalık buldu.
+O tarihte dünya genelinde oyuncuların yaklaşık yüzde 14'ü Demir'deydi.
+Riot da eşleşme tablosunu değiştirdi, deneyimli oyuncuları Demir'den Bronz'a, en üst Elmas'takileri de Usta'ya taşıdı.
+Bağımsız istatistiklere göre Ağustos'ta Demir'deki oyuncu oranı yüzde 3,4'e kadar indi.
+Yani Riot 2026'da Demir'i küçültmek için uğraştı.
+Ocak'ta ise bağımsız verilere göre bugün Demir'de olmayan, aşağı yukarı yüzde 96'lık kesim, kendini Demir IV'te bulacak.
+Bence bu yüzden herkes bu habere önce gülüyor, sonra "bir dakika, nasıl yani?" diyor.
+===5
+Peki Riot daha önce böyle şeyler denedi mi?
+Biraz geriye gidelim, çünkü LoL'ün dereceli sistemi yıllardır sürekli değişiyor.
+Kısaca: 2013'te bugünkü lig sistemi geldi, 2019'da Demir ligi eklendi, 2023'te de terfi serileri kalktı.
+Yani yön hep aynıydı: dereceli daha az acı versin.
+Sonra 2024 geldi, ve Riot bu sefer ters yönde bir şey denedi.
+Yılda 1 değil, 3 sıfırlama yaptı.
+Gerekçe, dereceli yıl boyunca anlamlı kalsın, oyuncular yılın ortasında da oynamaya devam etsin.
+Oyuncuların cevabı net oldu: yorulduk.
+Riot da Kasım 2024'te bu geri bildirimi çok net duyduklarını söyledi.
+Kendi ifadeleriyle, dereceli sürekli bir grind gibi hissettirmişti, tırmanmak daha az ödüllendirici gelmişti.
+Ve 2025'te yılda tek sıfırlamaya geri dönüldü.
+Bir de Nisan 2026 var, bu kısım Türkiye'yi de ilgilendiriyor.
+Riot 2026 sezon başında dereceli ayarlarında bir dizi hata yaptığını kabul etti.
+Türkiye sunucusu dahil 6 bölgede bütün Usta, Büyük Usta ve Şampiyon oyuncularının hem derecesi hem MMR'ı Usta 0 LP'ye sıfırlandı.
+Yani o gün gerçekten bir şey silindi.
+Dereceli Hücumu'nun farkı tam burada: bu sefer rozet sıfırlanıyor, MMR'a hiç dokunulmuyor.
+===6
+Bu fikir sadece Riot'a ait de değil.
+Apex Legends 2023'te çok benzer bir şey yaptı.
+Her sezon herkes en alttan, Çaylak 4'ten başladı, eşleşme yine gizli bir puanla yapıldı.
+Sonuç biraz kaotik oldu.
+Bir profesyonel oyuncunun iddiasına göre, Usta olan oyuncu sayısı bir sezonda yaklaşık 20 binden 200 binin üstüne çıktı.
+Aynı iddiaya göre Usta, Altın, Platin ve Elmas'tan daha kalabalık hale geldi.
+Sonraki sezonlarda da sistemin büyük kısmının değiştirildiği söyleniyor.
+Bir de Marvel Rivals örneği var.
+Şubat 2025'te bütün oyuncuları sezon ortasında 4 basamak düşürmeyi planladılar.
+Tepki o kadar büyük oldu ki yaklaşık 12 saat içinde bu kararı geri çektiler.
+Bu iki örnekten çıkan ders şu: oyuncu emek verdiği rozetin silinmesini sevmiyor, ve herkes çok hızlı tırmanırsa üst ligler şişebiliyor.
+Riot'un bu riski nasıl yöneteceğini Ocak'ta göreceğiz.
+===7
+Peki oyuncular ne diyor?
+Reddit'te ilk tepki mizah oldu.
+Bir kullanıcı, gerçek bir Demir IV oyuncusu olarak yazdı: Demir IV olmak bir yaşam tarzıdır, hak edilmelidir.
+Hemen ardından da ekledi: kültürümüz sizin kostümünüz değil.
+Bir başkası, Riot dereceli proletaryasını duydu, herkese eşitlik, diye yazdı.
+Bir kullanıcı da sadece şunu yazdı: ben zaten oradayım.
+Bazıları da en çok yayıncıları izlemeyi bekliyor, çünkü Ocak'ta ünlü yayıncıların Gümüş'ten çıkmaya çalışmasını görmek komik olacak.
+Ama eleştiri de az değil.
+Bir kullanıcı açtığı başlıkta bunun düpedüz kazık olduğunu, MMR değişmiyorsa eski rozeti geri almak için boşuna maç oynatıldığını yazdı.
+"MMR aynıysa neden sıfırlıyorsunuz?" diye açılan başka bir başlıkta, bunun oyuncuya sahte bir ilerleme hissi vermek için yapıldığını düşünenler vardı.
+Bir kullanıcı da az oynayanlar için bunun zor olacağını yazdı, çünkü eski yerinize dönmek için yine de maç oynamanız gerekiyor.
+Savunanlar da var tabii.
+Bir kullanıcı, sahte bile olsa tırmanacak bir şeyin olmasını tercih ettiğini söyledi.
+Bir başkası da işi hiç kafaya takmadan rahat oynamayı önerdi.
+Bir kullanıcı da dereceliye hiç girmeyip New Dawn'ı bekleyeceğini yazdı.
+Kısacası Reddit'teki yorumlar ikiye bölünmüş durumda.
+===8
+Riot'un bu işe bağladığı bir havuç da var: Zamansız Şanlı kostümler.
+Önce Şanlı kostümleri hatırlayalım.
+İlki 2011'de Jarvan IV'tü.
+12 yıl boyunca bu kostümü alabilmek için sezon sonunda en az Altın olmanız gerekiyordu.
+2025'ten beri ise şart, sezonda 15 dereceli galibiyet.
+Zamansız Şanlı kostümler, eski Şanlı kostümlerin yeni varyantları.
+Herhangi bir dereceli sırada oynayarak Zamansız Jeton kazanıyorsunuz.
+Ve en güzel kısmı: jetonunuz yettiği an kostümü açabiliyorsunuz, sezon sonunu beklemiyorsunuz.
+Yani eskiden kaçırdığınız bir Şanlı kostüm varsa, onun yeni bir varyantını alma şansınız olabilir.
+Ama hangi kostümlerin geleceği, kaç jeton gerektiği ve bir derece şartı olup olmadığı henüz açıklanmadı.
+===9
+Şimdi dürüst olalım, bilmediğimiz şeyler de var.
+Dereceli Hücumu'nun kesin başlangıç günü açıklanmadı, sadece Ocak deniyor.
+Ne kadar süreceği belli değil, New Dawn'a kadar deniyor ama New Dawn'ın tarihi de yok.
+Reddit'te 2 ile 3 ay süreceğini tahmin edenler var, ama bu sadece bir tahmin.
+Maç başına kaç LP verileceği belli değil.
+Yerleştirme maçı olacak mı, bilmiyoruz.
+Usta ve üstüne nasıl çıkılacağı da belli değil.
+Bugünkü kurallarda Büyük Usta için en az 400, Şampiyon için en az 800 LP gerekiyor, ve Türkiye'de tekli sırada 500 Büyük Usta, 200 Şampiyon koltuğu var.
+Bu sınırların Ocak'ta aynı kalıp kalmayacağını bilmiyoruz.
+Esnek sıranın da sıfırlanıp sıfırlanmayacağı ayrıca söylenmedi.
+Riot ayrıntıları paylaştıkça bu kısımlar netleşecek.
+===10
+Peki bu sizin için ne demek, Ocak'ta dereceliye girerseniz neye dikkat etmelisiniz?
+Birincisi, ilk maçlar kolay olacak sanmayın.
+Rozetiniz Demir ama rakibiniz sizin gerçek seviyenizde.
+İkincisi, takım arkadaşınızın rozetine bakıp yargılamayın.
+Ocak'ta herkesin rozeti Demir olacak, yani rozet size hiçbir şey anlatmayacak.
+Üçüncüsü, tilt olup seri kaybetmeyin.
+Sıfırlanan şey sadece rozet; kaybettiğiniz her maç gerçek puanınızı, yani MMR'ınızı aşağı çeker.
+MMR düşerse büyük LP kazançlarınız da küçülür.
+Dördüncüsü, kostüm istiyorsanız dereceli oynamanız yetiyor gibi görünüyor, çünkü jeton herhangi bir dereceli sırada kazanılıyor.
+Ayrıntılar açıklanınca bunu netleştiririm.
+Bence bu denemenin en doğru kararı MMR'a dokunmamaları.
+Nisan 2026'daki gibi gerçek puanlar silinseydi, Ocak'ta maçlar tam bir kaos olurdu.
+Böyle olunca da Dereceli Hücumu, New Dawn'a kadar oyuncuyu oyunda tutmak için eğlenceli bir etkinliğe dönüyor.
+Tabii Apex'teki gibi üst ligler şişerse ya da tırmanış çok uzun sürerse, bu fikir değişebilir.
+===11
+Şimdi söz sizde arkadaşlar.
+Ocak'ta Demir IV'ten tırmanmaya girecek misiniz, yoksa New Dawn'ı mı bekleyeceksiniz?
+Sizce bu sıfırlama eğlenceli bir etkinlik mi, yoksa boşuna maç oynatan bir grind mı?
+Ocak'ta Riot ayrıntıları açıkladıkça burada anlatacağım, abone olmayı ve videoyu beğenmeyi unutmayın.
+Bir sonraki videoda görüşmek üzere.

@@ -1,0 +1,163 @@
+# Oyun oynamak neden bu kadar pahalandı? 2026'da Türk oyuncunun hesabı — Sidecutterr uzun video v3, 20 Kas 2026 (doğrulama ajanı 9 şüpheli satır düzeltildi; v2 notlar/metin_v2_yedek.txt) (Reis BÜYÜK DÜZELTME işlendi: cevap başta, tek ölçü = asgari ücret, Steam/PS ayrımı; v1 notlar/metin_v1_yedek.txt) (kaynaklar: notlar/arastirma_donanim.md, arastirma_oyun_abonelik.md, arastirma_cozumler.md; kur 19-20 Kas 2026 ≈ 50,5; net asgari ücret 2020 2.324,70 / Kas 2023 11.402,32 / 2026 28.075,50)
+# Akış: kanca + kısa cevap → dünyada oyun fiyatı → Türkiye: dolara geçiş, kur ve asgari ücret ölçüsü → donanım: RAM krizi, ekran kartı, konsol → abonelikler → ne yapmalı → toparlama + kapanış. Bir satır = bir sahne ipucu.
+===1
+2020'nin Kasım ayında PlayStation 5 Türkiye'ye 8.299 liraya geldi.
+O gün yeni bir PlayStation oyunu 459 ile 619 lira arasındaydı.
+GTA 6'nın Türkiye fiyatı ise 3.999 lira.
+Orta seviye bir ekran kartı da sadece 6 ayda neredeyse 2 katına çıktı.
+Peki oyun oynamak neden bu kadar pahalandı?
+Cevabı baştan kısaca söyleyeyim, sonra rakamlarla tek tek göstereyim.
+Asgari ücrete göre bakınca oyunlar ve standart konsol aslında pahalanmadı.
+Asıl pahalanan bilgisayar parçaları, bunun sebebi de yapay zekâ.
+Ama harçlıkla oynuyorsanız ya da maaşınız asgari ücret kadar artmadıysa, lira olarak her şey çok daha pahalı geliyor.
+Videonun sonunda da bu durumda en mantıklı nasıl oynanır, onu tek tek anlatacağım.
+Ben Furkan, Sidecutterr. Kanalıma hoş geldiniz.
+===2
+Önce dünyaya bakalım, çünkü fiyat artışı sadece bizde değil.
+Uzun yıllar büyük bir oyunun fiyatı 60 dolardı.
+2020'de yeni nesil konsollarla birlikte bu fiyat 70 dolara çıktı.
+2025'te Nintendo, Mario Kart World'ü 80 dolara sattı.
+Microsoft da bir oyunu 80 dolara çıkarmayı denedi, ama oyuncuların tepkisinden sonra fiyatı yeniden 70 dolara indirdi.
+GTA 6'nın Amerika'daki standart fiyatı da 79,99 dolar.
+Şirketler fiyatı neden artırıyor?
+Cevabın bir kısmı oyunların maliyeti.
+Sızan iç belgelere göre Spider-Man 2'nin yapımı yaklaşık 300 milyon dolara mal oldu.
+Aynı belgelere göre stüdyonun masrafını çıkarması için oyunun 7,2 milyon kopya satması gerekiyordu.
+GTA 6'nın bütçesini Rockstar hiç açıklamadı, analistler 1 ile 1,5 milyar dolar arasında tahmin ediyor.
+Ama burada bir itiraz var ve bence haklı bir itiraz.
+2005'te 60 dolar olan bir oyun, Amerika'daki enflasyonla 2026'da yaklaşık 104 dolar ediyor.
+Enflasyona göre 80 dolarlık GTA 6, 2005'teki 60 dolarlık oyundan aslında daha ucuz.
+Peki bize neden bu kadar pahalı geliyor?
+===3
+Çünkü bizim hikâyemizde bir şey daha var: kur.
+Steam, 20 Kasım 2023'te Türkiye'de lirayı bıraktı ve fiyatları dolara geçirdi.
+Valve bunun sebebini kurdaki dalgalanma olarak açıkladı.
+O gün dolar 28,76 liraydı, 19 Kasım 2026'da 50,47 lira.
+Bir örnek vereyim: Elden Ring, dolara geçişten önce Steam'de 999 liraydı.
+Geçişten sonra Türkiye fiyatı 39,99 dolar oldu ve o fiyat hâlâ aynı.
+39,99 dolar, 19 Kasım 2026 kuruyla yaklaşık 2.020 lira ediyor.
+Dolara geçiş ve kur birlikte, aynı oyunu size 2 katına çıkardı.
+Yalnız Steam'de Türkiye hâlâ daha ucuz bir bölge.
+Elden Ring Amerika'da 59,99 dolar, Baldur's Gate 3 de Türkiye'de 34,99 dolar, Amerika'da 59,99 dolar.
+Ama Türkiye için ayrı fiyat girmeyen oyunlar Amerika fiyatından satılıyor, Red Dead Redemption 2 mesela, Türkiye'de de 59,99 dolar.
+PlayStation tarafında fiyatlar hâlâ lira ile.
+2020'de yeni oyunlar 459 ile 619 lira arasındaydı.
+Temmuz 2023'te büyük bir zamla 1.500 ile 2.200 lira arasına çıktılar.
+Haziran 2025'te 3.449 lira oldular, GTA 6 ise 3.999 lira.
+Şimdi şuna dikkat edin: 3.999 lira, 19 Kasım 2026 kuruyla yaklaşık 79 dolar ediyor.
+Amerika'daki fiyat 79,99 dolar.
+PlayStation'da büyük oyunlar için Türkiye'ye özel düşük fiyat neredeyse kalmadı.
+Şimdi aynı oyunlara tek bir ölçüyle bakalım, çünkü lira rakamları enflasyonla anlamını kaybediyor.
+Ölçü olarak net asgari ücreti kullanacağım.
+Demon's Souls, 2020'de asgari ücretin yüzde 27'siydi.
+GTA 6, 2026'nın asgari ücretinin yüzde 14'ü.
+Elden Ring, Steam dolara geçmeden önce asgari ücretin yüzde 9'uydu, şimdi yüzde 7'si.
+Bu ölçüyle oyunlar pahalanmadı, hatta biraz ucuzladı.
+Çünkü 2020'den 2026'ya dolar 6,6 kat arttı, net asgari ücret ise 12 kat.
+Ama maaşınız böyle artmadıysa ya da harçlıkla oynuyorsanız, lira olarak 619'dan 3.999'a çıkan bir fiyat gerçekten ağır.
+Oyun içi para da aynı yolda.
+Riot, 30 Ekim 2025'te League of Legends'ta RP fiyatlarını ortalama yüzde 34, Valorant'ta VP fiyatlarını ortalama yüzde 26 artırdı.
+Riot'un gerekçesi de lirada dalgalanma ve enflasyon.
+===4
+Şimdi asıl büyük olaya gelelim, çünkü en sert zam oyunlarda değil, donanımda.
+Ve bunun sebebi oyunlar değil, yapay zekâ.
+Şöyle düşünün: bellek fabrikalarının üretim kapasitesi sınırlı.
+Yapay zekâ sunucuları için yapılan özel bellek, aynı kapasite için normal belleğin yaklaşık 3 katı üretim alanı kullanıyor.
+Üreticiler de daha çok kazandıran tarafa, yapay zekâ sunucularına kayıyor.
+Bunun en net örneği Micron.
+Micron, yaklaşık 30 yıllık tüketici markası Crucial'ı kapattı ve gerekçe olarak yapay zekâ veri merkezlerinin talebini gösterdi.
+SK hynix ise bellek üretiminin 2029'a kadar fiilen satıldığını söylüyor.
+Bu da raftaki RAM'e böyle yansıdı.
+Amerika'daki fiyat takibine göre 32 gigabaytlık bir DDR5 kit, Ağustos 2025'te ortalama 108 dolardı.
+Ağustos 2026'da ortalaması 572 dolara çıktı.
+Bir yılda 5 katından fazla.
+Türkiye'de vergilerle birlikte fiyat daha da yüksek.
+Popüler bir 32 gigabaytlık DDR5 kit, 13 Kasım'da Türkiye'de en düşük 42.823 liraydı, bu yaklaşık 848 dolar.
+Amerika'da 32 gigabaytlık en ucuz kitler vergisiz 450 ile 480 dolar civarında.
+Ve bu tek kit, 2026'nın net asgari ücretinin 1,5 katından fazla.
+Ekran kartları da bu krizden payını aldı, çünkü ekran kartlarının belleği de aynı bellek fabrikalarında üretiliyor.
+RTX 5070'in Türkiye tavsiye fiyatı Ocak 2025'te 25.649 liraydı, bu 1,16 asgari ücret ediyordu.
+20 Kasım'da en düşük fiyatı 61.889 lira, yani 2,2 asgari ücret.
+MSI'ın bir RTX 5060 modeli de Mayıs 2026'nın sonunda en düşük 17.899 liraydı, 19 Kasım'da 32.499 lira, 6 ayda yüzde 82 artış.
+Kendi hesabımı da yaptım: 20 Kasım fiyatlarıyla orta seviye bir oyun bilgisayarı yaklaşık 100.900 lira tutuyor.
+Bu, monitör ve klavye hariç, 3,6 asgari ücret, ve bu sepetin yüzde 42'si sadece RAM.
+Konsollarda da dünyada ilk kez bir şey oluyor.
+Eskiden konsollar yaşlandıkça ucuzlardı.
+PlayStation 2, 299 dolara çıktı, birkaç yıl içinde 199'a, sonra 99 dolara indi.
+PlayStation 5 ise ters yönde gitti.
+Amerika'da dijital PS5, 399 dolardan 599,99 dolara çıktı.
+Xbox Series X, 499 dolardan 799,99 dolara çıktı.
+Microsoft bunun nedenini açıkça yazdı: konsoldaki bellek ve depolama fiyatları 2,5 kattan fazla artmış.
+Peki Türkiye'de konsol pahalandı mı?
+Burada sizi şaşırtabilecek bir bilgi var.
+PS5, 2020'de 8.299 liraya çıktığında bu 3,57 asgari ücretti.
+O yıl konsollara ek bir gümrük vergisi uygulanıyordu.
+20 Kasım'da diskli PS5 Slim'in en düşük fiyatı 51.299 lira, yani 1,83 asgari ücret.
+Asgari ücrete göre standart PS5, 2020'den daha ulaşılabilir.
+Ama PS5 Pro öyle değil: 2024'te 49.999 liraya çıkmıştı, bu 2,94 asgari ücretti.
+20 Kasım'da en düşük fiyatı 94.899 lira, yani 3,38 asgari ücret.
+===5
+Abonelikler de bu dönemde iki yöne gitti.
+Game Pass Ultimate Türkiye'de 309 liraydı, Ekim 2025'te 799 liraya çıktı.
+Nisan 2026'da Microsoft geri adım attı ve fiyatı 529 liraya indirdi.
+Xbox'ın yöneticisi bunun için açıkça Ultimate'in birçok oyuncu için fazla pahalı olduğunu söyledi.
+Ama bir bedeli var: yeni Call of Duty oyunları artık çıktığı gün Game Pass'e gelmiyor, yaklaşık bir yıl sonra geliyor.
+PlayStation Plus ise Mayıs 2026'da Türkiye'de zamlandı.
+12 aylık Essential 2.160 liradan 2.890 liraya, Extra 3.645 liradan 4.810 liraya, Deluxe 4.266 liradan 5.560 liraya çıktı.
+Türkiye'de bu zam mevcut aboneleri de etkiledi.
+===6
+Peki bu durumda en mantıklı nasıl oynarız?
+Tek tek gidelim, çünkü burası işin en faydalı kısmı.
+Birincisi, tam fiyata almadan önce indirimi bekleyin.
+Steam'in Kış İndirimi 17 Aralık 2026'da başlıyor, 4 Ocak 2027'ye kadar sürüyor.
+Ondan önce 26 ile 30 Kasım arasında, Steam'deki yayıncıların Black Friday indirimleri var.
+2027'de Bahar İndirimi 18 Mart'ta, Yaz İndirimi 24 Haziran'da başlıyor.
+Bir oyunun geçmişteki en düşük fiyatını gösteren siteler de var, almadan önce oraya bir bakın, ama satın almayı resmî mağazadan yapın.
+İkincisi, abonelik hesabını yapın.
+Game Pass Ultimate'i bir yıl ödediğinizde 6.348 lira veriyorsunuz.
+Bu yaklaşık 1,6 GTA 6 fiyatı.
+Yılda iki ya da daha fazla tam fiyatlı oyun oynuyorsanız abonelik mantıklı.
+Yılda bir ya da daha az oyun alıyorsanız, oyunu indirimde almak daha ucuz.
+Bir de şunu unutmayın: abonelik bitince oyunlar da gidiyor.
+Üçüncüsü, PlayStation Plus alacaksanız aylık değil, yıllık alın.
+Extra'yı her ay öderseniz bir yılda 7.200 lira veriyorsunuz, yıllık paket 4.810 lira.
+30 Kasım'a kadar 12 aylık paketlerde indirim de var: Essential 2.312, Extra 3.607,50, Deluxe 3.725,20 lira.
+Yalnız bu indirim sadece ilk yıl için geçerli, sonraki yıl normal fiyattan yenileniyor.
+Konsol mu bilgisayar mı diye düşünüyorsanız şunu da hesaba katın: PS5'te ücretli oyunları çevrimiçi oynamak için PS Plus gerekiyor, Steam'de çevrimiçi oynamak için abonelik yok.
+Dördüncüsü, ücretsiz oyunları küçümsemeyin.
+18 Kasım'da Steam'de Counter-Strike 2'nin günlük zirvesi 1,2 milyon oyuncuydu.
+PUBG, Dota 2, Apex Legends ve Marvel Rivals da ücretsiz ve en çok oynananlar arasında.
+Epic Games mağazası da her hafta ücretsiz oyun veriyor.
+Ama ücretsiz oyunda asıl harcama mağazada ve kasalarda, orada bütçenizi siz belirleyin.
+Beşincisi, bulut oyun.
+Türkiye'de GeForce NOW'u Turkcell, GAME+ adıyla sunuyor.
+En uygun paketi aylık 599 lira, yıllık alırsanız 6.588 lira.
+Güçlü bir bilgisayarınız olmadan güçlü oyunları oynatıyor, ama ayda 100 saat sınırı var ve oyunları ayrıca satın almanız gerekiyor.
+1080p için en az 25 megabit internet istiyor, asıl önemli olan da gecikmenin düşük olması.
+Xbox'ın bulut oyun hizmeti Türkiye'de resmî olarak yok, PlayStation'ın bulut akışı da yok.
+Altıncısı, donanımda ihtiyacınız yoksa almayın.
+Steam'in Ekim 2026 donanım anketinde en yaygın ekran kartlarından biri hâlâ RTX 3060, oyuncuların yarısı da 1080p ekranda oynuyor.
+League of Legends, Valorant ve Counter-Strike 2 oynuyorsanız, bu oyunlar için yeni nesil bir kart zaten şart değil.
+Elinizdeki kartla ayarları biraz düşürüp oynamaya devam etmek, bu fiyatlarla çoğu zaman daha mantıklı.
+Ama beklemenin fiyatı düşüreceğini de varsaymayın.
+Micron 2027 ve 2028'in 2026'dan daha sıkı olacağını söylüyor, SK hynix üretiminin 2029'a kadar satıldığını, Samsung da sıkıntının 2027'nin içine kadar süreceğini.
+Bunlar şirketlerin tahmini, ama üçü de aynı yönde konuşuyor.
+İkinci el alacaksanız faturası olan ürünü tercih edin ve garantiyi kimin verdiğine bakın.
+Yeni üründe yasal garanti en az 2 yıl.
+Ve yedincisi, yapmamanız gerekenler.
+VPN ile başka ülkeden ucuza oyun almak Steam'in kullanıcı sözleşmesinde açıkça yasak, hesabınız kapatılabilir.
+Çok ucuz anahtar satan sitelerde de risk var.
+Çalıntı kartla alınmış bir anahtar sonradan iptal edilebiliyor, 2015'te Ubisoft böyle anahtarları toplu olarak iptal etmişti.
+Bir de GTA 6'nın bilgisayar sürümü henüz yok.
+İnternette dolaşan GTA 6 bilgisayar indirme dosyaları sahte, birinin içinden zararlı yazılım çıktı.
+===7
+Toparlayalım.
+Asgari ücretle ölçünce oyunlar ve standart konsol 2020'den daha pahalı değil.
+Ama lirayla bakınca, maaşı ya da harçlığı bu kadar artmayan herkes için çok daha pahalı.
+Gerçek patlama ise yapay zekâ yüzünden bellekte, ekran kartında ve bilgisayar toplamada.
+Bence en büyük değişiklik şu: eskiden oyun çıkar çıkmaz almak normaldi, şimdi beklemek akıllıca.
+İndirim takvimi, yıllık abonelik ve elinizdeki donanımı sonuna kadar kullanmak, bu dönemin en mantıklı üç yolu.
+Şimdi söz sizde arkadaşlar.
+Siz en son hangi oyunu tam fiyata aldınız, yoksa artık hep indirimi mi bekliyorsunuz?
+Fiyatlar değiştikçe bu hesapları rakamlarıyla takip etmek istiyorsanız, abone olmayı ve videoyu beğenmeyi unutmayın.
+Bir sonraki videoda görüşmek üzere.

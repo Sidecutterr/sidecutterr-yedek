@@ -1,0 +1,9 @@
+Dört SVG çizimi hazır. Hepsi şeffaf 1200 × 900 tuvale ortalandı, yazısız ve logosuz çizildi. Setin tamamında ışık sol üstten geliyor. Ölçülen en dar kenar payı **97 px**.
+
+- [Konsol ve oyun kolu](<D:/Youtube Otomasyon/YOUTUBE KANALLARI/Sidecutterr/2_Hazirlananlar/2026-11-20_UZUN_oyun-pahaliligi/calisma/svg_astra/konsol.svg>)
+- [Çift fanlı ekran kartı](<D:/Youtube Otomasyon/YOUTUBE KANALLARI/Sidecutterr/2_Hazirlananlar/2026-11-20_UZUN_oyun-pahaliligi/calisma/svg_astra/ekran_karti.svg>)
+- [İki DDR5 bellek modülü](<D:/Youtube Otomasyon/YOUTUBE KANALLARI/Sidecutterr/2_Hazirlananlar/2026-11-20_UZUN_oyun-pahaliligi/calisma/svg_astra/ram.svg>)
+- [Masaüstü işlemci](<D:/Youtube Otomasyon/YOUTUBE KANALLARI/Sidecutterr/2_Hazirlananlar/2026-11-20_UZUN_oyun-pahaliligi/calisma/svg_astra/islemci.svg>)
+
+Çizim açıklamaları ve her dosyanın kenar ölçümü [NOTLAR.md](<D:/Youtube Otomasyon/YOUTUBE KANALLARI/Sidecutterr/2_Hazirlananlar/2026-11-20_UZUN_oyun-pahaliligi/calisma/svg_astra/NOTLAR.md>) içinde.
+bitti 0

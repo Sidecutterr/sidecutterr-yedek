@@ -1,0 +1,138 @@
+# 2026'da Türkiye'de e-sporcu olunur mu? — Sidecutterr uzun video (kaynaklar: notlar/arastirma_esporcu.md, notlar/dogrulama.md, notlar/kaynaklar.md)
+# Açı: dün → bugün → yol. Kulüpler hikâyesi bölüm 3-5. Söylentiler "konuşuldu" diye ayrı. Bir satır = bir sahne ipucu.
+===1
+2025'te Avrupa'nın en büyük Valorant liginde oynayan her 4 oyuncudan neredeyse 1'i Türktü.
+2026'da ise Türkiye'nin LoL liginde, oyuncusuna ayda 1.500 euro ödeyebilen takım sayısı sıfıra indi.
+İkisi de doğru, ve ikisi de aynı ülkede oluyor.
+Peki arkadaşlar, 2026'da Türkiye'de e-sporcu olunur mu?
+Bugün buna cevap arayacağız: eskiden nasıldı, bugün ne değişti, ve hâlâ bir yol var mı.
+Ama önce biraz geriye, herkesin evde olduğu günlere gidelim.
+===2
+Mart 2020, pandemi başladı.
+Okullar kapandı, herkes evde, ve herkes bilgisayarın başında.
+Ocak 2020'de Twitch'te 941 milyon saat yayın izlenmişti.
+Bir yıl sonra, Ocak 2021'de bu rakam 2 milyar saati geçti, yani iki katından fazla.
+Türkiye'de de yayınlar patladı.
+Bir habere göre o bahar Türk yayıncıların sadece FIFA yayınları 20 milyon saatten fazla izlendi.
+Ve izleyici ekranda şunu görüyordu: bu insanlar oyun oynayarak para kazanıyor.
+O dönem bir il temsilcisi, ortalama bir takımdaki pro oyuncunun ayda 4 ile 10 bin lira kazandığını söylüyordu.
+O gün bir genç için gerçekten cazip bir hayaldi, değil mi?
+Bugünün kuruyla 10 bin lira 200 dolar bile etmiyor, ama o zaman çok başka bir paraydı.
+O dönem gençlerin kafasındaki formül de bence basitti: çok oyna, dereceliyi kas, bir takım seni görsün.
+Oysa pandemiden hemen önce, 2019'da, XANTARES gençlere başka bir şey söylüyordu: önceliğiniz okulunuz olsun.
+Bu tavsiyeyi aklınızda tutun, sonunda ona döneceğiz.
+===3
+Peki o hayalin sahnesi neresiydi?
+Türk esporunun en parlak yılları, futbol kulüplerinin de sahneye çıktığı yıllardı.
+20 Ocak 2015'te Beşiktaş bir LoL takımı satın aldı.
+Guinness kayıtlarına göre bu, dünyada bir e-spor takımı satın alan ilk spor kulübüydü.
+Sonra Fenerbahçe geldi, sonra Galatasaray.
+2017 Yaz finalinde Fenerbahçe, Ülker Arena'da yaklaşık 12 bin kişinin önünde SuperMassive'i 3'e 0 yendi ve Worlds biletini aldı.
+2021'de bu sefer Galatasaray şampiyon oldu ve Worlds'e gitti.
+Derbi günleri bambaşkaydı arkadaşlar.
+Bence o akşam LoL'ü hiç bilmeyen futbol taraftarı bile yayını açıyordu.
+O yıllardan bugüne dolaşan rakamlar da var.
+Fenerbahçe'nin Worlds maçlarını 700 binden fazla kişinin izlediği, finallerin milyonları ekrana kilitlediği söylenir.
+Bunları doğrulayabildiğimiz bir kaynakta bulamadık, o yüzden kesin bilgi diye vermiyoruz.
+Siz o yayınları canlı izlediyseniz, gerçek rakam neydi, yorumlara yazın.
+===4
+Sonra 18 Kasım 2022 geldi.
+Riot, Türkiye liginin artık MSI ve Worlds'e doğrudan takım göndermeyeceğini açıkladı.
+Bunu "Türkiye neden Worlds'e gidemiyor" videomuzda detaylıca anlatmıştık.
+Asıl ilginç olan, ertesi gün olanlar.
+19 Kasım'da Fenerbahçe ve Galatasaray, aynı gün ligden çekildiklerini açıkladı.
+Fenerbahçe'nin açıklamasındaki cümle çok netti.
+Dünyanın en iyileriyle yarışma imkânı bulamayacakları bir platformda olmanın, kulübe yakışmadığına inandıklarını söylediler.
+Galatasaray da aynı gerekçeyi yazdı: takım artık sadece yerel rakiplerle oynayacaktı.
+Fenerbahçe'nin espor yöneticisi Sina Afra ise açıklamayı paylaşırken sonuna bir espri ekledi: "Moğolistan ile iyi eğlenceler."
+Neden Moğolistan?
+Çünkü yeni yapıda Türkiye ligine Moğolistan'dan ve Türk cumhuriyetlerinden takımlar da katılacaktı.
+Beşiktaş biraz daha dayandı.
+6 Ocak 2026'da son futbol kulübü olarak o da çekildi.
+Açıklamaları şöyleydi: "Bu tam anlamıyla bir veda değil."
+Türkiye sahnesi hedefleriyle yeniden eşleşen bir ortam oluşturduğunda, tekrar orada olmak istediklerini yazdılar.
+Ve ekledi: "O zamana kadar bu platformda olmamız ne yazık ki sürdürülebilir değil."
+Şimdi burada kulüplerin söylediğiyle yorumcuların söylediği biraz ayrışıyor.
+Kulüpler "Worlds yolu kapandı" diyor.
+Espor yazarları ise daha çok paraya bakıyor: Türkiye ekonomisi, sponsorlar, ve gelir getirmeyen bir lig.
+Bence ikisi aynı hikâyenin iki yüzü.
+Bir futbol kulübü için espor biraz vitrindir, değil mi?
+Worlds'te forman görünmüyorsa, o vitrine para yatırmanın da anlamı kalmıyor.
+Gelir olmayınca da kimse oraya daha fazla yatırım yapamıyor.
+===5
+Kulüpler gidince lig ne oldu peki?
+2026'da Türkiye liginde tek bir futbol kulübü kalmadı.
+Papara SuperMassive ve ULF 2026 sezonuna hiç girmedi.
+Misa Esports, Bahar şampiyonluğundan 2 hafta sonra, 19 Haziran 2026'da LoL takımını kapattı.
+Yaz şampiyonu ise Bushido Wildcats oldu.
+Bu takım, İstanbul Wildcats'in HolyPhoenix ve Jahrein ile ortaklığıyla kuruldu.
+Yani lig hâlâ dönüyor, ama artık daha çok yayıncıların ve kendi parasını koyan insanların sırtında.
+Avrupa espor basınının hesabına göre, 2026 kışında Türkiye liginde oyuncusuna ayda en az 1.500 euro ödeyebilen 2 takım vardı.
+Yaz geldiğinde bu sayı sıfıra indi.
+Bu sadece Türkiye'nin sorunu da değil.
+Avrupa'daki bütün bölgesel liglerde bu sayı 2023'te 60 civarındaydı, 2026'da 18'e düştü.
+Schalke, futbol takımı küme düşünce Avrupa ligindeki yerini 26,5 milyon euroya sattı.
+Barcelona da Valorant'ta büyük lige seçilmeyince, 20 Ekim 2026'da LoL'den çıktığını açıkladı.
+Yani futbol kulüpleri her yerde aynı soruyu soruyor: burada sahne ve gelir var mı?
+===6
+Bir de CS tarafına bakalım, çünkü orada hikâye biraz farklı.
+Eternal Fire, Türk CS'nin en büyük takımıydı.
+5 Nisan 2025'te bütün CS kadrosu, koçuyla birlikte Aurora'ya geçti.
+Kulüp kapanmadı, giden sadece kadroydu.
+woxic bunun nedenini açıkça söyledi: Türkiye'deki yetersiz CS sponsorluk koşulları.
+Burada çok konuşulan bir iddia var: bahis reklamı yasağı yüzünden sattılar.
+Kulüp bunu hiçbir zaman söylemedi, o yüzden biz de kesin diye söylemiyoruz.
+Ama bilinen birkaç şey var.
+Dünyada CS'yi döndüren paranın büyük kısmı bahis şirketlerinden geliyor.
+Bir analize göre Avrupa'nın en iyi 20 CS takımından 12'sinin göğsünde bahisle bağlantılı bir marka var.
+Türkiye'de ise izinsiz bahis reklamı suç, cezası 1 ile 3 yıl hapis.
+Yasal bahis reklamı serbest, ama dünyadaki o büyük markaların neredeyse hepsi Türkiye'de izinsiz.
+Eternal Fire, Ekim 2024'te merkezini Türkiye'den Macaristan'a da taşımıştı.
+Kulübün kendi açıklaması, orada dünyayla eşit koşullarda rekabet edebilecekleriydi; yabancı basın ise kararın arkasında mali zorluklar olduğunu yazdı.
+Kulüp bugün yeni bir kadroyla yoluna devam ediyor, 2025'te sahibinden.com'u, 2026'da da yasal bahis markası Nesine'yi sponsor olarak açıkladı.
+Yani tek bir sebep yok, ama bahis tartışmasının neden bu kadar çok konuşulduğu da ortada.
+===7
+Buraya kadar dinleyince "o zaman bitmiş" diyebilirsiniz.
+Ama işin öbür tarafına bakalım, çünkü asıl ilginç kısım burası.
+Riot'un verilerine göre 2025'te Avrupa Valorant liginin neredeyse dörtte biri Türk oyunculardı.
+2026'da 12 takımlık ligin 4'ü Türk takımıydı, ligdeki en kalabalık ülke temsili.
+Wo0t, Türkiye'deki Challengers liginden 17 yaşında Team Heretics'e gitti ve orada şampiyonluklar kazandı.
+ComeBack'in hikâyesi ise başka bir ders veriyor.
+2025'te BBL ile neredeyse her turnuvayı kazandı ve Team Heretics'e transfer oldu.
+Nisan 2026'da yedeğe alındı. Takımın gösterdiği gerekçe yetenek değil, dil engeliydi.
+LoL'de Rhilech, Türk akademilerinden başladı, İtalya ve Fransa liglerinden geçerek NAVI'ye çıktı ve LEC'de yılın çaylağı seçildi.
+CS'de Wicadia var.
+2024'te 19 yaşındayken 6.000'e yakın FACEIT maçı oynamıştı, liseyi son yılında bıraktı.
+Eternal Fire'ın akademisinden ana kadroya, oradan da Aurora'ya geçti.
+Ama şunu da söyleyeyim: liseyi bırakıp tutturmak kural değil, istisna. Birazdan neden böyle dediğimi göreceksiniz.
+Mobilde ise iş takım olarak geliyor.
+S2G, Ağustos 2026'da PUBG Mobile Dünya Kupası'nı kazandı ve 555 bin dolar aldı.
+11 ile 13 Aralık 2026'da PUBG Mobile'ın dünya finali İstanbul'da, 6 Türk takımıyla oynanacak.
+Ocak 2027'de de Mobile Legends dünya şampiyonası Türkiye'de olacak.
+Dünyaya bakınca da tablo aynı.
+donk, 14 yaşındayken bir yetenek avcısının önerisiyle Team Spirit'in akademisine alındı, 17 yaşında Major'da en iyi oyuncu seçildi.
+Fortnite'ta Peterbot, 2020'de başladığı oyunda 17 yaşında dünya şampiyonu oldu ve 200 bin dolar kazandı.
+Yani yetenek görülüyor. Sıralama, açık turnuva ve akademi hâlâ çalışıyor.
+===8
+Peki sen bu yolu düşünüyorsan, gerçekte ne bekliyor?
+Önce süre.
+15 bin pro oyuncuyu inceleyen 2025 tarihli bir araştırmaya göre ortalama espor kariyeri 3,4 yıl.
+2002'den sonra doğanlarda bu süre 2,1 yıla iniyor.
+StarCraft 2 oyuncularıyla yapılan 2014 tarihli bir çalışma da oyun içindeki tepki hızının 24 yaşından itibaren düşmeye başladığını gösteriyor.
+Sonra yol.
+Valorant'ta 17 yaşını doldurup Yücelik ve üstüne çıkınca Türkiye elemelerine katılabiliyorsun.
+CS'de FACEIT seviyen ve maç geçmişin seni anlatıyor.
+LoL'de Challenger'a çıkmak ilk adım, ama Rhilech gibi en parlak örnekler yolu yurt dışında tamamlıyor.
+Mobilde ise amatör turnuvalardan dünya finaline giden yollar var.
+Bir de yayıncılık var, çünkü pro olmak tek kapı değil.
+Bugün Türkiye ligini bile büyük ölçüde yayıncılar ayakta tutuyor; Bushido'nun ortaklarını hatırlayın.
+Benim gördüğüm şu: Türkiye'de e-sporcu olunuyor, ama artık eskisi gibi tek bir yoldan değil.
+Oyunu seçmek, yabancı dil, ve okulu bir sigorta gibi tutmak, en az aim kadar önemli.
+XANTARES'in o tavsiyesi bu yüzden hâlâ geçerli.
+===9
+Şimdi söz sizde arkadaşlar.
+Hangi oyunu oynuyorsunuz, rütbeniz ne, ve pro olmayı hiç denediniz mi?
+Bir de şunu merak ediyorum: Türk takımında yıldız olmak mı, yoksa yurt dışında bir takımda yedek kalmak mı?
+Siz hangisini seçerdiniz, yorumlara yazın.
+Videoyu beğendiyseniz beğenmeyi ve abone olmayı unutmayın.
+Bir sonraki videoda görüşmek üzere.

@@ -1,0 +1,1 @@
+2026-11-05 Studio (Sidecutterr): 'Videodan seç'te ilk kare (kapak) listede yoktu (sadece 3 otomatik kare). Bunun yerine Küçük resim > Dosya yükle ile 00_SONUC/kapak.jpg (= videonun ilk karesi) yüklendi > Kaydet; yenileyip doğrulandı.

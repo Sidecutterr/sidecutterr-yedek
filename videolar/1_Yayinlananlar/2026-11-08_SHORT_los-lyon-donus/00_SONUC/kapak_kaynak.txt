@@ -1,0 +1,14 @@
+KAPAK: 2026-11-08 TR, Claude (Pillow, calisma/kapak/kapak.py). ChatGPT/yapay zekâ sahnesi YOK, Chrome açılmadı.
+Fikir: "veri grafiği kapağı": maçın GERÇEK altın farkı eğrisi (gol.gg 83690 golddatas, src/Short.tsx GOLD; LOS +8.072'ye çıkıp çöküyor) başlığın altında, eğrinin altından LYON'un sahnede sevinen gerçek fotoğrafı yükseliyor (arkada turuncu formalı LOS masası). Üstte soluk Yunara splash'ı (Berserker'ın dönüşü getiren şampiyonu).
+Ana yazı (Chakra Petch Bold, altın + beyaz): 8.072 / ALTIN GERİDEN / LYON DÖNDÜ. Eğri etiketi: gerçek LOS logosu + "LOS ÖNDEYDİ +8.072" (2026-11-08 final turu #6: "LOS döndü" diye okunmasın). Alt plaka: gerçek LYON logosu + "LYON KAZANDI / İSVİÇRE AŞAMASININ EN BÜYÜK DÖNÜŞÜ" (kendi 50 oyunluk gol.gg taramamız, DURUM.md; videoda da aynı iddia).
+
+FOTOĞRAF (gerçek, Riot):
+- Sayfa: https://www.flickr.com/photos/lolesports/55624092744/
+- Başlık: "Worlds 2026 Swiss Stage - Day 8"
+- Açıklama: "LYON react onstage at League of Legends Worlds 2026 Swiss Stage Swiss Stage Day 8 on Saturday, October 31, 2026 in Allen, TX. (Photo by Colin Young-Wolff/Riot Games)" — LYON'un o günkü tek maçı LOS serisi (5. tur).
+- Lisans: All rights reserved (Riot Games / LoL Esports resmî basın fotoğrafı). Açıklamada atıf yazılmaz (kullanıcı 2026-11-03).
+- Dosya: 3072x2049 (_3k), calisma/kapak/flickr_55624092744_3k.jpg; küçültüldü (büyütme yok).
+Diğer: Yunara splash = Riot Data Dragon (public/img/Yunara_splash.jpg). Logolar: public/logo/los.png, lyon.png (Kanal/varliklar/takim_logolari, KAYNAK.md).
+Font: Chakra Petch 700 (Google Fonts, SIL OFL, ücretsiz) calisma/kapak/font/.
+Kontrol: 3:4 kırpım calisma/kapak_34.jpg + 00_SONUC/kapak_34_kontrol.txt; zoom calisma/kapak/z_yazi.jpg.
+Çıktı: 00_SONUC/kapak.jpg, public/img/kapak.jpg (ilk 4 kare, src/Short.tsx HAS_COVER = true). render.py --dikey --kare 0 = kapakla piksel piksel aynı.

@@ -1,0 +1,727 @@
+{
+ "total": 52.4,
+ "lines": [
+  {
+   "part": 1,
+   "text": "Yirmi alt\u0131 yirmi iki yamas\u0131 kap\u0131da ve Mel de\u011fi\u015fiyor.  On \u015fampiyon g\u00fc\u00e7leniyor!",
+   "start": 0.208,
+   "end": 4.98,
+   "words": [
+    {
+     "text": "Yirmi",
+     "start": 0.208,
+     "end": 0.508
+    },
+    {
+     "text": "alt\u0131",
+     "start": 0.416,
+     "end": 0.716
+    },
+    {
+     "text": "yirmi",
+     "start": 0.624,
+     "end": 0.924
+    },
+    {
+     "text": "iki",
+     "start": 0.832,
+     "end": 1.04
+    },
+    {
+     "text": "yamas\u0131",
+     "start": 1.04,
+     "end": 1.44
+    },
+    {
+     "text": "kap\u0131da",
+     "start": 1.44,
+     "end": 1.9
+    },
+    {
+     "text": "ve",
+     "start": 1.9,
+     "end": 2.2
+    },
+    {
+     "text": "Mel",
+     "start": 2.2,
+     "end": 2.56
+    },
+    {
+     "text": "de\u011fi\u015fiyor.",
+     "start": 2.56,
+     "end": 3.14
+    },
+    {
+     "text": "On",
+     "start": 3.41,
+     "end": 3.68
+    },
+    {
+     "text": "\u015fampiyon",
+     "start": 3.68,
+     "end": 4.28
+    },
+    {
+     "text": "g\u00fc\u00e7leniyor!",
+     "start": 4.28,
+     "end": 4.98
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Mel'in W yetene\u011fi Ret art\u0131k mermileri geri yans\u0131tmayacak, sadece yok edecek; Riot bu sayede Mel'i daha g\u00fc\u00e7l\u00fc tutabilece\u011fini s\u00f6yl\u00fcyor.",
+   "start": 5.38,
+   "end": 13.32,
+   "words": [
+    {
+     "text": "Mel'in",
+     "start": 5.38,
+     "end": 5.68
+    },
+    {
+     "text": "W",
+     "start": 5.78,
+     "end": 6.04
+    },
+    {
+     "text": "yetene\u011fi",
+     "start": 6.04,
+     "end": 6.68
+    },
+    {
+     "text": "Ret",
+     "start": 6.83,
+     "end": 6.98
+    },
+    {
+     "text": "art\u0131k",
+     "start": 6.98,
+     "end": 7.4
+    },
+    {
+     "text": "mermileri",
+     "start": 7.4,
+     "end": 7.84
+    },
+    {
+     "text": "geri",
+     "start": 7.84,
+     "end": 8.06
+    },
+    {
+     "text": "yans\u0131tmayacak,",
+     "start": 8.06,
+     "end": 8.82
+    },
+    {
+     "text": "sadece",
+     "start": 9.1,
+     "end": 9.46
+    },
+    {
+     "text": "yok",
+     "start": 9.46,
+     "end": 9.82
+    },
+    {
+     "text": "edecek;",
+     "start": 9.82,
+     "end": 10.26
+    },
+    {
+     "text": "Riot",
+     "start": 10.48,
+     "end": 10.74
+    },
+    {
+     "text": "bu",
+     "start": 10.74,
+     "end": 10.96
+    },
+    {
+     "text": "sayede",
+     "start": 10.96,
+     "end": 11.38
+    },
+    {
+     "text": "Mel'i",
+     "start": 11.57,
+     "end": 11.76
+    },
+    {
+     "text": "daha",
+     "start": 11.76,
+     "end": 11.94
+    },
+    {
+     "text": "g\u00fc\u00e7l\u00fc",
+     "start": 11.94,
+     "end": 12.26
+    },
+    {
+     "text": "tutabilece\u011fini",
+     "start": 12.26,
+     "end": 12.9
+    },
+    {
+     "text": "s\u00f6yl\u00fcyor.",
+     "start": 12.9,
+     "end": 13.32
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Ve ilk isim, Aurelion Sol!",
+   "start": 13.62,
+   "end": 15.38,
+   "words": [
+    {
+     "text": "Ve",
+     "start": 13.62,
+     "end": 13.76
+    },
+    {
+     "text": "ilk",
+     "start": 13.76,
+     "end": 14.04
+    },
+    {
+     "text": "isim,",
+     "start": 14.04,
+     "end": 14.42
+    },
+    {
+     "text": "Aurelion",
+     "start": 14.76,
+     "end": 15.06
+    },
+    {
+     "text": "Sol!",
+     "start": 15.1,
+     "end": 15.38
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Corki de g\u00fc\u00e7leniyor!",
+   "start": 15.667,
+   "end": 16.8,
+   "words": [
+    {
+     "text": "Corki",
+     "start": 15.667,
+     "end": 15.967
+    },
+    {
+     "text": "de",
+     "start": 15.953,
+     "end": 16.24
+    },
+    {
+     "text": "g\u00fc\u00e7leniyor!",
+     "start": 16.24,
+     "end": 16.8
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Kayle'a buff geliyor!",
+   "start": 17.18,
+   "end": 18.04,
+   "words": [
+    {
+     "text": "Kayle'a",
+     "start": 17.18,
+     "end": 17.48
+    },
+    {
+     "text": "buff",
+     "start": 17.56,
+     "end": 17.8
+    },
+    {
+     "text": "geliyor!",
+     "start": 17.8,
+     "end": 18.04
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Maokai g\u00fc\u00e7leniyor.",
+   "start": 18.58,
+   "end": 19.52,
+   "words": [
+    {
+     "text": "Maokai",
+     "start": 18.58,
+     "end": 18.96
+    },
+    {
+     "text": "g\u00fc\u00e7leniyor.",
+     "start": 18.96,
+     "end": 19.52
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Naafiri de listede!",
+   "start": 19.935,
+   "end": 21.065,
+   "words": [
+    {
+     "text": "Naafiri",
+     "start": 19.935,
+     "end": 20.235
+    },
+    {
+     "text": "de",
+     "start": 20.35,
+     "end": 20.65
+    },
+    {
+     "text": "listede!",
+     "start": 20.765,
+     "end": 21.065
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Rumble g\u00fc\u00e7leniyor.",
+   "start": 21.18,
+   "end": 22.1,
+   "words": [
+    {
+     "text": "Rumble",
+     "start": 21.18,
+     "end": 21.44
+    },
+    {
+     "text": "g\u00fc\u00e7leniyor.",
+     "start": 21.44,
+     "end": 22.1
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Shen'e buff var.",
+   "start": 22.42,
+   "end": 23.16,
+   "words": [
+    {
+     "text": "Shen'e",
+     "start": 22.42,
+     "end": 22.72
+    },
+    {
+     "text": "buff",
+     "start": 22.74,
+     "end": 22.9
+    },
+    {
+     "text": "var.",
+     "start": 22.9,
+     "end": 23.16
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Smolder g\u00fc\u00e7leniyor!",
+   "start": 23.46,
+   "end": 24.46,
+   "words": [
+    {
+     "text": "Smolder",
+     "start": 23.46,
+     "end": 23.9
+    },
+    {
+     "text": "g\u00fc\u00e7leniyor!",
+     "start": 23.9,
+     "end": 24.46
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Viktor da g\u00fc\u00e7lenenlerde.",
+   "start": 24.733,
+   "end": 25.98,
+   "words": [
+    {
+     "text": "Viktor",
+     "start": 24.733,
+     "end": 25.033
+    },
+    {
+     "text": "da",
+     "start": 25.007,
+     "end": 25.28
+    },
+    {
+     "text": "g\u00fc\u00e7lenenlerde.",
+     "start": 25.28,
+     "end": 25.98
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Zaahen'e de buff geliyor!",
+   "start": 26.293,
+   "end": 27.34,
+   "words": [
+    {
+     "text": "Zaahen'e",
+     "start": 26.293,
+     "end": 26.593
+    },
+    {
+     "text": "de",
+     "start": 26.607,
+     "end": 26.907
+    },
+    {
+     "text": "buff",
+     "start": 26.92,
+     "end": 27.1
+    },
+    {
+     "text": "geliyor!",
+     "start": 27.1,
+     "end": 27.34
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "\u015eimdi k\u00f6t\u00fc haberler. \u00d6nce Locke.",
+   "start": 27.8,
+   "end": 30.38,
+   "words": [
+    {
+     "text": "\u015eimdi",
+     "start": 27.8,
+     "end": 28.14
+    },
+    {
+     "text": "k\u00f6t\u00fc",
+     "start": 28.14,
+     "end": 28.52
+    },
+    {
+     "text": "haberler.",
+     "start": 28.52,
+     "end": 29.04
+    },
+    {
+     "text": "\u00d6nce",
+     "start": 29.04,
+     "end": 29.74
+    },
+    {
+     "text": "Locke.",
+     "start": 30.08,
+     "end": 30.38
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Thresh'e nerf geliyor.",
+   "start": 30.42,
+   "end": 31.34,
+   "words": [
+    {
+     "text": "Thresh'e",
+     "start": 30.42,
+     "end": 30.72
+    },
+    {
+     "text": "nerf",
+     "start": 30.76,
+     "end": 31.06
+    },
+    {
+     "text": "geliyor.",
+     "start": 31.06,
+     "end": 31.34
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Yasuo da zay\u0131fl\u0131yor!",
+   "start": 31.633,
+   "end": 32.72,
+   "words": [
+    {
+     "text": "Yasuo",
+     "start": 31.633,
+     "end": 31.933
+    },
+    {
+     "text": "da",
+     "start": 31.927,
+     "end": 32.22
+    },
+    {
+     "text": "zay\u0131fl\u0131yor!",
+     "start": 32.22,
+     "end": 32.72
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Aurora d\u00fczenleniyor.",
+   "start": 33.0,
+   "end": 34.08,
+   "words": [
+    {
+     "text": "Aurora",
+     "start": 33.0,
+     "end": 33.34
+    },
+    {
+     "text": "d\u00fczenleniyor.",
+     "start": 33.34,
+     "end": 34.08
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Renekton da d\u00fczenlenecekler aras\u0131nda.",
+   "start": 34.367,
+   "end": 36.06,
+   "words": [
+    {
+     "text": "Renekton",
+     "start": 34.367,
+     "end": 34.667
+    },
+    {
+     "text": "da",
+     "start": 34.653,
+     "end": 34.94
+    },
+    {
+     "text": "d\u00fczenlenecekler",
+     "start": 34.94,
+     "end": 35.68
+    },
+    {
+     "text": "aras\u0131nda.",
+     "start": 35.68,
+     "end": 36.06
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "E\u015fyalarda Doran'\u0131n Yay\u0131 fazla g\u00fc\u00e7l\u00fc bulundu\u011fu i\u00e7in Doran'\u0131n K\u0131l\u0131c\u0131'yla dengeleniyor, Sava\u015f Beyinin Kanz\u0131rh\u0131 da g\u00fc\u00e7leniyor.  Mel oyuncular\u0131n\u0131n bir k\u0131sm\u0131 yans\u0131tman\u0131n gitmesinden memnun de\u011fil. Sizce iyi mi oldu? Yorumlara yaz\u0131n.",
+   "start": 36.52,
+   "end": 49.24,
+   "words": [
+    {
+     "text": "E\u015fyalarda",
+     "start": 36.52,
+     "end": 37.16
+    },
+    {
+     "text": "Doran'\u0131n",
+     "start": 37.4,
+     "end": 37.64
+    },
+    {
+     "text": "Yay\u0131",
+     "start": 37.64,
+     "end": 37.9
+    },
+    {
+     "text": "fazla",
+     "start": 37.9,
+     "end": 38.2
+    },
+    {
+     "text": "g\u00fc\u00e7l\u00fc",
+     "start": 38.2,
+     "end": 38.62
+    },
+    {
+     "text": "bulundu\u011fu",
+     "start": 38.62,
+     "end": 39.06
+    },
+    {
+     "text": "i\u00e7in",
+     "start": 39.06,
+     "end": 39.22
+    },
+    {
+     "text": "Doran'\u0131n",
+     "start": 39.587,
+     "end": 39.887
+    },
+    {
+     "text": "K\u0131l\u0131c\u0131'yla",
+     "start": 39.953,
+     "end": 40.253
+    },
+    {
+     "text": "dengeleniyor,",
+     "start": 40.32,
+     "end": 40.94
+    },
+    {
+     "text": "Sava\u015f",
+     "start": 41.32,
+     "end": 41.62
+    },
+    {
+     "text": "Beyinin",
+     "start": 41.62,
+     "end": 41.96
+    },
+    {
+     "text": "Kanz\u0131rh\u0131",
+     "start": 42.22,
+     "end": 42.48
+    },
+    {
+     "text": "da",
+     "start": 42.48,
+     "end": 42.56
+    },
+    {
+     "text": "g\u00fc\u00e7leniyor.",
+     "start": 42.56,
+     "end": 43.16
+    },
+    {
+     "text": "Mel",
+     "start": 43.6,
+     "end": 43.84
+    },
+    {
+     "text": "oyuncular\u0131n\u0131n",
+     "start": 43.84,
+     "end": 44.46
+    },
+    {
+     "text": "bir",
+     "start": 44.46,
+     "end": 44.64
+    },
+    {
+     "text": "k\u0131sm\u0131",
+     "start": 44.64,
+     "end": 45.08
+    },
+    {
+     "text": "yans\u0131tman\u0131n",
+     "start": 45.08,
+     "end": 45.7
+    },
+    {
+     "text": "gitmesinden",
+     "start": 45.7,
+     "end": 46.28
+    },
+    {
+     "text": "memnun",
+     "start": 46.28,
+     "end": 46.66
+    },
+    {
+     "text": "de\u011fil.",
+     "start": 46.66,
+     "end": 46.88
+    },
+    {
+     "text": "Sizce",
+     "start": 47.28,
+     "end": 47.62
+    },
+    {
+     "text": "iyi",
+     "start": 47.62,
+     "end": 47.82
+    },
+    {
+     "text": "mi",
+     "start": 47.82,
+     "end": 47.94
+    },
+    {
+     "text": "oldu?",
+     "start": 47.94,
+     "end": 48.16
+    },
+    {
+     "text": "Yorumlara",
+     "start": 48.5,
+     "end": 48.92
+    },
+    {
+     "text": "yaz\u0131n.",
+     "start": 48.92,
+     "end": 49.24
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Yama d\u00f6rt Kas\u0131m'da geliyor, takip etmeyi unutmay\u0131n!",
+   "start": 49.48,
+   "end": 52.12,
+   "words": [
+    {
+     "text": "Yama",
+     "start": 49.48,
+     "end": 49.8
+    },
+    {
+     "text": "d\u00f6rt",
+     "start": 49.93,
+     "end": 50.06
+    },
+    {
+     "text": "Kas\u0131m'da",
+     "start": 50.06,
+     "end": 50.54
+    },
+    {
+     "text": "geliyor,",
+     "start": 50.54,
+     "end": 50.8
+    },
+    {
+     "text": "takip",
+     "start": 51.04,
+     "end": 51.38
+    },
+    {
+     "text": "etmeyi",
+     "start": 51.38,
+     "end": 51.7
+    },
+    {
+     "text": "unutmay\u0131n!",
+     "start": 51.7,
+     "end": 52.12
+    }
+   ]
+  }
+ ]
+}

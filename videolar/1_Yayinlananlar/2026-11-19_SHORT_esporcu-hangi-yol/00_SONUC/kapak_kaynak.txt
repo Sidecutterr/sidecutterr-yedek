@@ -1,0 +1,1 @@
+Kapak (2026-11-19): sahne chatgpt.com (Terra, _sistem/arastirma/codex_chrome/sc_esporcu_short_kapak.txt, maskot referansı sc_duruyor.png) → kaynak/kapak_sahne.png; yazı Claude (uzun video projesi src/Kapak.tsx KapakDikey, Barlow Condensed italik 900). 00_SONUC/kapak.jpg = public/img/kapak.jpg (ilk 4 kare).

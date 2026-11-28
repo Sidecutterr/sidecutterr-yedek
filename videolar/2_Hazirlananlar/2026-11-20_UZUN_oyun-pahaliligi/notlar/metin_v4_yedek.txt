@@ -1,0 +1,132 @@
+# Oyun oynamak neden bu kadar pahalandı? 2026'da bilgisayarla oyunun hesabı — Sidecutterr uzun video v4, 20 Kas 2026 (K-318: resmî kaynak, reklam yok, yuvarlak fiyat; v3 notlar/metin_v3_yedek.txt)
+# Akış: kanca + kısa cevap → dünyada oyun fiyatı → Türkiye: dolara geçiş, kur, asgari ücret ölçüsü → donanım: yapay zekâ, RAM, ekran kartı, ikinci el → konsollar kısa → bu fiyatlarla bilgisayar nasıl toplanır (yöntem, ürün yok) → toparlama
+===1
+Bir oyun bilgisayarı toplamaya kalktıysanız, son bir yılda ne olduğunu gördünüz.
+Popüler bir 32 gigabaytlık RAM kiti, tek başına net asgari ücretin 1,5 katından pahalı.
+Orta seviye bir ekran kartı 6 ayda neredeyse 2 katına çıktı.
+GTA 6'nın Türkiye fiyatı da neredeyse 4.000 lira.
+Peki 2026'da oyun oynamak neden bu kadar pahalı?
+Cevabı baştan kısaca söyleyeyim, sonra rakamlarla tek tek göstereyim.
+Asgari ücrete göre bakınca oyunlar aslında pahalanmadı.
+Asıl patlama bilgisayar parçalarında, bunun sebebi de yapay zekâ.
+Ama harçlıkla oynuyorsanız ya da maaşınız asgari ücret kadar artmadıysa, lira olarak her şey çok daha ağır geliyor.
+Videonun sonunda da bu fiyatlarla bir bilgisayarı nasıl toplarsınız, kendi yaptığım yolla birlikte anlatacağım.
+Ben Furkan, Sidecutterr. Kanalıma hoş geldiniz.
+===2
+Önce dünyaya bakalım, çünkü oyun fiyatı sadece bizde artmadı.
+Uzun yıllar büyük bir oyunun fiyatı 60 dolardı.
+2020'de yeni nesil konsollarla birlikte 70 dolara çıktı.
+2025'te Nintendo, Mario Kart World'ü 80 dolara sattı.
+GTA 6'nın Amerika'daki fiyatı da 80 dolar.
+Şirketler fiyatı neden artırıyor?
+Cevabın bir kısmı oyunların maliyeti.
+Sızan iç belgelere göre Spider-Man 2'nin yapımı yaklaşık 300 milyon dolara mal oldu.
+GTA 6'nın bütçesini Rockstar açıklamadı, analistler 1 ile 1,5 milyar dolar arasında tahmin ediyor.
+Ama burada bir itiraz var ve bence haklı bir itiraz.
+2005'te 60 dolar olan bir oyun, Amerika'daki enflasyonla bugün yaklaşık 104 dolar ediyor.
+Yani enflasyona göre 80 dolarlık GTA 6, 2005'teki 60 dolarlık oyundan aslında daha ucuz.
+Peki bize neden bu kadar pahalı geliyor?
+===3
+Çünkü bizim hikâyemizde bir şey daha var: kur.
+Steam, 20 Kasım 2023'te Türkiye'de lirayı bıraktı ve fiyatları dolara geçirdi.
+O gün dolar 28,76 liraydı, 19 Kasım 2026'da 50,47 lira.
+Bir örnek vereyim: o dönemki haberlere göre Elden Ring, dolara geçişten önce Steam'de neredeyse 1.000 liraydı.
+Geçişten sonra Türkiye fiyatı 40 dolar oldu ve hâlâ aynı.
+40 dolar, 19 Kasım kuruyla yaklaşık 2 bin lira.
+Yani dolara geçiş ve kur birlikte, aynı oyunu size 2 katına çıkardı.
+Yalnız Steam'de Türkiye hâlâ daha ucuz bir bölge.
+Elden Ring Amerika'da 60 dolar, Baldur's Gate 3 de Türkiye'de 35 dolar, Amerika'da 60 dolar.
+PlayStation mağazasında ise büyük oyunlarda Türkiye'ye özel düşük fiyat neredeyse kalmadı.
+GTA 6'nın neredeyse 4.000 liralık fiyatı, 19 Kasım kuruyla yaklaşık 79 dolar ediyor, Amerika'da 80 dolar.
+Peki bunlar gerçekten pahalı mı?
+Lira rakamları enflasyonla anlamını kaybettiği için tek bir ölçü kullanacağım: net asgari ücret.
+O dönemki haberlere göre Demon's Souls, 2020'de yaklaşık 620 liraydı, bu asgari ücretin yüzde 27'si.
+GTA 6 bugün asgari ücretin yüzde 14'ü.
+Elden Ring, Steam dolara geçmeden önce asgari ücretin yüzde 9'uydu, şimdi yüzde 7'si.
+Bu ölçüyle oyunlar pahalanmadı, hatta biraz ucuzladı.
+Çünkü 2020'den 2026'ya dolar 6,6 kat arttı, net asgari ücret ise 12 kat.
+Ama maaşınız böyle artmadıysa ya da harçlıkla oynuyorsanız, 620 liradan 4.000 liraya çıkan bir fiyat gerçekten ağır.
+Oyun içi para da aynı yolda.
+Riot, 30 Ekim 2025'te League of Legends'ta RP fiyatlarını ortalama yüzde 34, Valorant'ta VP fiyatlarını ortalama yüzde 26 artırdı.
+Gerekçe olarak da lirada süren dalgalanmayı ve enflasyonu gösterdi.
+===4
+Şimdi asıl büyük olaya gelelim, çünkü en sert zam oyunlarda değil, donanımda.
+Ve bunun sebebi oyunlar değil, yapay zekâ.
+Şöyle düşünün: bellek fabrikalarının kapasitesi sınırlı.
+Bu fabrikalar önceliği yapay zekâ sunucularına veriyor, çünkü daha çok kazandıran taraf orası.
+Bellek piyasasını takip eden TrendForce da üreticilerin kapasiteyi sunucu ürünlerine ayırmaya devam ettiğini yazıyor.
+Bunun en net örneği Micron.
+Micron, 29 yıllık tüketici markası Crucial'ı kapattı ve gerekçe olarak yapay zekâ veri merkezlerinin talebini gösterdi.
+SK hynix, 2027 ve 2028 kapasitesinin yarısından fazlasının uzun vadeli sözleşmelerle bağlandığını söylüyor.
+Samsung da 2027'de talebin arzı 2026'dakinden de fazla aşacağını açıkladı.
+Bu da raftaki RAM'e böyle yansıdı.
+Popüler bir 32 gigabaytlık DDR5 kit, 13 Kasım'da Türkiye'de en düşük yaklaşık 43 bin liraydı.
+Bu tek kit, 2026'nın net asgari ücretinin 1,5 katından fazla.
+Microsoft bile konsollardaki bellek ve depolama fiyatlarının 2,5 kattan fazla arttığını açıkça yazdı.
+Ekran kartları da bu krizden payını aldı, çünkü ekran kartlarının belleği de aynı üreticilerden geliyor.
+MSI'ın bir RTX 5060 modeli Mayıs 2026'nın sonunda en düşük yaklaşık 18 bin liraydı, 19 Kasım'da 32,5 bin lira.
+6 ayda yüzde 82 artış.
+İkinci elde bile durum aynı.
+Ben geçen yıl ikinci el RTX 3090 ilanlarına bakmıştım, 30 bin lira civarındaydı.
+Şimdi baktığımda 60 bin lira civarında ilanlar görüyorum.
+Bu kartın 24 gigabaytlık belleği var, bence yerel yapay zekâ modeli çalıştırmak isteyenlerin bu kartlara yönelmesi de fiyatı yukarı itiyor.
+Kendi hesabımı da yaptım: 20 Kasım fiyatlarıyla orta seviye bir oyun bilgisayarı yaklaşık 101 bin lira tutuyor.
+Bu sadece kasanın içindeki parçalar, monitör, klavye, fare, işlemci soğutucusu ve Windows hariç 3,6 asgari ücret, ve bu tutarın yüzde 42'si sadece RAM.
+===5
+Konsollarda da alışık olmadığımız bir şey oluyor.
+Eskiden konsollar yaşlandıkça ucuzlardı.
+PlayStation 2, 299 dolara çıktı, birkaç yıl içinde 199 dolara, sonra 99 dolara indi.
+PlayStation 5 ise ters yönde gitti: Amerika'da dijital PS5, 399 dolardan 600 dolara çıktı.
+Xbox Series X de 500 dolardan 800 dolara çıktı.
+Türkiye'de ise ilginç bir durum var.
+O günkü haberlere göre PS5, 2020'de yaklaşık 8.300 liraya çıktı, bu 3,57 asgari ücretti, o yıl konsollara ek gümrük vergisi de vardı.
+20 Kasım'da diskli PS5 Slim'in en düşük fiyatı yaklaşık 51 bin lira, yani 1,83 asgari ücret.
+Yani asgari ücrete göre standart PS5 bugün 2020'den daha ulaşılabilir.
+Ama PS5 Pro öyle değil: o dönemki haberlere göre 2024'te neredeyse 50 bin liraya çıkmıştı, bu 2,94 asgari ücretti.
+20 Kasım'da en düşük fiyatı yaklaşık 95 bin lira, yani 3,38 asgari ücret.
+===6
+Peki bu fiyatlarla bir oyun bilgisayarını nasıl toplarsınız?
+Burada size bir ürün önermeyeceğim, yöntemden bahsedeceğim.
+Birincisi, hepsini bir anda almak zorunda değilsiniz.
+Kredi kartıyla bilgisayar alımında 12 taksite kadar izin var, bu sınırı BDDK belirliyor.
+Bunu parça parça yapabilirsiniz.
+Ben kendi bilgisayarımı böyle topladım.
+Önce anakartı, RAM'i ve işlemciyi taksitle aldım.
+Taksitleri bitince ekran kartını aldım, sonra da soğutucuyu.
+Bilgisayarı toplamam 9-10 ay sürdü, ekran kartının taksitleri de ondan sonra 9 ay daha sürdü.
+Yani toplamda 18 ay gibi bir süre.
+Yalnız taksiti bütçenizi zorlayacak kadar uzatmayın, her ay ne ödeyeceğinizi baştan hesaplayın.
+İkincisi, sırayı fiyatı artması beklenen parçadan başlatın.
+Microsoft, bellek ve depolama fiyatlarının 2027 sonbaharına kadar bir kez daha ikiye katlanmasını beklediğini söylüyor.
+TrendForce da 2027'de bellek fiyatlarının yüksek kalacağını yazıyor, Micron da artışın yavaşlayarak süreceğini söylüyor.
+Kesin bir şey yok, ama bu tabloda RAM'i ertelemek bence pek mantıklı değil.
+Ekran kartı için net bir tahmin yok, sadece belleğinin aynı üreticilerden geldiğini biliyoruz.
+Üçüncüsü, büyük bütçeniz varsa hazır sistem kampanyalarını bekleyebilirsiniz.
+Bu yıl Black Friday 27 Kasım'da, ama Türkiye'de mağazalar kendi adları ve tarihleriyle indirim yapıyor.
+Burada işinize yarayacak bir kural var: 1 Ağustos 2026'dan beri indirimde gösterilen eski fiyat, indirimden önceki son 10 günün en düşük fiyatı olmak zorunda.
+Yine de almadan önce hazır sistemin fiyatını, içindeki parçaların tek tek toplamıyla karşılaştırın.
+Dördüncüsü, bütçeniz düşükse ikinci el.
+İkinci elde uygun fiyatlı sistem toplayanlar var, ama burada dikkatli olmanız lazım.
+Faturası olan ürünü tercih edin ve garantinin kimde olduğuna bakın.
+Valorant oynuyorsanız bir risk daha var.
+Riot, ağır hile vakalarında hesabı değil, bilgisayarın donanımını banlayabiliyor.
+Ekim'de bir oyuncu, aldığı ikinci el işlemci yüzünden önceki sahibinin banını yediğini söyledi ve bu haberlere çıktı, Riot bu iddiayı pek olası bulmadı.
+Riot'un hile karşıtı sistem yöneticisine göre bu banlar en fazla 4 ay sürüyor.
+Yani ikinci el parça alırken satıcıya mutlaka sorun.
+Beşincisi, ihtiyacınız yoksa yükseltmeyin.
+Steam'in Ekim 2026 donanım anketinde en yaygın ekran kartlarından biri hâlâ RTX 3060, oyuncuların yarısı da 1080p ekranda oynuyor.
+League of Legends, Valorant ve Counter-Strike 2 için yeni nesil bir kart zaten şart değil.
+Ve son olarak, yapmamanız gerekenler.
+VPN ile başka ülkeden ucuza oyun almak Steam'in kullanıcı sözleşmesinde açıkça yasak, hesabınız kapatılabilir.
+GTA 6'nın bilgisayar sürümü de henüz yok, internette dolaşan indirme dosyaları sahte, güvenlik araştırmacıları birinin içinden zararlı yazılım çıktığını yazdı.
+===7
+Toparlayalım.
+Asgari ücretle ölçünce oyunlar 2020'den daha pahalı değil.
+Ama lirayla bakınca, maaşı ya da harçlığı bu kadar artmayan herkes için çok daha pahalı.
+Gerçek patlama ise yapay zekâ yüzünden bellekte, ekran kartında ve bilgisayar toplamada.
+Bence en büyük değişiklik şu: eskiden bilgisayarı bir seferde toplamak normaldi, şimdi plan yapmak gerekiyor.
+Şimdi söz sizde arkadaşlar.
+Siz bilgisayarınızı bir seferde mi topladınız, yoksa siz de parça parça mı?
+Yorumlara yazın.
+Bu tarz hesapları sevdiyseniz abone olmayı ve videoyu beğenmeyi unutmayın.
+Bir sonraki videoda görüşmek üzere.

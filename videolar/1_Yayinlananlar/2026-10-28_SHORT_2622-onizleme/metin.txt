@@ -1,0 +1,32 @@
+# Short · 26.22 önizleme (kullanıcı 2026-10-28: ilk planlanacak; kanca Mel). Kaynak: Riot Phroxzon'un X önizlemesi 27 Ekim 2026
+# (notlar/riot_ozet.png = Riot'un önizleme görseli, liste buradan; notlar/kaynaklar.md). Yama 4 Kasım; sayılar henüz yok, "önizlemeye göre" denir.
+# v2 (kullanıcı 2026-10-28): giriş sakin, ünlem/heyecan yok; kanca nötr (kullanıcı seçti: 'Mel değişiyor', buff/nerf iması yok). Satır 0 ayrı parça (===1) yeniden seslendirildi, gerisi eski kayıt (===2).
+# Satır 0 kanca, 1 Mel, 2-11 güçlenecekler, 12-14 zayıflayacaklar, 15-16 düzenlenecekler (src/Kisa.tsx CHAMPS sırası), 17 eşyalar + soru, 18 takip.
+# v3 (kullanıcı 2026-10-28): spiker testinden giriş, 'Ve ilk isim', 'Şimdi kötü haberler' alındı (etiketsiz). Yeni satırlar ===1, ===3, ===5; diğer parçalar eski kayıttan kesildi (calisma/ses_yedek/v2).
+===1
+Yirmi altı yirmi iki yaması kapıda ve Mel değişiyor. On şampiyon güçleniyor.
+===2
+Mel'in W yeteneği Ret artık mermileri geri yansıtmayacak, sadece yok edecek; Riot bu sayede Mel'i daha güçlü tutabileceğini söylüyor.
+===3
+Ve ilk isim, Aurelion Sol.
+===4
+Corki de güçleniyor.
+Kayle'a buff geliyor.
+Maokai güçleniyor.
+Naafiri de listede.
+Rumble güçleniyor.
+Shen'e buff var.
+Smolder güçleniyor.
+Viktor da güçlenenlerde.
+Zaahen'e de buff geliyor.
+===5
+Şimdi kötü haberler. Önce Locke.
+===6
+Thresh'e nerf geliyor.
+Yasuo da zayıflıyor.
+Aurora düzenleniyor.
+Renekton da düzenlenecekler arasında.
+===7
+Eşyalarda Doran'ın Yayı fazla güçlü bulunduğu için Doran'ın Kılıcı'yla dengeleniyor, Savaş Beyinin Kanzırhı da güçleniyor. Mel oyuncularının bir kısmı yansıtmanın gitmesinden memnun değil; sizce bu değişiklik iyi mi oldu? Yorumlara yazın.
+===8
+Yama dört Kasım'da geliyor, takip etmeyi unutmayın!

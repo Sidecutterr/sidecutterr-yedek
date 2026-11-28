@@ -1,0 +1,4 @@
+2026-10-25 13:27 account : @sidecutterrz | video: video.mp4 (18 MB) | caption: 64 chars
+2026-10-25 13:27 ngrok tunnel open, Instagram is downloading the video and the cover...
+2026-10-25 13:28 ngrok tunnel closed
+2026-10-25 13:28 published: https://www.instagram.com/reel/De6fg4ylDp1/

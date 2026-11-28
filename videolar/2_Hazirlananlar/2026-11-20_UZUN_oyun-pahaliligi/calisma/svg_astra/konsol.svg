@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="900" viewBox="0 0 1200 900">
+  <defs>
+    <linearGradient id="graphite" x1="0%" y1="0%" x2="75%" y2="100%">
+      <stop offset="0%" stop-color="#4b5b68"/>
+      <stop offset="38%" stop-color="#35414c"/>
+      <stop offset="75%" stop-color="#26303a"/>
+      <stop offset="100%" stop-color="#19212a"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0%" y1="0%" x2="75%" y2="100%">
+      <stop offset="0%" stop-color="#84939d"/>
+      <stop offset="27%" stop-color="#54636e"/>
+      <stop offset="60%" stop-color="#34424e"/>
+      <stop offset="100%" stop-color="#1a2630"/>
+    </linearGradient>
+    <linearGradient id="pearl" x1="0%" y1="0%" x2="75%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="43%" stop-color="#edf4f5"/>
+      <stop offset="76%" stop-color="#d0dce0"/>
+      <stop offset="100%" stop-color="#92a6af"/>
+    </linearGradient>
+    <linearGradient id="light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d6fff1"/>
+      <stop offset="25%" stop-color="#65f0ce"/>
+      <stop offset="70%" stop-color="#48cbd9"/>
+      <stop offset="100%" stop-color="#91b6ff"/>
+    </linearGradient>
+    <linearGradient id="side" x1="0%" y1="0%" x2="75%" y2="100%">
+      <stop offset="0%" stop-color="#e7f0f1"/>
+      <stop offset="42%" stop-color="#cfdde0"/>
+      <stop offset="100%" stop-color="#7e939e"/>
+    </linearGradient>
+<g id="stick"><ellipse cx="0" cy="3" rx="26" ry="23" fill="#10191f"/><ellipse rx="24" ry="21" fill="url(#edge)"/><ellipse cy="-2" rx="20" ry="17" fill="#1d2931"/><ellipse cy="-5" rx="16.5" ry="13.8" fill="url(#graphite)"/><path d="M-13 -10Q-9 -18 1 -18" fill="none" stroke="#81919a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g id="button"><ellipse cy="1" rx="10.2" ry="9.5" fill="#172129"/><ellipse cy="-2" rx="8.5" ry="7.1" fill="url(#edge)"/><path d="M-5 -7 Q-2 -9 2 -8" fill="none" stroke="#b1bec3" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" /></g>
+  </defs>
+  <g transform="translate(-3 6)" stroke-linejoin="round">
+<!-- Weighted foot and central chassis -->
+<path d="M297 721Q299 710 316 706L468 677Q482 673 504 680L688 718Q707 722 706 733L705 745Q703 754 691 758L529 793Q514 797 494 793L310 750Q296 747 296 738Z" fill="#19222a" stroke="#14202a" stroke-width="3"/>
+<path d="M300 720Q307 713 323 710L472 680Q480 679 501 683L685 722Q703 725 698 732Q695 737 683 740L527 775Q513 778 495 774L314 732Q297 728 300 720Z" fill="url(#edge)" />
+<path d="M537 152Q612 146 676 118Q690 114 695 131Q667 347 667 524Q668 654 684 721L623 741 500 722Z" fill="url(#side)" stroke="#72848c" stroke-width="3"/>
+<path d="M352 131 561 177 668 136Q651 305 650 502Q650 643 667 714L593 746 378 697Z" fill="#18232c" stroke="#1b2831" stroke-width="4"/>
+<path d="M548 185 656 145Q634 350 636 511Q636 626 650 719L584 742 536 729Z" fill="url(#graphite)" />
+<path d="M555 194 617 172Q598 387 600 560Q600 648 606 734L563 744Z" fill="#111a21" />
+<path d="M350 133 450 102 674 127 655 149 555 191Z" fill="#19272f" />
+<path d="M369 133l76 -24" fill="none" stroke="#53626c" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M382.5 135.92l76 -24" fill="none" stroke="#53626c" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M396 138.84l76 -24" fill="none" stroke="#53626c" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M409.5 141.76l76 -24" fill="none" stroke="#53626c" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M423 144.68l76 -24" fill="none" stroke="#53626c" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M436.5 147.6l76 -24" fill="none" stroke="#53626c" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M450 150.52l76 -24" fill="none" stroke="#53626c" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M463.5 153.44l76 -24" fill="none" stroke="#53626c" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M477 156.36l76 -24" fill="none" stroke="#53626c" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M490.5 159.28l76 -24" fill="none" stroke="#53626c" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M504 162.2l76 -24" fill="none" stroke="#53626c" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M517.5 165.12l76 -24" fill="none" stroke="#53626c" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M531 168.04l76 -24" fill="none" stroke="#53626c" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M544.5 170.96l76 -24" fill="none" stroke="#53626c" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M558 173.88l76 -24" fill="none" stroke="#53626c" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M680 119Q694 112 700 118Q703 124 700 145Q676 350 676 518Q676 620 691 699Q693 712 685 716L660 725Q644 620 645 505Q646 325 670 145Q672 126 680 119Z" fill="url(#pearl)" stroke="#879aa2" stroke-width="2.5"/>
+<path d="M687 122Q680 125 677 149Q658 304 654 406" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<!-- Sculpted left shell with a recessed lower seam -->
+<path d="M317 113Q312 94 326 93Q359 93 404 109L553 155Q566 159 569 169Q573 180 569 205Q545 405 549 540Q552 654 568 733Q571 748 557 751L371 709Q357 706 355 690Q347 620 346 543Q344 283 317 113Z" fill="url(#pearl)" stroke="#83979e" stroke-width="3"/>
+<path d="M322 99Q353 99 401 115L548 161Q563 166 564 176Q545 313 543 407Q534 290 543 190Q543 177 531 172L350 111Z" fill="#fff" opacity=".78"/>
+<path d="M340 198Q359 301 362 461L365 547Q365 607 369 633L357 625Q350 491 350 398Q347 278 340 198Z" fill="#f8fbfa" opacity=".46"/>
+<path d="M353 598Q371 612 391 617L550 654 552 665 386 628Q364 622 354 612Z" fill="#879ba4" />
+<path d="M354 604Q371 616 392 621L551 659 552 665 389 627Q367 622 354 612Z" fill="#35454f" />
+<path d="M361 615Q375 624 391 628L547 665" fill="none" stroke="#eef3f4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M556 750Q543 660 541 570Q536 400 564 183L570 172Q576 185 572 208Q548 426 554 570Q557 656 570 731Q572 744 566 750Z" fill="#99acb4" />
+<path d="M574 198Q574 186 580 179L588 176Q580 186 579 201Q564 338 560 445L557 458Q557 352 574 198Z" fill="url(#light)" />
+<path d="M613 247l20 -7" fill="none" stroke="#16212a" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M613 258l20 -7" fill="none" stroke="#16212a" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M613 269l20 -7" fill="none" stroke="#16212a" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M613 280l20 -7" fill="none" stroke="#16212a" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M613 291l20 -7" fill="none" stroke="#16212a" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M613 302l20 -7" fill="none" stroke="#16212a" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M613 313l20 -7" fill="none" stroke="#16212a" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M613 324l20 -7" fill="none" stroke="#16212a" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M613 335l20 -7" fill="none" stroke="#16212a" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M590 548 618 539V547L590 556Z" fill="#0d141b" stroke="#657681" stroke-width="1.4"/>
+<path d="M591 567 608 562V568L591 574Z" fill="#101920" stroke="#657681" stroke-width="1.3"/>
+<path d="M618 496l9 -3" fill="none" stroke="#95e7d8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<!-- Controller silhouette, shoulders and upper shell -->
+<g transform="matrix(.92 -.095 .085 .92 548 593)">
+<path d="M33 47 43 24Q54 13 79 11L105 19 108 38ZM249 32 252 16Q264 5 284 6L311 12Q323 17 328 30L321 43Z" fill="#1a2630" stroke="#17232c" stroke-width="3"/>
+<path d="M18 79Q23 45 44 33Q66 16 100 23Q134 34 166 31L208 30Q236 33 259 22Q292 10 319 27Q344 39 352 72L374 151Q384 188 359 195Q340 201 322 179L291 147Q278 136 257 139L120 143Q100 145 88 159L59 190Q39 211 19 196Q5 186 8 162Z" fill="url(#edge)" transform="translate(0 9)" stroke="#1e2a32" stroke-width="5"/>
+<path d="M18 79Q23 45 44 33Q66 16 100 23Q134 34 166 31L208 30Q236 33 259 22Q292 10 319 27Q344 39 352 72L374 151Q384 188 359 195Q340 201 322 179L291 147Q278 136 257 139L120 143Q100 145 88 159L59 190Q39 211 19 196Q5 186 8 162Z" fill="url(#pearl)" stroke="#9baeb4" stroke-width="2.6"/>
+<path d="M21 116Q22 73 39 48Q52 28 78 26Q49 40 39 72Z" fill="#fff" />
+<path d="M305 132Q334 135 345 165Q354 187 368 185Q354 204 335 184Z" fill="#a2b4bc" />
+<path d="M101 26Q137 37 164 35H206Q235 35 260 25L245 65Q241 76 225 78L153 80Q140 81 132 71Z" fill="#2d3b46" stroke="#84969f" stroke-width="2"/>
+<path d="M120 32Q145 39 166 39H202Q229 39 249 34L238 62Q235 69 225 70L153 73Q145 73 141 66Z" fill="url(#graphite)" />
+<path d="M160 77l61 -2" fill="none" stroke="#70e0d2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M95 126Q107 101 132 100L225 96Q248 94 261 110L280 139Q266 135 250 137L120 142Q103 143 89 154Z" fill="url(#graphite)" />
+<use xlink:href="#stick" transform="translate(84 67)"/><use xlink:href="#stick" transform="translate(231 112)"/>
+<path d="M103 97H115V108H127V120H115V132H102V121H90V109H103Z" fill="#26343e" stroke="#99a8ad" stroke-width="2"/>
+<path d="M105 99h7M92 111h8" fill="none" stroke="#74848d" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<use xlink:href="#button" transform="translate(287 46)"/><use xlink:href="#button" transform="translate(304 61)"/><use xlink:href="#button" transform="translate(286 77)"/><use xlink:href="#button" transform="translate(269 62)"/>
+<rect x="161" y="91" width="13" height="4" rx="2" fill="#455560"/><rect x="186" y="90" width="13" height="4" rx="2" fill="#455560"/>
+</g>
+  </g>
+</svg>

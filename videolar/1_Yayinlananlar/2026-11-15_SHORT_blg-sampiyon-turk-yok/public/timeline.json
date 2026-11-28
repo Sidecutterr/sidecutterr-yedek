@@ -1,0 +1,364 @@
+{
+ "total": 24.853,
+ "lines": [
+  {
+   "part": 1,
+   "text": "Worlds 2026'n\u0131n \u015fampiyonu belli oldu: BLG.",
+   "start": 0.46,
+   "end": 3.149,
+   "words": [
+    {
+     "text": "Worlds",
+     "start": 0.46,
+     "end": 0.76
+    },
+    {
+     "text": "2026'n\u0131n",
+     "start": 0.92,
+     "end": 1.22
+    },
+    {
+     "text": "\u015fampiyonu",
+     "start": 1.38,
+     "end": 1.68
+    },
+    {
+     "text": "belli",
+     "start": 1.84,
+     "end": 2.06
+    },
+    {
+     "text": "oldu:",
+     "start": 2.06,
+     "end": 2.42
+    },
+    {
+     "text": "BLG.",
+     "start": 2.849,
+     "end": 3.149
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Finalde Gen.G'yi \u00fc\u00e7 bir yendiler, MVP de Knight oldu.",
+   "start": 3.204,
+   "end": 6.584,
+   "words": [
+    {
+     "text": "Finalde",
+     "start": 3.204,
+     "end": 3.664
+    },
+    {
+     "text": "Gen.G'yi",
+     "start": 3.914,
+     "end": 4.214
+    },
+    {
+     "text": "\u00fc\u00e7",
+     "start": 4.164,
+     "end": 4.464
+    },
+    {
+     "text": "bir",
+     "start": 4.414,
+     "end": 4.664
+    },
+    {
+     "text": "yendiler,",
+     "start": 4.664,
+     "end": 5.124
+    },
+    {
+     "text": "MVP",
+     "start": 5.424,
+     "end": 5.724
+    },
+    {
+     "text": "de",
+     "start": 5.724,
+     "end": 6.024
+    },
+    {
+     "text": "Knight",
+     "start": 6.024,
+     "end": 6.324
+    },
+    {
+     "text": "oldu.",
+     "start": 6.324,
+     "end": 6.584
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Ama bu finalde de bir \u015fey eksikti.",
+   "start": 6.788,
+   "end": 8.668,
+   "words": [
+    {
+     "text": "Ama",
+     "start": 6.788,
+     "end": 6.988
+    },
+    {
+     "text": "bu",
+     "start": 6.988,
+     "end": 7.368
+    },
+    {
+     "text": "finalde",
+     "start": 7.578,
+     "end": 7.788
+    },
+    {
+     "text": "de",
+     "start": 7.788,
+     "end": 7.908
+    },
+    {
+     "text": "bir",
+     "start": 7.908,
+     "end": 8.028
+    },
+    {
+     "text": "\u015fey",
+     "start": 8.028,
+     "end": 8.168
+    },
+    {
+     "text": "eksikti.",
+     "start": 8.168,
+     "end": 8.668
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Sahnede yine bir T\u00fcrk tak\u0131m\u0131 yoktu.",
+   "start": 8.869,
+   "end": 10.659,
+   "words": [
+    {
+     "text": "Sahnede",
+     "start": 8.869,
+     "end": 9.169
+    },
+    {
+     "text": "yine",
+     "start": 9.319,
+     "end": 9.559
+    },
+    {
+     "text": "bir",
+     "start": 9.559,
+     "end": 9.759
+    },
+    {
+     "text": "T\u00fcrk",
+     "start": 9.759,
+     "end": 9.899
+    },
+    {
+     "text": "tak\u0131m\u0131",
+     "start": 9.899,
+     "end": 10.239
+    },
+    {
+     "text": "yoktu.",
+     "start": 10.239,
+     "end": 10.659
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Oysa 2017'den 2022'ye kadar her y\u0131l bir T\u00fcrk tak\u0131m\u0131 Worlds'teydi.",
+   "start": 10.767,
+   "end": 15.491,
+   "words": [
+    {
+     "text": "Oysa",
+     "start": 10.767,
+     "end": 11.107
+    },
+    {
+     "text": "2017'den",
+     "start": 11.227,
+     "end": 12.067
+    },
+    {
+     "text": "2022'ye",
+     "start": 12.557,
+     "end": 12.857
+    },
+    {
+     "text": "kadar",
+     "start": 13.047,
+     "end": 13.267
+    },
+    {
+     "text": "her",
+     "start": 13.267,
+     "end": 13.707
+    },
+    {
+     "text": "y\u0131l",
+     "start": 13.707,
+     "end": 13.967
+    },
+    {
+     "text": "bir",
+     "start": 13.967,
+     "end": 14.147
+    },
+    {
+     "text": "T\u00fcrk",
+     "start": 14.147,
+     "end": 14.367
+    },
+    {
+     "text": "tak\u0131m\u0131",
+     "start": 14.367,
+     "end": 14.747
+    },
+    {
+     "text": "Worlds'teydi.",
+     "start": 15.247,
+     "end": 15.491
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Peki 2023'ten beri ne de\u011fi\u015fti?",
+   "start": 15.526,
+   "end": 17.694,
+   "words": [
+    {
+     "text": "Peki",
+     "start": 15.526,
+     "end": 15.686
+    },
+    {
+     "text": "2023'ten",
+     "start": 16.014,
+     "end": 16.854
+    },
+    {
+     "text": "beri",
+     "start": 16.854,
+     "end": 17.094
+    },
+    {
+     "text": "ne",
+     "start": 17.094,
+     "end": 17.234
+    },
+    {
+     "text": "de\u011fi\u015fti?",
+     "start": 17.234,
+     "end": 17.694
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Kontenjan, para, izleyici ve g\u00f6\u00e7: d\u00f6rt \u015f\u00fcpheliyi tek tek sorgulad\u0131k.",
+   "start": 17.811,
+   "end": 22.34,
+   "words": [
+    {
+     "text": "Kontenjan,",
+     "start": 17.811,
+     "end": 18.411
+    },
+    {
+     "text": "para,",
+     "start": 18.711,
+     "end": 18.951
+    },
+    {
+     "text": "izleyici",
+     "start": 19.221,
+     "end": 19.741
+    },
+    {
+     "text": "ve",
+     "start": 19.741,
+     "end": 19.921
+    },
+    {
+     "text": "g\u00f6\u00e7:",
+     "start": 19.921,
+     "end": 20.341
+    },
+    {
+     "text": "d\u00f6rt",
+     "start": 20.553,
+     "end": 20.853
+    },
+    {
+     "text": "\u015f\u00fcpheliyi",
+     "start": 20.907,
+     "end": 21.207
+    },
+    {
+     "text": "tek",
+     "start": 21.26,
+     "end": 21.46
+    },
+    {
+     "text": "tek",
+     "start": 21.46,
+     "end": 21.7
+    },
+    {
+     "text": "sorgulad\u0131k.",
+     "start": 21.7,
+     "end": 22.34
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Tamam\u0131 YouTube kanal\u0131mda, takip etmeyi unutma!",
+   "start": 22.401,
+   "end": 24.699,
+   "words": [
+    {
+     "text": "Tamam\u0131",
+     "start": 22.401,
+     "end": 22.856
+    },
+    {
+     "text": "YouTube",
+     "start": 22.856,
+     "end": 23.076
+    },
+    {
+     "text": "kanal\u0131mda,",
+     "start": 23.076,
+     "end": 23.656
+    },
+    {
+     "text": "takip",
+     "start": 23.779,
+     "end": 24.079
+    },
+    {
+     "text": "etmeyi",
+     "start": 24.079,
+     "end": 24.379
+    },
+    {
+     "text": "unutma!",
+     "start": 24.379,
+     "end": 24.699
+    }
+   ]
+  }
+ ]
+}

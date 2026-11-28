@@ -1,0 +1,5 @@
+# Logolar (19.11.2026)
+- riot.png, g_lol.png: e-sporcu videosundan (KAYNAK orada)
+- reddit.png: Wikimedia Commons File:Reddit logo.svg, Public domain (Reddit Inc.)
+- apex.png: Commons File:Apex Legends logo.png, CC0 (Respawn)
+- marvelrivals.png: Commons File:Logo Marvel Rivals.png, Public domain (Marvel)

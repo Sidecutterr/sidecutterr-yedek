@@ -1,0 +1,64 @@
+## Aurelion Sol (1)
+- Toplam Büyü Hasarı: 5 saniye boyunca 50 / 75 / 100 / 125 / 150 (+%60 YG) ⇒ 5 saniye boyunca 50 / 80 / 110 / 140 / 170 (+%60 / 65 / 70 / 75 / 80 YG)
+
+## Corki (2)
+- Hasar: 90 / 170 / 250 (+%85 İlave SG) ⇒ 100 / 190 / 280 (+%90 İlave SG)
+- İri Kıyım Hasarı: 180 / 340 / 500 (+%170 İlave SG) ⇒ 200 / 380 / 560 (+%180 İlave SG)
+
+## Kayle (2)
+- Bekleme Süresi: 12 / 11 / 10 / 9 / 8 saniye ⇒ 10 / 9,5 / 9 / 8,5 / 8 saniye
+- Bekleme Süresi: 160 / 120 / 80 saniye ⇒ 140 / 110 / 80 saniye
+
+## Locke (3)
+- Yük Başına İlave Hasar: 18 / 26 / 34 / 42 / 50 ⇒ 15 / 22 / 29 / 36 / 43
+- Azami Yük Hasarı: 75,6 / 109,2 / 142,8 / 176,4 / 210 ⇒ 63 / 92,4 / 121,8 / 151,2 / 180,6
+- Süre: 6 saniye ⇒ 5 saniye
+
+## Maokai (1)
+- Hasar: 75 / 120 / 165 / 210 / 255 (+ hedefin azami canının %2 / 2,5 / 3 / 3,5 / 4'ü) (+%50 YG) ⇒ 75 / 120 / 165 / 210 / 255 (+ hedefin azami canının %2,5 / 3 / 3,5 / 4 / 4,5'i) (+%50 YG)
+
+## Mel (16)
+- Can: Seviye başına 640 + 99 ⇒ Seviye başına 590 + 107
+- Mana: Seviye başına 480 + 28 ⇒ Seviye başına 455 + 38
+- Zırh: Seviye başına +%5,2 ⇒ Seviye başına +%5,4
+- SG: Seviye başına 54 + 3,3 ⇒ Seviye başına 52 + 3,3
+- SH: Seviye başına %2,5 ⇒ Seviye başına %2,75
+- Atış Başına İlave Hasar: 8 - 30 (+%4 YG) ⇒ 4 - 30 (+%4 YG)
+- Minyonlara Karşı İlk Yük Hasarı: %50 Daha Az ⇒ %45 Daha Az
+- İlk İsabet Hasarı: 60 / 85 / 110 / 135 / 160 (+%55 YG) ⇒ 60 (+%25 YG)
+- Çoklu İsabet Hasarı: 5 / 7 / 9 / 11 / 13 (+%5 YG) ⇒ 5 / 10 / 15 / 20 / 25 (+%8 YG)
+- Toplam Hasar: 85 - 277 (+%80 - 100 YG) ⇒ 85 - 285 (+%65 - 97 YG)
+- Mana Bedeli: 70 / 75 / 80 / 85 / 90 ⇒ 60 / 65 / 70 / 75 / 80
+- Atış Hızı: 3800 ⇒ 3200 (azami menzile ulaşması 0,047 sn. daha uzun sürer)
+- SABİTLEME SÜRESİ: 1,5 saniye ⇒ [0.8 - 1.6] / [0.85 - 1.75] / [0.9 - 1.9] / [0.95 - 2.05] / [1.0 - 2.2] saniye, mesafeye bağlı olarak artar
+- Yavaşlatma Miktarı: %30 ⇒ %20 / 25 / 30 / 35 / 40
+- Mana Bedeli: 50 / 60 / 70 / 80 / 90 ⇒ 40 / 50 / 60 / 70 / 80
+- Bekleme Süresi: 120 / 100 / 80 saniye ⇒ 120 / 90 / 60 saniye
+
+## Naafiri (2)
+- İyileştirme: 45 / 60 / 75 / 90 / 105 (+%40 İlave SG) ⇒ 55 / 70 / 85 / 100 / 115 (+%45 İlave SG)
+- İlave Saldırı Gücü: %20 ⇒ %22
+
+## Rumble (2)
+- Saniye Başına Hasar: 120 / 200 / 280 (+%35 YG) ⇒ (+%40 YG)
+- Azami Hasarın Yetenek Gücü Oranı: %175 YG ⇒ %200 YG
+
+## Shen (1)
+- Canavarlara Yönelik Hasar Çarpanı: 100 / 125 / 150 / 175 / 200 ⇒ 120 / 140 / 160 / 180 / 200
+
+## Smolder (1)
+- Patlama Hasarı: 10 / 35 / 60 / 85 / 110 (+%50 İlave SG) (+%80 YG) ⇒ 25 / 50 / 75 / 100 / 125 (+%50 İlave SG) (+%80 YG)
+
+## Thresh (2)
+- Saldırı Gücü: 56 ⇒ 54
+- Hasar: 250 / 400 / 550 (+%100 YG) ⇒ 200 / 350 / 500 (+%100 YG)
+
+## Viktor (2)
+- Can Büyüme Oranı: Seviye başına 100 ⇒ Seviye başına 105
+- Çağırma Hasarı: 100 / 175 / 250 (+%50 YG) ⇒ 100 / 175 / 250 (+%60 YG)
+
+## Yasuo (1)
+- Hasar: 20 / 45 / 70 / 95 / 120 (+%105 Toplam SG) ⇒ 20 / 45 / 70 / 95 / 120 (+%100 Toplam SG)
+
+## Zaahen (1)
+- ⇒ 8 / 7,5 / 7 / 6,5 / 6 saniye

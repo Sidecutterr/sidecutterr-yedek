@@ -1,0 +1,15 @@
+Animasyonlu SVG sahnesi: "Odasında bilgisayarla oyun oynayan genç ve cüzdanı". Dosya: oyun.svg. Süre tam 12 saniye.
+- Mekân: akşam, genç bir oyuncunun odası. Masa, monitör, klavye, fare, masa lambası, yan paneli camlı ve içi hafif ışıklı bir kasa, duvarda içi soyut desenli bir poster çerçevesi, pencerede şehir ışıkları.
+- 0-5 sn: karakter masada oturmuş, bir eli farede, öbürü klavyede oyun oynuyor; parmaklar tuşlara basar, fare hareket eder, monitörün ışığı yüzüne renk renk vurur, ekranda soyut hareketli oyun şekilleri akar. Karakter keyifli.
+- 5-7 sn: monitördeki oyun görüntüsü donar ve takılır gibi titrer, sonra ekranın ortasında DÜZ BEYAZ, İÇİ BOŞ bir uyarı paneli belirir: x=760..1160, y=300..440 (bu panel monitör ekranının üstünde olsun, monitörü buna göre konumla). Karakter kaşlarını çatar.
+- 7-12 sn: karakter arkasına yaslanır, cebinden cüzdanını çıkarır, açar; içinden küçük bir güve uçup çıkar (çizgi film şakası), karakter boş cüzdana bakıp omuzlarını düşürür, iç çeker.
+
+Ortak kurallar:
+- Tek dosya, adı yukarıda. JavaScript YOK; animasyon sadece SVG SMIL (<animate>, <animateTransform>) ile. DÖNGÜ YOK: bir kez oynar, son karede durur (fill="freeze"). Videoda her kare setCurrentTime ile sürülecek, o yüzden bütün zamanlamalar SMIL begin/dur ile ve saniye cinsinden kesin olsun.
+- Boyut 1920x1080, viewBox="0 0 1920 1080". Arka plan dolu, sıcak tonlu (boş beyaz zemin yok).
+- KARAKTER: bu klasördeki magaza.svg dosyasında #character-root olarak çizilmiş genç oyuncuyu (lacivert kapüşonlu, boynunda kırmızı kulaklık, kısa siyah saç, kot, beyaz ayakkabı) AYNEN aynı görünüşle kullan; parçalarını (kollar, bacaklar, baş, yüz ifadeleri) yeni pozlara göre oynat. Tarz da magaza.svg ile aynı: düz renkli, ince koyu konturlu, sıcak tonlu çizgi film.
+- Hiçbir yerde okunabilir yazı, rakam, marka adı ya da logo YOK (<text> kullanma). Yazı gelmesi gereken yerlere verilen koordinatlarda DÜZ, İÇİ BOŞ paneller çiz; yazıyı biz koyacağız.
+- Hazır görsel ya da dış dosya yok, her şey SVG içinde.
+- İş bitince aynı klasöre NOTLAR.md yaz: ne yaptın, saniye saniye ne oluyor, boş panellerin tam koordinatları, neyi yapamadın.
+
+(Ortam notu: Komut çalıştırmana gerek yok ve komut izni yok. Klasördeki dosyaları okuma aracıyla okuyabilirsin; sadece istenen dosyaları yaz.)

@@ -1,0 +1,11 @@
+# Koridor (profesyonel maçlar, koridor_probuilds.py, 2026-11-05; ana + payı %25 üstü)
+- Aurelion Sol: alt 24/47, orta 20 → ALT + ORTA
+- Corki: alt 26/44, üst 13 (%30) → ALT + ÜST
+- Kayle: üst 32/45, orta 13 (%29) → ÜST + ORTA
+- Maokai: destek 17/45, orman 16, üst 12 (%27) → DESTEK + ORMAN + ÜST (üçü eşik üstü)
+- Naafiri: orman 42/44 → ORMAN
+- Rumble: üst 42/46 → ÜST
+- Shen: üst 37/47 (destek %19) → ÜST
+- Smolder: alt 31/47, orta 12 (%26) → ALT + ORTA
+- Viktor: orta 31/42 → ORTA
+- Zaahen: üst 25/47, orman 22 → ÜST + ORMAN

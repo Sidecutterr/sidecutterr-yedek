@@ -1,0 +1,90 @@
+{
+ "zaman": "2026-11-19T02:03:20",
+ "tur": "final_oncesi",
+ "kaynak_mtime": 1795042546.03728,
+ "sayfalar": [
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-19_SHORT_esporcu-hangi-yol\\calisma\\kontrol_sahne_1.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-19_SHORT_esporcu-hangi-yol\\calisma\\kontrol_sahne_2.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-19_SHORT_esporcu-hangi-yol\\calisma\\kontrol_sahne_3.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-19_SHORT_esporcu-hangi-yol\\calisma\\kontrol_sahne_4.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-19_SHORT_esporcu-hangi-yol\\calisma\\kontrol_gecis_1.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-19_SHORT_esporcu-hangi-yol\\calisma\\kontrol_gecis_2.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-19_SHORT_esporcu-hangi-yol\\calisma\\kontrol_gecis_3.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-19_SHORT_esporcu-hangi-yol\\calisma\\kontrol_gecis_4.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-19_SHORT_esporcu-hangi-yol\\calisma\\kontrol_gecis_5.jpg"
+ ],
+ "kural_sayisi": 27,
+ "cignenen": 1,
+ "bulgular": [
+  {
+   "kare": "genel (public/timeline.json, goz_kontrol_sahneler.md, gecis_kontrol)",
+   "sorun": "timeline.json 01:26 tarihli, yeni Paris sesine gore guncellenmemis: satir 4 hala 10.90-15.36 yaziyor. Sahneler.md'deki kelime etiketleri ve gecis_kontrol bu eski zamanlarla hesaplanmis (k463-k471 'sessiz, oldu 15.36 bitti' diyor, gercekte 'oldu.' 15.34-15.52, ses kuyrugu ~15.6'ya kadar). Makine kontrolu bu araligi yanlis zamanla gecirmis olabilir.",
+   "kural": "G37 / G38 (eski zaman dosyasinin finalde kullanilmasi)",
+   "oneri": "hizala.py ile timeline.json'i yeni public/voice.mp3'e gore yenile, gecis_kontrol.py'yi yeniden calistir. Gorsel kelimelere bagliysa render yeni timeline ile alinmali (su anki video eski timeline'la gorsel, yeni sesle birlestirilmis).",
+   "no": 1,
+   "durum": "kabul",
+   "kullanici": "Görüntü eski timeline ile render edildi, değişmedi; sadece ses yamalandı. Ajan yeni sesin kelimelerini Whisper ile ölçtü: öğelerin hepsi sözle birlikte ya da sonra geliyor.",
+   "guncelleme": "2026-11-19T02:03:29"
+  },
+  {
+   "kare": "0:15.5 k465 / 0:15.6 k468",
+   "sorun": "Gecis 4 (PUBG -> LoL) 'oldu.' kelimesinin sonu duyulurken basliyor: sahne ~15.47-15.50'de kaymaya basliyor, ses 15.62'de susuyor (~0,1-0,15 sn bindirme). Eski seste 15.36'da bitiyordu, yeni okuma 0,15-0,3 sn uzun.",
+   "kural": "G37 / K-292 (gecis son kelimeden once baslamaz); K-307 toleransinin sinirinda",
+   "oneri": "Gecis 4'u 4-5 kare geciktir (LoL'de 15.72'de basliyor, yer var) ya da K-307 kabul notuyla teslim notunda uyari olarak gec.",
+   "no": 2,
+   "durum": "kabul",
+   "kullanici": "K-307: ~0,1 sn bindirme, teslim notunda ⚠️",
+   "guncelleme": "2026-11-19T02:03:30"
+  },
+  {
+   "kare": "0:06.6 k198 - 0:07.1",
+   "sorun": "Valorant sahnesinin ust karti ~0,5 sn icinde sadece '2025' cipiyle yari bos duruyor, AVRUPA LIGI ve logo 'Avrupa' kelimesiyle geliyor.",
+   "kural": "G33 (buyuk panel bos kalmaz) - supheli, kinetik dolma olabilir",
+   "oneri": "Kart cercevesi 'Avrupa' ile birlikte gelsin ya da 2025 cipi kartin disinda tek basina dursun; kucuk is, istege bagli.",
+   "no": 3,
+   "durum": "kabul",
+   "kullanici": "Önceki finalde de vardı, kullanıcı izledi; bu turda sadece ses değişti. Teslim notunda ⚠️",
+   "guncelleme": "2026-11-19T02:03:30"
+  },
+  {
+   "kare": "0:26.4 k791",
+   "sorun": "Gecis 7'de eski ve yeni video kartlari ust uste, 'OYUN OYUN' yazisi kartin altinda kalip bozuk ('OYIJN') gorunuyor, ~0,1-0,2 sn.",
+   "kural": "G3 (ust uste binme) - K-307 kisa artik",
+   "oneri": "K-307 kabul; istenirse OYUN OYUN + ikonlar kart kaymadan 2-3 kare once solsun.",
+   "no": 4,
+   "durum": "kabul",
+   "kullanici": "K-307: 0,1-0,2 sn geçiş artığı",
+   "guncelleme": "2026-11-19T02:03:30"
+  },
+  {
+   "kare": "0:03.1, 0:06.4, 0:10.9, 0:15.7, 0:18.8, 0:23.6",
+   "sorun": "Her sahne gecisinde ~0,15 sn sadece arka planin gorundugu bos an (sessiz araliklarda).",
+   "kural": "G4/G19 - K-307 kisa artik, tasarimin silme gecisi",
+   "oneri": "K-307 kabul; teslim notunda uyari.",
+   "no": 5,
+   "durum": "kabul",
+   "kullanici": "K-307: sessiz aralıkta 0,15 sn geçiş",
+   "guncelleme": "2026-11-19T02:03:31"
+  },
+  {
+   "kare": "0:15.5 k465 (gecis 4, 'oldu.' kuyrugu ~0,1 sn kesiliyor; sinirda)",
+   "sorun": "Kural çiğnenmiş: Sahne gecisi onceki satirin son kelimesi bitmeden baslamaz (G37, K-292)",
+   "kural": "Sahne gecisi onceki satirin son kelimesi bitmeden baslamaz (G37, K-292)",
+   "no": 6,
+   "durum": "kabul",
+   "kullanici": "K-307: #2 ile aynı, ~0,1 sn",
+   "guncelleme": "2026-11-19T02:03:30"
+  }
+ ],
+ "ajan_cevabi": "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-19_SHORT_esporcu-hangi-yol\\calisma\\goz_kontrol_ajan.json",
+ "final_tur": {
+  "zaman": "2026-11-19T02:03:20",
+  "parmak": {
+   "metin": "03226b21f78b1fb6",
+   "ses": "26afb920fd345588",
+   "kapak": "edd124ec159eea40"
+  },
+  "kaynak_mtime": 1795042546.03728,
+  "kucuk_turlar": []
+ }
+}

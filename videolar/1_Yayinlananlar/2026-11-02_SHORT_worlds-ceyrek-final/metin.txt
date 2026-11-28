@@ -1,0 +1,17 @@
+# Short · Worlds 2026 çeyrek final eşleşmeleri ve TR saatleri (her gün 23:00 CET = 01:00 TR, ilk maç 4 Kas 01:00).
+# Yayın önerisi 2 Kasım 21:30 (ilk maçtan önce). Kaynaklar notlar/kaynaklar.md. Göreli tarih yok.
+# Satır 0 kanca (ünlemsiz), 1-8 eşleşmeler, 9 soru, 10 takip. Sahne sırası src/Short.tsx SCENES.
+===1
+Worlds'te çeyrek final eşleşmeleri belli oldu ve ilk maç 4 Kasım gecesi.
+===2
+Bütün seriler beş maç üzerinden. Her gece bir maç, Türkiye saatiyle gece birde.
+İlk gece Çin derbisi: Top Esports ile Invictus Gaming. İkisi de LPL'den, yani biri mutlaka gidiyor.
+5 Kasım gecesi Gen.G ile LYON. Gen.G İsviçre aşamasını hiç seri kaybetmeden geçti.
+LYON ise son maçında LOS'a karşı bir oyun geriden gelip bileti aldı.
+6 Kasım gecesi Dplus KIA ile BLG. Dplus KIA da hiç seri kaybetmeden geldi, BLG ise MSI şampiyonu HLE'yi eleyerek.
+Ve 7 Kasım gecesi, bence en çok konuşulacak maç: T1 ile Karmine Corp.
+Temmuzda Paris'teki Esports World Cup yarı finalinde Karmine Corp, T1'i iki birle yenmişti. Üstelik bu, Karmine Corp'un ilk Worlds'ü.
+Gen.G ile Dplus KIA ayrı yarılarda. Yani ikisi ancak finalde karşılaşabilir.
+===3
+Sizce bu dört maçtan hangisi sürpriz çıkarır? Yorumlara yazın.
+Takip etmeyi unutmayın.

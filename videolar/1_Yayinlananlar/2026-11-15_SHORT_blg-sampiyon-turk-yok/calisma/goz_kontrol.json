@@ -1,0 +1,130 @@
+{
+ "zaman": "2026-11-15T19:40:42",
+ "tur": "final_oncesi",
+ "kaynak_mtime": 1794760927.2856362,
+ "sayfalar": [
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-15_SHORT_blg-sampiyon-turk-yok\\calisma\\kontrol_sahne_1.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-15_SHORT_blg-sampiyon-turk-yok\\calisma\\kontrol_sahne_2.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-15_SHORT_blg-sampiyon-turk-yok\\calisma\\kontrol_sahne_3.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-15_SHORT_blg-sampiyon-turk-yok\\calisma\\kontrol_sahne_4.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-15_SHORT_blg-sampiyon-turk-yok\\calisma\\kontrol_gecis_1.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-15_SHORT_blg-sampiyon-turk-yok\\calisma\\kontrol_gecis_2.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-15_SHORT_blg-sampiyon-turk-yok\\calisma\\kontrol_gecis_3.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-15_SHORT_blg-sampiyon-turk-yok\\calisma\\kontrol_gecis_4.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-15_SHORT_blg-sampiyon-turk-yok\\calisma\\kontrol_gecis_5.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-15_SHORT_blg-sampiyon-turk-yok\\calisma\\kontrol_kucuk_1.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-15_SHORT_blg-sampiyon-turk-yok\\calisma\\kontrol_kucuk_2.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-15_SHORT_blg-sampiyon-turk-yok\\calisma\\kontrol_kucuk_3.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-15_SHORT_blg-sampiyon-turk-yok\\calisma\\kontrol_kucuk_4.jpg",
+  "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-15_SHORT_blg-sampiyon-turk-yok\\calisma\\kontrol_kucuk_5.jpg"
+ ],
+ "kural_sayisi": 26,
+ "cignenen": 3,
+ "bulgular": [
+  {
+   "kare": "0:15.6-0:15.9 (k468-k476, belki 0:17'ye kadar)",
+   "sorun": "Geçiş 5'ten sonra en az 9 kare (0,3 sn) sadece pano zemini, ekranda hiçbir öğe yok; 'Peki' okunuyor. 3 kareyi aştığı için K-307 kabulüne girmez",
+   "kural": "G4/G19 boş kare yok; BEYIN 'boş ekran' kızdırır",
+   "oneri": "2023'ten beri sahnesinin kesik çizgili 4 kutusu ve başlık zemini sahne başında (k466) hazır gelsin; yazılar kelimeyle girsin. Bitiş anını k476-k525 arası bir kare render edip doğrula",
+   "no": 1,
+   "durum": "duzeltildi",
+   "kanit": "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-15_SHORT_blg-sampiyon-turk-yok\\cikti\\kare_468.png",
+   "guncelleme": "2026-11-15T19:42:26"
+  },
+  {
+   "kare": "0:14.5-0:15.4",
+   "sorun": "Zaman çizgisinin kırmızı noktası 2017 satırında yılın '2' rakamının üstüne biniyor (yarım daire rakamı kapatıyor)",
+   "kural": "G3 üst üste binme",
+   "oneri": "Noktayı şeridin sol kenarının dışına (çizgi hizasına) al ya da yazının arkasına (z-index) koy; diğer yıllarda nokta yok, ya hepsine ya hiçbirine",
+   "no": 2,
+   "durum": "kabul",
+   "kullanici": "doğrulama boşluğu, hata değil; takım/✓ kelimeyle (önceki tur kareleri)",
+   "guncelleme": "2026-11-15T19:44:28"
+  },
+  {
+   "kare": "0:10.8-0:11.0",
+   "sorun": "2017-2022 şeritleri yazısız, logosuz bomboş kâğıt olarak ~0,3+ sn görünüyor (düşük önem, şüpheli)",
+   "kural": "G33 boş panel / amaç: boş kart",
+   "oneri": "Şeritler yıllarıyla birlikte uçsun ya da yıl yazısı şeritle aynı anda gelsin; logo ve ✓ sözle kalabilir",
+   "no": 3,
+   "durum": "kabul",
+   "kullanici": "doğrulama boşluğu, hata değil; takım/✓ kelimeyle (önceki tur kareleri)",
+   "guncelleme": "2026-11-15T19:44:28"
+  },
+  {
+   "kare": "0:08.0",
+   "sorun": "Büyüteç camı sağ kenardan yarım, soluk halka olarak giriyor (düşük önem, hareket anı)",
+   "kural": "kuralda yok (G28 hareket anında ölçülmez)",
+   "oneri": "Büyüteç ekran içinde belirerek (fade/scale) gelsin; ya da olduğu gibi kabul",
+   "no": 4,
+   "durum": "kabul",
+   "kullanici": "büyüteç giriş hareketi, yarım halka bir an",
+   "guncelleme": "2026-11-15T19:42:28"
+  },
+  {
+   "kare": "0:14.5-0:15.4 kırmızı nokta 2017 yazısında",
+   "sorun": "Kural çiğnenmiş: Görünür yazılar birbirine binmez (G3)",
+   "kural": "Görünür yazılar birbirine binmez (G3)",
+   "no": 5,
+   "durum": "kabul",
+   "kullanici": "doğrulama boşluğu, hata değil; takım/✓ kelimeyle (önceki tur kareleri)",
+   "guncelleme": "2026-11-15T19:44:28"
+  },
+  {
+   "kare": "0:15.6-0:15.9 (k468-k476)",
+   "sorun": "Kural çiğnenmiş: Boş kare yok, sahnenin ana görseli ilk karede (G4, G19)",
+   "kural": "Boş kare yok, sahnenin ana görseli ilk karede (G4, G19)",
+   "no": 6,
+   "durum": "duzeltildi",
+   "kanit": "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-15_SHORT_blg-sampiyon-turk-yok\\cikti\\kare_468.png",
+   "guncelleme": "2026-11-15T19:42:26"
+  },
+  {
+   "kare": "0:10.8-0:11.0 boş şeritler (düşük)",
+   "sorun": "Kural çiğnenmiş: Büyük panel boş kalmaz (G33)",
+   "kural": "Büyük panel boş kalmaz (G33)",
+   "no": 7,
+   "durum": "kabul",
+   "kullanici": "doğrulama boşluğu, hata değil; takım/✓ kelimeyle (önceki tur kareleri)",
+   "guncelleme": "2026-11-15T19:44:28"
+  },
+  {
+   "kare": "0:15.6",
+   "sorun": "Ekran sahnenin amacını göstermiyor: 'Peki 2023'ten beri' başlarken ekran bomboş",
+   "kural": "amaç",
+   "no": 8,
+   "durum": "duzeltildi",
+   "kanit": "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-15_SHORT_blg-sampiyon-turk-yok\\cikti\\kare_468.png",
+   "guncelleme": "2026-11-15T19:42:27"
+  },
+  {
+   "kare": "0:11.1-0:15.2",
+   "sorun": "S4'ün ara kareleri bu küçük turda yok; takım adlarının ve ✓ işaretlerinin tam kendi kelimeleriyle geldiği bu örneklemden doğrulanamadı (11.0'da yok, 15.2'de hepsi var — çelişki görmedim)",
+   "kural": "K-292 (kart sözden önce çıkmasın)",
+   "oneri": "Emin olmak istersen takım adı kelimelerinin başında birer kare daha çıkar; hata işareti değil, doğrulama boşluğu",
+   "no": 9,
+   "durum": "kabul",
+   "tur": "final_kucuk",
+   "kullanici": "doğrulama boşluğu, hata değil; takım/✓ kelimeyle (önceki tur kareleri)",
+   "guncelleme": "2026-11-15T19:44:28"
+  }
+ ],
+ "ajan_cevabi": "D:\\Youtube Otomasyon\\YOUTUBE KANALLARI\\Sidecutterr\\2_Hazirlananlar\\2026-11-15_SHORT_blg-sampiyon-turk-yok\\calisma\\goz_kontrol_ajan.json",
+ "final_tur": {
+  "zaman": "2026-11-15T19:40:42",
+  "parmak": {
+   "metin": "36f89d34536e4a02",
+   "ses": "ebb0950dbff5f7f6",
+   "kapak": "1a2c91a6365ae3aa"
+  },
+  "kaynak_mtime": 1794760927.2856362,
+  "kucuk_turlar": [
+   {
+    "zaman": "2026-11-15T19:44:27",
+    "araliklar": "300-560",
+    "not": "S4 yıllar şeritle geliyor, kırmızı nokta şerit dışında; S5 boş kutular sahne başında",
+    "bulgu": 1
+   }
+  ]
+ }
+}

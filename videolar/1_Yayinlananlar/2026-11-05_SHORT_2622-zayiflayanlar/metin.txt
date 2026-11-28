@@ -1,0 +1,12 @@
+# Short · 26.22 zayıflayanlar (yama 4 Kasım 2026). Liste: Riot özet görseli (notlar/riot_ozet.png): Locke, Thresh, Yasuo.
+# Sayılar ve resmî Türkçe adlar: Kanal/araclar/yama_notu/ham/26-22_tr-tr.txt + Data Dragon 16.22.1 tr_TR. Ara yama yok.
+# Satır = sahne (src/veri.ts SCENES sırası): 0 giriş (ünlemsiz), 1-2 Locke, 3 Thresh, 4 Yasuo, 5 soru (nedeniyle), 6 takip.
+# "En çok yasaklanan" = Riot'un kendi cümlesi (notun girişi: "Locke ve Yasuo gibi en çok yasaklanan bazı şampiyonlar").
+===1
+Yirmi altı yirmi iki yamasında üç şampiyon zayıfladı. İkisi en çok yasaklanan şampiyonlardan.
+Ve ilk isim, Locke. Riot, erken oyunda hâlâ çok güçlü olduğunu söylüyor.
+Q yeteneği Ayin Çivisi'nin yük başına hasarı düştü, W yeteneği Ruh Yangını da artık altı değil beş saniye sürüyor.
+Sırada Thresh. Önceki nerfe rağmen üst düzeyde hâlâ zirvede. Taban saldırı gücü azaldı, ultisi Hücre de elli daha az vuruyor.
+Son isim Yasuo. Kritik vuruş dizilimleriyle kazanma oranı arttı. Q yeteneği Çelik Fırtına'nın hasar oranı yüzde yüz beşten yüze indi.
+Riot, Locke ve Yasuo'nun en çok yasaklananlar arasında olduğunu söylüyor. Sizce bu nerflerden sonra hâlâ yasaklanırlar mı? Yorumlara yazın.
+Takip etmeyi unutmayın.

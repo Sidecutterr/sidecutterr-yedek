@@ -1,0 +1,37 @@
+{"bakilan_sayfalar": ["kontrol_kucuk_1.jpg", "kontrol_kucuk_2.jpg", "kontrol_kucuk_3.jpg", "kontrol_kucuk_4.jpg", "kontrol_kucuk_5.jpg", "kontrol_kucuk_6.jpg", "kontrol_kucuk_7.jpg", "kontrol_kucuk_8.jpg", "kontrol_kucuk_9.jpg", "goz_kontrol_sahneler.md"],
+ "gozlem": [
+  {"kare": "4:38.8-4:39.5", "ne_var": "Sıfırlama kartları (Nisan 2026 / Ocak 2027) sönüyor, 'BAŞKA OYUNLAR' bölüm başlığı geliyor", "garip": "yok; geçiş temiz, üst üste binme yok"},
+  {"kare": "4:41.9-4:52.7", "ne_var": "Apex logosu, 2023, 'Her sezon herkes Çaylak 4', 'Eşleşme: gizli puan', 'Sonuç: biraz kaotik' sırayla geliyor", "garip": "yok"},
+  {"kare": "4:53.2", "ne_var": "Apex logosu sol üste küçülmüş, ekran boş; 'Bir' okunuyor", "garip": "yok; etiket 'iddiasına' kelimesine bağlı (Sahneler.tsx:518), satır başında boş kalması normal"},
+  {"kare": "5:00.4-5:09.5", "ne_var": "'~20.000 → ~200.000' (yeni ~ işaretleri), 'Usta > her Altın · Platin · Elmas kümesi (aynı iddiaya göre)', 'Sonra sistemin büyük kısmının değiştirildiği söyleniyor'", "garip": "yok; ~ iki sayıda da var, taşma/kesilme yok"},
+  {"kare": "5:09.7-5:10.0", "ne_var": "Apex sahnesi sönüyor, Marvel Rivals logosu soluk geliyor", "garip": "yok"},
+  {"kare": "5:12.2-5:21.9", "ne_var": "Rivals: Şubat 2025, -4 basamak, tepki, ~13 saat, geri çekildi", "garip": "yok"},
+  {"kare": "5:22.2-5:34.4", "ne_var": "'İki örnekten ders' iki kart + mavi Riot şeridi, sonra sönüş", "garip": "yok"},
+  {"kare": "5:34.6-5:39.3", "ne_var": "'Oyuncular ne diyor?' bölüm başlığı, Sosyal medya + 'İlk tepki: mizah', rozet sağ üste küçülüyor", "garip": "yok"},
+  {"kare": "5:46.2", "ne_var": "1. alıntı 'Demir IV olmak bir yaşam tarzıdır' + Demir IV amblemi; 2. alıntı henüz yok ('Hemen' okunuyor)", "garip": "yok"},
+  {"kare": "5:49.3", "ne_var": "'Kültürümüz sizin kostümünüz değil.' alıntısı 'değil.' okunurken tamamen yazılmış", "garip": "yok; daktilo sahne kapanmadan bitmiş, düzeltme oturmuş"},
+  {"kare": "5:49.5-5:50.0", "ne_var": "Alıntılar sönüyor, Sosyal medya rozeti kalıyor", "garip": "yok"},
+  {"kare": "5:55.4-6:31.5", "ne_var": "Proletarya / 'Ben zaten oradayım' alıntıları, Gümüş şeridi, Eleştiri bölümü, MMR alıntısı, 'Az oynayana zor'", "garip": "yok; 6:08.3'te 'Herkes' daktilo başlıyor, normal"}
+ ],
+ "kurallar": [
+  {"kural": "Geçişte iki sahne yarım yamalak üst üste binmesin, flaş/siyah kare olmasın", "kaynak": "render/kontrol kartı", "durum": "tamam", "kare": "4:39.0, 4:53.0, 5:09.8, 5:22.0, 5:34.4, 5:39.1, 5:49.8, 6:06.1"},
+  {"kural": "Kart/sayı/logo sözden önce çıkmasın", "kaynak": "kurgu kartı (K-292)", "durum": "tamam", "kare": "4:45.4, 5:12.2, 5:46.2"},
+  {"kural": "Alıntı daktilosu sahne kapanmadan tam okunsun", "kaynak": "bu turun düzeltmesi", "durum": "tamam", "kare": "5:49.3"}
+ ],
+ "amac": [
+  {"kare": "4:41.9", "gosteriyor_mu": "evet", "neden": "'Apex' okunurken Apex logosu ve 'Sadece Riot'a ait değil'"},
+  {"kare": "4:45.4", "gosteriyor_mu": "evet", "neden": "'sezon' satırında 2023 etiketi, Çaylak 4 kartı sözle geliyor"},
+  {"kare": "4:52.5", "gosteriyor_mu": "evet", "neden": "'oldu.' anında 'Sonuç: biraz kaotik'"},
+  {"kare": "5:00.4", "gosteriyor_mu": "evet", "neden": "'Aynı' başlarken önceki satırın 20 bin → 200 bin rakamları ekranda"},
+  {"kare": "5:05.6", "gosteriyor_mu": "evet", "neden": "Usta > kümeler kartı; 'Sonraki' okunurken alt yazı belirmeye başlıyor"},
+  {"kare": "5:12.2", "gosteriyor_mu": "evet", "neden": "'Şubat' okunurken Şubat 2025"},
+  {"kare": "5:21.5", "gosteriyor_mu": "evet", "neden": "'çektiler.' anında 'Geri çekildi' + ~13 saat"},
+  {"kare": "5:31.1", "gosteriyor_mu": "evet", "neden": "'Riot'un' satırında 'Riot bunu nasıl yönetecek? Ocak'ta göreceğiz'"},
+  {"kare": "5:36.7", "gosteriyor_mu": "evet", "neden": "'Sosyal' okunurken Sosyal medya kartı geliyor"},
+  {"kare": "5:46.2", "gosteriyor_mu": "evet", "neden": "1. alıntı ekranda, 2. alıntı henüz 'kültürümüz' gelmediği için yok"},
+  {"kare": "5:49.3", "gosteriyor_mu": "evet", "neden": "'değil.' okunurken 'Kültürümüz sizin kostümünüz değil.' tam"},
+  {"kare": "5:58.9", "gosteriyor_mu": "evet", "neden": "'Bazıları' satırında 'Ben zaten oradayım'"},
+  {"kare": "6:16.8", "gosteriyor_mu": "evet", "neden": "'\"MMR' okunurken MMR alıntısı"},
+  {"kare": "6:31.3", "gosteriyor_mu": "evet", "neden": "'gerekiyor.' anında 'Az oynayana zor · Yine maç oynamak gerekiyor'"}
+ ],
+ "bulgular": []}

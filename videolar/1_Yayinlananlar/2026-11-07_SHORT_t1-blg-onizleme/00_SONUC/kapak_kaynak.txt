@@ -1,0 +1,9 @@
+KAPAK: 2026-11-07 ~14:41 TR, chatgpt.com (Terra, tek deneme, referans yok).
+Fikir: "Faker'ın sözü ve iki yenilgi": Faker sırtı dönük bakıyor; Worlds arenasında Sihirdar Vadisi hologramının üstünde, omuzlarına iki mavi kristal kılıç saplı kızıl dev diz çökmüş ama başını kaldırıyor. Sonuç söylemiyor: söz ve bu yılki gerçek durum yan yana.
+Başlık (Pillow, Bahnschrift Bold Condensed, beyaz + elektrik mavisi): T1 logosu + "FAKER:" / “BLG MUHTEMELEN PİŞMAN OLACAK”. "Muhtemelen" bilerek duruyor; söz: "Unfortunately for them, BLG will probably regret meeting us in the semifinals" (Sports Kyunghyang, notlar/kaynaklar.md).
+Şerit: gerçek BLG logosu · BU YIL BLG 2-0 ÖNDE · gerçek T1 logosu (MSI 3-2, EWC; metin.txt + notlar/kaynaklar.md). Kazanan tahmini yok.
+Oyuncu: GERÇEK fotoğraf, LoL Esports resmî Flickr 55614357785, videoda da kullanılan Faker sırtı; OpenCV GrabCut ile yerelde kesildi (calisma/kapak/faker_kes.py), 1,75x büyütüldü (kaynak 1024 px, hafif yumuşak). Yüz görünmüyor, yapay zekâya çizdirilmedi.
+Logolar: Kanal/varliklar/takim_logolari blg.png, t1.svg'den kırpılmış PNG'ler (calisma/kapak/logo_png).
+Kontrol: yazılar y 268-1656; 3:4 kırpımda (y 240-1680) hepsi okunuyor; harf harf zoom yapıldı; sahnede uydurma yazı/logo yok.
+Çıktı: calisma/kapak/k1.png -> 00_SONUC/kapak.jpg, public/img/kapak.jpg (ilk 4 kare, src/Short.tsx HAS_COVER=true, COVER_FILE).
+Prompt: _sistem/arastirma/codex_chrome/kapak_t1blg.txt

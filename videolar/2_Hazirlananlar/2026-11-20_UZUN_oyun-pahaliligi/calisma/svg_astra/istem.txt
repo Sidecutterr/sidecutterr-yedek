@@ -1,0 +1,11 @@
+Bu klasöre 4 ayrı SVG çizimi yap: konsol.svg, ekran_karti.svg, ram.svg, islemci.svg. Bunlar bir YouTube videosunda (oyun donanımı fiyatları) ekranda ürün çizimi olarak kullanılacak.
+
+Tarz: temiz, modern, düz renkli ama ışık, gölge ve parlama detayı olan zengin bir çizim; hafif 3/4 perspektif; arka plan ŞEFFAF (arka plan dikdörtgeni yok). Gerçek markaların logosu, adı ya da üstünde yazı YOK (adı biz ayrıca ekleyeceğiz). Dış dosya, raster görsel, gömülü font, JavaScript yok; her şey SVG şekilleriyle.
+
+- konsol.svg: dikey duran, beyaz yan panelli, ortası siyah, kenarları kavisli modern bir oyun konsolu ve önünde bir oyun kolu. Günümüz konsollarını hatırlatsın ama hiçbir ürünün birebir kopyası olmasın.
+- ekran_karti.svg: iki fanlı, koyu gri/siyah gövdeli, fan kanatları belirgin, üstte ince ışık şeridi, altta altın renkli PCIe temas pinleri görünen bir masaüstü ekran kartı.
+- ram.svg: iki adet masaüstü DDR5 bellek modülü yan yana ve hafif açılı: uzun ince kart, alt kenarda ortadan çentikli altın temas pinleri, üstte siyah soğutucu plaka ve ince renkli ışık şeridi.
+- islemci.svg: masaüstü işlemci, hafif açılı: gümüş metal kapak (IHS), yeşil alt kart kenarları, bir köşede küçük üçgen işaret.
+
+Her dosya viewBox="0 0 1200 900", nesne ortada, kenarlardan en az 60 px pay. Çizimler birbiriyle aynı ışık yönü ve aynı tarzda olsun (bir set gibi).
+Bittiğinde aynı klasöre NOTLAR.md yaz: ne çizdin, neyi yapamadın.

@@ -1,0 +1,806 @@
+{
+ "total": 55.755,
+ "lines": [
+  {
+   "part": 1,
+   "text": "T1 bu ma\u00e7ta neredeyse k\u0131rk dakika \u00f6ndeydi, ama tek bir sava\u015f her \u015feyi bitirdi.",
+   "start": 0.14,
+   "end": 4.04,
+   "words": [
+    {
+     "text": "T1",
+     "start": 0.14,
+     "end": 0.28
+    },
+    {
+     "text": "bu",
+     "start": 0.28,
+     "end": 0.44
+    },
+    {
+     "text": "ma\u00e7ta",
+     "start": 0.44,
+     "end": 0.8
+    },
+    {
+     "text": "neredeyse",
+     "start": 0.8,
+     "end": 1.3
+    },
+    {
+     "text": "k\u0131rk",
+     "start": 1.4,
+     "end": 1.5
+    },
+    {
+     "text": "dakika",
+     "start": 1.5,
+     "end": 1.72
+    },
+    {
+     "text": "\u00f6ndeydi,",
+     "start": 2.03,
+     "end": 2.33
+    },
+    {
+     "text": "ama",
+     "start": 2.34,
+     "end": 2.54
+    },
+    {
+     "text": "tek",
+     "start": 2.54,
+     "end": 2.78
+    },
+    {
+     "text": "bir",
+     "start": 2.78,
+     "end": 2.96
+    },
+    {
+     "text": "sava\u015f",
+     "start": 2.96,
+     "end": 3.32
+    },
+    {
+     "text": "her",
+     "start": 3.32,
+     "end": 3.46
+    },
+    {
+     "text": "\u015feyi",
+     "start": 3.54,
+     "end": 3.62
+    },
+    {
+     "text": "bitirdi.",
+     "start": 3.62,
+     "end": 4.04
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "\u0130svi\u00e7re a\u015famas\u0131, yirmi d\u00f6rt Ekim. T1 ile Dplus KIA, tek ma\u00e7.",
+   "start": 4.57,
+   "end": 8.56,
+   "words": [
+    {
+     "text": "\u0130svi\u00e7re",
+     "start": 4.57,
+     "end": 4.87
+    },
+    {
+     "text": "a\u015famas\u0131,",
+     "start": 5.1,
+     "end": 5.58
+    },
+    {
+     "text": "yirmi",
+     "start": 5.76,
+     "end": 6.06
+    },
+    {
+     "text": "d\u00f6rt",
+     "start": 5.94,
+     "end": 6.12
+    },
+    {
+     "text": "Ekim.",
+     "start": 6.12,
+     "end": 6.58
+    },
+    {
+     "text": "T1",
+     "start": 6.8,
+     "end": 7.02
+    },
+    {
+     "text": "ile",
+     "start": 7.02,
+     "end": 7.22
+    },
+    {
+     "text": "Dplus",
+     "start": 7.46,
+     "end": 7.76
+    },
+    {
+     "text": "KIA,",
+     "start": 7.7,
+     "end": 7.94
+    },
+    {
+     "text": "tek",
+     "start": 7.94,
+     "end": 8.2
+    },
+    {
+     "text": "ma\u00e7.",
+     "start": 8.2,
+     "end": 8.56
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "\u00dc\u00e7\u00fcnc\u00fc dakikada nehirde Faker'\u0131n Anivia's\u0131 ve Smash'in Kalista's\u0131 birer le\u015f al\u0131yor.",
+   "start": 8.95,
+   "end": 13.12,
+   "words": [
+    {
+     "text": "\u00dc\u00e7\u00fcnc\u00fc",
+     "start": 8.95,
+     "end": 9.25
+    },
+    {
+     "text": "dakikada",
+     "start": 9.34,
+     "end": 9.8
+    },
+    {
+     "text": "nehirde",
+     "start": 9.8,
+     "end": 10.22
+    },
+    {
+     "text": "Faker'\u0131n",
+     "start": 10.43,
+     "end": 10.64
+    },
+    {
+     "text": "Anivia's\u0131",
+     "start": 10.64,
+     "end": 11.2
+    },
+    {
+     "text": "ve",
+     "start": 11.2,
+     "end": 11.32
+    },
+    {
+     "text": "Smash'in",
+     "start": 11.49,
+     "end": 11.66
+    },
+    {
+     "text": "Kalista's\u0131",
+     "start": 11.66,
+     "end": 12.2
+    },
+    {
+     "text": "birer",
+     "start": 12.38,
+     "end": 12.68
+    },
+    {
+     "text": "le\u015f",
+     "start": 12.56,
+     "end": 12.74
+    },
+    {
+     "text": "al\u0131yor.",
+     "start": 12.74,
+     "end": 13.12
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "On birinci dakikada T1 alta y\u00fckleniyor. Lucid d\u00fc\u015f\u00fcyor, ilk ejder T1'in.",
+   "start": 13.46,
+   "end": 18.21,
+   "words": [
+    {
+     "text": "On",
+     "start": 13.46,
+     "end": 13.76
+    },
+    {
+     "text": "birinci",
+     "start": 13.8,
+     "end": 14.1
+    },
+    {
+     "text": "dakikada",
+     "start": 14.14,
+     "end": 14.58
+    },
+    {
+     "text": "T1",
+     "start": 14.827,
+     "end": 15.127
+    },
+    {
+     "text": "alta",
+     "start": 15.073,
+     "end": 15.32
+    },
+    {
+     "text": "y\u00fckleniyor.",
+     "start": 15.32,
+     "end": 15.8
+    },
+    {
+     "text": "Lucid",
+     "start": 16.09,
+     "end": 16.38
+    },
+    {
+     "text": "d\u00fc\u015f\u00fcyor,",
+     "start": 16.38,
+     "end": 16.8
+    },
+    {
+     "text": "ilk",
+     "start": 17.0,
+     "end": 17.14
+    },
+    {
+     "text": "ejder",
+     "start": 17.14,
+     "end": 17.44
+    },
+    {
+     "text": "T1'in.",
+     "start": 17.91,
+     "end": 18.21
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Ard\u0131ndan Oner orta koridora dal\u0131p ShowMaker'\u0131 indiriyor.",
+   "start": 18.38,
+   "end": 21.1,
+   "words": [
+    {
+     "text": "Ard\u0131ndan",
+     "start": 18.38,
+     "end": 18.84
+    },
+    {
+     "text": "Oner",
+     "start": 19.01,
+     "end": 19.18
+    },
+    {
+     "text": "orta",
+     "start": 19.18,
+     "end": 19.48
+    },
+    {
+     "text": "koridora",
+     "start": 19.48,
+     "end": 19.86
+    },
+    {
+     "text": "dal\u0131p",
+     "start": 19.86,
+     "end": 20.16
+    },
+    {
+     "text": "ShowMaker'\u0131",
+     "start": 20.41,
+     "end": 20.66
+    },
+    {
+     "text": "indiriyor.",
+     "start": 20.66,
+     "end": 21.1
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Yirmi be\u015finci dakikada T1, Career'\u0131 yakalay\u0131p Baronu al\u0131yor. Fark d\u00f6rt bin yedi y\u00fcz alt\u0131n.",
+   "start": 21.493,
+   "end": 26.76,
+   "words": [
+    {
+     "text": "Yirmi",
+     "start": 21.493,
+     "end": 21.793
+    },
+    {
+     "text": "be\u015finci",
+     "start": 21.887,
+     "end": 22.187
+    },
+    {
+     "text": "dakikada",
+     "start": 22.28,
+     "end": 22.76
+    },
+    {
+     "text": "T1,",
+     "start": 23.027,
+     "end": 23.327
+    },
+    {
+     "text": "Career'\u0131",
+     "start": 23.293,
+     "end": 23.56
+    },
+    {
+     "text": "yakalay\u0131p",
+     "start": 23.56,
+     "end": 24.04
+    },
+    {
+     "text": "Baronu",
+     "start": 24.04,
+     "end": 24.4
+    },
+    {
+     "text": "al\u0131yor.",
+     "start": 24.4,
+     "end": 24.66
+    },
+    {
+     "text": "Fark",
+     "start": 24.94,
+     "end": 25.1
+    },
+    {
+     "text": "d\u00f6rt",
+     "start": 25.377,
+     "end": 25.677
+    },
+    {
+     "text": "bin",
+     "start": 25.653,
+     "end": 25.953
+    },
+    {
+     "text": "yedi",
+     "start": 25.93,
+     "end": 26.23
+    },
+    {
+     "text": "y\u00fcz",
+     "start": 26.207,
+     "end": 26.507
+    },
+    {
+     "text": "alt\u0131n.",
+     "start": 26.483,
+     "end": 26.76
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Ama DK pes etmiyor. Smash'in Kalista's\u0131 orta koridorda Faker'\u0131 yakal\u0131yor.",
+   "start": 26.76,
+   "end": 31.132,
+   "words": [
+    {
+     "text": "Ama",
+     "start": 26.76,
+     "end": 27.02
+    },
+    {
+     "text": "DK",
+     "start": 27.15,
+     "end": 27.28
+    },
+    {
+     "text": "pes",
+     "start": 27.28,
+     "end": 27.56
+    },
+    {
+     "text": "etmiyor.",
+     "start": 27.56,
+     "end": 27.88
+    },
+    {
+     "text": "Smash'in",
+     "start": 28.29,
+     "end": 28.59
+    },
+    {
+     "text": "Kalista's\u0131",
+     "start": 28.7,
+     "end": 29.18
+    },
+    {
+     "text": "orta",
+     "start": 29.18,
+     "end": 29.52
+    },
+    {
+     "text": "koridorda",
+     "start": 29.52,
+     "end": 30.04
+    },
+    {
+     "text": "Faker'\u0131",
+     "start": 30.436,
+     "end": 30.736
+    },
+    {
+     "text": "yakal\u0131yor.",
+     "start": 30.832,
+     "end": 31.132
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Otuz ikinci dakikada DK Baronu al\u0131yor ama Siwoo d\u00fc\u015f\u00fcyor. T1 d\u00f6rd\u00fcnc\u00fc ejderle ejder ruhunu kap\u0131yor.",
+   "start": 31.228,
+   "end": 36.74,
+   "words": [
+    {
+     "text": "Otuz",
+     "start": 31.228,
+     "end": 31.528
+    },
+    {
+     "text": "ikinci",
+     "start": 31.624,
+     "end": 31.924
+    },
+    {
+     "text": "dakikada",
+     "start": 32.02,
+     "end": 32.46
+    },
+    {
+     "text": "DK",
+     "start": 32.6,
+     "end": 32.74
+    },
+    {
+     "text": "Baronu",
+     "start": 32.74,
+     "end": 33.18
+    },
+    {
+     "text": "al\u0131yor",
+     "start": 33.18,
+     "end": 33.44
+    },
+    {
+     "text": "ama",
+     "start": 33.44,
+     "end": 33.68
+    },
+    {
+     "text": "Siwoo",
+     "start": 33.83,
+     "end": 33.98
+    },
+    {
+     "text": "d\u00fc\u015f\u00fcyor.",
+     "start": 33.98,
+     "end": 34.32
+    },
+    {
+     "text": "T1",
+     "start": 34.675,
+     "end": 34.975
+    },
+    {
+     "text": "d\u00f6rd\u00fcnc\u00fc",
+     "start": 35.03,
+     "end": 35.33
+    },
+    {
+     "text": "ejderle",
+     "start": 35.385,
+     "end": 35.685
+    },
+    {
+     "text": "ejder",
+     "start": 35.74,
+     "end": 36.06
+    },
+    {
+     "text": "ruhunu",
+     "start": 36.06,
+     "end": 36.42
+    },
+    {
+     "text": "kap\u0131yor.",
+     "start": 36.42,
+     "end": 36.74
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "K\u0131rk\u0131nc\u0131 dakika, T1 h\u00e2l\u00e2 iki bin alt\u0131n \u00f6nde. Kadim Ejderha do\u011fuyor ve DK, on sekiz saniyede be\u015f T1 oyuncusunu da indiriyor.",
+   "start": 37.111,
+   "end": 44.54,
+   "words": [
+    {
+     "text": "K\u0131rk\u0131nc\u0131",
+     "start": 37.111,
+     "end": 37.411
+    },
+    {
+     "text": "dakika,",
+     "start": 37.482,
+     "end": 37.782
+    },
+    {
+     "text": "T1",
+     "start": 37.853,
+     "end": 38.153
+    },
+    {
+     "text": "h\u00e2l\u00e2",
+     "start": 38.224,
+     "end": 38.524
+    },
+    {
+     "text": "iki",
+     "start": 38.596,
+     "end": 38.896
+    },
+    {
+     "text": "bin",
+     "start": 38.967,
+     "end": 39.267
+    },
+    {
+     "text": "alt\u0131n",
+     "start": 39.338,
+     "end": 39.638
+    },
+    {
+     "text": "\u00f6nde.",
+     "start": 39.709,
+     "end": 40.009
+    },
+    {
+     "text": "Kadim",
+     "start": 40.08,
+     "end": 40.36
+    },
+    {
+     "text": "Ejderha",
+     "start": 40.62,
+     "end": 40.88
+    },
+    {
+     "text": "do\u011fuyor",
+     "start": 40.88,
+     "end": 41.22
+    },
+    {
+     "text": "ve",
+     "start": 41.22,
+     "end": 41.42
+    },
+    {
+     "text": "DK,",
+     "start": 41.575,
+     "end": 41.875
+    },
+    {
+     "text": "on",
+     "start": 41.73,
+     "end": 42.03
+    },
+    {
+     "text": "sekiz",
+     "start": 41.885,
+     "end": 42.04
+    },
+    {
+     "text": "saniyede",
+     "start": 42.04,
+     "end": 42.78
+    },
+    {
+     "text": "be\u015f",
+     "start": 42.98,
+     "end": 43.28
+    },
+    {
+     "text": "T1",
+     "start": 43.18,
+     "end": 43.38
+    },
+    {
+     "text": "oyuncusunu",
+     "start": 43.38,
+     "end": 43.98
+    },
+    {
+     "text": "da",
+     "start": 43.98,
+     "end": 44.06
+    },
+    {
+     "text": "indiriyor.",
+     "start": 44.06,
+     "end": 44.54
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "DK direkt \u00fcsse y\u00fcr\u00fcyor ve k\u0131rk bir bu\u00e7uk dakikada ma\u00e7 bitiyor.",
+   "start": 44.93,
+   "end": 48.28,
+   "words": [
+    {
+     "text": "DK",
+     "start": 44.93,
+     "end": 45.23
+    },
+    {
+     "text": "direkt",
+     "start": 45.32,
+     "end": 45.52
+    },
+    {
+     "text": "\u00fcsse",
+     "start": 45.73,
+     "end": 45.94
+    },
+    {
+     "text": "y\u00fcr\u00fcyor",
+     "start": 45.94,
+     "end": 46.28
+    },
+    {
+     "text": "ve",
+     "start": 46.28,
+     "end": 46.48
+    },
+    {
+     "text": "k\u0131rk",
+     "start": 46.64,
+     "end": 46.94
+    },
+    {
+     "text": "bir",
+     "start": 46.8,
+     "end": 47.1
+    },
+    {
+     "text": "bu\u00e7uk",
+     "start": 46.96,
+     "end": 47.12
+    },
+    {
+     "text": "dakikada",
+     "start": 47.12,
+     "end": 47.64
+    },
+    {
+     "text": "ma\u00e7",
+     "start": 47.64,
+     "end": 47.94
+    },
+    {
+     "text": "bitiyor.",
+     "start": 47.94,
+     "end": 48.28
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "T1 yine de \u00e7eyrek finale \u00e7\u0131kt\u0131. Sizce bu ma\u00e7\u0131 nerede kaybetti? Yorumlara yaz\u0131n.",
+   "start": 48.67,
+   "end": 53.48,
+   "words": [
+    {
+     "text": "T1",
+     "start": 48.67,
+     "end": 48.97
+    },
+    {
+     "text": "yine",
+     "start": 49.06,
+     "end": 49.24
+    },
+    {
+     "text": "de",
+     "start": 49.24,
+     "end": 49.46
+    },
+    {
+     "text": "\u00e7eyrek",
+     "start": 49.46,
+     "end": 49.82
+    },
+    {
+     "text": "finale",
+     "start": 49.82,
+     "end": 50.06
+    },
+    {
+     "text": "\u00e7\u0131kt\u0131.",
+     "start": 50.06,
+     "end": 50.44
+    },
+    {
+     "text": "Sizce",
+     "start": 50.8,
+     "end": 51.1
+    },
+    {
+     "text": "bu",
+     "start": 51.1,
+     "end": 51.28
+    },
+    {
+     "text": "ma\u00e7\u0131",
+     "start": 51.28,
+     "end": 51.52
+    },
+    {
+     "text": "nerede",
+     "start": 51.52,
+     "end": 51.64
+    },
+    {
+     "text": "kaybetti?",
+     "start": 51.64,
+     "end": 52.3
+    },
+    {
+     "text": "Yorumlara",
+     "start": 52.66,
+     "end": 53.08
+    },
+    {
+     "text": "yaz\u0131n.",
+     "start": 53.08,
+     "end": 53.48
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Takip etmeyi unutmay\u0131n.",
+   "start": 54.16,
+   "end": 55.3,
+   "words": [
+    {
+     "text": "Takip",
+     "start": 54.16,
+     "end": 54.54
+    },
+    {
+     "text": "etmeyi",
+     "start": 54.54,
+     "end": 54.92
+    },
+    {
+     "text": "unutmay\u0131n.",
+     "start": 54.92,
+     "end": 55.3
+    }
+   ]
+  }
+ ]
+}

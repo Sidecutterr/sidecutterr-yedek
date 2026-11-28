@@ -1,0 +1,10 @@
+Kapak ve sayfa görselleri (karusel, 1080x1350). Yapay zekâ görseli YOK; kapak Remotion ile kuruldu.
+
+Şampiyon görselleri: Riot Data Dragon splash (ddragon.leagueoflegends.com/cdn/img/champion/splash/)
+- Orianna_0 = kapak, Ahri_0 = MVP sayfası (Knight in şampiyonu değil, hava için), Jinx_0 = son sayfa.
+- Şampiyonlar takımın o seride oynadığı şampiyon olduğu için değil, renk ve hava için seçildi; sayfalarda şampiyon adı geçmiyor.
+
+Arena: LoL Esports resmî Flickr (Riot Games) 55610472119, Worlds 2026 Swiss Stage Day 2 (t1-kadim-ejderha işinde indirilmiş yerel kopya). Sadece üst kısmı görünüyor, koyu örtülü.
+Logolar: Kanal/varliklar/takim_logolari/. Maskot: Kanal/varliklar/maskot/teslim/sc_gosterme.png (ayna).
+Başlık fontu: Barlow Condensed ExtraBold Italic. Gövde: Montserrat.
+Açıklamaya kaynak/atıf yazılmaz (kullanıcı 2026-11-03).

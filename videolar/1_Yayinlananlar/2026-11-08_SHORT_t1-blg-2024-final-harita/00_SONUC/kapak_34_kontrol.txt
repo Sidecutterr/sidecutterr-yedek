@@ -1,0 +1,9 @@
+KAPAK 3:4 KONTROLÜ — 2026-11-08
+Kırpım: 00_SONUC/kapak.jpg, y 240–1680 (1080x1440) -> calisma/kapak_34.jpg. Dosya Read ile açılıp bakıldı.
+Yazılar 9:16'da y ≈272–1648 arasında (kural 260–1660).
+3:4 kırpımda görünenler, hepsi tam ve okunuyor:
+- KUPAYA / 1 OYUN (altın) / KALMIŞTI — kesik yok, Ş çengeli görünüyor, I'lar noktasız (doğru).
+- Skor plakası: gerçek T1 logosu · 1-2 · gerçek BLG logosu + "3. OYUNDAN SONRA SERİ" (İ noktalı).
+- Alt hap: Sylas ikonu + "4. OYUN" + "FAKER ULTİYİ ÇALDI" (İ'ler noktalı, Ç doğru, I noktasız).
+Harf harf zoom: calisma/kapak/z_yazi.jpg. Uydurma yazı/logo yok; sahne gerçek fotoğraf (Riot), yüz çizdirilmedi.
+Kesilen: sadece üstte bulanık sahne ışıkları ve altta Sylas splash'ının elleri (yazı yok).

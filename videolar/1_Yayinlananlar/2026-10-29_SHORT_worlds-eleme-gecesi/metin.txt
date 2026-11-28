@@ -1,0 +1,14 @@
+# Short · Worlds 2026 İsviçre aşaması, 4. tur 2. gün: KC – CFO eleme serisi (+ BLG – TES). Yayın önerisi 29 Ekim 21:30 (maçtan önce).
+# Kaynak: notlar/kaynaklar.md. Satır 0 kanca (ünlemsiz), 1-5 bilgi, 6 soru, 7 takip. Sahne sırası src/Short.tsx SCENES.
+# Not: 28 Ekim gece maçları (T1–KOI, LYON–iG) bu metinde yok; sonucu bilinmiyor. Çeyrek final cümlesi sonuçtan bağımsız yazıldı.
+===1
+Worlds'te bu gece bir takım evine dönüyor.
+===2
+Karmine Corp ile CFO karşı karşıya. İkisi de bir galibiyet, iki mağlubiyette.
+Seri üç maç üzerinden. Kaybeden, turnuvaya veda ediyor.
+Karmine Corp, turnuvanın ilk gününde Çin'in bir numarası Anyone's Legend'ı yenmişti.
+Aynı gece BLG ile TES de karşılaşıyor. Kazanan, çeyrek finale çıkıyor.
+Çeyrek finalde sekiz koltuk var ve her gece biri daha doluyor.
+===3
+Sizce bu gece kim evine dönüyor, Karmine mi, CFO mu? Yorumlara yazın.
+Takip etmeyi unutmayın.

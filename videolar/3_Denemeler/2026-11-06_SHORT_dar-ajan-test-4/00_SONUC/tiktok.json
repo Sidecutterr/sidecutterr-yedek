@@ -1,0 +1,14 @@
+{
+  "platform": "tiktok",
+  "yontem": "chrome + TikTok Studio, parça yöntemi",
+  "hesap": "sidecutterr",
+  "durum": "planlandi",
+  "plan": "2026-11-07 23:30",
+  "saat_dilimi": "Europe/Istanbul",
+  "aciklama_kaynak": "00_SONUC/instagram.txt",
+  "gizlilik": "Herkes",
+  "parca_sayisi": 11,
+  "sha256": "6d3803e95a3baf5cfff6918589f386a1e0df523c97fc319091f3ad8fe9a1a3ca",
+  "dogrulama": "tiktokstudio/content -> 7 Kas, 23:30 (GMT+3) Istanbul, açıklama eşleşti, tek kayıt",
+  "not": "Token testi videosu; kullanıcı sonra silecek. Parça klasörü silinmedi (talimat gereği)."
+}

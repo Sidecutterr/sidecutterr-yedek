@@ -1,0 +1,15 @@
+Animasyonlu SVG sahnesi: "Bellekler yapay zekâ sunucularına akıyor". Dosya: sunucu.svg. Süre tam 12 saniye.
+- Mekân: sağda dev, parlak, mavi ışıklı bir veri merkezi binası (sunucu dolapları, kablolar, yanıp sönen ışıklar); solda küçük, sıcak ışıklı bir bilgisayar parçası mağazası tezgâhı. Ortada fabrikadan çıkan uzun bir konveyör bandı.
+- Bant üzerinde RAM modülleri (uzun ince kart, altın pinli, koyu soğutucu) akar. Bant ikiye ayrılır: modüllerin büyük çoğunluğu (her on modülden dokuzu gibi) sağdaki veri merkezine akar, çok azı soldaki mağazaya düşer.
+- 0-4 sn: bant çalışmaya başlar, modüller eşit dağılıyor gibi görünür. 4-8 sn: ayırıcı kol sağa döner, modüller hızla veri merkezine akar, veri merkezinin ışıkları güçlenir. 8-12 sn: karakter solda mağaza tezgâhının önünde elinde boş bir alışveriş sepetiyle durur, rafa bakar, sonra sağa, akıp giden modüllere bakar; şaşkın ve üzgün, kolları iki yana açılır.
+- Boş paneller (düz beyaz, içi boş, 1. saniyede belirsin): veri merkezinin üstünde x=1240..1760, y=70..170; mağazanın üstünde x=120..520, y=70..170.
+
+Ortak kurallar:
+- Tek dosya, adı yukarıda. JavaScript YOK; animasyon sadece SVG SMIL (<animate>, <animateTransform>) ile. DÖNGÜ YOK: bir kez oynar, son karede durur (fill="freeze"). Videoda her kare setCurrentTime ile sürülecek, o yüzden bütün zamanlamalar SMIL begin/dur ile ve saniye cinsinden kesin olsun.
+- Boyut 1920x1080, viewBox="0 0 1920 1080". Arka plan dolu, sıcak tonlu (boş beyaz zemin yok).
+- KARAKTER: bu klasördeki magaza.svg dosyasında #character-root olarak çizilmiş genç oyuncuyu (lacivert kapüşonlu, boynunda kırmızı kulaklık, kısa siyah saç, kot, beyaz ayakkabı) AYNEN aynı görünüşle kullan; parçalarını (kollar, bacaklar, baş, yüz ifadeleri) yeni pozlara göre oynat. Tarz da magaza.svg ile aynı: düz renkli, ince koyu konturlu, sıcak tonlu çizgi film.
+- Hiçbir yerde okunabilir yazı, rakam, marka adı ya da logo YOK (<text> kullanma). Yazı gelmesi gereken yerlere verilen koordinatlarda DÜZ, İÇİ BOŞ paneller çiz; yazıyı biz koyacağız.
+- Hazır görsel ya da dış dosya yok, her şey SVG içinde.
+- İş bitince aynı klasöre NOTLAR.md yaz: ne yaptın, saniye saniye ne oluyor, boş panellerin tam koordinatları, neyi yapamadın.
+
+(Ortam notu: Komut çalıştırmana gerek yok ve komut izni yok. Klasördeki dosyaları okuma aracıyla okuyabilirsin; sadece istenen dosyaları yaz.)

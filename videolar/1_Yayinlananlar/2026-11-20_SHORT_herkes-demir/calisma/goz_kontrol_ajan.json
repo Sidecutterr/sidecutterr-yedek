@@ -1,0 +1,49 @@
+{"bakilan_sayfalar": ["kontrol_kucuk_1.jpg", "kontrol_kucuk_2.jpg", "kontrol_kucuk_3.jpg", "kontrol_kucuk_4.jpg", "kontrol_kucuk_5.jpg", "kontrol_kucuk_6.jpg", "goz_kontrol_sahneler.md"],
+ "gozlem": [
+  {"kare": "0:03.1 k93", "ne_var": "Açılış: OCAK 2027, LoL logosu, HERKES DEMİR IV, demir rozeti", "garip": "yok"},
+  {"kare": "0:03.3 k98", "ne_var": "Açılış solarken ŞAMPİYON rozeti beliriyor; üst etiket YENİ SEZON -> HERKES DEMİR", "garip": "yok, normal çapraz geçiş"},
+  {"kare": "0:03.5 k104/k106", "ne_var": "ŞAMPİYON rozeti + etiket, tek başına", "garip": "yok"},
+  {"kare": "0:05.2 k157", "ne_var": "ŞAMPİYON / USTA / SEN DE -> üç demir rozeti, HEPSİ DEMİR IV", "garip": "yok"},
+  {"kare": "0:05.7 k171 - 0:05.9 k176", "ne_var": "RIOT GAMES kartı geliyor, BUNA DİYOR hafif beliriyor", "garip": "yok"},
+  {"kare": "0:07.1 k214", "ne_var": "RIOT GAMES, BUNA DİYOR, DERECELİ HÜCUMU, karakter + demir rozeti", "garip": "yok"},
+  {"kare": "0:07.5 k225", "ne_var": "Sahne 2 soluyor, AMA henüz görünmüyor", "garip": "yok (sessiz an, boş kare değil)"},
+  {"kare": "0:07.6 k228", "ne_var": "AMA tek başına, eski sahne siliniyor", "garip": "yok"},
+  {"kare": "0:07.8 k233/k234", "ne_var": "AMA PANİK, etiket ROZET / MMR", "garip": "yok"},
+  {"kare": "0:11.1 k333", "ne_var": "AMA PANİK YOK, ROZET SIFIRLANIYOR, MMR AYNI KALIYOR", "garip": "yok"},
+  {"kare": "0:11.5 k344", "ne_var": "Çapraz geçiş: YANİ kartı solan ROZET kartının tam üstüne biniyor", "garip": "YANİ yazısı ile ROZET yazısı aynı yerde üst üste, 1-2 kare karışık görünüyor"},
+  {"kare": "0:11.6 k347 - k352", "ne_var": "YANİ çerçeveli kart, tek başına", "garip": "yok"},
+  {"kare": "0:16.8 k504", "ne_var": "ROZETİN DEMİR IV, KENDİ SEVİYEN, HER GALİBİYET + BÜYÜK LP", "garip": "yok"},
+  {"kare": "0:17.2 k515 - k524", "ne_var": "Sahne soluyor, PEKİ? geliyor", "garip": "yok"},
+  {"kare": "0:20.5 k616", "ne_var": "PEKİ? + NE KADAR SÜRECEK? / ÖDÜLÜ NE? / NELERE DİKKAT?", "garip": "yok"},
+  {"kare": "0:21.0 k630 - k635", "ne_var": "HEPSİ beliriyor, eski sahne siliniyor", "garip": "yok"},
+  {"kare": "0:22.6 k679", "ne_var": "HEPSİ YOUTUBE'DA, uzun video kapağı (köşeler az yuvarlak), UZUN VİDEO ANLATTIK", "garip": "yok"},
+  {"kare": "0:23.0 k690", "ne_var": "Uzun video kapağı sola-aşağı kayarak soluyor", "garip": "yok, çıkış hareketi"},
+  {"kare": "0:23.1 k693 - k698", "ne_var": "TAMAMI tek başına", "garip": "yok"},
+  {"kare": "0:26.6 k799 / k807", "ne_var": "TAMAMI YOUTUBE KANALIMDA, kapak, TAKİP ET", "garip": "yok"}
+ ],
+ "kurallar": [
+  {"kural": "Geçişte boş/siyah/flaş kare olmasın", "kaynak": "K-292 / render-kontrol", "durum": "tamam", "kare": "tüm geçişler"},
+  {"kural": "Yazı sözden önce çıkmasın (en fazla birkaç kare önce)", "kaynak": "K-292", "durum": "tamam", "kare": "k228 AMA, k344 YANİ, k518 PEKİ?, k630 HEPSİ"}
+ ],
+ "amac": [
+  {"kare": "0:03.3 k98-k106", "gosteriyor_mu": "evet", "neden": "'Şampiyon' okunurken ŞAMPİYON rozeti var"},
+  {"kare": "0:05.2 k157", "gosteriyor_mu": "evet", "neden": "'sen de' okunurken SEN DE sütunu görünür"},
+  {"kare": "0:05.6 k168-k174", "gosteriyor_mu": "evet", "neden": "'Riot' okunurken RIOT GAMES kartı"},
+  {"kare": "0:05.9 k176", "gosteriyor_mu": "evet", "neden": "'buna' ile BUNA DİYOR beliriyor"},
+  {"kare": "0:07.1 k214", "gosteriyor_mu": "evet", "neden": "'Hücumu' okunurken DERECELİ HÜCUMU"},
+  {"kare": "0:07.6 k228", "gosteriyor_mu": "evet", "neden": "'Ama' ile AMA aynı anda"},
+  {"kare": "0:07.8 k233", "gosteriyor_mu": "evet", "neden": "'panik' ile PANİK"},
+  {"kare": "0:11.1 k333", "gosteriyor_mu": "evet", "neden": "'kalıyor' okunurken MMR AYNI KALIYOR"},
+  {"kare": "0:11.5 k344-k349", "gosteriyor_mu": "evet", "neden": "'Yani' ile YANİ kartı"},
+  {"kare": "0:16.8 k504", "gosteriyor_mu": "evet", "neden": "'alacaksın' okunurken + BÜYÜK LP"},
+  {"kare": "0:17.3 k518-k524", "gosteriyor_mu": "evet", "neden": "'Peki' ile PEKİ?"},
+  {"kare": "0:20.5 k616", "gosteriyor_mu": "evet", "neden": "'etmelisin?' okunurken NELERE DİKKAT?"},
+  {"kare": "0:21.0 k630-k635", "gosteriyor_mu": "evet", "neden": "'Hepsini' ile HEPSİ"},
+  {"kare": "0:22.6 k679", "gosteriyor_mu": "evet", "neden": "'anlattık' okunurken ANLATTIK etiketi"},
+  {"kare": "0:23.0 k690", "gosteriyor_mu": "evet", "neden": "'Tamamı' daha 1 kare önce başladı; TAMAMI k693'te geliyor, kabul edilebilir"},
+  {"kare": "0:23.1 k693-k698", "gosteriyor_mu": "evet", "neden": "'Tamamı' ile TAMAMI"},
+  {"kare": "0:26.6 k799", "gosteriyor_mu": "evet", "neden": "Son kare: YouTube kanalı + TAKİP ET, söz bitmiş"}
+ ],
+ "bulgular": [
+  {"kare": "0:11.5 k344", "sorun": "Geçiş 4'te yeni YANİ kartı, solan ROZET kartıyla aynı yere oturduğu için YANİ ve ROZET yazıları 1-2 kare üst üste okunuyor (şüpheli, küçük)", "kural": "kuralda yok (geçişte iki sahne yarım yamalak üst üste)", "oneri": "İstenirse eski sahnenin solmasını 2-3 kare hızlandır ya da YANİ'yi eski sahne %50'nin altına inince başlat; takılmazsa bırakılabilir"}
+ ]}

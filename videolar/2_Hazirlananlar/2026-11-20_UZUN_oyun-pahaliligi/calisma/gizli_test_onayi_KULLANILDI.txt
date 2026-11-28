@@ -1,0 +1,1 @@
+2026-11-21 kullanıcı: "bekçiye emir var, gizli test yüklemesi yapacağız, emir verildi, yap şunu" — final v3 YouTube'a GİZLİ (tarihsiz, herkese açılmaz) test için yüklenir; kullanıcı oyun PC'sinden izleyecek. Yayın planı ayrıca kullanıcı onayıyla.

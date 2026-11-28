@@ -1,0 +1,1994 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1920" height="1080"
+     viewBox="0 0 1920 1080"
+     role="img"
+     aria-label="Bilgisayarı ay ay, parça parça toplayan genç oyuncu animasyonu">
+
+  <defs>
+    <!-- ===== SICAK GÜNDÜZ ODASI RENK GEÇİŞLERİ ===== -->
+    <linearGradient id="day-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#87CCF5"/>
+      <stop offset="58%" stop-color="#C6E8FA"/>
+      <stop offset="100%" stop-color="#FFF2D1"/>
+    </linearGradient>
+
+    <linearGradient id="room-wall" x1="0" y1="0" x2="1" y2="0.45">
+      <stop offset="0%" stop-color="#F5E2C8"/>
+      <stop offset="52%" stop-color="#EBD1B0"/>
+      <stop offset="100%" stop-color="#DEC09B"/>
+    </linearGradient>
+
+    <linearGradient id="room-floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#CB9463"/>
+      <stop offset="55%" stop-color="#BC8251"/>
+      <stop offset="100%" stop-color="#A66D3F"/>
+    </linearGradient>
+
+    <linearGradient id="day-sunbeam" x1="0" y1="0" x2="1" y2="0.7">
+      <stop offset="0%" stop-color="#FFF7D4" stop-opacity="0.34"/>
+      <stop offset="60%" stop-color="#FFEBB0" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FFEBB0" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="desk-top-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#B98052"/>
+      <stop offset="100%" stop-color="#9E683E"/>
+    </linearGradient>
+
+    <linearGradient id="glass-sheen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#E8F7FF" stop-opacity="0.06"/>
+    </linearGradient>
+
+    <linearGradient id="monitor-on-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E3B6B"/>
+      <stop offset="48%" stop-color="#3C5FA3"/>
+      <stop offset="100%" stop-color="#E87D58"/>
+    </linearGradient>
+
+    <radialGradient id="monitor-desk-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7EE8FA" stop-opacity="0.45"/>
+      <stop offset="60%" stop-color="#8B7BFF" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#8B7BFF" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="case-rgb-aura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#5CF7EC" stop-opacity="0.58"/>
+      <stop offset="45%" stop-color="#B06BFF" stop-opacity="0.32"/>
+      <stop offset="78%" stop-color="#FF65B3" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FF65B3" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="rgb-strip-top" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4FF7EB">
+        <animate attributeName="stop-color" begin="13s" dur="3s" repeatCount="1" fill="freeze"
+                 values="#4FF7EB; #A26BFF; #FF5CB5; #FFD257; #4FF7EB"/>
+      </stop>
+      <stop offset="50%" stop-color="#A26BFF">
+        <animate attributeName="stop-color" begin="13s" dur="3s" repeatCount="1" fill="freeze"
+                 values="#A26BFF; #FF5CB5; #FFD257; #4FF7EB; #A26BFF"/>
+      </stop>
+      <stop offset="100%" stop-color="#FF5CB5">
+        <animate attributeName="stop-color" begin="13s" dur="3s" repeatCount="1" fill="freeze"
+                 values="#FF5CB5; #FFD257; #4FF7EB; #A26BFF; #FF5CB5"/>
+      </stop>
+    </linearGradient>
+
+    <linearGradient id="rgb-wash-inside" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4FF7EB" stop-opacity="0.36"/>
+      <stop offset="50%" stop-color="#A26BFF" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#FF5CB5" stop-opacity="0.34"/>
+    </linearGradient>
+
+    <clipPath id="day-window-clip">
+      <rect x="60" y="118" width="282" height="444" rx="4"/>
+    </clipPath>
+
+    <clipPath id="calendar-sheet-clip">
+      <rect x="1380" y="150" width="320" height="270"/>
+    </clipPath>
+
+    <clipPath id="monitor-screen-clip">
+      <rect x="1347" y="468" width="376" height="174" rx="4"/>
+    </clipPath>
+
+    <clipPath id="case-interior-clip">
+      <rect x="796" y="318" width="326" height="306" rx="4"/>
+    </clipPath>
+
+    <!-- ===== YARDIMCI SEMBOLLER (YAZI/LOGO YOK) ===== -->
+
+    <!-- TAKVİM KOPAN BEYAZ YAPRAĞI (320x270, içi tamamen boş) -->
+    <g id="calendar-tear-sheet-art">
+      <!-- Kopan kağıdın üstünde ince yırtık tırtık kenarı ve tamamen boş beyaz gövde -->
+      <path d="M 0 0 L 16 4 L 32 0 L 48 4 L 64 0 L 80 4 L 96 0 L 112 4 L 128 0 L 144 4 L 160 0 L 176 4 L 192 0 L 208 4 L 224 0 L 240 4 L 256 0 L 272 4 L 288 0 L 304 4 L 320 0 L 320 270 L 0 270 Z"
+            fill="#FFFFFF" stroke="#231C26" stroke-width="3.4" stroke-linejoin="round"/>
+      <!-- Kopma esnasında alt kenarda çok hafif kıvrılma gölgesi -->
+      <path d="M 3 256 L 317 256 L 317 268 L 3 268 Z" fill="#EFEAE1" opacity="0.65"/>
+    </g>
+
+    <!-- PARILTI YILDIZI (Parça takılma ve kutlama anları için) -->
+    <g id="sparkle-star">
+      <path d="M 0 -16 Q 3 -3 16 0 Q 3 3 0 16 Q -3 3 -16 0 Q -3 -3 0 -16 Z"
+            fill="#FFE27A" stroke="#231C26" stroke-width="2.2" stroke-linejoin="round"/>
+      <circle cx="0" cy="0" r="3.2" fill="#FFFFFF"/>
+    </g>
+
+    <!-- ===== 1. ANAKART (MOTHERBOARD) - MERKEZ (0,0), BOYUT 250x258 ===== -->
+    <g id="part-mobo-art">
+      <!-- Ana PCB gövdesi (koyu petrol-lacivert) -->
+      <rect x="-125" y="-129" width="250" height="258" rx="7" fill="#1F3B49" stroke="#231C26" stroke-width="3.2"/>
+      <!-- İç kenar cel gölgesi -->
+      <rect x="-122" y="-126" width="12" height="252" rx="3" fill="#162C37"/>
+      <!-- Soyut bakır/altın devre izleri -->
+      <g stroke="#4A899E" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.72">
+        <path d="M -78 -72 L -56 -72 L -46 -62"/>
+        <path d="M -78 -56 L -60 -56 L -46 -42"/>
+        <path d="M 36 -54 L 54 -54"/>
+        <path d="M 36 -40 L 54 -40"/>
+        <path d="M 36 -26 L 54 -26"/>
+        <path d="M -98 22 L -66 22 L -54 34"/>
+        <path d="M -98 92 L -42 92 L -28 78 L 28 78"/>
+        <path d="M 46 38 L 76 38 L 88 50"/>
+      </g>
+      <g stroke="#E3AF4D" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.78">
+        <path d="M -88 -2 L -56 -2 L -46 8 L 32 8"/>
+        <path d="M -22 108 L 38 108 L 52 94"/>
+      </g>
+      <!-- Sol arka I/O zırh bloğu -->
+      <rect x="-120" y="-122" width="34" height="106" rx="4" fill="#5D7187" stroke="#231C26" stroke-width="2.4"/>
+      <polygon points="-118,-108 -88,-118 -88,-92 -118,-82" fill="#77CEC6" opacity="0.85"/>
+      <line x1="-112" y1="-64" x2="-94" y2="-64" stroke="#231C26" stroke-width="2.4" stroke-linecap="round"/>
+      <line x1="-112" y1="-50" x2="-94" y2="-50" stroke="#231C26" stroke-width="2.4" stroke-linecap="round"/>
+      <line x1="-112" y1="-36" x2="-94" y2="-36" stroke="#231C26" stroke-width="2.4" stroke-linecap="round"/>
+      <!-- Üst VRM soğutucu bloğu -->
+      <rect x="-74" y="-122" width="94" height="22" rx="3" fill="#6F8399" stroke="#231C26" stroke-width="2.4"/>
+      <g stroke="#39495B" stroke-width="2">
+        <line x1="-60" y1="-120" x2="-60" y2="-102"/>
+        <line x1="-44" y1="-120" x2="-44" y2="-102"/>
+        <line x1="-28" y1="-120" x2="-28" y2="-102"/>
+        <line x1="-12" y1="-120" x2="-12" y2="-102"/>
+        <line x1="4" y1="-120" x2="4" y2="-102"/>
+      </g>
+      <!-- BÜYÜK KARE İŞLEMCİ (CPU) SOKETİ (merkez -23, -49) -->
+      <g transform="translate(-23, -49)">
+        <rect x="-38" y="-38" width="76" height="76" rx="6" fill="#B9C6D3" stroke="#231C26" stroke-width="2.6"/>
+        <rect x="-29" y="-29" width="58" height="58" rx="3" fill="#2A3644" stroke="#231C26" stroke-width="2"/>
+        <!-- Pin dokusu (soyut ızgara) -->
+        <g stroke="#4E6278" stroke-width="1.4" opacity="0.7">
+          <line x1="-20" y1="-24" x2="-20" y2="24"/>
+          <line x1="-10" y1="-24" x2="-10" y2="24"/>
+          <line x1="0" y1="-24" x2="0" y2="24"/>
+          <line x1="10" y1="-24" x2="10" y2="24"/>
+          <line x1="20" y1="-24" x2="20" y2="24"/>
+          <line x1="-24" y1="-20" x2="24" y2="-20"/>
+          <line x1="-24" y1="-10" x2="24" y2="-10"/>
+          <line x1="-24" y1="0" x2="24" y2="0"/>
+          <line x1="-24" y1="10" x2="24" y2="10"/>
+          <line x1="-24" y1="20" x2="24" y2="20"/>
+        </g>
+        <!-- Soket kilitleme mandal kolu -->
+        <line x1="42" y1="-34" x2="42" y2="34" stroke="#D5DFE8" stroke-width="3.6" stroke-linecap="round"/>
+        <circle cx="42" cy="34" r="3.6" fill="#E6B24A" stroke="#231C26" stroke-width="1.6"/>
+      </g>
+      <!-- 4 ADET DİKEY RAM YUVASI (x=45..101, y=-104..+14) -->
+      <g transform="translate(76, -46)">
+        <!-- Slot 1 -->
+        <rect x="-31" y="-58" width="9" height="116" rx="2" fill="#13222B" stroke="#4D788D" stroke-width="1.6"/>
+        <rect x="-32" y="-62" width="11" height="6" rx="1.5" fill="#D4DEE6" stroke="#231C26" stroke-width="1.4"/>
+        <rect x="-32" y="56" width="11" height="6" rx="1.5" fill="#D4DEE6" stroke="#231C26" stroke-width="1.4"/>
+        <!-- Slot 2 -->
+        <rect x="-16" y="-58" width="9" height="116" rx="2" fill="#172A36" stroke="#6CE0D4" stroke-width="1.8"/>
+        <rect x="-17" y="-62" width="11" height="6" rx="1.5" fill="#E6B24A" stroke="#231C26" stroke-width="1.4"/>
+        <rect x="-17" y="56" width="11" height="6" rx="1.5" fill="#E6B24A" stroke="#231C26" stroke-width="1.4"/>
+        <!-- Slot 3 -->
+        <rect x="-1" y="-58" width="9" height="116" rx="2" fill="#13222B" stroke="#4D788D" stroke-width="1.6"/>
+        <rect x="-2" y="-62" width="11" height="6" rx="1.5" fill="#D4DEE6" stroke="#231C26" stroke-width="1.4"/>
+        <rect x="-2" y="56" width="11" height="6" rx="1.5" fill="#D4DEE6" stroke="#231C26" stroke-width="1.4"/>
+        <!-- Slot 4 -->
+        <rect x="14" y="-58" width="9" height="116" rx="2" fill="#172A36" stroke="#6CE0D4" stroke-width="1.8"/>
+        <rect x="13" y="-62" width="11" height="6" rx="1.5" fill="#E6B24A" stroke="#231C26" stroke-width="1.4"/>
+        <rect x="13" y="56" width="11" height="6" rx="1.5" fill="#E6B24A" stroke="#231C26" stroke-width="1.4"/>
+      </g>
+      <!-- Sağ kenar 24-pin güç bağlantısı -->
+      <rect x="108" y="-74" width="12" height="66" rx="2" fill="#151E28" stroke="#231C26" stroke-width="2"/>
+      <!-- M.2 SSD soğutucu şeridi -->
+      <rect x="-82" y="14" width="124" height="16" rx="3" fill="#3B5166" stroke="#231C26" stroke-width="2"/>
+      <circle cx="34" cy="22" r="3" fill="#D9E2EA"/>
+      <!-- Çelik takviyeli ana PCIe x16 Ekran Kartı Yuvası -->
+      <rect x="-92" y="42" width="152" height="14" rx="2.5" fill="#C4D0DC" stroke="#231C26" stroke-width="2.2"/>
+      <rect x="-86" y="46" width="132" height="6" rx="1" fill="#18232E"/>
+      <rect x="52" y="42" width="12" height="14" rx="2" fill="#63D4C8" stroke="#231C26" stroke-width="1.6"/>
+      <!-- İkinci PCIe yuvası -->
+      <rect x="-92" y="82" width="120" height="11" rx="2" fill="#18232E" stroke="#63788E" stroke-width="1.8"/>
+      <!-- Sağ alt Yonga Seti (Chipset) Soğutucusu -->
+      <rect x="56" y="58" width="58" height="58" rx="6" fill="#374C61" stroke="#231C26" stroke-width="2.6"/>
+      <polygon points="58,104 112,68 112,84 58,116" fill="#F2B84B"/>
+      <polygon points="58,86 112,58 112,66 58,94" fill="#5ED1C4"/>
+      <rect x="56" y="58" width="58" height="58" rx="6" fill="none" stroke="#231C26" stroke-width="2.6"/>
+      <!-- Gümüş BIOS pili & kondansatörler -->
+      <circle cx="-68" cy="106" r="10.5" fill="#D8E0E8" stroke="#231C26" stroke-width="2"/>
+      <circle cx="-68" cy="106" r="6" fill="none" stroke="#99A8B8" stroke-width="1.5"/>
+      <g fill="#C8D3DE" stroke="#231C26" stroke-width="1.4">
+        <circle cx="-106" cy="48" r="4.5"/>
+        <circle cx="-106" cy="64" r="4.5"/>
+        <circle cx="-106" cy="80" r="4.5"/>
+        <circle cx="-106" cy="96" r="4.5"/>
+      </g>
+      <!-- Köşe montaj vidaları -->
+      <g fill="#E2B254" stroke="#231C26" stroke-width="1.4">
+        <circle cx="-113" cy="-118" r="3.5"/>
+        <circle cx="113" cy="-118" r="3.5"/>
+        <circle cx="-113" cy="118" r="3.5"/>
+        <circle cx="113" cy="118" r="3.5"/>
+      </g>
+    </g>
+
+    <!-- ===== 3. İŞLEMCİ (CPU) - MERKEZ (0,0), BOYUT 60x60 ===== -->
+    <g id="part-cpu-art">
+      <!-- Yeşil/turkuaz silikon alt devre kartı -->
+      <rect x="-30" y="-30" width="60" height="60" rx="5" fill="#2D8B6B" stroke="#231C26" stroke-width="2.8"/>
+      <!-- Altın köşe hizalama üçgeni (klasik CPU işareti) -->
+      <polygon points="-27,27 -16,27 -27,16" fill="#F6C54E"/>
+      <!-- Mikro altın temas noktaları -->
+      <g fill="#E8B84A">
+        <rect x="-24" y="-26" width="8" height="2.6" rx="1"/>
+        <rect x="16" y="-26" width="8" height="2.6" rx="1"/>
+        <rect x="16" y="23.5" width="8" height="2.6" rx="1"/>
+      </g>
+      <!-- Gümüş metal ısı dağıtıcı kapak (IHS) -->
+      <path d="M -18 -22 L 18 -22 Q 22 -22 22 -18 L 22 -7 L 25 -5 L 25 5 L 22 7 L 22 18 Q 22 22 18 22 L -18 22 Q -22 22 -22 18 L -22 7 L -25 5 L -25 -5 L -22 -7 L -22 -18 Q -22 -22 -18 -22 Z"
+            fill="#CFD8E2" stroke="#231C26" stroke-width="2.4" stroke-linejoin="round"/>
+      <!-- Metalik çapraz parlaklık -->
+      <polygon points="-16,-19 4,-19 -16,1" fill="#F2F7FB" opacity="0.8"/>
+      <polygon points="10,-19 19,-19 -19,19 -19,10" fill="#E8F0F7" opacity="0.45"/>
+      <!-- İç geometrik çerçeve (yazısız) -->
+      <rect x="-12" y="-12" width="24" height="24" rx="3" fill="none" stroke="#8C9CAD" stroke-width="2"/>
+      <circle cx="0" cy="0" r="4.5" fill="#7D91A6"/>
+    </g>
+
+    <!-- ===== MASA ALTI BOŞ KUTU İKONLARI (YAZISIZ) ===== -->
+    <g id="under-box-mobo">
+      <rect x="0" y="0" width="110" height="86" rx="5" fill="#2A3950" stroke="#231C26" stroke-width="2.6"/>
+      <rect x="2" y="2" width="106" height="18" rx="3" fill="#4C749E"/>
+      <rect x="18" y="28" width="32" height="32" rx="3" fill="#1D283A" stroke="#7AA4CF" stroke-width="1.8"/>
+      <rect x="26" y="36" width="16" height="16" rx="2" fill="#F2B84B"/>
+      <line x1="62" y1="30" x2="62" y2="60" stroke="#7AA4CF" stroke-width="3.4" stroke-linecap="round"/>
+      <line x1="74" y1="30" x2="74" y2="60" stroke="#F2B84B" stroke-width="3.4" stroke-linecap="round"/>
+      <rect x="18" y="70" width="44" height="5" rx="2.5" fill="#F2B84B"/>
+    </g>
+
+    <g id="under-box-ram">
+      <rect x="0" y="0" width="66" height="84" rx="5" fill="#23374B" stroke="#231C26" stroke-width="2.6"/>
+      <rect x="2" y="2" width="62" height="16" rx="3" fill="#3BAEA3"/>
+      <rect x="16" y="24" width="13" height="40" rx="2" fill="#364C63" stroke="#231C26" stroke-width="1.6"/>
+      <rect x="36" y="22" width="13" height="44" rx="2" fill="#2D4259" stroke="#231C26" stroke-width="1.6"/>
+      <rect x="18" y="26" width="9" height="5" fill="#63E0D2"/>
+      <rect x="38" y="24" width="9" height="5" fill="#F4C152"/>
+      <rect x="14" y="72" width="34" height="4.5" rx="2" fill="#F2B84B"/>
+    </g>
+
+    <g id="under-box-cpu">
+      <rect x="0" y="0" width="76" height="72" rx="5" fill="#3B2B30" stroke="#231C26" stroke-width="2.6"/>
+      <rect x="2" y="2" width="72" height="16" rx="3" fill="#E06D4F"/>
+      <rect x="21" y="24" width="34" height="34" rx="4" fill="#2D8B6B" stroke="#231C26" stroke-width="2"/>
+      <rect x="28" y="31" width="20" height="20" rx="2" fill="#CFD8E2"/>
+      <rect x="18" y="63" width="38" height="4" rx="2" fill="#F4B254"/>
+    </g>
+
+    <g id="under-box-cooler">
+      <rect x="0" y="0" width="92" height="86" rx="5" fill="#46324B" stroke="#231C26" stroke-width="2.6"/>
+      <polygon points="2,2 90,2 90,18 2,24" fill="#8C598E"/>
+      <circle cx="46" cy="50" r="20" fill="#2B1F30" stroke="#E5A956" stroke-width="2"/>
+      <circle cx="46" cy="50" r="6" fill="#E5A956"/>
+      <rect x="20" y="75" width="36" height="4.5" rx="2" fill="#E5A956"/>
+    </g>
+
+    <g id="under-box-gpu">
+      <rect x="0" y="0" width="136" height="82" rx="5" fill="#253638" stroke="#231C26" stroke-width="2.6"/>
+      <polygon points="2,2 50,2 34,80 2,80" fill="#4B9B7B"/>
+      <rect x="26" y="20" width="94" height="42" rx="5" fill="#1B2629" stroke="#231C26" stroke-width="2"/>
+      <circle cx="52" cy="41" r="14" fill="#2E3F44" stroke="#6EC29E" stroke-width="2"/>
+      <circle cx="94" cy="41" r="14" fill="#2E3F44" stroke="#6EC29E" stroke-width="2"/>
+      <rect x="48" y="69" width="44" height="4.5" rx="2" fill="#6EC29E"/>
+    </g>
+  </defs>
+
+  <!-- ===================================================================== -->
+  <!-- KATMAN 1: GÜNDÜZ ODA ARKA PLANI, PENCERE, ZEMİN, HALI VE DUVAR DEKORU -->
+  <!-- ===================================================================== -->
+  <g id="layer-room-background">
+    <!-- Sıcak krem-bal rengi oda duvarı -->
+    <rect x="0" y="0" width="1920" height="835" fill="url(#room-wall)"/>
+
+    <!-- Tavan sıcak kenar pervazı -->
+    <rect x="0" y="0" width="1920" height="34" fill="#D5B189"/>
+    <line x1="0" y1="34" x2="1920" y2="34" stroke="#231C26" stroke-width="2.4" opacity="0.45"/>
+
+    <!-- Duvar alt süpürgeliği -->
+    <rect x="0" y="806" width="1920" height="30" fill="#B67F54" stroke="#231C26" stroke-width="2.4"/>
+
+    <!-- Sıcak meşe parke zemin -->
+    <rect x="0" y="836" width="1920" height="244" fill="url(#room-floor)"/>
+    <line x1="0" y1="836" x2="1920" y2="836" stroke="#231C26" stroke-width="3"/>
+
+    <!-- Parke perspektif çizgileri -->
+    <g stroke="#8E5933" stroke-width="2" opacity="0.45">
+      <line x1="0" y1="886" x2="1920" y2="886"/>
+      <line x1="0" y1="946" x2="1920" y2="946"/>
+      <line x1="0" y1="1016" x2="1920" y2="1016"/>
+      <line x1="220" y1="836" x2="90" y2="1080"/>
+      <line x1="560" y1="836" x2="480" y2="1080"/>
+      <line x1="920" y1="836" x2="900" y2="1080"/>
+      <line x1="1280" y1="836" x2="1340" y2="1080"/>
+      <line x1="1640" y1="836" x2="1770" y2="1080"/>
+    </g>
+
+    <!-- Sıcak geometrik oda halısı (masa ve karakterin altında) -->
+    <g id="room-rug">
+      <polygon points="340,926 1680,926 1775,1054 245,1054" fill="#9E5644" stroke="#231C26" stroke-width="2.8" stroke-linejoin="round"/>
+      <polygon points="374,940 1646,940 1726,1040 294,1040" fill="#B86B53" stroke="#E5B98A" stroke-width="3" stroke-linejoin="round"/>
+      <polygon points="418,956 1602,956 1662,1024 358,1024" fill="none" stroke="#F0D0A8" stroke-width="2" stroke-dasharray="14 10" opacity="0.7"/>
+    </g>
+
+    <!-- SOLDAKİ GENİŞ GÜNDÜZ PENCERESİ (x=46..356, y=104..576) -->
+    <g id="daytime-window">
+      <!-- Pencere dış pervazı -->
+      <rect x="46" y="104" width="310" height="472" rx="6" fill="#7D543D" stroke="#231C26" stroke-width="3.2"/>
+      <!-- Gündüz manzarası -->
+      <g clip-path="url(#day-window-clip)">
+        <rect x="60" y="118" width="282" height="444" fill="url(#day-sky)"/>
+        <!-- Parlak gündüz güneşi -->
+        <circle cx="282" cy="186" r="38" fill="#FFF7C8" opacity="0.92"/>
+        <circle cx="282" cy="186" r="56" fill="#FFF3B2" opacity="0.28"/>
+        <!-- Yumuşak beyaz gündüz bulutları -->
+        <g fill="#FFFFFF" opacity="0.92">
+          <path d="M 80 218 Q 92 194 120 198 Q 138 180 168 194 Q 192 192 198 218 Z"/>
+          <path d="M 192 288 Q 204 268 228 272 Q 246 258 270 272 Q 292 272 296 288 Z"/>
+        </g>
+        <!-- Uzak yeşil tepe ve sıcak mahalle çatıları -->
+        <path d="M 54 452 Q 150 404 246 436 Q 305 424 350 448 L 350 568 L 54 568 Z" fill="#7EAE76"/>
+        <path d="M 54 486 Q 170 448 350 482 L 350 568 L 54 568 Z" fill="#639660"/>
+        <!-- Uzak ev siluetleri -->
+        <rect x="90" y="458" width="58" height="72" fill="#E8C7A2" stroke="#231C26" stroke-width="1.8"/>
+        <polygon points="84,458 119,430 154,458" fill="#C9644B" stroke="#231C26" stroke-width="1.8"/>
+        <rect x="218" y="470" width="64" height="62" fill="#DFB892" stroke="#231C26" stroke-width="1.8"/>
+        <polygon points="212,470 250,444 288,470" fill="#B85A44" stroke="#231C26" stroke-width="1.8"/>
+        <!-- Cam yansıması -->
+        <polygon points="60,164 342,96 342,168 60,236" fill="url(#glass-sheen)"/>
+        <polygon points="60,340 342,272 342,312 60,380" fill="url(#glass-sheen)"/>
+      </g>
+      <!-- Pencere ara kayıtları -->
+      <rect x="195" y="118" width="12" height="444" fill="#7D543D" stroke="#231C26" stroke-width="2.4"/>
+      <rect x="60" y="348" width="282" height="12" fill="#7D543D" stroke="#231C26" stroke-width="2.4"/>
+      <!-- Pencere alt denizliği -->
+      <rect x="34" y="568" width="334" height="18" rx="4" fill="#9E6E4E" stroke="#231C26" stroke-width="2.8"/>
+
+      <!-- Perde çubuğu ve kenara toplanmış sıcak perdeler -->
+      <rect x="22" y="88" width="358" height="10" rx="5" fill="#4D342B" stroke="#231C26" stroke-width="2.4"/>
+      <circle cx="22" cy="93" r="9" fill="#D9A353" stroke="#231C26" stroke-width="2.2"/>
+      <circle cx="380" cy="93" r="9" fill="#D9A353" stroke="#231C26" stroke-width="2.2"/>
+      <!-- Sol perde -->
+      <path d="M 32 98 L 96 98 Q 84 230 68 320 Q 82 440 94 590 L 32 590 Z"
+            fill="#C96B4B" stroke="#231C26" stroke-width="2.6" stroke-linejoin="round"/>
+      <path d="M 52 98 Q 48 240 46 588" fill="none" stroke="#A65136" stroke-width="3"/>
+      <!-- Sağ perde -->
+      <path d="M 308 98 L 372 98 L 372 590 L 310 590 Q 322 440 336 320 Q 320 230 308 98 Z"
+            fill="#C96B4B" stroke="#231C26" stroke-width="2.6" stroke-linejoin="round"/>
+      <path d="M 350 98 Q 354 240 356 588" fill="none" stroke="#A65136" stroke-width="3"/>
+    </g>
+
+    <!-- Pencereden odaya dökülen sıcak gündüz gün ışığı huzmesi -->
+    <polygon points="60,576 342,576 760,1080 110,1080" fill="url(#day-sunbeam)"/>
+
+    <!-- Sol köşe oyuncu koltuğu (arka planda, karakterin solunda ferah boşluk bırakır) -->
+    <g id="corner-chair" transform="translate(86, 622)">
+      <!-- Zemin gölgesi -->
+      <ellipse cx="96" cy="316" rx="76" ry="14" fill="#6E4124" opacity="0.32"/>
+      <!-- Tekerlekli yıldız ayak -->
+      <line x1="96" y1="240" x2="96" y2="294" stroke="#2A313E" stroke-width="14" stroke-linecap="round"/>
+      <path d="M 36 310 L 96 290 L 156 310" fill="none" stroke="#2A313E" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="36" cy="312" r="8" fill="#1E232D" stroke="#231C26" stroke-width="2"/>
+      <circle cx="96" cy="314" r="8" fill="#1E232D" stroke="#231C26" stroke-width="2"/>
+      <circle cx="156" cy="312" r="8" fill="#1E232D" stroke="#231C26" stroke-width="2"/>
+      <!-- Sırtlık -->
+      <path d="M 34 18 Q 38 0 60 0 L 128 0 Q 150 0 154 18 L 164 198 L 24 198 Z"
+            fill="#2B374B" stroke="#231C26" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M 52 24 L 136 24 L 142 184 L 46 184 Z" fill="#3A4B66" stroke="#231C26" stroke-width="2"/>
+      <!-- Kırmızı sportif yastık şeridi -->
+      <rect x="64" y="38" width="60" height="24" rx="8" fill="#C93D3B" stroke="#231C26" stroke-width="2.4"/>
+      <!-- Oturma minderi -->
+      <rect x="20" y="196" width="152" height="32" rx="10" fill="#232D3D" stroke="#231C26" stroke-width="3"/>
+      <!-- Kolçaklar -->
+      <path d="M 20 144 L 38 144 L 38 202" fill="none" stroke="#231C26" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 172 144 L 154 144 L 154 202" fill="none" stroke="#231C26" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Sol tarafta saksı bitkisi -->
+    <g id="room-plant" transform="translate(310, 742)">
+      <ellipse cx="14" cy="108" rx="34" ry="9" fill="#6F4124" opacity="0.3"/>
+      <path d="M 10 -4 Q -20 -42 -6 -84 Q 14 -54 16 -4 Z" fill="#4E7E50" stroke="#231C26" stroke-width="2.4"/>
+      <path d="M 16 -6 Q 48 -46 32 -92 Q 10 -60 12 -6 Z" fill="#5D915E" stroke="#231C26" stroke-width="2.4"/>
+      <path d="M 12 -2 Q -34 -16 -36 -50 Q -6 -42 10 -10 Z" fill="#3F6B42" stroke="#231C26" stroke-width="2.4"/>
+      <path d="M 18 -4 Q 54 -14 52 -52 Q 26 -42 16 -10 Z" fill="#48754A" stroke="#231C26" stroke-width="2.4"/>
+      <polygon points="-12,14 40,14 32,104 -4,104" fill="#CA6B47" stroke="#231C26" stroke-width="2.6" stroke-linejoin="round"/>
+      <rect x="-18" y="-2" width="64" height="19" rx="5" fill="#DB7C57" stroke="#231C26" stroke-width="2.6"/>
+    </g>
+
+    <!-- Karakterin üstünde sıcak ahşap duvar rafı (YAZISIZ soyut dekor) -->
+    <g id="wall-floating-shelf" transform="translate(438, 128)">
+      <!-- Soyut çerçeveli geometrik tablo -->
+      <rect x="12" y="-14" width="118" height="92" rx="5" fill="#5C3D2E" stroke="#231C26" stroke-width="2.6"/>
+      <rect x="21" y="-5" width="100" height="74" rx="2" fill="#293A4D"/>
+      <circle cx="52" cy="24" r="16" fill="#F2B84B"/>
+      <polygon points="21,69 58,28 96,69" fill="#58B6AC"/>
+      <polygon points="68,69 98,34 121,69" fill="#E06D4F"/>
+      <!-- Oyun kolu silueti -->
+      <g transform="translate(160, 42)">
+        <path d="M -22 14 Q -24 -4 -8 -6 L 8 -6 Q 24 -4 22 14 Q 20 26 12 24 L 6 12 L -6 12 L -12 24 Q -20 26 -22 14 Z"
+              fill="#2B3648" stroke="#231C26" stroke-width="2.4" stroke-linejoin="round"/>
+        <circle cx="-10" cy="4" r="3.5" fill="#5ED1C4"/>
+        <circle cx="10" cy="2" r="2.6" fill="#E06D4F"/>
+        <circle cx="15" cy="7" r="2.6" fill="#F2B84B"/>
+      </g>
+      <!-- Küçük saksı sukulent -->
+      <g transform="translate(232, 34)">
+        <path d="M 0 10 Q -14 -8 -4 -22 Q 4 -10 2 10 Z" fill="#5B8F5C" stroke="#231C26" stroke-width="2"/>
+        <path d="M 6 10 Q 20 -8 10 -22 Q 2 -10 4 10 Z" fill="#4A7A4C" stroke="#231C26" stroke-width="2"/>
+        <polygon points="-12,12 18,12 14,34 -8,34" fill="#D47B53" stroke="#231C26" stroke-width="2.2"/>
+      </g>
+      <!-- Raf tablası -->
+      <rect x="0" y="68" width="276" height="16" rx="4" fill="#8C5D40" stroke="#231C26" stroke-width="2.8"/>
+      <rect x="28" y="84" width="12" height="18" rx="2" fill="#4D342B" stroke="#231C26" stroke-width="2"/>
+      <rect x="236" y="84" width="12" height="18" rx="2" fill="#4D342B" stroke="#231C26" stroke-width="2"/>
+    </g>
+
+    <!-- Ortada duvar dekoru: soyut donanım posteri (kasanın üstünde, takvimden uzak) -->
+    <g id="wall-center-poster" transform="translate(888, 92)">
+      <rect x="5" y="6" width="170" height="148" rx="6" fill="#7D5435" opacity="0.22"/>
+      <rect x="0" y="0" width="170" height="148" rx="6" fill="#4F352C" stroke="#231C26" stroke-width="2.8"/>
+      <rect x="10" y="10" width="150" height="128" rx="3" fill="#243548"/>
+      <!-- Soyut gezegen + halka illüstrasyonu (yazısız) -->
+      <circle cx="85" cy="72" r="32" fill="#E06D4F"/>
+      <path d="M 55 64 Q 85 48 115 64" fill="none" stroke="#F4B254" stroke-width="5"/>
+      <ellipse cx="85" cy="74" rx="58" ry="14" transform="rotate(-16 85 74)" fill="none" stroke="#63D8CD" stroke-width="4.5"/>
+      <circle cx="38" cy="34" r="3.5" fill="#FFE082"/>
+      <circle cx="134" cy="40" r="2.8" fill="#FFFFFF"/>
+      <circle cx="128" cy="112" r="3.5" fill="#FFE082"/>
+    </g>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- KATMAN 2: DUVAR TAKVİMİ (YAPRAK GÖVDESİ DÜZ BEYAZ, İÇİ BOŞ)           -->
+  <!-- KESİN KOORDİNATLAR: x=1380..1700, y=150..420 (320x270)                -->
+  <!-- 2s, 4s, 6s, 8s, 10s'de yaprak yukarı kopar, alttan yeni boş yaprak!   -->
+  <!-- ===================================================================== -->
+  <g id="layer-calendar">
+    <!-- Duvar askı çivisi ve ipi (y=76..104) -->
+    <polyline points="1496,106 1540,78 1584,106" fill="none" stroke="#5A3C2E" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="1540" cy="78" r="6" fill="#D9A353" stroke="#231C26" stroke-width="2.4"/>
+
+    <!-- Takvimin duvar gölgesi -->
+    <rect x="1388" y="112" width="322" height="320" rx="6" fill="#6F472B" opacity="0.22"/>
+
+    <!-- Alt kağıt destesi kalınlığı (sadece y=420'nin altında, beyaz alanı bozmaz) -->
+    <rect x="1384" y="420" width="316" height="10" rx="2" fill="#D5CFC5" stroke="#231C26" stroke-width="2.4"/>
+    <rect x="1382" y="420" width="318" height="5" rx="1" fill="#ECE8E1" stroke="#231C26" stroke-width="2"/>
+
+    <!-- SABİT ANA BOŞ BEYAZ TAKVİM YAPRAĞI: TAM x=1380..1700, y=150..420 -->
+    <rect id="calendar-blank-sheet"
+          x="1380" y="150" width="320" height="270"
+          fill="#FFFFFF" stroke="#231C26" stroke-width="3.6"/>
+
+    <!-- Yaprak koparken yeni yaprak üstünden yukarı kayıp kaybolan çok hafif kağıt gölgesi -->
+    <g clip-path="url(#calendar-sheet-clip)" pointer-events="none">
+      <!-- Kopma 1 gölgesi (2s) -->
+      <rect x="1380" y="370" width="320" height="55" fill="#231C26" opacity="0">
+        <animate attributeName="opacity" begin="2s" dur="0.32s" repeatCount="1" fill="freeze"
+                 keyTimes="0; 0.2; 0.7; 1" values="0; 0.14; 0.08; 0"/>
+        <animate attributeName="y" begin="2s" dur="0.32s" repeatCount="1" fill="freeze"
+                 from="370" to="110"/>
+      </rect>
+      <!-- Kopma 2 gölgesi (4s) -->
+      <rect x="1380" y="370" width="320" height="55" fill="#231C26" opacity="0">
+        <animate attributeName="opacity" begin="4s" dur="0.32s" repeatCount="1" fill="freeze"
+                 keyTimes="0; 0.2; 0.7; 1" values="0; 0.14; 0.08; 0"/>
+        <animate attributeName="y" begin="4s" dur="0.32s" repeatCount="1" fill="freeze"
+                 from="370" to="110"/>
+      </rect>
+      <!-- Kopma 3 gölgesi (6s) -->
+      <rect x="1380" y="370" width="320" height="55" fill="#231C26" opacity="0">
+        <animate attributeName="opacity" begin="6s" dur="0.32s" repeatCount="1" fill="freeze"
+                 keyTimes="0; 0.2; 0.7; 1" values="0; 0.14; 0.08; 0"/>
+        <animate attributeName="y" begin="6s" dur="0.32s" repeatCount="1" fill="freeze"
+                 from="370" to="110"/>
+      </rect>
+      <!-- Kopma 4 gölgesi (8s) -->
+      <rect x="1380" y="370" width="320" height="55" fill="#231C26" opacity="0">
+        <animate attributeName="opacity" begin="8s" dur="0.32s" repeatCount="1" fill="freeze"
+                 keyTimes="0; 0.2; 0.7; 1" values="0; 0.14; 0.08; 0"/>
+        <animate attributeName="y" begin="8s" dur="0.32s" repeatCount="1" fill="freeze"
+                 from="370" to="110"/>
+      </rect>
+      <!-- Kopma 5 gölgesi (10s) -->
+      <rect x="1380" y="370" width="320" height="55" fill="#231C26" opacity="0">
+        <animate attributeName="opacity" begin="10s" dur="0.32s" repeatCount="1" fill="freeze"
+                 keyTimes="0; 0.2; 0.7; 1" values="0; 0.14; 0.08; 0"/>
+        <animate attributeName="y" begin="10s" dur="0.32s" repeatCount="1" fill="freeze"
+                 from="370" to="110"/>
+      </rect>
+    </g>
+
+    <!-- Üst kırmızı takvim başlığı & metal halkalar (tamamen y=150'nin ÜSTÜNDE) -->
+    <g id="calendar-header">
+      <rect x="1376" y="104" width="328" height="46" rx="7" fill="#C93F3C" stroke="#231C26" stroke-width="3.4"/>
+      <rect x="1384" y="110" width="312" height="9" rx="4" fill="#E3605D" opacity="0.65"/>
+      <!-- 6 adet metal spiral tel (y=132..150, beyaz alana taşmaz) -->
+      <g fill="#DFE4EA" stroke="#231C26" stroke-width="2.2">
+        <rect x="1408" y="132" width="10" height="18" rx="4"/>
+        <rect x="1459" y="132" width="10" height="18" rx="4"/>
+        <rect x="1510" y="132" width="10" height="18" rx="4"/>
+        <rect x="1561" y="132" width="10" height="18" rx="4"/>
+        <rect x="1612" y="132" width="10" height="18" rx="4"/>
+        <rect x="1663" y="132" width="10" height="18" rx="4"/>
+      </g>
+    </g>
+
+    <!-- === 5 ADET YUKARI KOPAN BOŞ TAKVİM YAPRAĞI (2s, 4s, 6s, 8s, 10s) === -->
+    <!-- Kopma 1: t=2.0s (Anakart ayı) -->
+    <g id="calendar-tear-1" transform="translate(1380, 150)" opacity="0">
+      <animate attributeName="opacity" begin="2s" dur="0.62s" repeatCount="1" fill="freeze"
+               keyTimes="0; 0.03; 0.68; 1" values="0; 1; 1; 0"/>
+      <g>
+        <animateTransform attributeName="transform" type="translate" begin="2s" dur="0.62s" repeatCount="1" fill="freeze"
+                          calcMode="spline" keyTimes="0; 0.25; 0.65; 1" values="0 0; 10 -24; 46 -138; 96 -280"
+                          keySplines="0.2 0.8 0.35 1; 0.3 0.1 0.4 1; 0.3 0.1 0.5 1"/>
+        <g>
+          <animateTransform attributeName="transform" type="rotate" begin="2s" dur="0.62s" repeatCount="1" fill="freeze"
+                            calcMode="spline" keyTimes="0; 0.28; 0.7; 1" values="0 160 0; -5 160 0; -16 160 0; -26 160 0"
+                            keySplines="0.25 0.7 0.35 1; 0.35 0.1 0.5 1; 0.35 0.1 0.5 1"/>
+          <g>
+            <animateTransform attributeName="transform" type="scale" begin="2s" dur="0.62s" repeatCount="1" fill="freeze"
+                              calcMode="spline" keyTimes="0; 0.25; 0.65; 1" values="1 1; 1 0.84; 0.94 0.70; 0.86 0.58"
+                              keySplines="0.2 0.8 0.35 1; 0.3 0.1 0.5 1; 0.3 0.1 0.5 1"/>
+            <use href="#calendar-tear-sheet-art" xlink:href="#calendar-tear-sheet-art"/>
+          </g>
+        </g>
+      </g>
+    </g>
+
+    <!-- Kopma 2: t=4.0s (RAM ayı) -->
+    <g id="calendar-tear-2" transform="translate(1380, 150)" opacity="0">
+      <animate attributeName="opacity" begin="4s" dur="0.62s" repeatCount="1" fill="freeze"
+               keyTimes="0; 0.03; 0.68; 1" values="0; 1; 1; 0"/>
+      <g>
+        <animateTransform attributeName="transform" type="translate" begin="4s" dur="0.62s" repeatCount="1" fill="freeze"
+                          calcMode="spline" keyTimes="0; 0.25; 0.65; 1" values="0 0; 10 -24; 46 -138; 96 -280"
+                          keySplines="0.2 0.8 0.35 1; 0.3 0.1 0.4 1; 0.3 0.1 0.5 1"/>
+        <g>
+          <animateTransform attributeName="transform" type="rotate" begin="4s" dur="0.62s" repeatCount="1" fill="freeze"
+                            calcMode="spline" keyTimes="0; 0.28; 0.7; 1" values="0 160 0; -5 160 0; -16 160 0; -26 160 0"
+                            keySplines="0.25 0.7 0.35 1; 0.35 0.1 0.5 1; 0.35 0.1 0.5 1"/>
+          <g>
+            <animateTransform attributeName="transform" type="scale" begin="4s" dur="0.62s" repeatCount="1" fill="freeze"
+                              calcMode="spline" keyTimes="0; 0.25; 0.65; 1" values="1 1; 1 0.84; 0.94 0.70; 0.86 0.58"
+                              keySplines="0.2 0.8 0.35 1; 0.3 0.1 0.5 1; 0.3 0.1 0.5 1"/>
+            <use href="#calendar-tear-sheet-art" xlink:href="#calendar-tear-sheet-art"/>
+          </g>
+        </g>
+      </g>
+    </g>
+
+    <!-- Kopma 3: t=6.0s (İşlemci ayı) -->
+    <g id="calendar-tear-3" transform="translate(1380, 150)" opacity="0">
+      <animate attributeName="opacity" begin="6s" dur="0.62s" repeatCount="1" fill="freeze"
+               keyTimes="0; 0.03; 0.68; 1" values="0; 1; 1; 0"/>
+      <g>
+        <animateTransform attributeName="transform" type="translate" begin="6s" dur="0.62s" repeatCount="1" fill="freeze"
+                          calcMode="spline" keyTimes="0; 0.25; 0.65; 1" values="0 0; 10 -24; 46 -138; 96 -280"
+                          keySplines="0.2 0.8 0.35 1; 0.3 0.1 0.4 1; 0.3 0.1 0.5 1"/>
+        <g>
+          <animateTransform attributeName="transform" type="rotate" begin="6s" dur="0.62s" repeatCount="1" fill="freeze"
+                            calcMode="spline" keyTimes="0; 0.28; 0.7; 1" values="0 160 0; -5 160 0; -16 160 0; -26 160 0"
+                            keySplines="0.25 0.7 0.35 1; 0.35 0.1 0.5 1; 0.35 0.1 0.5 1"/>
+          <g>
+            <animateTransform attributeName="transform" type="scale" begin="6s" dur="0.62s" repeatCount="1" fill="freeze"
+                              calcMode="spline" keyTimes="0; 0.25; 0.65; 1" values="1 1; 1 0.84; 0.94 0.70; 0.86 0.58"
+                              keySplines="0.2 0.8 0.35 1; 0.3 0.1 0.5 1; 0.3 0.1 0.5 1"/>
+            <use href="#calendar-tear-sheet-art" xlink:href="#calendar-tear-sheet-art"/>
+          </g>
+        </g>
+      </g>
+    </g>
+
+    <!-- Kopma 4: t=8.0s (Soğutucu ayı) -->
+    <g id="calendar-tear-4" transform="translate(1380, 150)" opacity="0">
+      <animate attributeName="opacity" begin="8s" dur="0.62s" repeatCount="1" fill="freeze"
+               keyTimes="0; 0.03; 0.68; 1" values="0; 1; 1; 0"/>
+      <g>
+        <animateTransform attributeName="transform" type="translate" begin="8s" dur="0.62s" repeatCount="1" fill="freeze"
+                          calcMode="spline" keyTimes="0; 0.25; 0.65; 1" values="0 0; 10 -24; 46 -138; 96 -280"
+                          keySplines="0.2 0.8 0.35 1; 0.3 0.1 0.4 1; 0.3 0.1 0.5 1"/>
+        <g>
+          <animateTransform attributeName="transform" type="rotate" begin="8s" dur="0.62s" repeatCount="1" fill="freeze"
+                            calcMode="spline" keyTimes="0; 0.28; 0.7; 1" values="0 160 0; -5 160 0; -16 160 0; -26 160 0"
+                            keySplines="0.25 0.7 0.35 1; 0.35 0.1 0.5 1; 0.35 0.1 0.5 1"/>
+          <g>
+            <animateTransform attributeName="transform" type="scale" begin="8s" dur="0.62s" repeatCount="1" fill="freeze"
+                              calcMode="spline" keyTimes="0; 0.25; 0.65; 1" values="1 1; 1 0.84; 0.94 0.70; 0.86 0.58"
+                              keySplines="0.2 0.8 0.35 1; 0.3 0.1 0.5 1; 0.3 0.1 0.5 1"/>
+            <use href="#calendar-tear-sheet-art" xlink:href="#calendar-tear-sheet-art"/>
+          </g>
+        </g>
+      </g>
+    </g>
+
+    <!-- Kopma 5: t=10.0s (Ekran Kartı ayı) -->
+    <g id="calendar-tear-5" transform="translate(1380, 150)" opacity="0">
+      <animate attributeName="opacity" begin="10s" dur="0.62s" repeatCount="1" fill="freeze"
+               keyTimes="0; 0.03; 0.68; 1" values="0; 1; 1; 0"/>
+      <g>
+        <animateTransform attributeName="transform" type="translate" begin="10s" dur="0.62s" repeatCount="1" fill="freeze"
+                          calcMode="spline" keyTimes="0; 0.25; 0.65; 1" values="0 0; 10 -24; 46 -138; 96 -280"
+                          keySplines="0.2 0.8 0.35 1; 0.3 0.1 0.4 1; 0.3 0.1 0.5 1"/>
+        <g>
+          <animateTransform attributeName="transform" type="rotate" begin="10s" dur="0.62s" repeatCount="1" fill="freeze"
+                            calcMode="spline" keyTimes="0; 0.28; 0.7; 1" values="0 160 0; -5 160 0; -16 160 0; -26 160 0"
+                            keySplines="0.25 0.7 0.35 1; 0.35 0.1 0.5 1; 0.35 0.1 0.5 1"/>
+          <g>
+            <animateTransform attributeName="transform" type="scale" begin="10s" dur="0.62s" repeatCount="1" fill="freeze"
+                              calcMode="spline" keyTimes="0; 0.25; 0.65; 1" values="1 1; 1 0.84; 0.94 0.70; 0.86 0.58"
+                              keySplines="0.2 0.8 0.35 1; 0.3 0.1 0.5 1; 0.3 0.1 0.5 1"/>
+            <use href="#calendar-tear-sheet-art" xlink:href="#calendar-tear-sheet-art"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- KATMAN 3: ÇALIŞMA MASASI, MASA ALTI KUTU YIĞINI, MONİTÖR VE KLAVYE   -->
+  <!-- ===================================================================== -->
+  <g id="layer-desk">
+    <!-- Masanın zemin gölgesi -->
+    <ellipse cx="1220" cy="962" rx="640" ry="22" fill="#5D351B" opacity="0.34"/>
+
+    <!-- Masa arka destek paneli ve metal ayakları -->
+    <rect x="626" y="740" width="1044" height="58" fill="#583B2E" stroke="#231C26" stroke-width="2.6"/>
+    <!-- Sol masa ayağı (karakterin hemen sağında) -->
+    <rect x="606" y="738" width="28" height="222" rx="3" fill="#3B2E32" stroke="#231C26" stroke-width="2.8"/>
+    <rect x="598" y="948" width="44" height="12" rx="3" fill="#2A2226" stroke="#231C26" stroke-width="2.4"/>
+
+    <!-- Sağ çekmeceli dolap bloğu (x=1666..1834, y=738..960) -->
+    <g id="desk-drawers">
+      <rect x="1666" y="738" width="168" height="222" rx="4" fill="#6F4A38" stroke="#231C26" stroke-width="3"/>
+      <rect x="1680" y="754" width="140" height="56" rx="4" fill="#825842" stroke="#231C26" stroke-width="2.4"/>
+      <rect x="1726" y="777" width="48" height="9" rx="4" fill="#D9A353" stroke="#231C26" stroke-width="2"/>
+      <rect x="1680" y="822" width="140" height="56" rx="4" fill="#825842" stroke="#231C26" stroke-width="2.4"/>
+      <rect x="1726" y="845" width="48" height="9" rx="4" fill="#D9A353" stroke="#231C26" stroke-width="2"/>
+      <rect x="1680" y="890" width="140" height="56" rx="4" fill="#825842" stroke="#231C26" stroke-width="2.4"/>
+      <rect x="1726" y="913" width="48" height="9" rx="4" fill="#D9A353" stroke="#231C26" stroke-width="2"/>
+    </g>
+
+    <!-- MASA ALTINDA AY AY BİRİKEN BOŞ DONANIM KUTULARI (hikaye derinliği, yazısız) -->
+    <g id="under-desk-box-pile">
+      <!-- 1. Anakart kutusu (3.88s'de masa altına yerleşir) -->
+      <g transform="translate(684, 868)" opacity="0">
+        <animate attributeName="opacity" begin="3.88s" dur="0.2s" repeatCount="1" fill="freeze" values="0; 1"/>
+        <use href="#under-box-mobo" xlink:href="#under-box-mobo"/>
+      </g>
+      <!-- 2. RAM kutusu (5.88s'de eklenir) -->
+      <g transform="translate(802, 870)" opacity="0">
+        <animate attributeName="opacity" begin="5.88s" dur="0.2s" repeatCount="1" fill="freeze" values="0; 1"/>
+        <use href="#under-box-ram" xlink:href="#under-box-ram"/>
+      </g>
+      <!-- 3. İşlemci kutusu (7.88s'de eklenir) -->
+      <g transform="translate(876, 882)" opacity="0">
+        <animate attributeName="opacity" begin="7.88s" dur="0.2s" repeatCount="1" fill="freeze" values="0; 1"/>
+        <use href="#under-box-cpu" xlink:href="#under-box-cpu"/>
+      </g>
+      <!-- 4. Soğutucu kutusu (9.88s'de eklenir) -->
+      <g transform="translate(960, 868)" opacity="0">
+        <animate attributeName="opacity" begin="11.88s" dur="0.2s" repeatCount="1" fill="freeze" values="0; 1"/>
+        <use href="#under-box-cooler" xlink:href="#under-box-cooler"/>
+      </g>
+      <!-- 5. Ekran Kartı kutusu (11.88s'de eklenir) -->
+      <g transform="translate(1062, 872)" opacity="0">
+        <animate attributeName="opacity" begin="9.88s" dur="0.2s" repeatCount="1" fill="freeze" values="0; 1"/>
+        <use href="#under-box-gpu" xlink:href="#under-box-gpu"/>
+      </g>
+    </g>
+
+    <!-- Ahşap masa üst tablası (2.5D derinlik: y=668..714, ön kalınlık y=714..742) -->
+    <polygon points="598,668 1838,668 1852,714 584,714" fill="url(#desk-top-grad)" stroke="#231C26" stroke-width="3" stroke-linejoin="round"/>
+    <rect x="584" y="714" width="1268" height="28" rx="4" fill="#7D5034" stroke="#231C26" stroke-width="3"/>
+    <!-- Masa üstü yumuşak koyu oyuncu matı -->
+    <polygon points="1310,680 1766,680 1776,711 1300,711" fill="#2A3240" stroke="#231C26" stroke-width="2.2" stroke-linejoin="round"/>
+    <!-- Montaj köşesi küçük tornavida (sol tarafta, 0-16s hep masada) -->
+    <g id="desk-screwdriver" transform="translate(612, 704) rotate(-8)">
+      <rect x="0" y="-4" width="28" height="9" rx="4" fill="#D9534F" stroke="#231C26" stroke-width="2"/>
+      <rect x="28" y="-1.8" width="32" height="3.8" rx="1" fill="#C9D3DC" stroke="#231C26" stroke-width="1.6"/>
+    </g>
+
+    <!-- 13-16s: Kasa & Monitör ışığının masaya vuran renkli yansıması -->
+    <ellipse cx="970" cy="696" rx="225" ry="20" fill="url(#case-rgb-aura)" opacity="0">
+      <animate attributeName="opacity" begin="13.02s" dur="0.35s" repeatCount="1" fill="freeze" values="0; 0.9"/>
+    </ellipse>
+    <ellipse cx="1535" cy="694" rx="215" ry="22" fill="url(#monitor-desk-glow)" opacity="0">
+      <animate attributeName="opacity" begin="13.1s" dur="0.35s" repeatCount="1" fill="freeze" values="0; 0.95"/>
+    </ellipse>
+
+    <!-- ===== OYUNCU MONİTÖRÜ (x=1335..1735, y=456..690) ===== -->
+    <!-- Takvimin (y=150..420) tam 36px altında, sıfır çakışma! 13s'de açılır! -->
+    <g id="gaming-monitor">
+      <!-- Monitör ayağı ve tabanı -->
+      <polygon points="1464,688 1606,688 1592,676 1478,676" fill="#2B3442" stroke="#231C26" stroke-width="2.6" stroke-linejoin="round"/>
+      <rect x="1518" y="648" width="34" height="32" fill="#232B38" stroke="#231C26" stroke-width="2.6"/>
+      <!-- Dış monitör çerçevesi -->
+      <rect x="1335" y="456" width="400" height="202" rx="10" fill="#27303E" stroke="#231C26" stroke-width="3.4"/>
+      <rect x="1339" y="644" width="392" height="12" rx="4" fill="#1F2733"/>
+      <!-- Güç LED'i (0-13s sönük kehribar -> 13.05s parlak yeşil-turkuaz!) -->
+      <circle cx="1712" cy="650" r="3.6" fill="#C97E3A">
+        <animate attributeName="fill" begin="13.05s" dur="0.15s" repeatCount="1" fill="freeze" values="#C97E3A; #4FF7B2"/>
+      </circle>
+
+      <!-- Monitör Ekranı (0-13s KAPALI, 13.08s AÇILIR - YAZISIZ/LOGOSUZ!) -->
+      <g clip-path="url(#monitor-screen-clip)">
+        <!-- Kapalı ekran zemini -->
+        <rect x="1347" y="468" width="376" height="174" fill="#1B2430"/>
+        <!-- Kapalı cam yansıması -->
+        <polygon points="1347,498 1530,468 1592,468 1347,540" fill="#FFFFFF" opacity="0.06"/>
+        <polygon points="1540,642 1723,540 1723,572 1595,642" fill="#FFFFFF" opacity="0.05"/>
+
+        <!-- 13.08s'de açılan renkli, canlı, YAZISIZ oyun/masaüstü ekranı -->
+        <g id="monitor-screen-on" opacity="0">
+          <animate attributeName="opacity" begin="13.08s" dur="0.32s" repeatCount="1" fill="freeze"
+                   calcMode="spline" keyTimes="0; 0.45; 1" values="0; 0.92; 1"
+                   keySplines="0.2 0.85 0.3 1; 0.42 0 0.58 1"/>
+          <!-- Canlı gökyüzü ve ufuk arka planı -->
+          <rect x="1347" y="468" width="376" height="174" fill="url(#monitor-on-bg)"/>
+          <!-- Parlak soyut güneş -->
+          <circle cx="1535" cy="542" r="38" fill="#FFE073"/>
+          <circle cx="1535" cy="542" r="52" fill="#FFAA5C" opacity="0.3"/>
+          <!-- Stilize dağ siluetleri -->
+          <polygon points="1347,642 1435,546 1518,642" fill="#2A3E6E"/>
+          <polygon points="1456,642 1554,536 1656,642" fill="#22325C"/>
+          <polygon points="1576,642 1666,554 1723,618 1723,642" fill="#324B82"/>
+          <!-- Parlak ufuk çizgisi -->
+          <line x1="1347" y1="612" x2="1723" y2="612" stroke="#6CF7EC" stroke-width="2.5" opacity="0.7"/>
+          <!-- Soyut geometrik masaüstü pencere & barları (YAZI/RAKAM YOK!) -->
+          <rect x="1364" y="484" width="112" height="62" rx="6" fill="#17243D" fill-opacity="0.72" stroke="#6CF7EC" stroke-width="2"/>
+          <circle cx="1386" cy="515" r="14" fill="#4FF7EB"/>
+          <rect x="1408" y="504" width="54" height="7" rx="3.5" fill="#FFE073"/>
+          <rect x="1408" y="518" width="38" height="7" rx="3.5" fill="#FF6EB8"/>
+          <!-- Sağ üst küçük renkli durum çubukları -->
+          <rect x="1616" y="484" width="90" height="52" rx="6" fill="#17243D" fill-opacity="0.72" stroke="#FF6EB8" stroke-width="2"/>
+          <rect x="1628" y="498" width="66" height="8" rx="4" fill="#4FF7EB"/>
+          <rect x="1628" y="514" width="48" height="8" rx="4" fill="#FFD257"/>
+          <!-- Alt renkli görev çubuğu (sadece yuvarlak renkli simge noktaları) -->
+          <rect x="1347" y="622" width="376" height="20" fill="#151E30" fill-opacity="0.88"/>
+          <circle cx="1496" cy="632" r="5" fill="#4FF7EB"/>
+          <circle cx="1518" cy="632" r="5" fill="#FF6EB8"/>
+          <circle cx="1540" cy="632" r="5" fill="#FFD257"/>
+          <circle cx="1562" cy="632" r="5" fill="#A26BFF"/>
+          <!-- Açılış anı yumuşak beyaz parlama flaşı -->
+          <rect x="1347" y="468" width="376" height="174" fill="#FFFFFF" opacity="0">
+            <animate attributeName="opacity" begin="13.06s" dur="0.34s" repeatCount="1" fill="freeze"
+                     keyTimes="0; 0.25; 1" values="0; 0.85; 0"/>
+          </rect>
+        </g>
+      </g>
+    </g>
+
+    <!-- Oyuncu Klavyesi ve Faresi (13.1s'de hafif RGB şeritleri yanar) -->
+    <g id="desk-peripherals">
+      <!-- Klavye -->
+      <polygon points="1386,693 1624,693 1632,707 1378,707" fill="#1F2734" stroke="#231C26" stroke-width="2.2" stroke-linejoin="round"/>
+      <line x1="1386" y1="705" x2="1624" y2="705" stroke="#4FF7EB" stroke-width="2.6" opacity="0">
+        <animate attributeName="opacity" begin="13.1s" dur="0.25s" repeatCount="1" fill="freeze" values="0; 1"/>
+      </line>
+      <!-- Fare -->
+      <ellipse cx="1672" cy="700" rx="22" ry="8" fill="#1F2734" stroke="#231C26" stroke-width="2.2"/>
+      <path d="M 1656 700 Q 1672 706 1688 700" fill="none" stroke="#FF5CB5" stroke-width="2.4" opacity="0">
+        <animate attributeName="opacity" begin="13.1s" dur="0.25s" repeatCount="1" fill="freeze" values="0; 1"/>
+      </path>
+    </g>
+
+    <!-- Masa sağ kenarında dekoratif kupa bardak -->
+    <g id="desk-mug" transform="translate(1778, 650)">
+      <path d="M 28 10 Q 42 10 42 22 Q 42 34 28 34" fill="none" stroke="#D96B48" stroke-width="5"/>
+      <path d="M 28 10 Q 42 10 42 22 Q 42 34 28 34" fill="none" stroke="#231C26" stroke-width="2"/>
+      <rect x="0" y="0" width="32" height="42" rx="6" fill="#E0734F" stroke="#231C26" stroke-width="2.4"/>
+      <rect x="4" y="14" width="24" height="6" rx="3" fill="#F6C873"/>
+    </g>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- KATMAN 4: ORTADAKİ BİLGİSAYAR KASASI (ARKA KABUK & BAŞTA BOŞ İÇ HAZNE)-->
+  <!-- Kasa: x=775..1165, y=296..696 | İç pencere: x=796..1122, y=318..624   -->
+  <!-- ===================================================================== -->
+  <g id="layer-pc-case-back">
+    <!-- Kasanın masadaki temas gölgesi -->
+    <ellipse cx="970" cy="698" rx="204" ry="12" fill="#4D2B17" opacity="0.34"/>
+
+    <!-- Kasa ayakları -->
+    <rect x="798" y="682" width="46" height="16" rx="4" fill="#202631" stroke="#231C26" stroke-width="2.6"/>
+    <rect x="1096" y="682" width="46" height="16" rx="4" fill="#202631" stroke="#231C26" stroke-width="2.6"/>
+
+    <!-- Üst havalandırma ızgarası & güç tuşu (13s'de güç LED'i yanar!) -->
+    <rect x="814" y="290" width="234" height="8" rx="3" fill="#232B38" stroke="#231C26" stroke-width="2"/>
+    <rect x="1112" y="289" width="24" height="9" rx="3" fill="#354254" stroke="#231C26" stroke-width="2">
+      <animate attributeName="fill" begin="13s" dur="0.2s" repeatCount="1" fill="freeze" values="#354254; #4FF7EB"/>
+    </rect>
+
+    <!-- Dış kasa metal çerçevesi -->
+    <rect x="775" y="296" width="390" height="390" rx="10" fill="#2F3949" stroke="#231C26" stroke-width="3.6"/>
+    <!-- Sağ ön ızgara paneli (kasanın ön yüzü) -->
+    <rect x="1132" y="302" width="29" height="378" rx="5" fill="#242C38" stroke="#231C26" stroke-width="2.4"/>
+    <g stroke="#3E4B5E" stroke-width="2.6" stroke-linecap="round">
+      <line x1="1140" y1="336" x2="1153" y2="336"/>
+      <line x1="1140" y1="354" x2="1153" y2="354"/>
+      <line x1="1140" y1="372" x2="1153" y2="372"/>
+      <line x1="1140" y1="390" x2="1153" y2="390"/>
+      <line x1="1140" y1="408" x2="1153" y2="408"/>
+      <line x1="1140" y1="426" x2="1153" y2="426"/>
+      <line x1="1140" y1="444" x2="1153" y2="444"/>
+      <line x1="1140" y1="462" x2="1153" y2="462"/>
+      <line x1="1140" y1="480" x2="1153" y2="480"/>
+      <line x1="1140" y1="498" x2="1153" y2="498"/>
+      <line x1="1140" y1="516" x2="1153" y2="516"/>
+      <line x1="1140" y1="534" x2="1153" y2="534"/>
+      <line x1="1140" y1="552" x2="1153" y2="552"/>
+      <line x1="1140" y1="570" x2="1153" y2="570"/>
+      <line x1="1140" y1="588" x2="1153" y2="588"/>
+      <line x1="1140" y1="606" x2="1153" y2="606"/>
+    </g>
+
+    <!-- ===== KASA İÇ BOŞ HAZNESİ (x=796..1122, y=318..674) ===== -->
+    <rect x="796" y="318" width="326" height="356" rx="5" fill="#1A212D" stroke="#231C26" stroke-width="3"/>
+
+    <!-- 0-2 sn'de KASANIN İÇİ TAMAMEN BOŞ GÖRÜNÜR: arka montaj tepsisi, sarı yükseltme vidaları ve boş yuvalar -->
+    <g id="empty-case-interior-details">
+      <!-- Boş anakart montaj tepsisi -->
+      <rect x="814" y="336" width="248" height="258" rx="4" fill="#232C3B" stroke="#344054" stroke-width="2" stroke-dasharray="8 6"/>
+      <!-- Arka soğutucu erişim boşluğu -->
+      <rect x="886" y="388" width="60" height="58" rx="4" fill="#171D28" stroke="#313D50" stroke-width="1.8"/>
+      <!-- 9 adet pirinç anakart yükseltme vidası (standoffs) -->
+      <g fill="#D8A74C" stroke="#231C26" stroke-width="1.2">
+        <circle cx="826" cy="348" r="3.6"/>
+        <circle cx="938" cy="348" r="3.6"/>
+        <circle cx="1050" cy="348" r="3.6"/>
+        <circle cx="826" cy="465" r="3.6"/>
+        <circle cx="938" cy="465" r="3.6"/>
+        <circle cx="1050" cy="465" r="3.6"/>
+        <circle cx="826" cy="582" r="3.6"/>
+        <circle cx="938" cy="582" r="3.6"/>
+        <circle cx="1050" cy="582" r="3.6"/>
+      </g>
+      <!-- Boş arka I/O dikdörtgen açıklığı -->
+      <rect x="799" y="346" width="11" height="96" rx="2" fill="#10151D" stroke="#384457" stroke-width="1.5"/>
+      <!-- Boş arka PCIe genişleme yuvaları -->
+      <g fill="#121721" stroke="#384457" stroke-width="1.4">
+        <rect x="799" y="502" width="13" height="12" rx="1"/>
+        <rect x="799" y="520" width="13" height="12" rx="1"/>
+        <rect x="799" y="538" width="13" height="12" rx="1"/>
+        <rect x="799" y="556" width="13" height="12" rx="1"/>
+        <rect x="799" y="574" width="13" height="12" rx="1"/>
+      </g>
+      <!-- Sağ kablo geçiş lastik contaları -->
+      <rect x="1072" y="368" width="16" height="58" rx="5" fill="#131822" stroke="#374357" stroke-width="1.8"/>
+      <rect x="1072" y="472" width="16" height="58" rx="5" fill="#131822" stroke="#374357" stroke-width="1.8"/>
+
+      <!-- Sağ iç duvardaki 3 adet ön kasa fanı yuvası (0-13s koyu, 13-16s parlak RGB!) -->
+      <g id="case-front-fans">
+        <rect x="1098" y="342" width="20" height="76" rx="4" fill="#232C3A" stroke="#231C26" stroke-width="2"/>
+        <rect x="1102" y="348" width="7" height="64" rx="3" fill="#3B495E">
+          <animate attributeName="fill" begin="13s" dur="3s" repeatCount="1" fill="freeze"
+                   values="#4FF7EB; #A26BFF; #FF5CB5; #FFD257; #4FF7EB"/>
+        </rect>
+
+        <rect x="1098" y="432" width="20" height="76" rx="4" fill="#232C3A" stroke="#231C26" stroke-width="2"/>
+        <rect x="1102" y="438" width="7" height="64" rx="3" fill="#3B495E">
+          <animate attributeName="fill" begin="13s" dur="3s" repeatCount="1" fill="freeze"
+                   values="#A26BFF; #FF5CB5; #FFD257; #4FF7EB; #A26BFF"/>
+        </rect>
+
+        <rect x="1098" y="522" width="20" height="76" rx="4" fill="#232C3A" stroke="#231C26" stroke-width="2"/>
+        <rect x="1102" y="528" width="7" height="64" rx="3" fill="#3B495E">
+          <animate attributeName="fill" begin="13s" dur="3s" repeatCount="1" fill="freeze"
+                   values="#FF5CB5; #FFD257; #4FF7EB; #A26BFF; #FF5CB5"/>
+        </rect>
+      </g>
+
+      <!-- Alt PSU (güç kaynağı) kapalı bölmesi -->
+      <rect x="796" y="624" width="326" height="50" fill="#252E3C" stroke="#231C26" stroke-width="2.6"/>
+      <g stroke="#3A475C" stroke-width="2.4" stroke-linecap="round">
+        <line x1="820" y1="642" x2="880" y2="642"/>
+        <line x1="820" y1="654" x2="880" y2="654"/>
+        <line x1="1032" y1="648" x2="1096" y2="648"/>
+      </g>
+      <!-- Alt PSU bölmesi üst RGB şeridi (sönük zemin + 13s'de pürüzsüz yanan RGB şerit) -->
+      <rect x="802" y="620" width="314" height="5" rx="2.5" fill="#334054"/>
+      <rect x="802" y="620" width="314" height="5" rx="2.5" fill="url(#rgb-strip-top)" opacity="0">
+        <animate attributeName="opacity" begin="13s" dur="0.25s" repeatCount="1" fill="freeze" values="0; 1"/>
+      </rect>
+      <!-- Üst tavan RGB şeridi (sönük zemin + 13s'de pürüzsüz yanan RGB şerit) -->
+      <rect x="802" y="321" width="314" height="6" rx="3" fill="#334054"/>
+      <rect x="802" y="321" width="314" height="6" rx="3" fill="url(#rgb-strip-top)" opacity="0">
+        <animate attributeName="opacity" begin="13s" dur="0.25s" repeatCount="1" fill="freeze" values="0; 1"/>
+      </rect>
+    </g>
+
+    <!-- 13-16s: Kasa içi renkli arka aydınlatma (parçaların arkasından ışık saçar) -->
+    <g id="case-rgb-backglow" clip-path="url(#case-interior-clip)" opacity="0">
+      <animate attributeName="opacity" begin="13s" dur="0.35s" repeatCount="1" fill="freeze"
+               calcMode="spline" keyTimes="0; 0.5; 1" values="0; 1; 0.92"
+               keySplines="0.2 0.85 0.3 1; 0.42 0 0.58 1"/>
+      <rect x="796" y="318" width="326" height="306" fill="url(#rgb-wash-inside)"/>
+      <circle cx="916" cy="414" r="95" fill="#4FF7EB" opacity="0.24">
+        <animate attributeName="fill" begin="13s" dur="3s" repeatCount="1" fill="freeze"
+                 values="#4FF7EB; #A26BFF; #FF5CB5; #FFD257; #4FF7EB"/>
+      </circle>
+      <circle cx="940" cy="544" r="105" fill="#FF5CB5" opacity="0.22">
+        <animate attributeName="fill" begin="13s" dur="3s" repeatCount="1" fill="freeze"
+                 values="#FF5CB5; #FFD257; #4FF7EB; #A26BFF; #FF5CB5"/>
+      </circle>
+    </g>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- KATMAN 5: MASA ÜSTÜNDEKİ KUTULARIN ARKA YÜZÜ (x=602..768, y=586..698) -->
+  <!-- Parçalar bu katmanla Katman 7 arasından çıkar: kutunun İÇİNDEN gelir! -->
+  <!-- ===================================================================== -->
+  <g id="layer-unboxing-boxes-back">
+    <!-- KUTU 1 ARKA: Anakart Kutusu (2.04s .. 3.96s) -->
+    <g transform="translate(686, 698)" opacity="0">
+      <animate attributeName="opacity" begin="2.04s" dur="1.92s" repeatCount="1" fill="freeze"
+               keyTimes="0; 0.08; 0.90; 1" values="0; 1; 1; 0"/>
+      <g transform="scale(0.3, 0.3)">
+        <animateTransform attributeName="transform" type="scale" begin="2.04s" dur="1.92s" repeatCount="1" fill="freeze"
+                          calcMode="spline" keyTimes="0; 0.14; 0.22; 0.90; 1" values="0.3 0.3; 1.05 1.05; 1 1; 1 1; 0.55 0.55"
+                          keySplines="0.2 0.85 0.3 1; 0.42 0 0.58 1; 0 0 1 1; 0.4 0 0.8 0.4"/>
+        <!-- Açık arka kapak + kutu içi karanlığı -->
+        <polygon points="-66,-106 66,-106 76,-132 -56,-132" fill="#3D5E82" stroke="#231C26" stroke-width="2.6" stroke-linejoin="round"/>
+        <rect x="-66" y="-106" width="132" height="24" fill="#172230" stroke="#231C26" stroke-width="2.4"/>
+      </g>
+    </g>
+
+    <!-- KUTU 2 ARKA: RAM Kutusu (4.04s .. 5.96s) -->
+    <g transform="translate(686, 698)" opacity="0">
+      <animate attributeName="opacity" begin="4.04s" dur="1.92s" repeatCount="1" fill="freeze"
+               keyTimes="0; 0.08; 0.90; 1" values="0; 1; 1; 0"/>
+      <g transform="scale(0.3, 0.3)">
+        <animateTransform attributeName="transform" type="scale" begin="4.04s" dur="1.92s" repeatCount="1" fill="freeze"
+                          calcMode="spline" keyTimes="0; 0.14; 0.22; 0.90; 1" values="0.3 0.3; 1.05 1.05; 1 1; 1 1; 0.55 0.55"
+                          keySplines="0.2 0.85 0.3 1; 0.42 0 0.58 1; 0 0 1 1; 0.4 0 0.8 0.4"/>
+        <polygon points="-48,-102 48,-102 58,-126 -38,-126" fill="#3BAEA3" stroke="#231C26" stroke-width="2.6" stroke-linejoin="round"/>
+        <rect x="-48" y="-102" width="96" height="24" fill="#14212E" stroke="#231C26" stroke-width="2.4"/>
+      </g>
+    </g>
+
+    <!-- KUTU 3 ARKA: İşlemci Kutusu (6.04s .. 7.96s) -->
+    <g transform="translate(686, 698)" opacity="0">
+      <animate attributeName="opacity" begin="6.04s" dur="1.92s" repeatCount="1" fill="freeze"
+               keyTimes="0; 0.08; 0.90; 1" values="0; 1; 1; 0"/>
+      <g transform="scale(0.3, 0.3)">
+        <animateTransform attributeName="transform" type="scale" begin="6.04s" dur="1.92s" repeatCount="1" fill="freeze"
+                          calcMode="spline" keyTimes="0; 0.14; 0.22; 0.90; 1" values="0.3 0.3; 1.05 1.05; 1 1; 1 1; 0.55 0.55"
+                          keySplines="0.2 0.85 0.3 1; 0.42 0 0.58 1; 0 0 1 1; 0.4 0 0.8 0.4"/>
+        <polygon points="-50,-96 50,-96 60,-120 -40,-120" fill="#E06D4F" stroke="#231C26" stroke-width="2.6" stroke-linejoin="round"/>
+        <rect x="-50" y="-96" width="100" height="22" fill="#21181C" stroke="#231C26" stroke-width="2.4"/>
+      </g>
+    </g>
+
+    <!-- KUTU 4 ARKA: Soğutucu Kutusu (8.04s .. 9.96s) -->
+    <g transform="translate(686, 698)" opacity="0">
+      <animate attributeName="opacity" begin="10.04s" dur="1.92s" repeatCount="1" fill="freeze"
+               keyTimes="0; 0.08; 0.90; 1" values="0; 1; 1; 0"/>
+      <g transform="scale(0.3, 0.3)">
+        <animateTransform attributeName="transform" type="scale" begin="10.04s" dur="1.92s" repeatCount="1" fill="freeze"
+                          calcMode="spline" keyTimes="0; 0.14; 0.22; 0.90; 1" values="0.3 0.3; 1.05 1.05; 1 1; 1 1; 0.55 0.55"
+                          keySplines="0.2 0.85 0.3 1; 0.42 0 0.58 1; 0 0 1 1; 0.4 0 0.8 0.4"/>
+        <polygon points="-62,-108 62,-108 72,-132 -52,-132" fill="#8C598E" stroke="#231C26" stroke-width="2.6" stroke-linejoin="round"/>
+        <rect x="-62" y="-108" width="124" height="24" fill="#231826" stroke="#231C26" stroke-width="2.4"/>
+      </g>
+    </g>
+
+    <!-- KUTU 5 ARKA: Ekran Kartı Kutusu (10.04s .. 11.96s) -->
+    <g transform="translate(686, 698)" opacity="0">
+      <animate attributeName="opacity" begin="8.04s" dur="1.92s" repeatCount="1" fill="freeze"
+               keyTimes="0; 0.08; 0.90; 1" values="0; 1; 1; 0"/>
+      <g transform="scale(0.3, 0.3)">
+        <animateTransform attributeName="transform" type="scale" begin="8.04s" dur="1.92s" repeatCount="1" fill="freeze"
+                          calcMode="spline" keyTimes="0; 0.14; 0.22; 0.90; 1" values="0.3 0.3; 1.05 1.05; 1 1; 1 1; 0.55 0.55"
+                          keySplines="0.2 0.85 0.3 1; 0.42 0 0.58 1; 0 0 1 1; 0.4 0 0.8 0.4"/>
+        <polygon points="-78,-102 78,-102 88,-126 -68,-126" fill="#4B9B7B" stroke="#231C26" stroke-width="2.6" stroke-linejoin="round"/>
+        <rect x="-78" y="-102" width="156" height="24" fill="#172325" stroke="#231C26" stroke-width="2.4"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- KATMAN 6: 5 BÜYÜK VE NET BİLGİSAYAR PARÇASI (2-12s MONTAJ ANİMASYONU) -->
+  <!-- 1: Anakart (2-4s) -> 2: RAM (4-6s) -> 3: CPU (6-8s)                   -->
+  <!-- -> 4: Soğutucu (8-10s) -> 5: İki Fanlı Ekran Kartı (10-12s)           -->
+  <!-- ===================================================================== -->
+  <g id="layer-pc-parts">
+
+    <!-- 1. ANAKART (2.22s -> 3.74s, yerleşim: 937, 465) -->
+    <g id="part-mobo-anim" opacity="0">
+      <animate attributeName="opacity" begin="2.22s" dur="0.12s" repeatCount="1" fill="freeze" values="0; 1"/>
+      <g transform="translate(686, 636)">
+        <animateTransform attributeName="transform" type="translate" begin="2.22s" dur="1.52s" repeatCount="1" fill="freeze"
+                          calcMode="spline" keyTimes="0; 0.34; 0.52; 0.88; 1"
+                          values="686 636; 720 445; 738 442; 937 465; 937 465"
+                          keySplines="0.2 0.85 0.3 1; 0.42 0 0.58 1; 0.35 0.05 0.25 1; 0.42 0 0.58 1"/>
+        <g transform="rotate(-6)">
+          <animateTransform attributeName="transform" type="rotate" begin="2.22s" dur="1.52s" repeatCount="1" fill="freeze"
+                            calcMode="spline" keyTimes="0; 0.34; 0.52; 0.88; 1"
+                            values="-6; -4; -2; 0; 0"
+                            keySplines="0.2 0.85 0.3 1; 0.42 0 0.58 1; 0.35 0.05 0.25 1; 0 0 1 1"/>
+          <g transform="scale(0.42, 0.42)">
+            <animateTransform attributeName="transform" type="scale" begin="2.22s" dur="1.52s" repeatCount="1" fill="freeze"
+                              calcMode="spline" keyTimes="0; 0.34; 0.52; 0.88; 1"
+                              values="0.42 0.42; 1.04 1.04; 1.04 1.04; 1.02 1.02; 1 1"
+                              keySplines="0.2 0.85 0.3 1; 0 0 1 1; 0.35 0.05 0.25 1; 0.2 0.85 0.3 1"/>
+            <use href="#part-mobo-art" xlink:href="#part-mobo-art"/>
+          </g>
+        </g>
+      </g>
+    </g>
+
+    <!-- 2. RAM MODÜLLERİ (4.22s -> 5.74s, yerleşim: 1013, 419; SMIL doğrudan DOM'da) -->
+    <g id="part-ram-anim" opacity="0">
+      <animate attributeName="opacity" begin="4.22s" dur="0.12s" repeatCount="1" fill="freeze" values="0; 1"/>
+      <g transform="translate(686, 642)">
+        <animateTransform attributeName="transform" type="translate" begin="4.22s" dur="1.52s" repeatCount="1" fill="freeze"
+                          calcMode="spline" keyTimes="0; 0.34; 0.52; 0.84; 1"
+                          values="686 642; 724 448; 744 444; 1013 396; 1013 419"
+                          keySplines="0.2 0.85 0.3 1; 0.42 0 0.58 1; 0.35 0.05 0.25 1; 0.2 0.85 0.3 1"/>
+        <g transform="rotate(-14)">
+          <animateTransform attributeName="transform" type="rotate" begin="4.22s" dur="1.52s" repeatCount="1" fill="freeze"
+                            calcMode="spline" keyTimes="0; 0.34; 0.52; 0.84; 1"
+                            values="-14; 16; 12; 0; 0"
+                            keySplines="0.2 0.85 0.3 1; 0.42 0 0.58 1; 0.35 0.05 0.25 1; 0 0 1 1"/>
+          <g transform="scale(0.55, 0.55)">
+            <animateTransform attributeName="transform" type="scale" begin="4.22s" dur="1.52s" repeatCount="1" fill="freeze"
+                              calcMode="spline" keyTimes="0; 0.34; 0.52; 0.84; 1"
+                              values="0.55 0.55; 1.38 1.38; 1.38 1.38; 1 1; 1 1"
+                              keySplines="0.2 0.85 0.3 1; 0 0 1 1; 0.35 0.05 0.25 1; 0 0 1 1"/>
+            <!-- Sol RAM çubuğu -->
+            <g transform="translate(-14, 0)">
+              <rect x="-11" y="-50" width="5" height="44" rx="1" fill="#F2BA49" stroke="#231C26" stroke-width="1.4"/>
+              <rect x="-11" y="2" width="5" height="48" rx="1" fill="#F2BA49" stroke="#231C26" stroke-width="1.4"/>
+              <rect x="-7" y="-56" width="15" height="112" rx="3" fill="#2A4059" stroke="#231C26" stroke-width="2.4"/>
+              <line x1="-3" y1="-34" x2="4" y2="-28" stroke="#5FD4C6" stroke-width="2.2" stroke-linecap="round"/>
+              <line x1="-3" y1="-12" x2="4" y2="-6" stroke="#5FD4C6" stroke-width="2.2" stroke-linecap="round"/>
+              <line x1="-3" y1="10" x2="4" y2="16" stroke="#5FD4C6" stroke-width="2.2" stroke-linecap="round"/>
+              <line x1="-3" y1="32" x2="4" y2="38" stroke="#5FD4C6" stroke-width="2.2" stroke-linecap="round"/>
+              <rect x="4" y="-54" width="5" height="108" rx="2" fill="#5FD4C6" stroke="#231C26" stroke-width="1.5">
+                <animate attributeName="fill" begin="13s" dur="3s" repeatCount="1" fill="freeze"
+                         values="#5CF7EC; #B36BFF; #FF5CB5; #FFD257; #5CF7EC"/>
+              </rect>
+            </g>
+            <!-- Sağ RAM çubuğu -->
+            <g transform="translate(15, 0)">
+              <rect x="-11" y="-50" width="5" height="44" rx="1" fill="#F2BA49" stroke="#231C26" stroke-width="1.4"/>
+              <rect x="-11" y="2" width="5" height="48" rx="1" fill="#F2BA49" stroke="#231C26" stroke-width="1.4"/>
+              <rect x="-7" y="-56" width="15" height="112" rx="3" fill="#24374D" stroke="#231C26" stroke-width="2.4"/>
+              <line x1="-3" y1="-34" x2="4" y2="-28" stroke="#F4C152" stroke-width="2.2" stroke-linecap="round"/>
+              <line x1="-3" y1="-12" x2="4" y2="-6" stroke="#F4C152" stroke-width="2.2" stroke-linecap="round"/>
+              <line x1="-3" y1="10" x2="4" y2="16" stroke="#F4C152" stroke-width="2.2" stroke-linecap="round"/>
+              <line x1="-3" y1="32" x2="4" y2="38" stroke="#F4C152" stroke-width="2.2" stroke-linecap="round"/>
+              <rect x="4" y="-54" width="5" height="108" rx="2" fill="#F4C152" stroke="#231C26" stroke-width="1.5">
+                <animate attributeName="fill" begin="13s" dur="3s" repeatCount="1" fill="freeze"
+                         values="#FF5CB5; #FFD257; #5CF7EC; #B36BFF; #FF5CB5"/>
+              </rect>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+
+    <!-- 3. İŞLEMCİ / CPU (6.22s -> 7.74s, yerleşim: 914, 416) -->
+    <g id="part-cpu-anim" opacity="0">
+      <animate attributeName="opacity" begin="6.22s" dur="0.12s" repeatCount="1" fill="freeze" values="0; 1"/>
+      <g transform="translate(686, 645)">
+        <animateTransform attributeName="transform" type="translate" begin="6.22s" dur="1.52s" repeatCount="1" fill="freeze"
+                          calcMode="spline" keyTimes="0; 0.34; 0.54; 0.84; 1"
+                          values="686 645; 726 446; 744 442; 914 394; 914 416"
+                          keySplines="0.2 0.85 0.3 1; 0.42 0 0.58 1; 0.35 0.05 0.25 1; 0.2 0.85 0.3 1"/>
+        <g transform="rotate(-10)">
+          <animateTransform attributeName="transform" type="rotate" begin="6.22s" dur="1.52s" repeatCount="1" fill="freeze"
+                            calcMode="spline" keyTimes="0; 0.34; 0.54; 0.84; 1"
+                            values="-10; -8; -4; 0; 0"
+                            keySplines="0.2 0.85 0.3 1; 0.42 0 0.58 1; 0.35 0.05 0.25 1; 0 0 1 1"/>
+          <g transform="scale(0.65, 0.65)">
+            <animateTransform attributeName="transform" type="scale" begin="6.22s" dur="1.52s" repeatCount="1" fill="freeze"
+                              calcMode="spline" keyTimes="0; 0.34; 0.54; 0.84; 1"
+                              values="0.65 0.65; 1.65 1.65; 1.65 1.65; 1.05 1.05; 1 1"
+                              keySplines="0.2 0.85 0.3 1; 0 0 1 1; 0.35 0.05 0.25 1; 0.2 0.85 0.3 1"/>
+            <use href="#part-cpu-art" xlink:href="#part-cpu-art"/>
+          </g>
+        </g>
+      </g>
+    </g>
+
+    <!-- 4. İŞLEMCİ SOĞUTUCUSU (8.22s -> 9.74s, yerleşim: 916, 414; SMIL doğrudan DOM'da) -->
+    <g id="part-cooler-anim" opacity="0">
+      <animate attributeName="opacity" begin="10.22s" dur="0.12s" repeatCount="1" fill="freeze" values="0; 1"/>
+      <g transform="translate(686, 638)">
+        <animateTransform attributeName="transform" type="translate" begin="10.22s" dur="1.52s" repeatCount="1" fill="freeze"
+                          calcMode="spline" keyTimes="0; 0.34; 0.52; 0.86; 1"
+                          values="686 638; 726 442; 744 438; 916 402; 916 414"
+                          keySplines="0.2 0.85 0.3 1; 0.42 0 0.58 1; 0.35 0.05 0.25 1; 0.2 0.85 0.3 1"/>
+        <g transform="rotate(-8)">
+          <animateTransform attributeName="transform" type="rotate" begin="10.22s" dur="1.52s" repeatCount="1" fill="freeze"
+                            calcMode="spline" keyTimes="0; 0.34; 0.52; 0.86; 1"
+                            values="-8; -6; -3; 0; 0"
+                            keySplines="0.2 0.85 0.3 1; 0.42 0 0.58 1; 0.35 0.05 0.25 1; 0 0 1 1"/>
+          <g transform="scale(0.55, 0.55)">
+            <animateTransform attributeName="transform" type="scale" begin="10.22s" dur="1.52s" repeatCount="1" fill="freeze"
+                              calcMode="spline" keyTimes="0; 0.34; 0.52; 0.86; 1"
+                              values="0.55 0.55; 1.16 1.16; 1.16 1.16; 1.04 1.04; 1 1"
+                              keySplines="0.2 0.85 0.3 1; 0 0 1 1; 0.35 0.05 0.25 1; 0.2 0.85 0.3 1"/>
+            <!-- Üstten çıkan 4 adet parlak bakır ısı borusu ucu -->
+            <g stroke="#231C26" stroke-width="2.2">
+              <rect x="-34" y="-58" width="11" height="14" rx="4" fill="#DA7A48"/>
+              <rect x="-15" y="-58" width="11" height="14" rx="4" fill="#E48855"/>
+              <rect x="4" y="-58" width="11" height="14" rx="4" fill="#DA7A48"/>
+              <rect x="23" y="-58" width="11" height="14" rx="4" fill="#E48855"/>
+            </g>
+            <!-- Alüminyum soğutma kanatçığı kulesi -->
+            <rect x="-50" y="-48" width="100" height="104" rx="8" fill="#B7C4D1" stroke="#231C26" stroke-width="3"/>
+            <g stroke="#7B8B9C" stroke-width="2">
+              <line x1="-47" y1="-36" x2="47" y2="-36"/>
+              <line x1="-47" y1="-26" x2="47" y2="-26"/>
+              <line x1="-47" y1="36" x2="47" y2="36"/>
+              <line x1="-47" y1="46" x2="47" y2="46"/>
+            </g>
+            <rect x="-44" y="-40" width="88" height="88" rx="10" fill="#252F3E" stroke="#231C26" stroke-width="2.8"/>
+            <circle cx="0" cy="4" r="36" fill="#171E29" stroke="#231C26" stroke-width="2.4"/>
+            <!-- Soğutucu RGB dış halkası (13s'de parlak yanar!) -->
+            <circle cx="0" cy="4" r="36" fill="none" stroke="#556B82" stroke-width="4">
+              <animate attributeName="stroke" begin="13s" dur="3s" repeatCount="1" fill="freeze"
+                       values="#4FF7EB; #FF5CB5; #FFD257; #A26BFF; #4FF7EB"/>
+            </circle>
+            <!-- Dönen fan kanatları (13-16s arasında döner!) -->
+            <g transform="translate(0, 4)">
+              <g id="cooler-fan-blades">
+                <animateTransform attributeName="transform" type="rotate"
+                                  begin="13.05s" dur="2.95s" repeatCount="1" fill="freeze"
+                                  calcMode="spline" keyTimes="0; 0.25; 1" values="0; 200; 1620"
+                                  keySplines="0.45 0 0.75 1; 0 0 1 1"/>
+                <g fill="#42556C" stroke="#231C26" stroke-width="1.8">
+                  <path d="M 0 0 Q 10 -18 2 -32 Q -9 -26 -5 -6 Z"/>
+                  <path d="M 0 0 Q 10 -18 2 -32 Q -9 -26 -5 -6 Z" transform="rotate(51.4)"/>
+                  <path d="M 0 0 Q 10 -18 2 -32 Q -9 -26 -5 -6 Z" transform="rotate(102.8)"/>
+                  <path d="M 0 0 Q 10 -18 2 -32 Q -9 -26 -5 -6 Z" transform="rotate(154.3)"/>
+                  <path d="M 0 0 Q 10 -18 2 -32 Q -9 -26 -5 -6 Z" transform="rotate(205.7)"/>
+                  <path d="M 0 0 Q 10 -18 2 -32 Q -9 -26 -5 -6 Z" transform="rotate(257.1)"/>
+                  <path d="M 0 0 Q 10 -18 2 -32 Q -9 -26 -5 -6 Z" transform="rotate(308.6)"/>
+                </g>
+                <circle cx="0" cy="0" r="10.5" fill="#D2DCE6" stroke="#231C26" stroke-width="2.2"/>
+                <circle cx="0" cy="0" r="4.5" fill="#4E657E">
+                  <animate attributeName="fill" begin="13s" dur="3s" repeatCount="1" fill="freeze"
+                           values="#4FF7EB; #FFD257; #FF5CB5; #4FF7EB"/>
+                </circle>
+              </g>
+            </g>
+            <g fill="#C6D1DC" stroke="#231C26" stroke-width="1.4">
+              <circle cx="-35" cy="-31" r="3"/>
+              <circle cx="35" cy="-31" r="3"/>
+              <circle cx="-35" cy="39" r="3"/>
+              <circle cx="35" cy="39" r="3"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+
+    <!-- 5. İKİ FANLI EKRAN KARTI (10.22s -> 11.80s, yerleşim: 939, 544; SMIL doğrudan DOM'da) -->
+    <g id="part-gpu-anim" opacity="0">
+      <animate attributeName="opacity" begin="8.22s" dur="0.12s" repeatCount="1" fill="freeze" values="0; 1"/>
+      <g transform="translate(686, 644)">
+        <animateTransform attributeName="transform" type="translate" begin="8.22s" dur="1.58s" repeatCount="1" fill="freeze"
+                          calcMode="spline" keyTimes="0; 0.34; 0.54; 0.86; 1"
+                          values="686 644; 726 456; 748 464; 939 532; 939 544"
+                          keySplines="0.2 0.85 0.3 1; 0.42 0 0.58 1; 0.35 0.05 0.25 1; 0.2 0.85 0.3 1"/>
+        <g transform="rotate(-5)">
+          <animateTransform attributeName="transform" type="rotate" begin="8.22s" dur="1.58s" repeatCount="1" fill="freeze"
+                            calcMode="spline" keyTimes="0; 0.34; 0.54; 0.86; 1"
+                            values="-5; -5; -2; 0; 0"
+                            keySplines="0.2 0.85 0.3 1; 0.42 0 0.58 1; 0.35 0.05 0.25 1; 0 0 1 1"/>
+          <g transform="scale(0.50, 0.50)">
+            <animateTransform attributeName="transform" type="scale" begin="8.22s" dur="1.58s" repeatCount="1" fill="freeze"
+                              calcMode="spline" keyTimes="0; 0.34; 0.54; 0.86; 1"
+                              values="0.50 0.50; 1.08 1.08; 1.08 1.08; 1.02 1.02; 1 1"
+                              keySplines="0.2 0.85 0.3 1; 0 0 1 1; 0.35 0.05 0.25 1; 0.2 0.85 0.3 1"/>
+            <!-- Alt altın PCIe bağlantı pinleri -->
+            <rect x="-86" y="40" width="108" height="9" rx="2" fill="#E8B243" stroke="#231C26" stroke-width="2"/>
+            <rect x="-66" y="43" width="6" height="6" fill="#231C26"/>
+            <!-- Sol metal I/O montaj braketi -->
+            <rect x="-126" y="-46" width="11" height="92" rx="2.5" fill="#C4D0DC" stroke="#231C26" stroke-width="2.6"/>
+            <line x1="-122" y1="-26" x2="-119" y2="-26" stroke="#231C26" stroke-width="2.2" stroke-linecap="round"/>
+            <line x1="-122" y1="-12" x2="-119" y2="-12" stroke="#231C26" stroke-width="2.2" stroke-linecap="round"/>
+            <line x1="-122" y1="2" x2="-119" y2="2" stroke="#231C26" stroke-width="2.2" stroke-linecap="round"/>
+            <line x1="-122" y1="16" x2="-119" y2="16" stroke="#231C26" stroke-width="2.2" stroke-linecap="round"/>
+            <!-- Ana köşeli zırhlı ekran kartı gövdesi -->
+            <path d="M -116 -42 L 106 -42 L 122 -26 L 122 30 L 108 42 L -116 42 Z"
+                  fill="#24323F" stroke="#231C26" stroke-width="3.2" stroke-linejoin="round"/>
+            <polygon points="-114,-40 -74,-40 -90,40 -114,40" fill="#324658"/>
+            <polygon points="82,-40 105,-40 120,-25 120,28 106,40 94,40" fill="#324658"/>
+            <!-- Üst RGB aksan şeridi (13s'de parlak yanar!) -->
+            <rect x="-98" y="-36" width="192" height="6" rx="3" fill="#4FB898">
+              <animate attributeName="fill" begin="13s" dur="3s" repeatCount="1" fill="freeze"
+                       values="#4FF7EB; #FF5CB5; #FFD257; #A26BFF; #4FF7EB"/>
+            </rect>
+            <rect x="-98" y="33" width="66" height="4.5" rx="2" fill="#4FB898"/>
+            <rect x="28" y="33" width="66" height="4.5" rx="2" fill="#F2B84B"/>
+
+            <!-- SOL BÜYÜK GPU FANI (cx=-46, cy=2, r=32) -->
+            <g transform="translate(-46, 2)">
+              <circle cx="0" cy="0" r="32" fill="#151D26" stroke="#231C26" stroke-width="2.4"/>
+              <circle cx="0" cy="0" r="31" fill="none" stroke="#52B59A" stroke-width="3.6">
+                <animate attributeName="stroke" begin="13s" dur="3s" repeatCount="1" fill="freeze"
+                         values="#4FF7EB; #A26BFF; #FF5CB5; #FFD257; #4FF7EB"/>
+              </circle>
+              <g id="gpu-fan-1-spin">
+                <animateTransform attributeName="transform" type="rotate"
+                                  begin="13.05s" dur="2.95s" repeatCount="1" fill="freeze"
+                                  calcMode="spline" keyTimes="0; 0.25; 1" values="0; 210; 1680"
+                                  keySplines="0.45 0 0.75 1; 0 0 1 1"/>
+                <g fill="#3E5266" stroke="#231C26" stroke-width="1.6">
+                  <path d="M 0 0 Q 9 -16 2 -28 Q -8 -23 -4 -5 Z"/>
+                  <path d="M 0 0 Q 9 -16 2 -28 Q -8 -23 -4 -5 Z" transform="rotate(51.4)"/>
+                  <path d="M 0 0 Q 9 -16 2 -28 Q -8 -23 -4 -5 Z" transform="rotate(102.8)"/>
+                  <path d="M 0 0 Q 9 -16 2 -28 Q -8 -23 -4 -5 Z" transform="rotate(154.3)"/>
+                  <path d="M 0 0 Q 9 -16 2 -28 Q -8 -23 -4 -5 Z" transform="rotate(205.7)"/>
+                  <path d="M 0 0 Q 9 -16 2 -28 Q -8 -23 -4 -5 Z" transform="rotate(257.1)"/>
+                  <path d="M 0 0 Q 9 -16 2 -28 Q -8 -23 -4 -5 Z" transform="rotate(308.6)"/>
+                </g>
+                <circle cx="0" cy="0" r="9.5" fill="#CFD9E2" stroke="#231C26" stroke-width="2"/>
+                <circle cx="0" cy="0" r="4" fill="#4FB898">
+                  <animate attributeName="fill" begin="13s" dur="3s" repeatCount="1" fill="freeze"
+                           values="#4FF7EB; #FF5CB5; #FFD257; #4FF7EB"/>
+                </circle>
+              </g>
+            </g>
+
+            <!-- SAĞ BÜYÜK GPU FANI (cx=48, cy=2, r=32) -->
+            <g transform="translate(48, 2)">
+              <circle cx="0" cy="0" r="32" fill="#151D26" stroke="#231C26" stroke-width="2.4"/>
+              <circle cx="0" cy="0" r="31" fill="none" stroke="#52B59A" stroke-width="3.6">
+                <animate attributeName="stroke" begin="13s" dur="3s" repeatCount="1" fill="freeze"
+                         values="#FF5CB5; #FFD257; #4FF7EB; #A26BFF; #FF5CB5"/>
+              </circle>
+              <g id="gpu-fan-2-spin">
+                <animateTransform attributeName="transform" type="rotate"
+                                  begin="13.05s" dur="2.95s" repeatCount="1" fill="freeze"
+                                  calcMode="spline" keyTimes="0; 0.25; 1" values="0; 210; 1680"
+                                  keySplines="0.45 0 0.75 1; 0 0 1 1"/>
+                <g fill="#3E5266" stroke="#231C26" stroke-width="1.6">
+                  <path d="M 0 0 Q 9 -16 2 -28 Q -8 -23 -4 -5 Z"/>
+                  <path d="M 0 0 Q 9 -16 2 -28 Q -8 -23 -4 -5 Z" transform="rotate(51.4)"/>
+                  <path d="M 0 0 Q 9 -16 2 -28 Q -8 -23 -4 -5 Z" transform="rotate(102.8)"/>
+                  <path d="M 0 0 Q 9 -16 2 -28 Q -8 -23 -4 -5 Z" transform="rotate(154.3)"/>
+                  <path d="M 0 0 Q 9 -16 2 -28 Q -8 -23 -4 -5 Z" transform="rotate(205.7)"/>
+                  <path d="M 0 0 Q 9 -16 2 -28 Q -8 -23 -4 -5 Z" transform="rotate(257.1)"/>
+                  <path d="M 0 0 Q 9 -16 2 -28 Q -8 -23 -4 -5 Z" transform="rotate(308.6)"/>
+                </g>
+                <circle cx="0" cy="0" r="9.5" fill="#CFD9E2" stroke="#231C26" stroke-width="2"/>
+                <circle cx="0" cy="0" r="4" fill="#F2B84B">
+                  <animate attributeName="fill" begin="13s" dur="3s" repeatCount="1" fill="freeze"
+                           values="#FF5CB5; #4FF7EB; #FFD257; #FF5CB5"/>
+                </circle>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+
+    <!-- Her parça yerine oturunca çıkan kısa kurulum "tık!" parıltıları -->
+    <!-- Tık 1: Anakart (3.70s) -->
+    <g transform="translate(1042, 352)" opacity="0">
+      <animate attributeName="opacity" begin="3.70s" dur="0.34s" repeatCount="1" fill="freeze"
+               keyTimes="0; 0.25; 1" values="0; 1; 0"/>
+      <g transform="scale(0.3, 0.3)">
+        <animateTransform attributeName="transform" type="scale" begin="3.70s" dur="0.34s" repeatCount="1" fill="freeze"
+                          keyTimes="0; 0.35; 1" values="0.3 0.3; 1.25 1.25; 0.5 0.5"/>
+        <use href="#sparkle-star" xlink:href="#sparkle-star"/>
+      </g>
+    </g>
+    <!-- Tık 2: RAM (5.70s) -->
+    <g transform="translate(1038, 366)" opacity="0">
+      <animate attributeName="opacity" begin="5.70s" dur="0.34s" repeatCount="1" fill="freeze"
+               keyTimes="0; 0.25; 1" values="0; 1; 0"/>
+      <g transform="scale(0.3, 0.3)">
+        <animateTransform attributeName="transform" type="scale" begin="5.70s" dur="0.34s" repeatCount="1" fill="freeze"
+                          keyTimes="0; 0.35; 1" values="0.3 0.3; 1.2 1.2; 0.5 0.5"/>
+        <use href="#sparkle-star" xlink:href="#sparkle-star"/>
+      </g>
+    </g>
+    <!-- Tık 3: CPU (7.70s) -->
+    <g transform="translate(946, 386)" opacity="0">
+      <animate attributeName="opacity" begin="7.70s" dur="0.34s" repeatCount="1" fill="freeze"
+               keyTimes="0; 0.25; 1" values="0; 1; 0"/>
+      <g transform="scale(0.3, 0.3)">
+        <animateTransform attributeName="transform" type="scale" begin="7.70s" dur="0.34s" repeatCount="1" fill="freeze"
+                          keyTimes="0; 0.35; 1" values="0.3 0.3; 1.25 1.25; 0.5 0.5"/>
+        <use href="#sparkle-star" xlink:href="#sparkle-star"/>
+      </g>
+    </g>
+    <!-- Tık 4: Soğutucu (9.70s) -->
+    <g transform="translate(966, 364)" opacity="0">
+      <animate attributeName="opacity" begin="11.70s" dur="0.34s" repeatCount="1" fill="freeze"
+               keyTimes="0; 0.25; 1" values="0; 1; 0"/>
+      <g transform="scale(0.3, 0.3)">
+        <animateTransform attributeName="transform" type="scale" begin="11.70s" dur="0.34s" repeatCount="1" fill="freeze"
+                          keyTimes="0; 0.35; 1" values="0.3 0.3; 1.25 1.25; 0.5 0.5"/>
+        <use href="#sparkle-star" xlink:href="#sparkle-star"/>
+      </g>
+    </g>
+    <!-- Tık 5: Ekran Kartı (11.76s) -->
+    <g transform="translate(1060, 504)" opacity="0">
+      <animate attributeName="opacity" begin="9.76s" dur="0.34s" repeatCount="1" fill="freeze"
+               keyTimes="0; 0.25; 1" values="0; 1; 0"/>
+      <g transform="scale(0.3, 0.3)">
+        <animateTransform attributeName="transform" type="scale" begin="9.76s" dur="0.34s" repeatCount="1" fill="freeze"
+                          keyTimes="0; 0.35; 1" values="0.3 0.3; 1.35 1.35; 0.5 0.5"/>
+        <use href="#sparkle-star" xlink:href="#sparkle-star"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- KATMAN 7: MASA ÜSTÜNDEKİ KUTULARIN ÖN YÜZÜ (YAZISIZ)                  -->
+  <!-- ===================================================================== -->
+  <g id="layer-unboxing-boxes-front">
+    <!-- KUTU 1 ÖN: Anakart Kutusu (2.04s .. 3.96s) -->
+    <g transform="translate(686, 698)" opacity="0">
+      <animate attributeName="opacity" begin="2.04s" dur="1.92s" repeatCount="1" fill="freeze"
+               keyTimes="0; 0.08; 0.90; 1" values="0; 1; 1; 0"/>
+      <g transform="scale(0.3, 0.3)">
+        <animateTransform attributeName="transform" type="scale" begin="2.04s" dur="1.92s" repeatCount="1" fill="freeze"
+                          calcMode="spline" keyTimes="0; 0.14; 0.22; 0.90; 1" values="0.3 0.3; 1.05 1.05; 1 1; 1 1; 0.55 0.55"
+                          keySplines="0.2 0.85 0.3 1; 0.42 0 0.58 1; 0 0 1 1; 0.4 0 0.8 0.4"/>
+        <rect x="-66" y="-102" width="132" height="102" rx="5" fill="#2A3950" stroke="#231C26" stroke-width="2.8"/>
+        <rect x="-64" y="-100" width="128" height="20" rx="3" fill="#4C749E"/>
+        <!-- Soyut anakart ikonu (yazısız) -->
+        <rect x="-44" y="-70" width="38" height="38" rx="4" fill="#1D283A" stroke="#7AA4CF" stroke-width="2"/>
+        <rect x="-35" y="-61" width="20" height="20" rx="2" fill="#F2B84B"/>
+        <line x1="8" y1="-68" x2="8" y2="-32" stroke="#7AA4CF" stroke-width="4" stroke-linecap="round"/>
+        <line x1="20" y1="-68" x2="20" y2="-32" stroke="#7AA4CF" stroke-width="4" stroke-linecap="round"/>
+        <line x1="32" y1="-68" x2="32" y2="-32" stroke="#F2B84B" stroke-width="4" stroke-linecap="round"/>
+        <rect x="-44" y="-20" width="54" height="6" rx="3" fill="#F2B84B"/>
+        <rect x="18" y="-20" width="24" height="6" rx="3" fill="#5ED1C4"/>
+        <rect x="-66" y="-102" width="132" height="102" rx="5" fill="none" stroke="#231C26" stroke-width="2.8"/>
+      </g>
+    </g>
+
+    <!-- KUTU 2 ÖN: RAM Kutusu (4.04s .. 5.96s) -->
+    <g transform="translate(686, 698)" opacity="0">
+      <animate attributeName="opacity" begin="4.04s" dur="1.92s" repeatCount="1" fill="freeze"
+               keyTimes="0; 0.08; 0.90; 1" values="0; 1; 1; 0"/>
+      <g transform="scale(0.3, 0.3)">
+        <animateTransform attributeName="transform" type="scale" begin="4.04s" dur="1.92s" repeatCount="1" fill="freeze"
+                          calcMode="spline" keyTimes="0; 0.14; 0.22; 0.90; 1" values="0.3 0.3; 1.05 1.05; 1 1; 1 1; 0.55 0.55"
+                          keySplines="0.2 0.85 0.3 1; 0.42 0 0.58 1; 0 0 1 1; 0.4 0 0.8 0.4"/>
+        <rect x="-48" y="-98" width="96" height="98" rx="5" fill="#23374B" stroke="#231C26" stroke-width="2.8"/>
+        <rect x="-46" y="-96" width="92" height="18" rx="3" fill="#3BAEA3"/>
+        <rect x="-24" y="-70" width="16" height="46" rx="2" fill="#364C63" stroke="#231C26" stroke-width="2"/>
+        <rect x="-22" y="-67" width="12" height="6" fill="#63E0D2"/>
+        <rect x="-23" y="-27" width="14" height="4" fill="#F2B84B"/>
+        <rect x="6" y="-73" width="17" height="51" rx="2" fill="#2D4259" stroke="#231C26" stroke-width="2"/>
+        <rect x="8" y="-70" width="13" height="6" fill="#F4C152"/>
+        <rect x="7" y="-25" width="15" height="4" fill="#F2B84B"/>
+        <rect x="-30" y="-14" width="38" height="5" rx="2.5" fill="#F2B84B"/>
+        <rect x="14" y="-14" width="18" height="5" rx="2.5" fill="#5ED1C4"/>
+        <rect x="-48" y="-98" width="96" height="98" rx="5" fill="none" stroke="#231C26" stroke-width="2.8"/>
+      </g>
+    </g>
+
+    <!-- KUTU 3 ÖN: İşlemci Kutusu (6.04s .. 7.96s) -->
+    <g transform="translate(686, 698)" opacity="0">
+      <animate attributeName="opacity" begin="6.04s" dur="1.92s" repeatCount="1" fill="freeze"
+               keyTimes="0; 0.08; 0.90; 1" values="0; 1; 1; 0"/>
+      <g transform="scale(0.3, 0.3)">
+        <animateTransform attributeName="transform" type="scale" begin="6.04s" dur="1.92s" repeatCount="1" fill="freeze"
+                          calcMode="spline" keyTimes="0; 0.14; 0.22; 0.90; 1" values="0.3 0.3; 1.05 1.05; 1 1; 1 1; 0.55 0.55"
+                          keySplines="0.2 0.85 0.3 1; 0.42 0 0.58 1; 0 0 1 1; 0.4 0 0.8 0.4"/>
+        <rect x="-50" y="-92" width="100" height="92" rx="5" fill="#3B2B30" stroke="#231C26" stroke-width="2.8"/>
+        <rect x="-48" y="-90" width="96" height="18" rx="3" fill="#E06D4F"/>
+        <rect x="-22" y="-64" width="44" height="44" rx="5" fill="#2D8B6B" stroke="#231C26" stroke-width="2.2"/>
+        <rect x="-13" y="-55" width="26" height="26" rx="3" fill="#CFD8E2" stroke="#231C26" stroke-width="1.8"/>
+        <rect x="-32" y="-12" width="44" height="5" rx="2.5" fill="#F4B254"/>
+        <rect x="18" y="-12" width="16" height="5" rx="2.5" fill="#E06D4F"/>
+        <rect x="-50" y="-92" width="100" height="92" rx="5" fill="none" stroke="#231C26" stroke-width="2.8"/>
+      </g>
+    </g>
+
+    <!-- KUTU 4 ÖN: Soğutucu Kutusu (8.04s .. 9.96s) -->
+    <g transform="translate(686, 698)" opacity="0">
+      <animate attributeName="opacity" begin="10.04s" dur="1.92s" repeatCount="1" fill="freeze"
+               keyTimes="0; 0.08; 0.90; 1" values="0; 1; 1; 0"/>
+      <g transform="scale(0.3, 0.3)">
+        <animateTransform attributeName="transform" type="scale" begin="10.04s" dur="1.92s" repeatCount="1" fill="freeze"
+                          calcMode="spline" keyTimes="0; 0.14; 0.22; 0.90; 1" values="0.3 0.3; 1.05 1.05; 1 1; 1 1; 0.55 0.55"
+                          keySplines="0.2 0.85 0.3 1; 0.42 0 0.58 1; 0 0 1 1; 0.4 0 0.8 0.4"/>
+        <rect x="-62" y="-104" width="124" height="104" rx="5" fill="#46324B" stroke="#231C26" stroke-width="2.8"/>
+        <polygon points="-60,-102 60,-102 60,-82 -60,-74" fill="#8C598E"/>
+        <circle cx="0" cy="-46" r="24" fill="#2B1F30" stroke="#E5A956" stroke-width="2.4"/>
+        <circle cx="0" cy="-46" r="7" fill="#E5A956"/>
+        <path d="M 0 -68 Q 9 -57 0 -46 M 22 -46 Q 11 -37 0 -46 M 0 -24 Q -9 -35 0 -46 M -22 -46 Q -11 -55 0 -46" stroke="#BA82BC" stroke-width="2.6" fill="none"/>
+        <rect x="-34" y="-14" width="44" height="5" rx="2.5" fill="#E5A956"/>
+        <rect x="16" y="-14" width="20" height="5" rx="2.5" fill="#BA82BC"/>
+        <rect x="-62" y="-104" width="124" height="104" rx="5" fill="none" stroke="#231C26" stroke-width="2.8"/>
+      </g>
+    </g>
+
+    <!-- KUTU 5 ÖN: İki Fanlı Ekran Kartı Kutusu (10.04s .. 11.96s) -->
+    <g transform="translate(686, 698)" opacity="0">
+      <animate attributeName="opacity" begin="8.04s" dur="1.92s" repeatCount="1" fill="freeze"
+               keyTimes="0; 0.08; 0.90; 1" values="0; 1; 1; 0"/>
+      <g transform="scale(0.3, 0.3)">
+        <animateTransform attributeName="transform" type="scale" begin="8.04s" dur="1.92s" repeatCount="1" fill="freeze"
+                          calcMode="spline" keyTimes="0; 0.14; 0.22; 0.90; 1" values="0.3 0.3; 1.05 1.05; 1 1; 1 1; 0.55 0.55"
+                          keySplines="0.2 0.85 0.3 1; 0.42 0 0.58 1; 0 0 1 1; 0.4 0 0.8 0.4"/>
+        <rect x="-78" y="-98" width="156" height="98" rx="6" fill="#253638" stroke="#231C26" stroke-width="2.8"/>
+        <polygon points="-76,-96 -20,-96 -38,-2 -76,-2" fill="#4B9B7B"/>
+        <polygon points="-32,-96 -18,-96 -36,-2 -50,-2" fill="#6EC29E"/>
+        <rect x="-46" y="-74" width="108" height="52" rx="5" fill="#1B2629" stroke="#231C26" stroke-width="2.2"/>
+        <circle cx="-18" cy="-48" r="18" fill="#2E3F44" stroke="#6EC29E" stroke-width="2.2"/>
+        <circle cx="-18" cy="-48" r="5.5" fill="#6EC29E"/>
+        <circle cx="32" cy="-48" r="18" fill="#2E3F44" stroke="#6EC29E" stroke-width="2.2"/>
+        <circle cx="32" cy="-48" r="5.5" fill="#6EC29E"/>
+        <rect x="-26" y="-14" width="52" height="5" rx="2.5" fill="#6EC29E"/>
+        <rect x="34" y="-14" width="24" height="5" rx="2.5" fill="#F2B84B"/>
+        <rect x="-78" y="-98" width="156" height="98" rx="6" fill="none" stroke="#231C26" stroke-width="2.8"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- KATMAN 8: MENTEŞELİ TEMPERLİ CAM YAN PANEL (0-12s AÇIK, 12-13s KAPANIR)-->
+  <!-- Sağ menteşe x=1122 | Kapalı konum: x=796..1122, y=318..674            -->
+  <!-- ===================================================================== -->
+  <g id="layer-pc-case-glass-door">
+    <!-- Sağ kenardaki iki küçük metal menteşe (her zaman sabit) -->
+    <rect x="1118" y="366" width="12" height="24" rx="2" fill="#4C5A6E" stroke="#231C26" stroke-width="2"/>
+    <rect x="1118" y="576" width="12" height="24" rx="2" fill="#4C5A6E" stroke="#231C26" stroke-width="2"/>
+
+    <!-- Menteşe pivotu (1122, 0) etrafında açılıp kapanan cam kapak -->
+    <g transform="translate(1122, 0)">
+      <g id="glass-door-swing" transform="scale(-0.45, 1)">
+        <animateTransform attributeName="transform" type="scale"
+                          begin="12s" dur="0.92s" repeatCount="1" fill="freeze"
+                          calcMode="spline"
+                          keyTimes="0; 0.36; 0.88; 0.95; 1"
+                          values="-0.45 1; 0.02 1; 1.02 1; 0.99 1; 1 1"
+                          keySplines="0.35 0.05 0.65 1; 0.2 0.8 0.3 1; 0.42 0 0.58 1; 0.42 0 0.58 1"/>
+        <g transform="translate(-1122, 0)">
+          <!-- Yarı saydam temperli cam yüzey (içi 100% net görünür!) -->
+          <rect x="796" y="318" width="326" height="356" rx="5"
+                fill="#D6F0FF" fill-opacity="0.16"
+                stroke="#231C26" stroke-width="4.2"/>
+          <!-- Koyu metal cam çerçeve kenarlığı -->
+          <rect x="796" y="318" width="326" height="356" rx="5"
+                fill="none" stroke="#364357" stroke-width="10" opacity="0.72"/>
+          <rect x="796" y="318" width="326" height="356" rx="5"
+                fill="none" stroke="#231C26" stroke-width="3.6"/>
+          <!-- Şık çapraz cam parlama yansımaları -->
+          <polygon points="810,334 948,334 810,492" fill="#FFFFFF" opacity="0.20"/>
+          <polygon points="972,334 1006,334 810,558 810,522" fill="#FFFFFF" opacity="0.13"/>
+          <polygon points="1108,494 1108,546 998,660 956,660" fill="#FFFFFF" opacity="0.11"/>
+          <!-- 4 köşe vidalı tutucu nokta ve sol mandal kulpu -->
+          <g fill="#B8C4D0" stroke="#231C26" stroke-width="1.8">
+            <circle cx="810" cy="332" r="4"/>
+            <circle cx="1108" cy="332" r="4"/>
+            <circle cx="810" cy="660" r="4"/>
+            <circle cx="1108" cy="660" r="4"/>
+          </g>
+          <rect x="799" y="456" width="8" height="44" rx="3" fill="#526278" stroke="#231C26" stroke-width="2"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- 12.88s'de cam kapağın tık diye kapanış parlaması -->
+    <g transform="translate(800, 478)" opacity="0">
+      <animate attributeName="opacity" begin="12.86s" dur="0.32s" repeatCount="1" fill="freeze"
+               keyTimes="0; 0.3; 1" values="0; 1; 0"/>
+      <g transform="scale(0.3, 0.3)">
+        <animateTransform attributeName="transform" type="scale" begin="12.86s" dur="0.32s" repeatCount="1" fill="freeze"
+                          keyTimes="0; 0.35; 1" values="0.3 0.3; 1.3 1.3; 0.4 0.4"/>
+        <use href="#sparkle-star" xlink:href="#sparkle-star"/>
+      </g>
+    </g>
+
+    <!-- 13-16s: Kapalı cam panel üzerinde renkli RGB iç yansıma parıltısı -->
+    <rect x="798" y="320" width="322" height="352" rx="5" fill="none" stroke="url(#rgb-strip-top)" stroke-width="4" opacity="0">
+      <animate attributeName="opacity" begin="13.02s" dur="0.35s" repeatCount="1" fill="freeze" values="0; 0.72"/>
+    </rect>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- KATMAN 9: HERO KARAKTER - GENÇ OYUNCU (#character-root, magaza.svg)   -->
+  <!-- Lacivert kapüşonlu, boynunda kırmızı kulaklık, kısa siyah saç, kot,   -->
+  <!-- beyaz spor ayakkabı. 0-2s eller belde -> 2-12s montaj -> 13-16s zafer! -->
+  <!-- ===================================================================== -->
+  <g id="layer-character">
+
+    <!-- Karakterin zemindeki temas gölgesi -->
+    <g id="char-shadow" transform="translate(485, 984)">
+      <animateTransform attributeName="transform" type="translate"
+                        begin="0s" dur="16s" repeatCount="1" fill="freeze"
+                        calcMode="spline"
+                        keyTimes="0; 0.1188; 0.1438; 0.7875; 0.8188; 0.8438; 1"
+                        values="485 984; 485 984; 555 984; 555 984; 495 984; 495 984; 495 984"
+                        keySplines="0 0 1 1; 0.35 0 0.25 1; 0 0 1 1; 0.35 0 0.25 1; 0 0 1 1; 0 0 1 1"/>
+      <ellipse cx="0" cy="0" rx="68" ry="16" fill="#5D351B" opacity="0.34"/>
+    </g>
+
+    <!-- KARAKTER KÖKÜ: yerel (0,0) = ayaklar arasındaki zemin temas noktası -->
+    <g id="character-root" transform="translate(485, 982)">
+      <animateTransform attributeName="transform" type="translate"
+                        begin="0s" dur="16s" repeatCount="1" fill="freeze"
+                        calcMode="spline"
+                        keyTimes="0; 0.1188; 0.1438; 0.7875; 0.8188; 0.8438; 1"
+                        values="485 982; 485 982; 555 982; 555 982; 495 982; 495 982; 495 982"
+                        keySplines="0 0 1 1; 0.35 0 0.25 1; 0 0 1 1; 0.35 0 0.25 1; 0 0 1 1; 0 0 1 1"/>
+
+      <!-- Nefes, adım ve 13.45s sevinç zıplaması -->
+      <g id="char-bob" transform="translate(0, 0)">
+        <animateTransform attributeName="transform" type="translate"
+                          begin="0s" dur="16s" repeatCount="1" fill="freeze"
+                          calcMode="spline"
+                          keyTimes="0; 0.0625; 0.1188; 0.1313; 0.1438; 0.2125; 0.2438; 0.3375; 0.3688; 0.4625; 0.4938; 0.5875; 0.6188; 0.7125; 0.7438; 0.7875; 0.8031; 0.8188; 0.8406; 0.8656; 0.8875; 0.9125; 1"
+                          values="0 0; 0 -3; 0 0; 0 -8; 0 0; 0 3; 0 -2; 0 3; 0 -2; 0 3; 0 -2; 0 3; 0 -2; 0 3; 0 -2; 0 0; 0 -7; 0 6; 0 -22; 0 3; 0 -9; 0 0; 0 0"
+                          keySplines="0.42 0 0.58 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.16 0.9 0.3 1; 0.42 0 0.58 1; 0.2 0.85 0.3 1; 0.42 0 0.58 1; 0 0 1 1"/>
+
+        <!-- ================= ARKA KOL (SOL KOL - GÖVDENİN ARKASINDA) ================= -->
+        <!-- 0-1.9s: el belde (-34 / +60) -> 2-12s: iki elle montaj desteği -> 13-16s: sevinç duruşu -->
+        <g id="back-arm-shoulder" transform="rotate(-34, 24, -392)">
+          <animateTransform attributeName="transform" type="rotate"
+                            begin="0s" dur="16s" repeatCount="1" fill="freeze"
+                            calcMode="spline"
+                            keyTimes="0; 0.1188; 0.1438; 0.1750; 0.2188; 0.2438; 0.2750; 0.3000; 0.3438; 0.3688; 0.4000; 0.4250; 0.4688; 0.4938; 0.5250; 0.5500; 0.5938; 0.6188; 0.6500; 0.6750; 0.7250; 0.7438; 0.7750; 0.8125; 0.8406; 0.8688; 0.8938; 1"
+                            values="-34 24 -392; -34 24 -392; -42 24 -392; -88 24 -392; -112 24 -392; -30 24 -392; -42 24 -392; -90 24 -392; -116 24 -392; -30 24 -392; -42 24 -392; -88 24 -392; -114 24 -392; -30 24 -392; -42 24 -392; -92 24 -392; -116 24 -392; -30 24 -392; -44 24 -392; -84 24 -392; -98 24 -392; -26 24 -392; -20 24 -392; -8 24 -392; 22 24 -392; 16 24 -392; 24 24 -392; 20 24 -392"
+                            keySplines="0 0 1 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.42 0 0.58 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.42 0 0.58 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.42 0 0.58 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.42 0 0.58 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.18 0.88 0.3 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.42 0 0.58 1"/>
+          <path d="M 8 -394 Q 24 -404 40 -392 L 38 -288 Q 24 -280 10 -288 Z"
+                fill="#172540" stroke="#231C26" stroke-width="3.2" stroke-linejoin="round"/>
+          <g id="back-arm-elbow" transform="rotate(60, 24, -292)">
+            <animateTransform attributeName="transform" type="rotate"
+                              begin="0s" dur="16s" repeatCount="1" fill="freeze"
+                              calcMode="spline"
+                              keyTimes="0; 0.1188; 0.1438; 0.1750; 0.2188; 0.2438; 0.2750; 0.3000; 0.3438; 0.3688; 0.4000; 0.4250; 0.4688; 0.4938; 0.5250; 0.5500; 0.5938; 0.6188; 0.6500; 0.6750; 0.7250; 0.7438; 0.7750; 0.8125; 0.8406; 0.8688; 0.8938; 1"
+                              values="60 24 -292; 60 24 -292; -42 24 -292; -26 24 -292; -10 24 -292; -36 24 -292; -42 24 -292; -24 24 -292; -10 24 -292; -36 24 -292; -42 24 -292; -26 24 -292; -12 24 -292; -36 24 -292; -42 24 -292; -24 24 -292; -10 24 -292; -36 24 -292; -42 24 -292; -28 24 -292; -12 24 -292; -34 24 -292; -28 24 -292; -20 24 -292; -70 24 -292; -60 24 -292; -72 24 -292; -68 24 -292"
+                              keySplines="0 0 1 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.42 0 0.58 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.42 0 0.58 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.42 0 0.58 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.42 0 0.58 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.18 0.88 0.3 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.42 0 0.58 1"/>
+            <path d="M 11 -294 Q 24 -300 37 -294 L 34 -204 L 14 -204 Z"
+                  fill="#172540" stroke="#231C26" stroke-width="3.2" stroke-linejoin="round"/>
+            <rect x="13" y="-212" width="22" height="12" rx="4" fill="#121D33" stroke="#231C26" stroke-width="2.6"/>
+            <path d="M 15 -200 L 33 -200 Q 37 -184 32 -174 Q 24 -168 15 -175 Q 11 -184 15 -200 Z"
+                  fill="#E8BEA0" stroke="#231C26" stroke-width="2.8" stroke-linejoin="round"/>
+          </g>
+        </g>
+
+        <!-- ================= ARKA BACAK (SOL BACAK - KOT + BEYAZ AYAKKABI) ================= -->
+        <g id="back-leg-hip" transform="rotate(-8, 10, -226)">
+          <animateTransform attributeName="transform" type="rotate"
+                            begin="0s" dur="16s" repeatCount="1" fill="freeze"
+                            calcMode="spline"
+                            keyTimes="0; 0.1188; 0.1313; 0.1438; 0.7875; 0.8031; 0.8188; 0.8406; 0.8656; 0.8875; 0.9125; 1"
+                            values="-8 10 -226; -8 10 -226; 10 10 -226; -6 10 -226; -6 10 -226; -16 10 -226; -8 10 -226; -14 10 -226; -10 10 -226; -13 10 -226; -10 10 -226; -10 10 -226"
+                            keySplines="0 0 1 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0 0 1 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.2 0.85 0.3 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0 0 1 1"/>
+          <path d="M -12 -232 L 32 -232 L 28 -114 Q 10 -106 -8 -114 Z"
+                fill="#385475" stroke="#231C26" stroke-width="3.2" stroke-linejoin="round"/>
+          <g id="back-leg-knee" transform="rotate(4, 10, -116)">
+            <animateTransform attributeName="transform" type="rotate"
+                              begin="0s" dur="16s" repeatCount="1" fill="freeze"
+                              calcMode="spline"
+                              keyTimes="0; 0.1188; 0.1313; 0.1438; 0.7875; 0.8031; 0.8188; 0.8406; 0.8656; 0.8875; 0.9125; 1"
+                              values="4 10 -116; 4 10 -116; 18 10 -116; 4 10 -116; 4 10 -116; 18 10 -116; 12 10 -116; 22 10 -116; 6 10 -116; 10 10 -116; 4 10 -116; 4 10 -116"
+                              keySplines="0 0 1 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0 0 1 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.2 0.85 0.3 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0 0 1 1"/>
+            <path d="M -7 -120 Q 10 -128 27 -120 L 24 -26 L -4 -26 Z"
+                  fill="#385475" stroke="#231C26" stroke-width="3.2" stroke-linejoin="round"/>
+            <line x1="-3" y1="-34" x2="23" y2="-34" stroke="#2A405C" stroke-width="2.5"/>
+            <g transform="translate(10, 0)">
+              <path d="M -16 -28 L 14 -28 Q 28 -18 42 -15 Q 50 -12 49 -3 L -18 -3 Q -22 -14 -16 -28 Z"
+                    fill="#ECE9E2" stroke="#231C26" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M -18 -8 L 49 -8 L 49 -1 Q 18 2 -18 -1 Z"
+                    fill="#D5D0C5" stroke="#231C26" stroke-width="2.6" stroke-linejoin="round"/>
+              <line x1="12" y1="-22" x2="22" y2="-19" stroke="#231C26" stroke-width="2.2" stroke-linecap="round"/>
+              <line x1="17" y1="-17" x2="27" y2="-15" stroke="#231C26" stroke-width="2.2" stroke-linecap="round"/>
+            </g>
+          </g>
+        </g>
+
+        <!-- ================= ÖN BACAK (SAĞ BACAK - KOT + BEYAZ AYAKKABI) ================= -->
+        <g id="front-leg-hip" transform="rotate(6, -10, -226)">
+          <animateTransform attributeName="transform" type="rotate"
+                            begin="0s" dur="16s" repeatCount="1" fill="freeze"
+                            calcMode="spline"
+                            keyTimes="0; 0.1188; 0.1313; 0.1438; 0.7875; 0.8031; 0.8188; 0.8406; 0.8656; 0.8875; 0.9125; 1"
+                            values="6 -10 -226; 6 -10 -226; -12 -10 -226; 8 -10 -226; 8 -10 -226; 14 -10 -226; 10 -10 -226; 14 -10 -226; 8 -10 -226; 11 -10 -226; 8 -10 -226; 8 -10 -226"
+                            keySplines="0 0 1 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0 0 1 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.2 0.85 0.3 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0 0 1 1"/>
+          <path d="M -32 -232 L 14 -232 L 9 -114 Q -10 -106 -28 -114 Z"
+                fill="#486B91" stroke="#231C26" stroke-width="3.2" stroke-linejoin="round"/>
+          <path d="M -30 -228 L -20 -228 L -18 -116 L -26 -116 Z" fill="#3B597B"/>
+          <g id="front-leg-knee" transform="rotate(2, -10, -116)">
+            <animateTransform attributeName="transform" type="rotate"
+                              begin="0s" dur="16s" repeatCount="1" fill="freeze"
+                              calcMode="spline"
+                              keyTimes="0; 0.1188; 0.1313; 0.1438; 0.7875; 0.8031; 0.8188; 0.8406; 0.8656; 0.8875; 0.9125; 1"
+                              values="2 -10 -116; 2 -10 -116; 16 -10 -116; 2 -10 -116; 2 -10 -116; 14 -10 -116; 14 -10 -116; 24 -10 -116; 6 -10 -116; 10 -10 -116; 3 -10 -116; 3 -10 -116"
+                              keySplines="0 0 1 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0 0 1 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.2 0.85 0.3 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0 0 1 1"/>
+            <path d="M -27 -120 Q -10 -128 7 -120 L 4 -26 L -24 -26 Z"
+                  fill="#486B91" stroke="#231C26" stroke-width="3.2" stroke-linejoin="round"/>
+            <path d="M -25 -118 L -16 -118 L -15 -28 L -23 -28 Z" fill="#3B597B"/>
+            <line x1="-23" y1="-34" x2="3" y2="-34" stroke="#2E4764" stroke-width="2.5"/>
+            <g transform="translate(-10, 0)">
+              <path d="M -16 -28 L 14 -28 Q 28 -18 44 -15 Q 52 -12 51 -3 L -18 -3 Q -22 -14 -16 -28 Z"
+                    fill="#F7F4EE" stroke="#231C26" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M -18 -8 L 51 -8 L 51 -1 Q 18 2 -18 -1 Z"
+                    fill="#DDD8CD" stroke="#231C26" stroke-width="2.6" stroke-linejoin="round"/>
+              <path d="M -11 -18 Q 2 -13 15 -14" fill="none" stroke="#D5D0C5" stroke-width="2.6" stroke-linecap="round"/>
+              <line x1="12" y1="-22" x2="22" y2="-19" stroke="#231C26" stroke-width="2.2" stroke-linecap="round"/>
+              <line x1="18" y1="-17" x2="28" y2="-15" stroke="#231C26" stroke-width="2.2" stroke-linecap="round"/>
+              <path d="M 33 -15 Q 40 -12 42 -8" fill="none" stroke="#D5D0C5" stroke-width="2"/>
+            </g>
+          </g>
+        </g>
+
+        <!-- ================= ÜST GÖVDE (BEL PİVOTU 0, -245) ================= -->
+        <g id="upper-body" transform="rotate(-2, 0, -245)">
+          <animateTransform attributeName="transform" type="rotate"
+                            begin="0s" dur="16s" repeatCount="1" fill="freeze"
+                            calcMode="spline"
+                            keyTimes="0; 0.1188; 0.1438; 0.1750; 0.2188; 0.2438; 0.2750; 0.3000; 0.3438; 0.3688; 0.4000; 0.4250; 0.4688; 0.4938; 0.5250; 0.5500; 0.5938; 0.6188; 0.6500; 0.6750; 0.7250; 0.7438; 0.7750; 0.8125; 0.8406; 0.8688; 0.8938; 1"
+                            values="-2 0 -245; -2 0 -245; 8 0 -245; 4 0 -245; 13 0 -245; 3 0 -245; 8 0 -245; 4 0 -245; 13 0 -245; 3 0 -245; 8 0 -245; 4 0 -245; 13 0 -245; 3 0 -245; 8 0 -245; 4 0 -245; 13 0 -245; 3 0 -245; 8 0 -245; 4 0 -245; 13 0 -245; 3 0 -245; 9 0 -245; 0 0 -245; -6 0 -245; -3 0 -245; -5 0 -245; -4 0 -245"
+                            keySplines="0 0 1 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.42 0 0.58 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.42 0 0.58 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.42 0 0.58 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.42 0 0.58 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.18 0.88 0.3 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.42 0 0.58 1"/>
+
+          <!-- Kapüşon arka kısmı (magaza.svg ile birebir aynı!) -->
+          <path d="M -28 -418 Q -58 -406 -62 -378 Q -58 -356 -32 -358 L 24 -384 Q 30 -408 8 -420 Z"
+                fill="#16233C" stroke="#231C26" stroke-width="3.2" stroke-linejoin="round"/>
+          <path d="M -44 -394 Q -52 -378 -36 -368" fill="none" stroke="#263B61" stroke-width="2.6" stroke-linecap="round"/>
+
+          <!-- Koyu Lacivert Kapüşonlu Sweatshirt Gövdesi -->
+          <path d="M -38 -414 Q 0 -424 36 -410 Q 50 -398 48 -362 L 45 -236 Q 45 -224 32 -224 L -34 -224 Q -46 -224 -46 -236 L -48 -368 Q -48 -402 -38 -414 Z"
+                fill="#1F3050" stroke="#231C26" stroke-width="3.4" stroke-linejoin="round"/>
+          <path d="M -36 -412 L -20 -414 L -24 -226 L -34 -226 Q -44 -226 -44 -236 L -46 -368 Q -46 -398 -36 -412 Z"
+                fill="#16233B"/>
+          <path d="M 16 -406 Q 36 -398 42 -368 L 40 -266 Q 32 -290 22 -360 Z"
+                fill="#293E66" opacity="0.55"/>
+          <!-- Kanguru ön cep -->
+          <path d="M -18 -304 L 38 -304 L 40 -252 L -26 -252 Z"
+                fill="#1A2945" stroke="#231C26" stroke-width="2.4" stroke-linejoin="round"/>
+          <line x1="-18" y1="-304" x2="-24" y2="-262" stroke="#2D4570" stroke-width="2" opacity="0.6"/>
+          <!-- Alt lastik ribana şeridi -->
+          <path d="M -46 -244 L 45 -244 L 45 -230 Q 45 -224 34 -224 L -34 -224 Q -46 -224 -46 -230 Z"
+                fill="#15223B" stroke="#231C26" stroke-width="3" stroke-linejoin="round"/>
+          <!-- Kapüşon bağcıkları -->
+          <g stroke="#231C26" stroke-width="1.6" stroke-linecap="round">
+            <path d="M 10 -392 Q 7 -364 11 -342" fill="none" stroke="#EAE4DA" stroke-width="4.2"/>
+            <path d="M 10 -392 Q 7 -364 11 -342" fill="none" stroke="#231C26" stroke-width="1.2" opacity="0.35"/>
+            <path d="M 24 -392 Q 28 -366 25 -346" fill="none" stroke="#EAE4DA" stroke-width="4.2"/>
+            <rect x="9" y="-345" width="4.5" height="8" rx="2" fill="#C9C1B4" stroke="#231C26" stroke-width="1.4"/>
+            <rect x="23" y="-349" width="4.5" height="8" rx="2" fill="#C9C1B4" stroke="#231C26" stroke-width="1.4"/>
+          </g>
+
+          <!-- Boyun -->
+          <path d="M -15 -450 L 17 -450 L 19 -406 Q 2 -394 -17 -408 Z"
+                fill="#F6D2B8" stroke="#231C26" stroke-width="3.2" stroke-linejoin="round"/>
+          <path d="M -13 -444 L 16 -444 L 16 -424 Q 0 -418 -13 -428 Z" fill="#DDA98B"/>
+
+          <!-- BOYUNDAKİ KIRMIZI KULAKLIK (zıplarken neşeyle hafif yaylanır) -->
+          <g id="headphones-neck" transform="translate(0, 0)">
+            <animateTransform attributeName="transform" type="translate"
+                              begin="0s" dur="16s" repeatCount="1" fill="freeze"
+                              calcMode="spline"
+                              keyTimes="0; 0.8188; 0.8406; 0.8656; 0.8875; 0.9125; 1"
+                              values="0 0; 0 0; 0 -8; 0 2; 0 -4; 0 0; 0 0"
+                              keySplines="0 0 1 1; 0.16 0.9 0.3 1; 0.42 0 0.58 1; 0.2 0.85 0.3 1; 0.42 0 0.58 1; 0 0 1 1"/>
+            <path d="M -32 -404 Q -36 -424 -8 -424 Q 26 -424 36 -406"
+                  fill="none" stroke="#231C26" stroke-width="15" stroke-linecap="round"/>
+            <path d="M -32 -404 Q -36 -424 -8 -424 Q 26 -424 36 -406"
+                  fill="none" stroke="#C72E30" stroke-width="10" stroke-linecap="round"/>
+            <g transform="translate(30, -396) rotate(-18)">
+              <ellipse cx="-6" cy="0" rx="8" ry="16" fill="#2A2630" stroke="#231C26" stroke-width="2.6"/>
+              <ellipse cx="4" cy="0" rx="11" ry="18" fill="#C92E31" stroke="#231C26" stroke-width="2.8"/>
+              <path d="M 4 -11 Q 10 -4 10 4" fill="none" stroke="#F46668" stroke-width="3" stroke-linecap="round"/>
+            </g>
+            <g transform="translate(-14, -390) rotate(22)">
+              <rect x="-15" y="-12" width="10" height="8" rx="2" fill="#D5D0C8" stroke="#231C26" stroke-width="2.2"/>
+              <ellipse cx="10" cy="0" rx="10" ry="20" fill="#2B2732" stroke="#231C26" stroke-width="2.8"/>
+              <ellipse cx="-2" cy="0" rx="14" ry="22" fill="#DF393C" stroke="#231C26" stroke-width="3"/>
+              <ellipse cx="-3" cy="0" rx="8" ry="13" fill="#BA2629"/>
+              <path d="M -7 -13 Q -12 -5 -10 6" fill="none" stroke="#F77173" stroke-width="3.2" stroke-linecap="round"/>
+            </g>
+          </g>
+
+          <!-- ================= BAŞ VE İFADE GRUBU (PİVOT: 2, -438) ================= -->
+          <g id="head-pivot" transform="rotate(1, 2, -438)">
+            <animateTransform attributeName="transform" type="rotate"
+                              begin="0s" dur="16s" repeatCount="1" fill="freeze"
+                              calcMode="spline"
+                              keyTimes="0; 0.0625; 0.1188; 0.1438; 0.1750; 0.2188; 0.2438; 0.2750; 0.3000; 0.3438; 0.3688; 0.4000; 0.4250; 0.4688; 0.4938; 0.5250; 0.5500; 0.5938; 0.6188; 0.6500; 0.6750; 0.7250; 0.7438; 0.7750; 0.8125; 0.8406; 0.8938; 1"
+                              values="1 2 -438; 3 2 -438; 1 2 -438; 10 2 -438; -2 2 -438; 3 2 -438; -3 2 -438; 10 2 -438; -2 2 -438; 2 2 -438; -3 2 -438; 10 2 -438; -2 2 -438; 2 2 -438; -3 2 -438; 10 2 -438; -2 2 -438; 2 2 -438; -3 2 -438; 10 2 -438; -2 2 -438; 4 2 -438; -2 2 -438; 2 2 -438; -2 2 -438; -8 2 -438; -6 2 -438; -5 2 -438"
+                              keySplines="0.42 0 0.58 1; 0.42 0 0.58 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.42 0 0.58 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.42 0 0.58 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.42 0 0.58 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.42 0 0.58 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.18 0.88 0.3 1; 0.42 0 0.58 1; 0.42 0 0.58 1"/>
+
+            <!-- Kısa siyah saç arka silueti -->
+            <path d="M -36 -468 Q -52 -488 -50 -524 Q -46 -564 -6 -578 Q 36 -582 52 -546 Q 42 -512 -20 -462 Z"
+                  fill="#1B1C24" stroke="#231C26" stroke-width="3.2" stroke-linejoin="round"/>
+
+            <!-- Baş şekli (magaza.svg ile birebir aynı!) -->
+            <path d="M -34 -512 Q -34 -562 12 -564 Q 48 -562 49 -520 Q 50 -488 45 -470 Q 38 -448 16 -444 Q -10 -442 -26 -460 Q -36 -478 -34 -512 Z"
+                  fill="#F6D2B8" stroke="#231C26" stroke-width="3.4" stroke-linejoin="round"/>
+            <path d="M -31 -492 Q -32 -464 -10 -450 Q 4 -444 18 -446 Q -2 -454 -16 -470 Q -26 -482 -31 -492 Z"
+                  fill="#E7BC9F"/>
+
+            <!-- Sol (yakın) kulak -->
+            <g id="ear-group">
+              <path d="M -32 -508 Q -46 -510 -46 -493 Q -46 -476 -30 -477"
+                    fill="#F3C9AC" stroke="#231C26" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M -34 -499 Q -40 -497 -39 -489 Q -38 -484 -33 -484"
+                    fill="none" stroke="#C89375" stroke-width="2.4" stroke-linecap="round"/>
+            </g>
+
+            <!-- YÜZ ÖZELLİKLERİ -->
+            <g id="face-features">
+              <!-- Yanak allığı -->
+              <ellipse cx="2" cy="-483" rx="9.5" ry="5.5" fill="#EC9E87" opacity="0.48"/>
+              <ellipse cx="38" cy="-484" rx="6" ry="4.5" fill="#EC9E87" opacity="0.38"/>
+
+              <!-- Burun -->
+              <path d="M 26 -504 Q 34 -494 32 -488 Q 29 -485 24 -487"
+                    fill="#F2C6A8" stroke="#231C26" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+              <!-- SOL (YAKIN) GÖZ (merkez: 8, -503) -->
+              <g transform="translate(8, -503)">
+                <ellipse cx="0" cy="0" rx="9.2" ry="11.2" fill="#FFFFFF" stroke="#231C26" stroke-width="2.6"/>
+                <g id="pupil-left-move" transform="translate(3.2, 0.5)">
+                  <animateTransform attributeName="transform" type="translate"
+                                    begin="0s" dur="16s" repeatCount="1" fill="freeze"
+                                    calcMode="spline"
+                                    keyTimes="0; 0.1188; 0.1438; 0.2188; 0.2750; 0.3438; 0.4000; 0.4688; 0.5250; 0.5938; 0.6500; 0.7250; 0.8125; 0.8406; 1"
+                                    values="3.2 0.5; 3.2 0.5; 2.8 3.6; 4.2 0; 2.8 3.6; 4.4 -0.5; 2.8 3.6; 4.4 -0.5; 2.8 3.6; 4.4 -0.5; 2.8 3.6; 4.4 1.5; 4.2 0; 4.6 -1.5; 4.6 -1.5"
+                                    keySplines="0 0 1 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.2 0.85 0.3 1; 0 0 1 1"/>
+                  <ellipse cx="0" cy="0" rx="4.7" ry="6.0" fill="#231C26"/>
+                  <circle cx="-1.5" cy="-2.1" r="1.9" fill="#FFFFFF"/>
+                </g>
+                <path d="M -9.2 -2 Q 0 -12.6 9.2 -2" fill="none" stroke="#231C26" stroke-width="3.2" stroke-linecap="round"/>
+                <!-- Doğal göz kırpmaları (1.1s, 3.85s, 7.85s, 11.85s, 14.7s) -->
+                <g opacity="0">
+                  <animate attributeName="opacity" begin="0s" dur="16s" repeatCount="1" fill="freeze"
+                           calcMode="linear"
+                           keyTimes="0; 0.065; 0.070; 0.076; 0.236; 0.241; 0.247; 0.486; 0.491; 0.497; 0.736; 0.741; 0.747; 0.914; 0.919; 0.925; 1"
+                           values="0; 0; 1; 0; 0; 1; 0; 0; 1; 0; 0; 1; 0; 0; 1; 0; 0"/>
+                  <ellipse cx="0" cy="0" rx="10.2" ry="12.2" fill="#F6D2B8"/>
+                  <path d="M -9.2 1 Q 0 5 9.2 1" fill="none" stroke="#231C26" stroke-width="3" stroke-linecap="round"/>
+                </g>
+              </g>
+
+              <!-- SAĞ (UZAK) GÖZ (merkez: 33, -504) -->
+              <g transform="translate(33, -504)">
+                <ellipse cx="0" cy="0" rx="7.8" ry="10.8" fill="#FFFFFF" stroke="#231C26" stroke-width="2.6"/>
+                <g id="pupil-right-move" transform="translate(2.6, 0.5)">
+                  <animateTransform attributeName="transform" type="translate"
+                                    begin="0s" dur="16s" repeatCount="1" fill="freeze"
+                                    calcMode="spline"
+                                    keyTimes="0; 0.1188; 0.1438; 0.2188; 0.2750; 0.3438; 0.4000; 0.4688; 0.5250; 0.5938; 0.6500; 0.7250; 0.8125; 0.8406; 1"
+                                    values="2.6 0.5; 2.6 0.5; 2.2 3.4; 3.4 0; 2.2 3.4; 3.6 -0.5; 2.2 3.4; 3.6 -0.5; 2.2 3.4; 3.6 -0.5; 2.2 3.4; 3.6 1.5; 3.4 0; 3.8 -1.5; 3.8 -1.5"
+                                    keySplines="0 0 1 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.2 0.85 0.3 1; 0 0 1 1"/>
+                  <ellipse cx="0" cy="0" rx="4.0" ry="5.6" fill="#231C26"/>
+                  <circle cx="-1.3" cy="-2.0" r="1.7" fill="#FFFFFF"/>
+                </g>
+                <path d="M -7.8 -2 Q 0 -12.2 7.8 -2" fill="none" stroke="#231C26" stroke-width="3.2" stroke-linecap="round"/>
+                <g opacity="0">
+                  <animate attributeName="opacity" begin="0s" dur="16s" repeatCount="1" fill="freeze"
+                           calcMode="linear"
+                           keyTimes="0; 0.065; 0.070; 0.076; 0.236; 0.241; 0.247; 0.486; 0.491; 0.497; 0.736; 0.741; 0.747; 0.914; 0.919; 0.925; 1"
+                           values="0; 0; 1; 0; 0; 1; 0; 0; 1; 0; 0; 1; 0; 0; 1; 0; 0"/>
+                  <ellipse cx="0" cy="0" rx="8.8" ry="11.8" fill="#F6D2B8"/>
+                  <path d="M -7.8 1 Q 0 5 7.8 1" fill="none" stroke="#231C26" stroke-width="3" stroke-linecap="round"/>
+                </g>
+              </g>
+
+              <!-- ===== AĞIZ İFADELERİ (Düşünceli -> Odaklı -> Memnun -> Büyük Sevinç!) ===== -->
+              <g id="mouth-group" transform="translate(21, -468)">
+                <!-- 1. 0-2.2s: Boş kasaya bakarken kararlı, plan yapan hafif tebessüm -->
+                <g id="mouth-plan" opacity="1">
+                  <animate attributeName="opacity" begin="0s" dur="16s" repeatCount="1" fill="freeze"
+                           calcMode="discrete" keyTimes="0; 0.1375; 1" values="1; 0; 0"/>
+                  <path d="M -8 0 Q 2 4 11 -2" fill="none" stroke="#231C26" stroke-width="3.2" stroke-linecap="round"/>
+                </g>
+
+                <!-- 2. Parça takarken odaklı ve neşeli gülümseme (2.2s .. 13.15s) -->
+                <g id="mouth-build" opacity="0">
+                  <animate attributeName="opacity" begin="0s" dur="16s" repeatCount="1" fill="freeze"
+                           calcMode="discrete" keyTimes="0; 0.1375; 0.8219; 1" values="0; 1; 0; 0"/>
+                  <path d="M -10 -2 Q 1 7 13 -3" fill="none" stroke="#231C26" stroke-width="3.3" stroke-linecap="round"/>
+                </g>
+
+                <!-- 3. 13.15s - 16s: SEVİNÇ! Geniş, parlak, mutlu açık gülüş! -->
+                <g id="mouth-joy" opacity="0">
+                  <animate attributeName="opacity" begin="0s" dur="16s" repeatCount="1" fill="freeze"
+                           calcMode="discrete" keyTimes="0; 0.8219; 1" values="0; 1; 1"/>
+                  <g transform="scale(0.6, 0.4)">
+                    <animateTransform attributeName="transform" type="scale"
+                                      begin="13.15s" dur="0.4s" repeatCount="1" fill="freeze"
+                                      calcMode="spline" keyTimes="0; 0.45; 1" values="0.6 0.4; 1.12 1.12; 1 1"
+                                      keySplines="0.18 0.9 0.3 1; 0.42 0 0.58 1"/>
+                    <path d="M -14 -5 Q 1 19 18 -6 Q 2 -1 -14 -5 Z"
+                          fill="#7A2D34" stroke="#231C26" stroke-width="3.2" stroke-linejoin="round"/>
+                    <path d="M -11 -4 Q 1 1 14 -4 L 12 1 Q 1 4 -9 1 Z" fill="#FFFDF8"/>
+                    <path d="M -6 7 Q 2 12 9 7" fill="none" stroke="#D96B73" stroke-width="3.2" stroke-linecap="round"/>
+                    <path d="M -14 -5 Q 1 19 18 -6 Q 2 -1 -14 -5 Z"
+                          fill="none" stroke="#231C26" stroke-width="3.2" stroke-linejoin="round"/>
+                  </g>
+                </g>
+              </g>
+            </g>
+
+            <!-- KISA SİYAH SAÇ ÖN KISMI (magaza.svg ile birebir aynı!) -->
+            <g id="hair-front">
+              <path d="M -38 -502 Q -46 -534 -34 -564 Q -10 -590 26 -584 Q 54 -578 58 -550 Q 48 -558 36 -552 Q 44 -542 36 -538 Q 20 -550 6 -545 Q -6 -544 -16 -536 Q -24 -536 -28 -522 Q -29 -510 -32 -498 Z"
+                    fill="#1B1C24" stroke="#231C26" stroke-width="3.2" stroke-linejoin="round"/>
+              <path d="M -34 -514 L -26 -514 L -28 -490 L -35 -496 Z"
+                    fill="#1B1C24" stroke="#231C26" stroke-width="2.2" stroke-linejoin="round"/>
+              <path d="M -22 -562 Q 6 -578 32 -568" fill="none" stroke="#32364A" stroke-width="4.5" stroke-linecap="round"/>
+              <path d="M -10 -552 Q 12 -562 28 -556" fill="none" stroke="#2C3042" stroke-width="3.2" stroke-linecap="round"/>
+            </g>
+
+            <!-- KAŞLAR (Düşünceli -> Odaklı -> 13.15s'de neşeyle kalkık!) -->
+            <g id="eyebrows-group">
+              <path id="eyebrow-left" d="M -3 -520 Q 8 -526 19 -521"
+                    fill="none" stroke="#1B1C24" stroke-width="5.2" stroke-linecap="round">
+                <animate attributeName="d" begin="0s" dur="16s" repeatCount="1" fill="freeze"
+                         calcMode="spline"
+                         keyTimes="0; 0.1375; 0.78; 0.8219; 0.8469; 1"
+                         values="M -3 -520 Q 8 -526 19 -521;
+                                 M -3 -519 Q 8 -523 19 -519;
+                                 M -3 -519 Q 8 -523 19 -519;
+                                 M -3 -523 Q 8 -531 19 -524;
+                                 M -4 -528 Q 8 -539 19 -529;
+                                 M -4 -528 Q 8 -539 19 -529"
+                         keySplines="0.42 0 0.58 1; 0 0 1 1; 0.42 0 0.58 1; 0.18 0.9 0.3 1; 0 0 1 1"/>
+              </path>
+              <path id="eyebrow-right" d="M 25 -521 Q 34 -526 42 -521"
+                    fill="none" stroke="#1B1C24" stroke-width="5.0" stroke-linecap="round">
+                <animate attributeName="d" begin="0s" dur="16s" repeatCount="1" fill="freeze"
+                         calcMode="spline"
+                         keyTimes="0; 0.1375; 0.78; 0.8219; 0.8469; 1"
+                         values="M 25 -521 Q 34 -526 42 -521;
+                                 M 25 -519 Q 34 -523 42 -519;
+                                 M 25 -519 Q 34 -523 42 -519;
+                                 M 25 -524 Q 34 -531 42 -523;
+                                 M 25 -529 Q 34 -539 43 -528;
+                                 M 25 -529 Q 34 -539 43 -528"
+                         keySplines="0.42 0 0.58 1; 0 0 1 1; 0.42 0 0.58 1; 0.18 0.9 0.3 1; 0 0 1 1"/>
+              </path>
+            </g>
+          </g>
+
+          <!-- ================= ÖN KOL (SAĞ KOL) ================= -->
+          <!-- 0-1.9s: EL BELDE (+38 / -73) -> 2-12s: PARÇA MONTAJI -> 12-13s: KAPAK -> 13-16s: YUMRUK HAVADA! -->
+          <g id="front-arm-shoulder" transform="rotate(38, -18, -395)">
+            <animateTransform attributeName="transform" type="rotate"
+                              begin="0s" dur="16s" repeatCount="1" fill="freeze"
+                              calcMode="spline"
+                              keyTimes="0; 0.1188; 0.1438; 0.1750; 0.2188; 0.2438; 0.2750; 0.3000; 0.3438; 0.3688; 0.4000; 0.4250; 0.4688; 0.4938; 0.5250; 0.5500; 0.5938; 0.6188; 0.6500; 0.6750; 0.7250; 0.7438; 0.7750; 0.8063; 0.8219; 0.8406; 0.8656; 0.8875; 0.9156; 1"
+                              values="38 -18 -395; 38 -18 -395; -30 -18 -395; -86 -18 -395; -114 -18 -395; -24 -18 -395; -30 -18 -395; -88 -18 -395; -118 -18 -395; -24 -18 -395; -30 -18 -395; -88 -18 -395; -116 -18 -395; -24 -18 -395; -30 -18 -395; -90 -18 -395; -118 -18 -395; -24 -18 -395; -32 -18 -395; -82 -18 -395; -96 -18 -395; -30 -18 -395; -98 -18 -395; 4 -18 -395; -18 -18 -395; -126 -18 -395; -114 -18 -395; -128 -18 -395; -123 -18 -395; -123 -18 -395"
+                              keySplines="0 0 1 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.42 0 0.58 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.42 0 0.58 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.42 0 0.58 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.42 0 0.58 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.42 0 0.58 1; 0.35 0 0.25 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.16 0.92 0.28 1; 0.42 0 0.58 1; 0.18 0.9 0.3 1; 0.42 0 0.58 1; 0 0 1 1"/>
+
+            <!-- Üst kol -->
+            <path d="M -36 -396 Q -18 -410 0 -394 L -2 -288 Q -18 -278 -34 -288 Z"
+                  fill="#1F3050" stroke="#231C26" stroke-width="3.2" stroke-linejoin="round"/>
+            <path d="M -33 -392 L -24 -394 L -23 -290 L -32 -290 Z" fill="#16233B"/>
+
+            <!-- Ön dirsek eklemi: (-18, -291) -->
+            <g id="front-arm-elbow" transform="rotate(-73, -18, -291)">
+              <animateTransform attributeName="transform" type="rotate"
+                                begin="0s" dur="16s" repeatCount="1" fill="freeze"
+                                calcMode="spline"
+                                keyTimes="0; 0.1188; 0.1438; 0.1750; 0.2188; 0.2438; 0.2750; 0.3000; 0.3438; 0.3688; 0.4000; 0.4250; 0.4688; 0.4938; 0.5250; 0.5500; 0.5938; 0.6188; 0.6500; 0.6750; 0.7250; 0.7438; 0.7750; 0.8063; 0.8219; 0.8406; 0.8656; 0.8875; 0.9156; 1"
+                                values="-73 -18 -291; -73 -18 -291; -58 -18 -291; -30 -18 -291; -10 -18 -291; -42 -18 -291; -58 -18 -291; -28 -18 -291; -10 -18 -291; -42 -18 -291; -58 -18 -291; -28 -18 -291; -12 -18 -291; -42 -18 -291; -58 -18 -291; -26 -18 -291; -10 -18 -291; -42 -18 -291; -56 -18 -291; -32 -18 -291; -12 -18 -291; -44 -18 -291; -16 -18 -291; -24 -18 -291; -84 -18 -291; -44 -18 -291; -58 -18 -291; -42 -18 -291; -46 -18 -291; -46 -18 -291"
+                                keySplines="0 0 1 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.42 0 0.58 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.42 0 0.58 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.42 0 0.58 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.42 0 0.58 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.35 0 0.25 1; 0.42 0 0.58 1; 0.35 0 0.25 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.16 0.92 0.28 1; 0.42 0 0.58 1; 0.18 0.9 0.3 1; 0.42 0 0.58 1; 0 0 1 1"/>
+
+              <!-- Alt kol + manşet -->
+              <path d="M -32 -294 Q -18 -302 -4 -294 L -7 -200 L -29 -200 Z"
+                    fill="#1F3050" stroke="#231C26" stroke-width="3.2" stroke-linejoin="round"/>
+              <rect x="-30" y="-210" width="24" height="13" rx="4" fill="#15223B" stroke="#231C26" stroke-width="2.6"/>
+
+              <!-- Normal açık / kavrayan el (0s .. 13.15s) -->
+              <g id="front-hand-open" opacity="1">
+                <animate attributeName="opacity" begin="0s" dur="16s" repeatCount="1" fill="freeze"
+                         calcMode="discrete" keyTimes="0; 0.8219; 1" values="1; 0; 0"/>
+                <path d="M -28 -198 L -8 -198 Q -3 -180 -9 -168 Q -18 -162 -27 -169 Q -32 -180 -28 -198 Z"
+                      fill="#F6D2B8" stroke="#231C26" stroke-width="2.8" stroke-linejoin="round"/>
+                <path d="M -11 -192 Q -2 -186 -5 -175 Q -10 -170 -16 -176 Q -18 -184 -11 -192 Z"
+                      fill="#F6D2B8" stroke="#231C26" stroke-width="2.6" stroke-linejoin="round"/>
+              </g>
+
+              <!-- 13.15s - 16s: SIKILI ZAFER YUMRUĞU (havaya kaldırılmış!) -->
+              <g id="front-hand-fist" opacity="0">
+                <animate attributeName="opacity" begin="0s" dur="16s" repeatCount="1" fill="freeze"
+                         calcMode="discrete" keyTimes="0; 0.8219; 1" values="0; 1; 1"/>
+                <!-- Sıkılı yumruk gövdesi -->
+                <path d="M -32 -198 L -4 -198 Q 1 -184 -3 -170 Q -10 -162 -24 -163 Q -34 -167 -34 -180 Z"
+                      fill="#F6D2B8" stroke="#231C26" stroke-width="3" stroke-linejoin="round"/>
+                <!-- Kıvrılmış parmak boğum çizgileri -->
+                <line x1="-26" y1="-175" x2="-26" y2="-165" stroke="#231C26" stroke-width="2.2" stroke-linecap="round"/>
+                <line x1="-18" y1="-175" x2="-18" y2="-164" stroke="#231C26" stroke-width="2.2" stroke-linecap="round"/>
+                <line x1="-10" y1="-176" x2="-10" y2="-166" stroke="#231C26" stroke-width="2.2" stroke-linecap="round"/>
+                <!-- Öne sarılı sıkılı başparmak -->
+                <path d="M -30 -187 Q -16 -190 -9 -180 Q -12 -173 -24 -176 Q -32 -178 -30 -187 Z"
+                      fill="#EFC4A6" stroke="#231C26" stroke-width="2.6" stroke-linejoin="round"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- KATMAN 10: 13-16s ZAFER & PARILTI EFEKTLERİ (YAZISIZ)                 -->
+  <!-- ===================================================================== -->
+  <g id="layer-celebration-fx" pointer-events="none">
+    <!-- Kaldırılan yumruğun çevresinde neşeli kutlama hareket çizgileri (13.35s..16s) -->
+    <g transform="translate(566, 406)" opacity="0">
+      <animate attributeName="opacity" begin="13.35s" dur="2.65s" repeatCount="1" fill="freeze"
+               keyTimes="0; 0.1; 0.72; 1" values="0; 1; 0.85; 0.75"/>
+      <g transform="scale(0.3, 0.3)">
+        <animateTransform attributeName="transform" type="scale" begin="13.35s" dur="0.55s" repeatCount="1" fill="freeze"
+                          calcMode="spline" keyTimes="0; 0.5; 1" values="0.3 0.3; 1.15 1.15; 1 1"
+                          keySplines="0.18 0.9 0.3 1; 0.42 0 0.58 1"/>
+        <line x1="-26" y1="-22" x2="-44" y2="-40" stroke="#F4B24A" stroke-width="5.5" stroke-linecap="round"/>
+        <line x1="2" y1="-34" x2="4" y2="-62" stroke="#E06D4F" stroke-width="6" stroke-linecap="round"/>
+        <line x1="32" y1="-22" x2="54" y2="-40" stroke="#4FF7EB" stroke-width="5.5" stroke-linecap="round"/>
+        <line x1="42" y1="4" x2="66" y2="0" stroke="#F4B24A" stroke-width="5" stroke-linecap="round"/>
+      </g>
+    </g>
+
+    <!-- Kasa & Monitör etrafında 13.2s'de beliren kutlama yıldız parıltıları -->
+    <g transform="translate(756, 304)" opacity="0">
+      <animate attributeName="opacity" begin="13.2s" dur="2.8s" repeatCount="1" fill="freeze"
+               keyTimes="0; 0.14; 0.55; 1" values="0; 1; 0.75; 0.9"/>
+      <g transform="scale(0.2, 0.2)">
+        <animateTransform attributeName="transform" type="scale" begin="13.2s" dur="2.8s" repeatCount="1" fill="freeze"
+                          calcMode="spline" keyTimes="0; 0.18; 0.55; 1" values="0.2 0.2; 1.1 1.1; 0.82 0.82; 0.98 0.98"
+                          keySplines="0.2 0.85 0.3 1; 0.42 0 0.58 1; 0.42 0 0.58 1"/>
+        <use href="#sparkle-star" xlink:href="#sparkle-star"/>
+      </g>
+    </g>
+
+    <g transform="translate(1180, 310)" opacity="0">
+      <animate attributeName="opacity" begin="13.35s" dur="2.65s" repeatCount="1" fill="freeze"
+               keyTimes="0; 0.14; 0.55; 1" values="0; 1; 0.75; 0.9"/>
+      <g transform="scale(0.2, 0.2)">
+        <animateTransform attributeName="transform" type="scale" begin="13.35s" dur="2.65s" repeatCount="1" fill="freeze"
+                          calcMode="spline" keyTimes="0; 0.18; 0.55; 1" values="0.2 0.2; 1.0 1.0; 0.74 0.74; 0.92 0.92"
+                          keySplines="0.2 0.85 0.3 1; 0.42 0 0.58 1; 0.42 0 0.58 1"/>
+        <use href="#sparkle-star" xlink:href="#sparkle-star"/>
+      </g>
+    </g>
+
+    <g transform="translate(1748, 454)" opacity="0">
+      <animate attributeName="opacity" begin="13.45s" dur="2.55s" repeatCount="1" fill="freeze"
+               keyTimes="0; 0.14; 0.55; 1" values="0; 1; 0.75; 0.9"/>
+      <g transform="scale(0.2, 0.2)">
+        <animateTransform attributeName="transform" type="scale" begin="13.45s" dur="2.55s" repeatCount="1" fill="freeze"
+                          calcMode="spline" keyTimes="0; 0.18; 0.55; 1" values="0.2 0.2; 0.95 0.95; 0.72 0.72; 0.88 0.88"
+                          keySplines="0.2 0.85 0.3 1; 0.42 0 0.58 1; 0.42 0 0.58 1"/>
+        <use href="#sparkle-star" xlink:href="#sparkle-star"/>
+      </g>
+    </g>
+
+    <!-- Hafif sinematik çerçeve derinliği (takvime, kasaya veya karaktere değmez) -->
+    <rect x="0" y="0" width="1920" height="22" fill="#2A1913" opacity="0.16"/>
+    <rect x="0" y="1052" width="1920" height="28" fill="#2A1913" opacity="0.18"/>
+  </g>
+</svg>

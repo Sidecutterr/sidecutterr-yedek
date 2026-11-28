@@ -1,0 +1,16 @@
+# Short · Worlds 2026 İsviçre aşaması 4. tur, 30 Ekim gecesi iki eleme serisi: TL – LOS (23:00 TR), G2 – HLE (31 Eki 02:00 TR).
+# Yayın önerisi 30 Ekim 21:30 (maçlardan önce). Sonuçtan bağımsız; kaynaklar notlar/kaynaklar.md.
+# Satır 0 kanca (ünlemsiz), 1-7 bilgi, 8 soru, 9 takip. Sahne sırası src/Short.tsx SCENES.
+===1
+Temmuzda MSI'ı kazanan HLE, bu gece Worlds'ten elenebilir.
+===2
+Önce saat on birde Team Liquid ile LOS var. Kuzey Amerika ile Brezilya karşı karşıya.
+İkisi de bir galibiyet, iki mağlubiyette. Kaybeden, turnuvaya veda ediyor.
+Ve gecenin büyük maçı, saat ikide G2 ile HLE.
+HLE, dünya güç sıralamasında ikinci. Ama burada sadece TES'i yendi; Gen.G'ye ve iG'ye kaybetti.
+Karşısındaki G2 ise Avrupa şampiyonu olarak geldi. O da bir galibiyet, iki mağlubiyette.
+İşin ilginç yanı şu: bu iki takım MSI'da da karşılaşmıştı ve HLE, G2'yi üç sıfır yenmişti.
+Seri üç maç üzerinden. Kazanan yoluna devam ediyor, kaybeden evine dönüyor.
+===3
+Sizce HLE bu geceyi atlatır mı, yoksa G2 rövanşı alır mı? Yorumlara yazın.
+Takip etmeyi unutmayın.

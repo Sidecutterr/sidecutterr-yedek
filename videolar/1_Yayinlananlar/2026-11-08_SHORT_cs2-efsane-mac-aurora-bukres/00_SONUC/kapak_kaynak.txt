@@ -1,0 +1,9 @@
+KAPAK (3. sürüm): 2026-11-08 TR, Claude (Pillow, calisma/kapak/kapak.py). ChatGPT/yapay zekâ görseli YOK, Chrome açılmadı.
+Fikir: "skor tabelası afişi + kupa anı": dev stencil skor 8-11 (Aurora turkuazı / Legacy sarısı) + GERİDEYDİ; ortada PGL'nin resmî fotoğrafı: Aurora kupayı kaldırıyor (y 780–1262, yüzler tam); altta açık plaka (y 1282–1448): Aurora 3-2 Legacy + KUPA AURORA'NIN / MVP: XANTARES. Fotoğrafta kimse adlandırılmadı.
+Fotoğraf: PGL resmî fotoğraf galerisi, PGL Masters Bucharest 2025 > Grand Final Day, DSC00885 (kupa kaldırma; 1XBET bulanık kopya calisma/foto_bulanik/) — https://photos.pglesports.com/PGL-Masters-Bucharest-2025/Grand-Final-Day (kullanıcı onayıyla 4K indirildi: kaynak/pgl_final_buyuk/, KAYNAK.txt). Atıf satırı açıklamaya yazılmaz (kullanıcı kuralı).
+Veri (notlar/kaynaklar.md): final 1 Kas 2025, Bo5, Aurora 3-2; Nuke'ta Legacy 11-8 öndeydi, Aurora son 5 raundu aldı (13-11). XANTARES turnuva MVP'si.
+Logolar: public/logo/aurora.png, legacy.png (Kanal/varliklar/takim_logolari, KAYNAK.md).
+Font: Black Ops One (başlık) + Rajdhani Bold (etiketler), Google Fonts, SIL OFL — calisma/kapak/font/.
+Eski sürümler: calisma/kapak/kapak_v1_alt1650.py (CT operatörü, alt kutu 1650), kapak_v2_ct_operator.py.
+Kontrol: 3:4 kırpım calisma/kapak_34.jpg + 00_SONUC/kapak_34_kontrol.txt.
+Çıktı: 00_SONUC/kapak.jpg, public/img/kapak.jpg (ilk 4 kare, src/Short.tsx HAS_COVER = true).

@@ -1,0 +1,15 @@
+SIDECUTTERR YAYIN PAKETİ v2 — MODELE GÖRE AYRILMIŞ HALİ (22 Kasım 2026)
+
+Her klasör bir modelin yaptığı TAM set; içinden istediğini seç:
+  Claude_Opus_5.5/   Claude (Opus 5.5) yaptı
+  Astra_GPT-6.2/     GPT-6.2 Astra (Codex, high efor) yaptı
+  Neon_Gemini_4/     Gemini 4 Neon yaptı
+
+Her modelin içinde: KICK/ ve TWITCH/, onların içinde KILICLI/ ve KILICSIZ/ (maskotun elinde katana var/yok).
+  1_Yayin_Ekranlari  2_Gecis  3_Uyarilar   → o modelin yaptığı hareketli parçalar
+  4_Oyun_Ustu  5_Kanal_Sayfasi  6_Emote_ve_Rozet → ortak (üç modelde aynı, Claude tasarımı)
+  _ornek_isimli_uyarilar/ → o modelin uyarılarının isimli hali (sadece bakmak için)
+
+_Karsilastirma/  üç modeli yan yana gösteren videolar, maskot pozları, statik özet.
+_Maskot/         12 maskot pozu (şeffaf PNG).
+Kurulum ayrıntıları (OBS, Streamlabs, ölçüler): _notlar/KURULUM_OBS.txt (Twitch/Kick ölçüleri: _notlar/ARASTIRMA_olculer.md).

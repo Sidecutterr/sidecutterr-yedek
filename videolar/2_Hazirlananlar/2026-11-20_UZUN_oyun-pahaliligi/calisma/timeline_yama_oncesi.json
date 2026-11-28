@@ -1,0 +1,7764 @@
+{
+ "total": 621.92,
+ "lines": [
+  {
+   "part": 1,
+   "text": "Bir oyun bilgisayar\u0131 toplamaya kalkt\u0131ysan\u0131z, son bir y\u0131lda ne oldu\u011funu g\u00f6rd\u00fcn\u00fcz.",
+   "start": 0.0,
+   "end": 4.24,
+   "words": [
+    {
+     "text": "Bir",
+     "start": 0.0,
+     "end": 0.18
+    },
+    {
+     "text": "oyun",
+     "start": 0.18,
+     "end": 0.4
+    },
+    {
+     "text": "bilgisayar\u0131",
+     "start": 0.4,
+     "end": 0.94
+    },
+    {
+     "text": "toplamaya",
+     "start": 0.94,
+     "end": 1.44
+    },
+    {
+     "text": "kalkt\u0131ysan\u0131z,",
+     "start": 1.44,
+     "end": 2.14
+    },
+    {
+     "text": "son",
+     "start": 2.4,
+     "end": 2.6
+    },
+    {
+     "text": "bir",
+     "start": 2.6,
+     "end": 2.84
+    },
+    {
+     "text": "y\u0131lda",
+     "start": 2.84,
+     "end": 3.2
+    },
+    {
+     "text": "ne",
+     "start": 3.2,
+     "end": 3.4
+    },
+    {
+     "text": "oldu\u011funu",
+     "start": 3.4,
+     "end": 3.66
+    },
+    {
+     "text": "g\u00f6rd\u00fcn\u00fcz.",
+     "start": 3.66,
+     "end": 4.24
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Pop\u00fcler bir 32 gigabaytl\u0131k RAM kiti, tek ba\u015f\u0131na net asgari \u00fccretin 1,5 kat\u0131ndan pahal\u0131.",
+   "start": 4.74,
+   "end": 10.7,
+   "words": [
+    {
+     "text": "Pop\u00fcler",
+     "start": 4.74,
+     "end": 5.1
+    },
+    {
+     "text": "bir",
+     "start": 5.1,
+     "end": 5.26
+    },
+    {
+     "text": "32",
+     "start": 5.26,
+     "end": 5.6
+    },
+    {
+     "text": "gigabaytl\u0131k",
+     "start": 5.79,
+     "end": 5.98
+    },
+    {
+     "text": "RAM",
+     "start": 5.98,
+     "end": 6.58
+    },
+    {
+     "text": "kiti,",
+     "start": 6.58,
+     "end": 7.18
+    },
+    {
+     "text": "tek",
+     "start": 7.18,
+     "end": 7.34
+    },
+    {
+     "text": "ba\u015f\u0131na",
+     "start": 7.34,
+     "end": 7.76
+    },
+    {
+     "text": "net",
+     "start": 7.76,
+     "end": 8.02
+    },
+    {
+     "text": "asgari",
+     "start": 8.02,
+     "end": 8.5
+    },
+    {
+     "text": "\u00fccretin",
+     "start": 8.5,
+     "end": 8.92
+    },
+    {
+     "text": "1,5",
+     "start": 9.38,
+     "end": 9.68
+    },
+    {
+     "text": "kat\u0131ndan",
+     "start": 9.84,
+     "end": 10.3
+    },
+    {
+     "text": "pahal\u0131.",
+     "start": 10.3,
+     "end": 10.7
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Orta seviye bir ekran kart\u0131 6 ayda neredeyse 2 kat\u0131na \u00e7\u0131kt\u0131.",
+   "start": 11.033,
+   "end": 14.74,
+   "words": [
+    {
+     "text": "Orta",
+     "start": 11.033,
+     "end": 11.333
+    },
+    {
+     "text": "seviye",
+     "start": 11.367,
+     "end": 11.667
+    },
+    {
+     "text": "bir",
+     "start": 11.7,
+     "end": 11.78
+    },
+    {
+     "text": "ekran",
+     "start": 11.78,
+     "end": 12.08
+    },
+    {
+     "text": "kart\u0131",
+     "start": 12.08,
+     "end": 12.62
+    },
+    {
+     "text": "6",
+     "start": 12.78,
+     "end": 13.0
+    },
+    {
+     "text": "ayda",
+     "start": 13.0,
+     "end": 13.34
+    },
+    {
+     "text": "neredeyse",
+     "start": 13.34,
+     "end": 13.94
+    },
+    {
+     "text": "2",
+     "start": 13.94,
+     "end": 14.16
+    },
+    {
+     "text": "kat\u0131na",
+     "start": 14.16,
+     "end": 14.54
+    },
+    {
+     "text": "\u00e7\u0131kt\u0131.",
+     "start": 14.54,
+     "end": 14.74
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "GTA 6'n\u0131n T\u00fcrkiye fiyat\u0131 da neredeyse 4.000 lira.",
+   "start": 15.16,
+   "end": 18.46,
+   "words": [
+    {
+     "text": "GTA",
+     "start": 15.16,
+     "end": 15.6
+    },
+    {
+     "text": "6'n\u0131n",
+     "start": 15.84,
+     "end": 16.08
+    },
+    {
+     "text": "T\u00fcrkiye",
+     "start": 16.08,
+     "end": 16.46
+    },
+    {
+     "text": "fiyat\u0131",
+     "start": 16.46,
+     "end": 16.92
+    },
+    {
+     "text": "da",
+     "start": 16.92,
+     "end": 17.04
+    },
+    {
+     "text": "neredeyse",
+     "start": 17.04,
+     "end": 17.72
+    },
+    {
+     "text": "4.000",
+     "start": 17.72,
+     "end": 18.08
+    },
+    {
+     "text": "lira.",
+     "start": 18.08,
+     "end": 18.46
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Peki 2026'da oyun oynamak neden bu kadar pahal\u0131?",
+   "start": 18.88,
+   "end": 22.18,
+   "words": [
+    {
+     "text": "Peki",
+     "start": 18.88,
+     "end": 19.08
+    },
+    {
+     "text": "2026'da",
+     "start": 19.56,
+     "end": 20.28
+    },
+    {
+     "text": "oyun",
+     "start": 20.28,
+     "end": 20.52
+    },
+    {
+     "text": "oynamak",
+     "start": 20.52,
+     "end": 20.98
+    },
+    {
+     "text": "neden",
+     "start": 20.98,
+     "end": 21.28
+    },
+    {
+     "text": "bu",
+     "start": 21.28,
+     "end": 21.56
+    },
+    {
+     "text": "kadar",
+     "start": 21.56,
+     "end": 21.76
+    },
+    {
+     "text": "pahal\u0131?",
+     "start": 21.76,
+     "end": 22.18
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Cevab\u0131 ba\u015ftan k\u0131saca s\u00f6yleyeyim, sonra rakamlarla tek tek g\u00f6stereyim.",
+   "start": 22.5,
+   "end": 26.2,
+   "words": [
+    {
+     "text": "Cevab\u0131",
+     "start": 22.5,
+     "end": 22.92
+    },
+    {
+     "text": "ba\u015ftan",
+     "start": 22.92,
+     "end": 23.3
+    },
+    {
+     "text": "k\u0131saca",
+     "start": 23.3,
+     "end": 23.7
+    },
+    {
+     "text": "s\u00f6yleyeyim,",
+     "start": 23.7,
+     "end": 24.2
+    },
+    {
+     "text": "sonra",
+     "start": 24.42,
+     "end": 24.58
+    },
+    {
+     "text": "rakamlarla",
+     "start": 24.58,
+     "end": 25.28
+    },
+    {
+     "text": "tek",
+     "start": 25.28,
+     "end": 25.48
+    },
+    {
+     "text": "tek",
+     "start": 25.48,
+     "end": 25.66
+    },
+    {
+     "text": "g\u00f6stereyim.",
+     "start": 25.66,
+     "end": 26.2
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Asgari \u00fccrete g\u00f6re bak\u0131nca oyunlar asl\u0131nda pahalanmad\u0131.",
+   "start": 26.38,
+   "end": 29.34,
+   "words": [
+    {
+     "text": "Asgari",
+     "start": 26.38,
+     "end": 26.84
+    },
+    {
+     "text": "\u00fccrete",
+     "start": 26.84,
+     "end": 27.12
+    },
+    {
+     "text": "g\u00f6re",
+     "start": 27.12,
+     "end": 27.3
+    },
+    {
+     "text": "bak\u0131nca",
+     "start": 27.3,
+     "end": 27.86
+    },
+    {
+     "text": "oyunlar",
+     "start": 27.86,
+     "end": 28.36
+    },
+    {
+     "text": "asl\u0131nda",
+     "start": 28.36,
+     "end": 28.62
+    },
+    {
+     "text": "pahalanmad\u0131.",
+     "start": 28.62,
+     "end": 29.34
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "As\u0131l patlama bilgisayar par\u00e7alar\u0131nda, bunun sebebi de yapay zek\u00e2.",
+   "start": 29.34,
+   "end": 33.76,
+   "words": [
+    {
+     "text": "As\u0131l",
+     "start": 29.34,
+     "end": 30.0
+    },
+    {
+     "text": "patlama",
+     "start": 30.0,
+     "end": 30.46
+    },
+    {
+     "text": "bilgisayar",
+     "start": 30.46,
+     "end": 31.08
+    },
+    {
+     "text": "par\u00e7alar\u0131nda,",
+     "start": 31.08,
+     "end": 31.74
+    },
+    {
+     "text": "bunun",
+     "start": 32.0,
+     "end": 32.16
+    },
+    {
+     "text": "sebebi",
+     "start": 32.16,
+     "end": 32.64
+    },
+    {
+     "text": "de",
+     "start": 32.64,
+     "end": 32.74
+    },
+    {
+     "text": "yapay",
+     "start": 32.74,
+     "end": 33.14
+    },
+    {
+     "text": "zek\u00e2.",
+     "start": 33.46,
+     "end": 33.76
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Ama har\u00e7l\u0131kla oynuyorsan\u0131z ya da maa\u015f\u0131n\u0131z asgari \u00fccret kadar artmad\u0131ysa, lira olarak her \u015fey \u00e7ok daha a\u011f\u0131r geliyor.",
+   "start": 33.78,
+   "end": 40.36,
+   "words": [
+    {
+     "text": "Ama",
+     "start": 33.78,
+     "end": 33.96
+    },
+    {
+     "text": "har\u00e7l\u0131kla",
+     "start": 33.96,
+     "end": 34.56
+    },
+    {
+     "text": "oynuyorsan\u0131z",
+     "start": 34.56,
+     "end": 35.2
+    },
+    {
+     "text": "ya",
+     "start": 35.2,
+     "end": 35.44
+    },
+    {
+     "text": "da",
+     "start": 35.44,
+     "end": 35.58
+    },
+    {
+     "text": "maa\u015f\u0131n\u0131z",
+     "start": 35.58,
+     "end": 36.02
+    },
+    {
+     "text": "asgari",
+     "start": 36.02,
+     "end": 36.56
+    },
+    {
+     "text": "\u00fccret",
+     "start": 36.56,
+     "end": 36.84
+    },
+    {
+     "text": "kadar",
+     "start": 36.84,
+     "end": 37.06
+    },
+    {
+     "text": "artmad\u0131ysa,",
+     "start": 37.06,
+     "end": 38.06
+    },
+    {
+     "text": "lira",
+     "start": 38.16,
+     "end": 38.34
+    },
+    {
+     "text": "olarak",
+     "start": 38.34,
+     "end": 38.74
+    },
+    {
+     "text": "her",
+     "start": 38.74,
+     "end": 38.96
+    },
+    {
+     "text": "\u015fey",
+     "start": 38.96,
+     "end": 39.24
+    },
+    {
+     "text": "\u00e7ok",
+     "start": 39.24,
+     "end": 39.52
+    },
+    {
+     "text": "daha",
+     "start": 39.52,
+     "end": 39.76
+    },
+    {
+     "text": "a\u011f\u0131r",
+     "start": 39.76,
+     "end": 40.08
+    },
+    {
+     "text": "geliyor.",
+     "start": 40.08,
+     "end": 40.36
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Videonun sonunda da bu fiyatlarla bir bilgisayar\u0131 nas\u0131l toplars\u0131n\u0131z, kendi yapt\u0131\u011f\u0131m yolla birlikte anlataca\u011f\u0131m.",
+   "start": 40.68,
+   "end": 46.26,
+   "words": [
+    {
+     "text": "Videonun",
+     "start": 40.68,
+     "end": 41.12
+    },
+    {
+     "text": "sonunda",
+     "start": 41.12,
+     "end": 41.5
+    },
+    {
+     "text": "da",
+     "start": 41.5,
+     "end": 41.7
+    },
+    {
+     "text": "bu",
+     "start": 41.7,
+     "end": 41.96
+    },
+    {
+     "text": "fiyatlarla",
+     "start": 41.96,
+     "end": 42.56
+    },
+    {
+     "text": "bir",
+     "start": 42.56,
+     "end": 42.72
+    },
+    {
+     "text": "bilgisayar\u0131",
+     "start": 42.72,
+     "end": 43.28
+    },
+    {
+     "text": "nas\u0131l",
+     "start": 43.28,
+     "end": 43.5
+    },
+    {
+     "text": "toplars\u0131n\u0131z,",
+     "start": 43.5,
+     "end": 44.24
+    },
+    {
+     "text": "kendi",
+     "start": 44.52,
+     "end": 44.68
+    },
+    {
+     "text": "yapt\u0131\u011f\u0131m",
+     "start": 44.68,
+     "end": 45.16
+    },
+    {
+     "text": "yolla",
+     "start": 45.16,
+     "end": 45.38
+    },
+    {
+     "text": "birlikte",
+     "start": 45.38,
+     "end": 45.7
+    },
+    {
+     "text": "anlataca\u011f\u0131m.",
+     "start": 45.7,
+     "end": 46.26
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "text": "Ben Furkan, Sidecutterr. Kanal\u0131ma ho\u015f geldiniz.",
+   "start": 46.62,
+   "end": 49.58,
+   "words": [
+    {
+     "text": "Ben",
+     "start": 46.62,
+     "end": 46.78
+    },
+    {
+     "text": "Furkan,",
+     "start": 46.78,
+     "end": 47.14
+    },
+    {
+     "text": "Sidecutterr.",
+     "start": 47.74,
+     "end": 48.04
+    },
+    {
+     "text": "Kanal\u0131ma",
+     "start": 48.34,
+     "end": 48.88
+    },
+    {
+     "text": "ho\u015f",
+     "start": 48.88,
+     "end": 49.08
+    },
+    {
+     "text": "geldiniz.",
+     "start": 49.08,
+     "end": 49.58
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "text": "\u00d6nce d\u00fcnyaya bakal\u0131m, \u00e7\u00fcnk\u00fc oyun fiyat\u0131 sadece bizde artmad\u0131.",
+   "start": 50.64,
+   "end": 54.02,
+   "words": [
+    {
+     "text": "\u00d6nce",
+     "start": 50.64,
+     "end": 50.94
+    },
+    {
+     "text": "d\u00fcnyaya",
+     "start": 50.94,
+     "end": 51.34
+    },
+    {
+     "text": "bakal\u0131m,",
+     "start": 51.34,
+     "end": 51.64
+    },
+    {
+     "text": "\u00e7\u00fcnk\u00fc",
+     "start": 52.02,
+     "end": 52.18
+    },
+    {
+     "text": "oyun",
+     "start": 52.18,
+     "end": 52.44
+    },
+    {
+     "text": "fiyat\u0131",
+     "start": 52.44,
+     "end": 52.9
+    },
+    {
+     "text": "sadece",
+     "start": 52.9,
+     "end": 53.22
+    },
+    {
+     "text": "bizde",
+     "start": 53.22,
+     "end": 53.68
+    },
+    {
+     "text": "artmad\u0131.",
+     "start": 53.68,
+     "end": 54.02
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "text": "Uzun y\u0131llar b\u00fcy\u00fck bir oyunun fiyat\u0131 60 dolard\u0131.",
+   "start": 54.42,
+   "end": 57.14,
+   "words": [
+    {
+     "text": "Uzun",
+     "start": 54.42,
+     "end": 54.72
+    },
+    {
+     "text": "y\u0131llar",
+     "start": 54.72,
+     "end": 55.1
+    },
+    {
+     "text": "b\u00fcy\u00fck",
+     "start": 55.1,
+     "end": 55.42
+    },
+    {
+     "text": "bir",
+     "start": 55.42,
+     "end": 55.62
+    },
+    {
+     "text": "oyunun",
+     "start": 55.62,
+     "end": 55.84
+    },
+    {
+     "text": "fiyat\u0131",
+     "start": 55.84,
+     "end": 56.36
+    },
+    {
+     "text": "60",
+     "start": 56.36,
+     "end": 56.6
+    },
+    {
+     "text": "dolard\u0131.",
+     "start": 56.6,
+     "end": 57.14
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "text": "2020'de yeni nesil konsollarla birlikte 70 dolara \u00e7\u0131kt\u0131.",
+   "start": 57.7,
+   "end": 60.94,
+   "words": [
+    {
+     "text": "2020'de",
+     "start": 57.7,
+     "end": 58.38
+    },
+    {
+     "text": "yeni",
+     "start": 58.38,
+     "end": 58.6
+    },
+    {
+     "text": "nesil",
+     "start": 58.6,
+     "end": 58.94
+    },
+    {
+     "text": "konsollarla",
+     "start": 58.94,
+     "end": 59.6
+    },
+    {
+     "text": "birlikte",
+     "start": 59.6,
+     "end": 59.92
+    },
+    {
+     "text": "70",
+     "start": 59.92,
+     "end": 60.34
+    },
+    {
+     "text": "dolara",
+     "start": 60.34,
+     "end": 60.74
+    },
+    {
+     "text": "\u00e7\u0131kt\u0131.",
+     "start": 60.74,
+     "end": 60.94
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "text": "2025'te Nintendo, Mario Kart World'\u00fc 80 dolara satt\u0131.",
+   "start": 61.7,
+   "end": 65.24,
+   "words": [
+    {
+     "text": "2025'te",
+     "start": 61.7,
+     "end": 62.38
+    },
+    {
+     "text": "Nintendo,",
+     "start": 62.38,
+     "end": 62.9
+    },
+    {
+     "text": "Mario",
+     "start": 62.9,
+     "end": 63.38
+    },
+    {
+     "text": "Kart",
+     "start": 63.38,
+     "end": 63.66
+    },
+    {
+     "text": "World'\u00fc",
+     "start": 63.87,
+     "end": 64.08
+    },
+    {
+     "text": "80",
+     "start": 64.08,
+     "end": 64.42
+    },
+    {
+     "text": "dolara",
+     "start": 64.42,
+     "end": 64.84
+    },
+    {
+     "text": "satt\u0131.",
+     "start": 64.84,
+     "end": 65.24
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "text": "GTA 6'n\u0131n Amerika'daki fiyat\u0131 da 80 dolar.",
+   "start": 65.54,
+   "end": 68.36,
+   "words": [
+    {
+     "text": "GTA",
+     "start": 65.54,
+     "end": 65.94
+    },
+    {
+     "text": "6'n\u0131n",
+     "start": 66.2,
+     "end": 66.46
+    },
+    {
+     "text": "Amerika'daki",
+     "start": 66.46,
+     "end": 67.1
+    },
+    {
+     "text": "fiyat\u0131",
+     "start": 67.1,
+     "end": 67.48
+    },
+    {
+     "text": "da",
+     "start": 67.48,
+     "end": 67.58
+    },
+    {
+     "text": "80",
+     "start": 67.58,
+     "end": 67.9
+    },
+    {
+     "text": "dolar.",
+     "start": 67.9,
+     "end": 68.36
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "text": "\u015eirketler fiyat\u0131 neden art\u0131r\u0131yor?",
+   "start": 68.7,
+   "end": 70.79,
+   "words": [
+    {
+     "text": "\u015eirketler",
+     "start": 68.7,
+     "end": 69.34
+    },
+    {
+     "text": "fiyat\u0131",
+     "start": 69.34,
+     "end": 69.84
+    },
+    {
+     "text": "neden",
+     "start": 69.84,
+     "end": 69.98
+    },
+    {
+     "text": "art\u0131r\u0131yor?",
+     "start": 70.49,
+     "end": 70.79
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "text": "Cevab\u0131n bir k\u0131sm\u0131 oyunlar\u0131n maliyeti.",
+   "start": 71.0,
+   "end": 73.06,
+   "words": [
+    {
+     "text": "Cevab\u0131n",
+     "start": 71.0,
+     "end": 71.42
+    },
+    {
+     "text": "bir",
+     "start": 71.42,
+     "end": 71.58
+    },
+    {
+     "text": "k\u0131sm\u0131",
+     "start": 71.58,
+     "end": 72.02
+    },
+    {
+     "text": "oyunlar\u0131n",
+     "start": 72.02,
+     "end": 72.46
+    },
+    {
+     "text": "maliyeti.",
+     "start": 72.46,
+     "end": 73.06
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "text": "S\u0131zan i\u00e7 belgelere g\u00f6re Spider-Man 2'nin yap\u0131m\u0131 yakla\u015f\u0131k 300 milyon dolara mal oldu.",
+   "start": 73.4,
+   "end": 78.32,
+   "words": [
+    {
+     "text": "S\u0131zan",
+     "start": 73.4,
+     "end": 73.74
+    },
+    {
+     "text": "i\u00e7",
+     "start": 73.74,
+     "end": 73.94
+    },
+    {
+     "text": "belgelere",
+     "start": 73.94,
+     "end": 74.44
+    },
+    {
+     "text": "g\u00f6re",
+     "start": 74.44,
+     "end": 74.64
+    },
+    {
+     "text": "Spider-Man",
+     "start": 75.02,
+     "end": 75.32
+    },
+    {
+     "text": "2'nin",
+     "start": 75.4,
+     "end": 75.7
+    },
+    {
+     "text": "yap\u0131m\u0131",
+     "start": 75.78,
+     "end": 76.12
+    },
+    {
+     "text": "yakla\u015f\u0131k",
+     "start": 76.12,
+     "end": 76.78
+    },
+    {
+     "text": "300",
+     "start": 76.78,
+     "end": 77.12
+    },
+    {
+     "text": "milyon",
+     "start": 77.12,
+     "end": 77.58
+    },
+    {
+     "text": "dolara",
+     "start": 77.58,
+     "end": 77.88
+    },
+    {
+     "text": "mal",
+     "start": 77.88,
+     "end": 78.08
+    },
+    {
+     "text": "oldu.",
+     "start": 78.08,
+     "end": 78.32
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "text": "GTA 6'n\u0131n b\u00fct\u00e7esini Rockstar a\u00e7\u0131klamad\u0131, analistler 1 ile 1,5 milyar dolar aras\u0131nda tahmin ediyor.",
+   "start": 78.32,
+   "end": 84.96,
+   "words": [
+    {
+     "text": "GTA",
+     "start": 78.32,
+     "end": 79.02
+    },
+    {
+     "text": "6'n\u0131n",
+     "start": 79.26,
+     "end": 79.5
+    },
+    {
+     "text": "b\u00fct\u00e7esini",
+     "start": 79.5,
+     "end": 80.06
+    },
+    {
+     "text": "Rockstar",
+     "start": 80.06,
+     "end": 80.48
+    },
+    {
+     "text": "a\u00e7\u0131klamad\u0131,",
+     "start": 80.48,
+     "end": 81.1
+    },
+    {
+     "text": "analistler",
+     "start": 81.4,
+     "end": 81.96
+    },
+    {
+     "text": "1",
+     "start": 81.96,
+     "end": 82.26
+    },
+    {
+     "text": "ile",
+     "start": 82.26,
+     "end": 82.5
+    },
+    {
+     "text": "1,5",
+     "start": 82.94,
+     "end": 83.24
+    },
+    {
+     "text": "milyar",
+     "start": 83.38,
+     "end": 83.74
+    },
+    {
+     "text": "dolar",
+     "start": 83.74,
+     "end": 84.0
+    },
+    {
+     "text": "aras\u0131nda",
+     "start": 84.0,
+     "end": 84.3
+    },
+    {
+     "text": "tahmin",
+     "start": 84.3,
+     "end": 84.72
+    },
+    {
+     "text": "ediyor.",
+     "start": 84.72,
+     "end": 84.96
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "text": "Ama burada bir itiraz var ve bence hakl\u0131 bir itiraz.",
+   "start": 85.32,
+   "end": 88.18,
+   "words": [
+    {
+     "text": "Ama",
+     "start": 85.32,
+     "end": 85.48
+    },
+    {
+     "text": "burada",
+     "start": 85.48,
+     "end": 85.78
+    },
+    {
+     "text": "bir",
+     "start": 85.78,
+     "end": 85.94
+    },
+    {
+     "text": "itiraz",
+     "start": 85.94,
+     "end": 86.4
+    },
+    {
+     "text": "var",
+     "start": 86.4,
+     "end": 86.64
+    },
+    {
+     "text": "ve",
+     "start": 86.64,
+     "end": 86.9
+    },
+    {
+     "text": "bence",
+     "start": 86.9,
+     "end": 87.3
+    },
+    {
+     "text": "hakl\u0131",
+     "start": 87.3,
+     "end": 87.68
+    },
+    {
+     "text": "bir",
+     "start": 87.68,
+     "end": 87.74
+    },
+    {
+     "text": "itiraz.",
+     "start": 87.74,
+     "end": 88.18
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "text": "2005'te 60 dolar olan bir oyun, Amerika'daki enflasyonla bug\u00fcn yakla\u015f\u0131k 104 dolar ediyor.",
+   "start": 88.46,
+   "end": 93.94,
+   "words": [
+    {
+     "text": "2005'te",
+     "start": 88.46,
+     "end": 89.18
+    },
+    {
+     "text": "60",
+     "start": 89.18,
+     "end": 89.42
+    },
+    {
+     "text": "dolar",
+     "start": 89.42,
+     "end": 89.86
+    },
+    {
+     "text": "olan",
+     "start": 89.86,
+     "end": 90.0
+    },
+    {
+     "text": "bir",
+     "start": 90.0,
+     "end": 90.18
+    },
+    {
+     "text": "oyun,",
+     "start": 90.18,
+     "end": 90.4
+    },
+    {
+     "text": "Amerika'daki",
+     "start": 90.4,
+     "end": 91.22
+    },
+    {
+     "text": "enflasyonla",
+     "start": 91.22,
+     "end": 92.0
+    },
+    {
+     "text": "bug\u00fcn",
+     "start": 92.0,
+     "end": 92.34
+    },
+    {
+     "text": "yakla\u015f\u0131k",
+     "start": 92.34,
+     "end": 93.0
+    },
+    {
+     "text": "104",
+     "start": 93.0,
+     "end": 93.38
+    },
+    {
+     "text": "dolar",
+     "start": 93.38,
+     "end": 93.76
+    },
+    {
+     "text": "ediyor.",
+     "start": 93.76,
+     "end": 93.94
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "text": "Yani enflasyona g\u00f6re 80 dolarl\u0131k GTA 6, 2005'teki 60 dolarl\u0131k oyundan asl\u0131nda daha ucuz.",
+   "start": 94.32,
+   "end": 100.78,
+   "words": [
+    {
+     "text": "Yani",
+     "start": 94.32,
+     "end": 94.58
+    },
+    {
+     "text": "enflasyona",
+     "start": 94.58,
+     "end": 95.5
+    },
+    {
+     "text": "g\u00f6re",
+     "start": 95.5,
+     "end": 95.66
+    },
+    {
+     "text": "80",
+     "start": 95.66,
+     "end": 96.14
+    },
+    {
+     "text": "dolarl\u0131k",
+     "start": 96.14,
+     "end": 96.66
+    },
+    {
+     "text": "GTA",
+     "start": 96.66,
+     "end": 97.1
+    },
+    {
+     "text": "6,",
+     "start": 97.1,
+     "end": 97.5
+    },
+    {
+     "text": "2005'teki",
+     "start": 97.74,
+     "end": 98.6
+    },
+    {
+     "text": "60",
+     "start": 98.6,
+     "end": 98.88
+    },
+    {
+     "text": "dolarl\u0131k",
+     "start": 98.88,
+     "end": 99.42
+    },
+    {
+     "text": "oyundan",
+     "start": 99.42,
+     "end": 99.82
+    },
+    {
+     "text": "asl\u0131nda",
+     "start": 99.82,
+     "end": 100.2
+    },
+    {
+     "text": "daha",
+     "start": 100.2,
+     "end": 100.5
+    },
+    {
+     "text": "ucuz.",
+     "start": 100.5,
+     "end": 100.78
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "text": "Peki bize neden bu kadar pahal\u0131 geliyor?",
+   "start": 101.32,
+   "end": 103.46,
+   "words": [
+    {
+     "text": "Peki",
+     "start": 101.32,
+     "end": 101.54
+    },
+    {
+     "text": "bize",
+     "start": 101.54,
+     "end": 102.12
+    },
+    {
+     "text": "neden",
+     "start": 102.12,
+     "end": 102.4
+    },
+    {
+     "text": "bu",
+     "start": 102.4,
+     "end": 102.62
+    },
+    {
+     "text": "kadar",
+     "start": 102.62,
+     "end": 102.78
+    },
+    {
+     "text": "pahal\u0131",
+     "start": 102.78,
+     "end": 103.2
+    },
+    {
+     "text": "geliyor?",
+     "start": 103.2,
+     "end": 103.46
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "text": "\u00c7\u00fcnk\u00fc bizim hik\u00e2yemizde bir \u015fey daha var: kur.",
+   "start": 104.56,
+   "end": 107.32,
+   "words": [
+    {
+     "text": "\u00c7\u00fcnk\u00fc",
+     "start": 104.56,
+     "end": 104.88
+    },
+    {
+     "text": "bizim",
+     "start": 104.88,
+     "end": 105.28
+    },
+    {
+     "text": "hik\u00e2yemizde",
+     "start": 105.61,
+     "end": 105.91
+    },
+    {
+     "text": "bir",
+     "start": 105.94,
+     "end": 106.12
+    },
+    {
+     "text": "\u015fey",
+     "start": 106.12,
+     "end": 106.26
+    },
+    {
+     "text": "daha",
+     "start": 106.26,
+     "end": 106.46
+    },
+    {
+     "text": "var:",
+     "start": 106.46,
+     "end": 106.78
+    },
+    {
+     "text": "kur.",
+     "start": 107.18,
+     "end": 107.32
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "text": "Steam, 20 Kas\u0131m 2023'te T\u00fcrkiye'de liray\u0131 b\u0131rakt\u0131 ve fiyatlar\u0131 dolara ge\u00e7irdi.",
+   "start": 107.92,
+   "end": 113.12,
+   "words": [
+    {
+     "text": "Steam,",
+     "start": 107.92,
+     "end": 108.14
+    },
+    {
+     "text": "20",
+     "start": 108.14,
+     "end": 108.76
+    },
+    {
+     "text": "Kas\u0131m",
+     "start": 108.76,
+     "end": 109.08
+    },
+    {
+     "text": "2023'te",
+     "start": 109.08,
+     "end": 110.02
+    },
+    {
+     "text": "T\u00fcrkiye'de",
+     "start": 110.02,
+     "end": 110.62
+    },
+    {
+     "text": "liray\u0131",
+     "start": 110.8,
+     "end": 110.98
+    },
+    {
+     "text": "b\u0131rakt\u0131",
+     "start": 110.98,
+     "end": 111.5
+    },
+    {
+     "text": "ve",
+     "start": 111.5,
+     "end": 111.78
+    },
+    {
+     "text": "fiyatlar\u0131",
+     "start": 111.78,
+     "end": 112.36
+    },
+    {
+     "text": "dolara",
+     "start": 112.36,
+     "end": 112.68
+    },
+    {
+     "text": "ge\u00e7irdi.",
+     "start": 112.68,
+     "end": 113.12
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "text": "O g\u00fcn dolar 28,76 lirayd\u0131, 19 Kas\u0131m 2026'da 50,47 lira.",
+   "start": 113.58,
+   "end": 119.74,
+   "words": [
+    {
+     "text": "O",
+     "start": 113.58,
+     "end": 113.66
+    },
+    {
+     "text": "g\u00fcn",
+     "start": 113.66,
+     "end": 113.8
+    },
+    {
+     "text": "dolar",
+     "start": 113.8,
+     "end": 114.2
+    },
+    {
+     "text": "28,76",
+     "start": 114.83,
+     "end": 115.13
+    },
+    {
+     "text": "lirayd\u0131,",
+     "start": 115.46,
+     "end": 116.2
+    },
+    {
+     "text": "19",
+     "start": 116.5,
+     "end": 116.76
+    },
+    {
+     "text": "Kas\u0131m",
+     "start": 116.76,
+     "end": 117.22
+    },
+    {
+     "text": "2026'da",
+     "start": 117.22,
+     "end": 118.24
+    },
+    {
+     "text": "50,47",
+     "start": 118.76,
+     "end": 119.06
+    },
+    {
+     "text": "lira.",
+     "start": 119.28,
+     "end": 119.74
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "text": "Bir \u00f6rnek vereyim: o d\u00f6nemki haberlere g\u00f6re Elden Ring, dolara ge\u00e7i\u015ften \u00f6nce Steam'de neredeyse 1.000 lirayd\u0131.",
+   "start": 120.12,
+   "end": 126.34,
+   "words": [
+    {
+     "text": "Bir",
+     "start": 120.12,
+     "end": 120.24
+    },
+    {
+     "text": "\u00f6rnek",
+     "start": 120.24,
+     "end": 120.5
+    },
+    {
+     "text": "vereyim:",
+     "start": 120.5,
+     "end": 120.88
+    },
+    {
+     "text": "o",
+     "start": 121.16,
+     "end": 121.26
+    },
+    {
+     "text": "d\u00f6nemki",
+     "start": 121.26,
+     "end": 121.62
+    },
+    {
+     "text": "haberlere",
+     "start": 121.62,
+     "end": 122.02
+    },
+    {
+     "text": "g\u00f6re",
+     "start": 122.02,
+     "end": 122.3
+    },
+    {
+     "text": "Elden",
+     "start": 122.3,
+     "end": 122.92
+    },
+    {
+     "text": "Ring,",
+     "start": 122.92,
+     "end": 123.1
+    },
+    {
+     "text": "dolara",
+     "start": 123.1,
+     "end": 123.62
+    },
+    {
+     "text": "ge\u00e7i\u015ften",
+     "start": 123.62,
+     "end": 124.1
+    },
+    {
+     "text": "\u00f6nce",
+     "start": 124.1,
+     "end": 124.34
+    },
+    {
+     "text": "Steam'de",
+     "start": 124.34,
+     "end": 124.98
+    },
+    {
+     "text": "neredeyse",
+     "start": 124.98,
+     "end": 125.6
+    },
+    {
+     "text": "1.000",
+     "start": 125.6,
+     "end": 125.86
+    },
+    {
+     "text": "lirayd\u0131.",
+     "start": 125.86,
+     "end": 126.34
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "text": "Ge\u00e7i\u015ften sonra T\u00fcrkiye fiyat\u0131 40 dolar oldu ve h\u00e2l\u00e2 ayn\u0131.",
+   "start": 126.58,
+   "end": 130.2,
+   "words": [
+    {
+     "text": "Ge\u00e7i\u015ften",
+     "start": 126.58,
+     "end": 127.04
+    },
+    {
+     "text": "sonra",
+     "start": 127.04,
+     "end": 127.36
+    },
+    {
+     "text": "T\u00fcrkiye",
+     "start": 127.36,
+     "end": 127.78
+    },
+    {
+     "text": "fiyat\u0131",
+     "start": 127.78,
+     "end": 128.24
+    },
+    {
+     "text": "40",
+     "start": 128.24,
+     "end": 128.44
+    },
+    {
+     "text": "dolar",
+     "start": 128.44,
+     "end": 128.8
+    },
+    {
+     "text": "oldu",
+     "start": 128.8,
+     "end": 129.04
+    },
+    {
+     "text": "ve",
+     "start": 129.04,
+     "end": 129.38
+    },
+    {
+     "text": "h\u00e2l\u00e2",
+     "start": 129.63,
+     "end": 129.88
+    },
+    {
+     "text": "ayn\u0131.",
+     "start": 129.88,
+     "end": 130.2
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "text": "40 dolar, 19 Kas\u0131m kuruyla yakla\u015f\u0131k 2 bin lira.",
+   "start": 130.5,
+   "end": 133.72,
+   "words": [
+    {
+     "text": "40",
+     "start": 130.5,
+     "end": 130.68
+    },
+    {
+     "text": "dolar,",
+     "start": 130.68,
+     "end": 131.1
+    },
+    {
+     "text": "19",
+     "start": 131.1,
+     "end": 131.52
+    },
+    {
+     "text": "Kas\u0131m",
+     "start": 131.52,
+     "end": 132.02
+    },
+    {
+     "text": "kuruyla",
+     "start": 132.02,
+     "end": 132.46
+    },
+    {
+     "text": "yakla\u015f\u0131k",
+     "start": 132.46,
+     "end": 133.1
+    },
+    {
+     "text": "2",
+     "start": 133.2,
+     "end": 133.4
+    },
+    {
+     "text": "bin",
+     "start": 133.3,
+     "end": 133.4
+    },
+    {
+     "text": "lira.",
+     "start": 133.4,
+     "end": 133.72
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "text": "Yani dolara ge\u00e7i\u015f ve kur birlikte, ayn\u0131 oyunu size 2 kat\u0131na \u00e7\u0131kard\u0131.",
+   "start": 133.72,
+   "end": 138.36,
+   "words": [
+    {
+     "text": "Yani",
+     "start": 133.72,
+     "end": 134.22
+    },
+    {
+     "text": "dolara",
+     "start": 134.22,
+     "end": 134.68
+    },
+    {
+     "text": "ge\u00e7i\u015f",
+     "start": 134.68,
+     "end": 135.14
+    },
+    {
+     "text": "ve",
+     "start": 135.14,
+     "end": 135.32
+    },
+    {
+     "text": "kur",
+     "start": 135.32,
+     "end": 135.58
+    },
+    {
+     "text": "birlikte,",
+     "start": 135.58,
+     "end": 135.94
+    },
+    {
+     "text": "ayn\u0131",
+     "start": 135.94,
+     "end": 136.66
+    },
+    {
+     "text": "oyunu",
+     "start": 136.66,
+     "end": 137.02
+    },
+    {
+     "text": "size",
+     "start": 137.02,
+     "end": 137.24
+    },
+    {
+     "text": "2",
+     "start": 137.38,
+     "end": 137.52
+    },
+    {
+     "text": "kat\u0131na",
+     "start": 137.52,
+     "end": 137.88
+    },
+    {
+     "text": "\u00e7\u0131kard\u0131.",
+     "start": 137.88,
+     "end": 138.36
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "text": "Yaln\u0131z Steam'de T\u00fcrkiye h\u00e2l\u00e2 daha ucuz bir b\u00f6lge.",
+   "start": 138.64,
+   "end": 141.56,
+   "words": [
+    {
+     "text": "Yaln\u0131z",
+     "start": 138.64,
+     "end": 139.02
+    },
+    {
+     "text": "Steam'de",
+     "start": 139.02,
+     "end": 139.62
+    },
+    {
+     "text": "T\u00fcrkiye",
+     "start": 139.62,
+     "end": 139.98
+    },
+    {
+     "text": "h\u00e2l\u00e2",
+     "start": 140.25,
+     "end": 140.52
+    },
+    {
+     "text": "daha",
+     "start": 140.52,
+     "end": 140.74
+    },
+    {
+     "text": "ucuz",
+     "start": 140.74,
+     "end": 141.02
+    },
+    {
+     "text": "bir",
+     "start": 141.02,
+     "end": 141.22
+    },
+    {
+     "text": "b\u00f6lge.",
+     "start": 141.22,
+     "end": 141.56
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "text": "Elden Ring Amerika'da 60 dolar, Baldur's Gate 3 de T\u00fcrkiye'de 35 dolar, Amerika'da 60 dolar.",
+   "start": 141.86,
+   "end": 147.86,
+   "words": [
+    {
+     "text": "Elden",
+     "start": 141.86,
+     "end": 142.2
+    },
+    {
+     "text": "Ring",
+     "start": 142.2,
+     "end": 142.36
+    },
+    {
+     "text": "Amerika'da",
+     "start": 142.36,
+     "end": 143.04
+    },
+    {
+     "text": "60",
+     "start": 143.04,
+     "end": 143.3
+    },
+    {
+     "text": "dolar,",
+     "start": 143.3,
+     "end": 143.78
+    },
+    {
+     "text": "Baldur's",
+     "start": 144.0,
+     "end": 144.42
+    },
+    {
+     "text": "Gate",
+     "start": 144.42,
+     "end": 144.54
+    },
+    {
+     "text": "3",
+     "start": 144.707,
+     "end": 145.007
+    },
+    {
+     "text": "de",
+     "start": 144.873,
+     "end": 145.04
+    },
+    {
+     "text": "T\u00fcrkiye'de",
+     "start": 145.04,
+     "end": 145.62
+    },
+    {
+     "text": "35",
+     "start": 145.62,
+     "end": 145.94
+    },
+    {
+     "text": "dolar,",
+     "start": 145.94,
+     "end": 146.48
+    },
+    {
+     "text": "Amerika'da",
+     "start": 146.7,
+     "end": 147.12
+    },
+    {
+     "text": "60",
+     "start": 147.12,
+     "end": 147.38
+    },
+    {
+     "text": "dolar.",
+     "start": 147.38,
+     "end": 147.86
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "text": "PlayStation ma\u011fazas\u0131nda ise b\u00fcy\u00fck oyunlarda T\u00fcrkiye'ye \u00f6zel d\u00fc\u015f\u00fck fiyat neredeyse kalmad\u0131.",
+   "start": 148.06,
+   "end": 153.1,
+   "words": [
+    {
+     "text": "PlayStation",
+     "start": 148.06,
+     "end": 148.48
+    },
+    {
+     "text": "ma\u011fazas\u0131nda",
+     "start": 148.827,
+     "end": 149.127
+    },
+    {
+     "text": "ise",
+     "start": 149.173,
+     "end": 149.473
+    },
+    {
+     "text": "b\u00fcy\u00fck",
+     "start": 149.52,
+     "end": 149.78
+    },
+    {
+     "text": "oyunlarda",
+     "start": 149.78,
+     "end": 150.38
+    },
+    {
+     "text": "T\u00fcrkiye'ye",
+     "start": 150.69,
+     "end": 150.99
+    },
+    {
+     "text": "\u00f6zel",
+     "start": 151.0,
+     "end": 151.3
+    },
+    {
+     "text": "d\u00fc\u015f\u00fck",
+     "start": 151.3,
+     "end": 151.66
+    },
+    {
+     "text": "fiyat",
+     "start": 151.66,
+     "end": 152.0
+    },
+    {
+     "text": "neredeyse",
+     "start": 152.0,
+     "end": 152.66
+    },
+    {
+     "text": "kalmad\u0131.",
+     "start": 152.66,
+     "end": 153.1
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "text": "GTA 6'n\u0131n neredeyse 4.000 liral\u0131k fiyat\u0131, 19 Kas\u0131m kuruyla yakla\u015f\u0131k 79 dolar ediyor, Amerika'da 80 dolar.",
+   "start": 153.42,
+   "end": 160.86,
+   "words": [
+    {
+     "text": "GTA",
+     "start": 153.42,
+     "end": 153.84
+    },
+    {
+     "text": "6'n\u0131n",
+     "start": 154.09,
+     "end": 154.34
+    },
+    {
+     "text": "neredeyse",
+     "start": 154.34,
+     "end": 155.0
+    },
+    {
+     "text": "4.000",
+     "start": 155.0,
+     "end": 155.28
+    },
+    {
+     "text": "liral\u0131k",
+     "start": 155.28,
+     "end": 155.8
+    },
+    {
+     "text": "fiyat\u0131,",
+     "start": 155.8,
+     "end": 156.3
+    },
+    {
+     "text": "19",
+     "start": 156.3,
+     "end": 156.66
+    },
+    {
+     "text": "Kas\u0131m",
+     "start": 156.66,
+     "end": 157.12
+    },
+    {
+     "text": "kuruyla",
+     "start": 157.12,
+     "end": 157.54
+    },
+    {
+     "text": "yakla\u015f\u0131k",
+     "start": 157.54,
+     "end": 158.04
+    },
+    {
+     "text": "79",
+     "start": 158.04,
+     "end": 158.38
+    },
+    {
+     "text": "dolar",
+     "start": 158.38,
+     "end": 159.0
+    },
+    {
+     "text": "ediyor,",
+     "start": 159.0,
+     "end": 159.16
+    },
+    {
+     "text": "Amerika'da",
+     "start": 159.52,
+     "end": 160.08
+    },
+    {
+     "text": "80",
+     "start": 160.08,
+     "end": 160.4
+    },
+    {
+     "text": "dolar.",
+     "start": 160.4,
+     "end": 160.86
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "text": "Peki bunlar ger\u00e7ekten pahal\u0131 m\u0131?",
+   "start": 161.1,
+   "end": 163.14,
+   "words": [
+    {
+     "text": "Peki",
+     "start": 161.1,
+     "end": 161.36
+    },
+    {
+     "text": "bunlar",
+     "start": 161.36,
+     "end": 161.86
+    },
+    {
+     "text": "ger\u00e7ekten",
+     "start": 161.86,
+     "end": 162.4
+    },
+    {
+     "text": "pahal\u0131",
+     "start": 162.4,
+     "end": 162.96
+    },
+    {
+     "text": "m\u0131?",
+     "start": 162.96,
+     "end": 163.14
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "text": "Lira rakamlar\u0131 enflasyonla anlam\u0131n\u0131 kaybetti\u011fi i\u00e7in tek bir \u00f6l\u00e7\u00fc kullanaca\u011f\u0131m: net asgari \u00fccret.",
+   "start": 163.14,
+   "end": 168.7,
+   "words": [
+    {
+     "text": "Lira",
+     "start": 163.14,
+     "end": 163.8
+    },
+    {
+     "text": "rakamlar\u0131",
+     "start": 163.8,
+     "end": 164.36
+    },
+    {
+     "text": "enflasyonla",
+     "start": 164.36,
+     "end": 165.1
+    },
+    {
+     "text": "anlam\u0131n\u0131",
+     "start": 165.1,
+     "end": 165.48
+    },
+    {
+     "text": "kaybetti\u011fi",
+     "start": 165.48,
+     "end": 166.12
+    },
+    {
+     "text": "i\u00e7in",
+     "start": 166.12,
+     "end": 166.26
+    },
+    {
+     "text": "tek",
+     "start": 166.26,
+     "end": 166.58
+    },
+    {
+     "text": "bir",
+     "start": 166.58,
+     "end": 166.76
+    },
+    {
+     "text": "\u00f6l\u00e7\u00fc",
+     "start": 166.76,
+     "end": 166.98
+    },
+    {
+     "text": "kullanaca\u011f\u0131m:",
+     "start": 166.98,
+     "end": 167.48
+    },
+    {
+     "text": "net",
+     "start": 167.84,
+     "end": 168.0
+    },
+    {
+     "text": "asgari",
+     "start": 168.0,
+     "end": 168.38
+    },
+    {
+     "text": "\u00fccret.",
+     "start": 168.38,
+     "end": 168.7
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "text": "O d\u00f6nemki haberlere g\u00f6re Demon's Souls, 2020'de yakla\u015f\u0131k 620 lirayd\u0131, bu asgari \u00fccretin y\u00fczde 27'si.",
+   "start": 168.7,
+   "end": 176.04,
+   "words": [
+    {
+     "text": "O",
+     "start": 168.7,
+     "end": 169.18
+    },
+    {
+     "text": "d\u00f6nemki",
+     "start": 169.18,
+     "end": 169.56
+    },
+    {
+     "text": "haberlere",
+     "start": 169.56,
+     "end": 170.0
+    },
+    {
+     "text": "g\u00f6re",
+     "start": 170.0,
+     "end": 170.26
+    },
+    {
+     "text": "Demon's",
+     "start": 170.26,
+     "end": 170.88
+    },
+    {
+     "text": "Souls,",
+     "start": 170.88,
+     "end": 171.06
+    },
+    {
+     "text": "2020'de",
+     "start": 171.06,
+     "end": 171.98
+    },
+    {
+     "text": "yakla\u015f\u0131k",
+     "start": 171.98,
+     "end": 172.5
+    },
+    {
+     "text": "620",
+     "start": 172.5,
+     "end": 173.16
+    },
+    {
+     "text": "lirayd\u0131,",
+     "start": 173.16,
+     "end": 173.72
+    },
+    {
+     "text": "bu",
+     "start": 173.92,
+     "end": 174.04
+    },
+    {
+     "text": "asgari",
+     "start": 174.04,
+     "end": 174.54
+    },
+    {
+     "text": "\u00fccretin",
+     "start": 174.54,
+     "end": 174.98
+    },
+    {
+     "text": "y\u00fczde",
+     "start": 174.98,
+     "end": 174.98
+    },
+    {
+     "text": "27'si.",
+     "start": 174.98,
+     "end": 176.04
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "text": "GTA 6 bug\u00fcn asgari \u00fccretin y\u00fczde 14'\u00fc.",
+   "start": 176.22,
+   "end": 179.633,
+   "words": [
+    {
+     "text": "GTA",
+     "start": 176.22,
+     "end": 176.6
+    },
+    {
+     "text": "6",
+     "start": 176.6,
+     "end": 176.98
+    },
+    {
+     "text": "bug\u00fcn",
+     "start": 177.2,
+     "end": 177.44
+    },
+    {
+     "text": "asgari",
+     "start": 177.44,
+     "end": 178.1
+    },
+    {
+     "text": "\u00fccretin",
+     "start": 178.1,
+     "end": 178.52
+    },
+    {
+     "text": "y\u00fczde",
+     "start": 178.927,
+     "end": 179.227
+    },
+    {
+     "text": "14'\u00fc.",
+     "start": 179.333,
+     "end": 179.633
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "text": "Elden Ring, Steam dolara ge\u00e7meden \u00f6nce asgari \u00fccretin y\u00fczde 9'uydu, \u015fimdi y\u00fczde 7'si.",
+   "start": 179.74,
+   "end": 185.18,
+   "words": [
+    {
+     "text": "Elden",
+     "start": 179.74,
+     "end": 180.04
+    },
+    {
+     "text": "Ring,",
+     "start": 180.04,
+     "end": 180.2
+    },
+    {
+     "text": "Steam",
+     "start": 180.2,
+     "end": 180.68
+    },
+    {
+     "text": "dolara",
+     "start": 180.68,
+     "end": 181.1
+    },
+    {
+     "text": "ge\u00e7meden",
+     "start": 181.1,
+     "end": 181.5
+    },
+    {
+     "text": "\u00f6nce",
+     "start": 181.5,
+     "end": 181.84
+    },
+    {
+     "text": "asgari",
+     "start": 181.84,
+     "end": 182.4
+    },
+    {
+     "text": "\u00fccretin",
+     "start": 182.4,
+     "end": 182.82
+    },
+    {
+     "text": "y\u00fczde",
+     "start": 183.213,
+     "end": 183.513
+    },
+    {
+     "text": "9'uydu,",
+     "start": 183.607,
+     "end": 183.907
+    },
+    {
+     "text": "\u015fimdi",
+     "start": 184.0,
+     "end": 184.24
+    },
+    {
+     "text": "y\u00fczde",
+     "start": 184.24,
+     "end": 184.24
+    },
+    {
+     "text": "7'si.",
+     "start": 184.24,
+     "end": 185.18
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "text": "Bu \u00f6l\u00e7\u00fcyle oyunlar pahalanmad\u0131, hatta biraz ucuzlad\u0131.",
+   "start": 185.4,
+   "end": 188.3,
+   "words": [
+    {
+     "text": "Bu",
+     "start": 185.4,
+     "end": 185.52
+    },
+    {
+     "text": "\u00f6l\u00e7\u00fcyle",
+     "start": 185.52,
+     "end": 185.96
+    },
+    {
+     "text": "oyunlar",
+     "start": 185.96,
+     "end": 186.36
+    },
+    {
+     "text": "pahalanmad\u0131,",
+     "start": 186.36,
+     "end": 187.02
+    },
+    {
+     "text": "hatta",
+     "start": 187.28,
+     "end": 187.6
+    },
+    {
+     "text": "biraz",
+     "start": 187.6,
+     "end": 187.82
+    },
+    {
+     "text": "ucuzlad\u0131.",
+     "start": 187.82,
+     "end": 188.3
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "text": "\u00c7\u00fcnk\u00fc 2020'den 2026'ya dolar 6,6 kat artt\u0131, net asgari \u00fccret ise 12 kat.",
+   "start": 188.6,
+   "end": 194.98,
+   "words": [
+    {
+     "text": "\u00c7\u00fcnk\u00fc",
+     "start": 188.6,
+     "end": 188.9
+    },
+    {
+     "text": "2020'den",
+     "start": 188.9,
+     "end": 189.86
+    },
+    {
+     "text": "2026'ya",
+     "start": 190.38,
+     "end": 190.68
+    },
+    {
+     "text": "dolar",
+     "start": 190.9,
+     "end": 191.3
+    },
+    {
+     "text": "6,6",
+     "start": 191.76,
+     "end": 192.06
+    },
+    {
+     "text": "kat",
+     "start": 192.22,
+     "end": 192.48
+    },
+    {
+     "text": "artt\u0131,",
+     "start": 192.48,
+     "end": 192.84
+    },
+    {
+     "text": "net",
+     "start": 192.84,
+     "end": 193.3
+    },
+    {
+     "text": "asgari",
+     "start": 193.3,
+     "end": 193.7
+    },
+    {
+     "text": "\u00fccret",
+     "start": 193.7,
+     "end": 193.98
+    },
+    {
+     "text": "ise",
+     "start": 193.98,
+     "end": 194.24
+    },
+    {
+     "text": "12",
+     "start": 194.24,
+     "end": 194.64
+    },
+    {
+     "text": "kat.",
+     "start": 194.64,
+     "end": 194.98
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "text": "Ama maa\u015f\u0131n\u0131z b\u00f6yle artmad\u0131ysa ya da har\u00e7l\u0131kla oynuyorsan\u0131z, 620 liradan 4.000 liraya \u00e7\u0131kan bir fiyat ger\u00e7ekten a\u011f\u0131r.",
+   "start": 195.3,
+   "end": 202.56,
+   "words": [
+    {
+     "text": "Ama",
+     "start": 195.3,
+     "end": 195.5
+    },
+    {
+     "text": "maa\u015f\u0131n\u0131z",
+     "start": 195.5,
+     "end": 196.02
+    },
+    {
+     "text": "b\u00f6yle",
+     "start": 196.02,
+     "end": 196.26
+    },
+    {
+     "text": "artmad\u0131ysa",
+     "start": 196.26,
+     "end": 197.2
+    },
+    {
+     "text": "ya",
+     "start": 197.2,
+     "end": 197.34
+    },
+    {
+     "text": "da",
+     "start": 197.34,
+     "end": 197.48
+    },
+    {
+     "text": "har\u00e7l\u0131kla",
+     "start": 197.48,
+     "end": 198.08
+    },
+    {
+     "text": "oynuyorsan\u0131z,",
+     "start": 198.08,
+     "end": 198.62
+    },
+    {
+     "text": "620",
+     "start": 198.62,
+     "end": 199.52
+    },
+    {
+     "text": "liradan",
+     "start": 199.52,
+     "end": 199.94
+    },
+    {
+     "text": "4.000",
+     "start": 199.94,
+     "end": 200.26
+    },
+    {
+     "text": "liraya",
+     "start": 200.26,
+     "end": 200.68
+    },
+    {
+     "text": "\u00e7\u0131kan",
+     "start": 200.68,
+     "end": 201.02
+    },
+    {
+     "text": "bir",
+     "start": 201.02,
+     "end": 201.14
+    },
+    {
+     "text": "fiyat",
+     "start": 201.14,
+     "end": 201.5
+    },
+    {
+     "text": "ger\u00e7ekten",
+     "start": 201.5,
+     "end": 201.98
+    },
+    {
+     "text": "a\u011f\u0131r.",
+     "start": 201.98,
+     "end": 202.56
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "text": "Oyun i\u00e7i para da ayn\u0131 yolda.",
+   "start": 202.84,
+   "end": 204.28,
+   "words": [
+    {
+     "text": "Oyun",
+     "start": 202.84,
+     "end": 203.08
+    },
+    {
+     "text": "i\u00e7i",
+     "start": 203.16,
+     "end": 203.24
+    },
+    {
+     "text": "para",
+     "start": 203.24,
+     "end": 203.48
+    },
+    {
+     "text": "da",
+     "start": 203.48,
+     "end": 203.64
+    },
+    {
+     "text": "ayn\u0131",
+     "start": 203.64,
+     "end": 203.88
+    },
+    {
+     "text": "yolda.",
+     "start": 203.88,
+     "end": 204.28
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "text": "Riot, 30 Ekim 2025'te League of Legends'ta RP fiyatlar\u0131n\u0131 ortalama y\u00fczde 34, Valorant'ta VP fiyatlar\u0131n\u0131 ortalama y\u00fczde 26 art\u0131rd\u0131.",
+   "start": 204.74,
+   "end": 214.76,
+   "words": [
+    {
+     "text": "Riot,",
+     "start": 204.74,
+     "end": 205.02
+    },
+    {
+     "text": "30",
+     "start": 205.02,
+     "end": 205.68
+    },
+    {
+     "text": "Ekim",
+     "start": 205.68,
+     "end": 205.98
+    },
+    {
+     "text": "2025'te",
+     "start": 205.98,
+     "end": 207.08
+    },
+    {
+     "text": "League",
+     "start": 207.08,
+     "end": 207.32
+    },
+    {
+     "text": "of",
+     "start": 207.32,
+     "end": 207.52
+    },
+    {
+     "text": "Legends'ta",
+     "start": 207.82,
+     "end": 208.12
+    },
+    {
+     "text": "RP",
+     "start": 208.12,
+     "end": 208.46
+    },
+    {
+     "text": "fiyatlar\u0131n\u0131",
+     "start": 208.46,
+     "end": 209.22
+    },
+    {
+     "text": "ortalama",
+     "start": 209.22,
+     "end": 209.82
+    },
+    {
+     "text": "y\u00fczde",
+     "start": 209.82,
+     "end": 209.82
+    },
+    {
+     "text": "34,",
+     "start": 209.82,
+     "end": 210.62
+    },
+    {
+     "text": "Valorant'ta",
+     "start": 210.96,
+     "end": 211.64
+    },
+    {
+     "text": "VP",
+     "start": 211.87,
+     "end": 212.1
+    },
+    {
+     "text": "fiyatlar\u0131n\u0131",
+     "start": 212.1,
+     "end": 212.72
+    },
+    {
+     "text": "ortalama",
+     "start": 212.72,
+     "end": 213.3
+    },
+    {
+     "text": "y\u00fczde",
+     "start": 213.3,
+     "end": 213.3
+    },
+    {
+     "text": "26",
+     "start": 213.3,
+     "end": 213.92
+    },
+    {
+     "text": "art\u0131rd\u0131.",
+     "start": 214.24,
+     "end": 214.76
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "text": "Gerek\u00e7e olarak da lirada s\u00fcren dalgalanmay\u0131 ve enflasyonu g\u00f6sterdi.",
+   "start": 215.16,
+   "end": 219.16,
+   "words": [
+    {
+     "text": "Gerek\u00e7e",
+     "start": 215.16,
+     "end": 215.46
+    },
+    {
+     "text": "olarak",
+     "start": 215.56,
+     "end": 215.8
+    },
+    {
+     "text": "da",
+     "start": 215.8,
+     "end": 216.12
+    },
+    {
+     "text": "lirada",
+     "start": 216.12,
+     "end": 216.68
+    },
+    {
+     "text": "s\u00fcren",
+     "start": 216.68,
+     "end": 216.92
+    },
+    {
+     "text": "dalgalanmay\u0131",
+     "start": 216.92,
+     "end": 217.66
+    },
+    {
+     "text": "ve",
+     "start": 217.66,
+     "end": 217.92
+    },
+    {
+     "text": "enflasyonu",
+     "start": 217.92,
+     "end": 218.62
+    },
+    {
+     "text": "g\u00f6sterdi.",
+     "start": 218.62,
+     "end": 219.16
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "text": "\u015eimdi as\u0131l b\u00fcy\u00fck olaya gelelim, \u00e7\u00fcnk\u00fc en sert zam oyunlarda de\u011fil, donan\u0131mda.",
+   "start": 220.16,
+   "end": 224.96,
+   "words": [
+    {
+     "text": "\u015eimdi",
+     "start": 220.16,
+     "end": 220.44
+    },
+    {
+     "text": "as\u0131l",
+     "start": 220.44,
+     "end": 221.12
+    },
+    {
+     "text": "b\u00fcy\u00fck",
+     "start": 221.12,
+     "end": 221.28
+    },
+    {
+     "text": "olaya",
+     "start": 221.28,
+     "end": 221.62
+    },
+    {
+     "text": "gelelim,",
+     "start": 221.62,
+     "end": 222.06
+    },
+    {
+     "text": "\u00e7\u00fcnk\u00fc",
+     "start": 222.06,
+     "end": 222.44
+    },
+    {
+     "text": "en",
+     "start": 222.44,
+     "end": 222.76
+    },
+    {
+     "text": "sert",
+     "start": 222.76,
+     "end": 223.0
+    },
+    {
+     "text": "zam",
+     "start": 223.0,
+     "end": 223.3
+    },
+    {
+     "text": "oyunlarda",
+     "start": 223.3,
+     "end": 223.92
+    },
+    {
+     "text": "de\u011fil,",
+     "start": 223.92,
+     "end": 224.18
+    },
+    {
+     "text": "donan\u0131mda.",
+     "start": 224.18,
+     "end": 224.96
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "text": "Ve bunun sebebi oyunlar de\u011fil, yapay zek\u00e2.",
+   "start": 224.96,
+   "end": 227.86,
+   "words": [
+    {
+     "text": "Ve",
+     "start": 224.96,
+     "end": 225.44
+    },
+    {
+     "text": "bunun",
+     "start": 225.44,
+     "end": 225.7
+    },
+    {
+     "text": "sebebi",
+     "start": 225.7,
+     "end": 226.18
+    },
+    {
+     "text": "oyunlar",
+     "start": 226.18,
+     "end": 226.76
+    },
+    {
+     "text": "de\u011fil,",
+     "start": 226.76,
+     "end": 226.96
+    },
+    {
+     "text": "yapay",
+     "start": 226.96,
+     "end": 227.56
+    },
+    {
+     "text": "zek\u00e2.",
+     "start": 227.71,
+     "end": 227.86
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "text": "\u015e\u00f6yle d\u00fc\u015f\u00fcn\u00fcn: bellek fabrikalar\u0131n\u0131n kapasitesi s\u0131n\u0131rl\u0131.",
+   "start": 227.86,
+   "end": 231.46,
+   "words": [
+    {
+     "text": "\u015e\u00f6yle",
+     "start": 227.86,
+     "end": 228.58
+    },
+    {
+     "text": "d\u00fc\u015f\u00fcn\u00fcn:",
+     "start": 228.58,
+     "end": 229.2
+    },
+    {
+     "text": "bellek",
+     "start": 229.2,
+     "end": 229.62
+    },
+    {
+     "text": "fabrikalar\u0131n\u0131n",
+     "start": 229.62,
+     "end": 230.3
+    },
+    {
+     "text": "kapasitesi",
+     "start": 230.3,
+     "end": 230.98
+    },
+    {
+     "text": "s\u0131n\u0131rl\u0131.",
+     "start": 230.98,
+     "end": 231.46
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "text": "Bu fabrikalar \u00f6nceli\u011fi yapay zek\u00e2 sunucular\u0131na veriyor, \u00e7\u00fcnk\u00fc daha \u00e7ok kazand\u0131ran taraf oras\u0131.",
+   "start": 231.46,
+   "end": 236.98,
+   "words": [
+    {
+     "text": "Bu",
+     "start": 231.46,
+     "end": 231.88
+    },
+    {
+     "text": "fabrikalar",
+     "start": 231.88,
+     "end": 232.5
+    },
+    {
+     "text": "\u00f6nceli\u011fi",
+     "start": 232.5,
+     "end": 233.08
+    },
+    {
+     "text": "yapay",
+     "start": 233.08,
+     "end": 233.46
+    },
+    {
+     "text": "zek\u00e2",
+     "start": 233.773,
+     "end": 234.073
+    },
+    {
+     "text": "sunucular\u0131na",
+     "start": 234.087,
+     "end": 234.387
+    },
+    {
+     "text": "veriyor,",
+     "start": 234.4,
+     "end": 234.74
+    },
+    {
+     "text": "\u00e7\u00fcnk\u00fc",
+     "start": 234.74,
+     "end": 235.16
+    },
+    {
+     "text": "daha",
+     "start": 235.16,
+     "end": 235.5
+    },
+    {
+     "text": "\u00e7ok",
+     "start": 235.5,
+     "end": 235.68
+    },
+    {
+     "text": "kazand\u0131ran",
+     "start": 235.68,
+     "end": 236.24
+    },
+    {
+     "text": "taraf",
+     "start": 236.24,
+     "end": 236.46
+    },
+    {
+     "text": "oras\u0131.",
+     "start": 236.46,
+     "end": 236.98
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "text": "Bellek piyasas\u0131n\u0131 takip eden TrendForce da \u00fcreticilerin kapasiteyi sunucu \u00fcr\u00fcnlerine ay\u0131rmaya devam etti\u011fini yaz\u0131yor.",
+   "start": 236.98,
+   "end": 243.4,
+   "words": [
+    {
+     "text": "Bellek",
+     "start": 236.98,
+     "end": 237.64
+    },
+    {
+     "text": "piyasas\u0131n\u0131",
+     "start": 237.64,
+     "end": 238.12
+    },
+    {
+     "text": "takip",
+     "start": 238.12,
+     "end": 238.48
+    },
+    {
+     "text": "eden",
+     "start": 238.48,
+     "end": 238.7
+    },
+    {
+     "text": "TrendForce",
+     "start": 238.987,
+     "end": 239.287
+    },
+    {
+     "text": "da",
+     "start": 239.273,
+     "end": 239.56
+    },
+    {
+     "text": "\u00fcreticilerin",
+     "start": 239.56,
+     "end": 240.3
+    },
+    {
+     "text": "kapasiteyi",
+     "start": 240.3,
+     "end": 240.96
+    },
+    {
+     "text": "sunucu",
+     "start": 241.18,
+     "end": 241.4
+    },
+    {
+     "text": "\u00fcr\u00fcnlerine",
+     "start": 241.4,
+     "end": 241.86
+    },
+    {
+     "text": "ay\u0131rmaya",
+     "start": 241.86,
+     "end": 242.22
+    },
+    {
+     "text": "devam",
+     "start": 242.22,
+     "end": 242.5
+    },
+    {
+     "text": "etti\u011fini",
+     "start": 242.5,
+     "end": 243.0
+    },
+    {
+     "text": "yaz\u0131yor.",
+     "start": 243.0,
+     "end": 243.4
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "text": "Bunun en net \u00f6rne\u011fi Micron.",
+   "start": 243.4,
+   "end": 245.4,
+   "words": [
+    {
+     "text": "Bunun",
+     "start": 243.4,
+     "end": 243.9
+    },
+    {
+     "text": "en",
+     "start": 243.9,
+     "end": 244.26
+    },
+    {
+     "text": "net",
+     "start": 244.26,
+     "end": 244.46
+    },
+    {
+     "text": "\u00f6rne\u011fi",
+     "start": 244.46,
+     "end": 244.9
+    },
+    {
+     "text": "Micron.",
+     "start": 244.9,
+     "end": 245.4
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "text": "Micron, 29 y\u0131ll\u0131k t\u00fcketici markas\u0131 Crucial'\u0131 kapatt\u0131 ve gerek\u00e7e olarak yapay zek\u00e2 veri merkezlerinin talebini g\u00f6sterdi.",
+   "start": 245.4,
+   "end": 253.14,
+   "words": [
+    {
+     "text": "Micron,",
+     "start": 245.4,
+     "end": 246.18
+    },
+    {
+     "text": "29",
+     "start": 246.18,
+     "end": 246.6
+    },
+    {
+     "text": "y\u0131ll\u0131k",
+     "start": 246.6,
+     "end": 247.28
+    },
+    {
+     "text": "t\u00fcketici",
+     "start": 247.28,
+     "end": 247.74
+    },
+    {
+     "text": "markas\u0131",
+     "start": 247.74,
+     "end": 248.18
+    },
+    {
+     "text": "Crucial'\u0131",
+     "start": 248.47,
+     "end": 248.76
+    },
+    {
+     "text": "kapatt\u0131",
+     "start": 248.76,
+     "end": 249.3
+    },
+    {
+     "text": "ve",
+     "start": 249.3,
+     "end": 249.52
+    },
+    {
+     "text": "gerek\u00e7e",
+     "start": 249.74,
+     "end": 249.96
+    },
+    {
+     "text": "olarak",
+     "start": 249.96,
+     "end": 250.24
+    },
+    {
+     "text": "yapay",
+     "start": 250.24,
+     "end": 250.78
+    },
+    {
+     "text": "zek\u00e2",
+     "start": 251.1,
+     "end": 251.4
+    },
+    {
+     "text": "veri",
+     "start": 251.42,
+     "end": 251.72
+    },
+    {
+     "text": "merkezlerinin",
+     "start": 251.74,
+     "end": 252.04
+    },
+    {
+     "text": "talebini",
+     "start": 252.06,
+     "end": 252.52
+    },
+    {
+     "text": "g\u00f6sterdi.",
+     "start": 252.52,
+     "end": 253.14
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "text": "SK hynix, 2027 ve 2028 kapasitesinin yar\u0131s\u0131ndan fazlas\u0131n\u0131n uzun vadeli s\u00f6zle\u015fmelerle ba\u011fland\u0131\u011f\u0131n\u0131 s\u00f6yl\u00fcyor.",
+   "start": 253.52,
+   "end": 261.2,
+   "words": [
+    {
+     "text": "SK",
+     "start": 253.52,
+     "end": 253.82
+    },
+    {
+     "text": "hynix,",
+     "start": 253.9,
+     "end": 254.2
+    },
+    {
+     "text": "2027",
+     "start": 254.28,
+     "end": 255.22
+    },
+    {
+     "text": "ve",
+     "start": 255.22,
+     "end": 255.5
+    },
+    {
+     "text": "2028",
+     "start": 255.5,
+     "end": 256.34
+    },
+    {
+     "text": "kapasitesinin",
+     "start": 256.34,
+     "end": 257.2
+    },
+    {
+     "text": "yar\u0131s\u0131ndan",
+     "start": 257.2,
+     "end": 257.82
+    },
+    {
+     "text": "fazlas\u0131n\u0131n",
+     "start": 257.82,
+     "end": 258.46
+    },
+    {
+     "text": "uzun",
+     "start": 258.46,
+     "end": 258.94
+    },
+    {
+     "text": "vadeli",
+     "start": 258.94,
+     "end": 259.3
+    },
+    {
+     "text": "s\u00f6zle\u015fmelerle",
+     "start": 259.3,
+     "end": 260.14
+    },
+    {
+     "text": "ba\u011fland\u0131\u011f\u0131n\u0131",
+     "start": 260.14,
+     "end": 260.7
+    },
+    {
+     "text": "s\u00f6yl\u00fcyor.",
+     "start": 260.7,
+     "end": 261.2
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "text": "Samsung da 2027'de talebin arz\u0131 2026'dakinden de fazla a\u015faca\u011f\u0131n\u0131 a\u00e7\u0131klad\u0131.",
+   "start": 261.507,
+   "end": 266.84,
+   "words": [
+    {
+     "text": "Samsung",
+     "start": 261.507,
+     "end": 261.807
+    },
+    {
+     "text": "da",
+     "start": 261.813,
+     "end": 262.113
+    },
+    {
+     "text": "2027'de",
+     "start": 262.12,
+     "end": 263.18
+    },
+    {
+     "text": "talebin",
+     "start": 263.18,
+     "end": 263.66
+    },
+    {
+     "text": "arz\u0131",
+     "start": 263.66,
+     "end": 264.06
+    },
+    {
+     "text": "2026'dakinden",
+     "start": 264.68,
+     "end": 264.98
+    },
+    {
+     "text": "de",
+     "start": 265.3,
+     "end": 265.58
+    },
+    {
+     "text": "fazla",
+     "start": 265.58,
+     "end": 265.84
+    },
+    {
+     "text": "a\u015faca\u011f\u0131n\u0131",
+     "start": 265.84,
+     "end": 266.38
+    },
+    {
+     "text": "a\u00e7\u0131klad\u0131.",
+     "start": 266.38,
+     "end": 266.84
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "text": "Bu da raftaki RAM'e b\u00f6yle yans\u0131d\u0131.",
+   "start": 266.84,
+   "end": 269.32,
+   "words": [
+    {
+     "text": "Bu",
+     "start": 266.84,
+     "end": 267.26
+    },
+    {
+     "text": "da",
+     "start": 267.26,
+     "end": 267.42
+    },
+    {
+     "text": "raftaki",
+     "start": 267.42,
+     "end": 267.94
+    },
+    {
+     "text": "RAM'e",
+     "start": 268.06,
+     "end": 268.18
+    },
+    {
+     "text": "b\u00f6yle",
+     "start": 268.18,
+     "end": 268.48
+    },
+    {
+     "text": "yans\u0131d\u0131.",
+     "start": 268.48,
+     "end": 269.32
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "text": "Pop\u00fcler bir 32 gigabaytl\u0131k DDR5 kit, 13 Kas\u0131m'da T\u00fcrkiye'de en d\u00fc\u015f\u00fck yakla\u015f\u0131k 43 bin lirayd\u0131.",
+   "start": 269.32,
+   "end": 276.02,
+   "words": [
+    {
+     "text": "Pop\u00fcler",
+     "start": 269.32,
+     "end": 269.74
+    },
+    {
+     "text": "bir",
+     "start": 269.74,
+     "end": 269.9
+    },
+    {
+     "text": "32",
+     "start": 269.9,
+     "end": 270.3
+    },
+    {
+     "text": "gigabaytl\u0131k",
+     "start": 270.787,
+     "end": 271.087
+    },
+    {
+     "text": "DDR5",
+     "start": 271.273,
+     "end": 271.573
+    },
+    {
+     "text": "kit,",
+     "start": 271.76,
+     "end": 271.96
+    },
+    {
+     "text": "13",
+     "start": 271.96,
+     "end": 272.4
+    },
+    {
+     "text": "Kas\u0131m'da",
+     "start": 272.67,
+     "end": 272.94
+    },
+    {
+     "text": "T\u00fcrkiye'de",
+     "start": 272.94,
+     "end": 273.66
+    },
+    {
+     "text": "en",
+     "start": 273.66,
+     "end": 273.86
+    },
+    {
+     "text": "d\u00fc\u015f\u00fck",
+     "start": 273.86,
+     "end": 274.22
+    },
+    {
+     "text": "yakla\u015f\u0131k",
+     "start": 274.22,
+     "end": 274.82
+    },
+    {
+     "text": "43",
+     "start": 274.82,
+     "end": 275.1
+    },
+    {
+     "text": "bin",
+     "start": 275.1,
+     "end": 275.4
+    },
+    {
+     "text": "lirayd\u0131.",
+     "start": 275.4,
+     "end": 276.02
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "text": "Bu tek kit, 2026'n\u0131n net asgari \u00fccretinin 1,5 kat\u0131ndan fazla.",
+   "start": 276.02,
+   "end": 280.94,
+   "words": [
+    {
+     "text": "Bu",
+     "start": 276.02,
+     "end": 276.22
+    },
+    {
+     "text": "tek",
+     "start": 276.22,
+     "end": 276.52
+    },
+    {
+     "text": "kit,",
+     "start": 276.52,
+     "end": 276.76
+    },
+    {
+     "text": "2026'n\u0131n",
+     "start": 277.34,
+     "end": 277.64
+    },
+    {
+     "text": "net",
+     "start": 277.92,
+     "end": 278.2
+    },
+    {
+     "text": "asgari",
+     "start": 278.2,
+     "end": 278.66
+    },
+    {
+     "text": "\u00fccretinin",
+     "start": 278.66,
+     "end": 279.12
+    },
+    {
+     "text": "1,5",
+     "start": 279.6,
+     "end": 279.9
+    },
+    {
+     "text": "kat\u0131ndan",
+     "start": 280.08,
+     "end": 280.5
+    },
+    {
+     "text": "fazla.",
+     "start": 280.5,
+     "end": 280.94
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "text": "Microsoft bile konsollardaki bellek ve depolama fiyatlar\u0131n\u0131n 2,5 kattan fazla artt\u0131\u011f\u0131n\u0131 a\u00e7\u0131k\u00e7a yazd\u0131.",
+   "start": 280.94,
+   "end": 287.7,
+   "words": [
+    {
+     "text": "Microsoft",
+     "start": 280.94,
+     "end": 281.76
+    },
+    {
+     "text": "bile",
+     "start": 281.76,
+     "end": 282.08
+    },
+    {
+     "text": "konsollardaki",
+     "start": 282.54,
+     "end": 282.84
+    },
+    {
+     "text": "bellek",
+     "start": 283.0,
+     "end": 283.44
+    },
+    {
+     "text": "ve",
+     "start": 283.44,
+     "end": 283.56
+    },
+    {
+     "text": "depolama",
+     "start": 283.56,
+     "end": 283.98
+    },
+    {
+     "text": "fiyatlar\u0131n\u0131n",
+     "start": 283.98,
+     "end": 284.66
+    },
+    {
+     "text": "2,5",
+     "start": 285.08,
+     "end": 285.38
+    },
+    {
+     "text": "kattan",
+     "start": 285.5,
+     "end": 285.92
+    },
+    {
+     "text": "fazla",
+     "start": 285.92,
+     "end": 286.14
+    },
+    {
+     "text": "artt\u0131\u011f\u0131n\u0131",
+     "start": 286.14,
+     "end": 286.7
+    },
+    {
+     "text": "a\u00e7\u0131k\u00e7a",
+     "start": 286.7,
+     "end": 287.26
+    },
+    {
+     "text": "yazd\u0131.",
+     "start": 287.26,
+     "end": 287.7
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "text": "Ekran kartlar\u0131 da bu krizden pay\u0131n\u0131 ald\u0131, \u00e7\u00fcnk\u00fc ekran kartlar\u0131n\u0131n belle\u011fi de ayn\u0131 \u00fcreticilerden geliyor.",
+   "start": 287.7,
+   "end": 293.32,
+   "words": [
+    {
+     "text": "Ekran",
+     "start": 287.7,
+     "end": 288.2
+    },
+    {
+     "text": "kartlar\u0131",
+     "start": 288.2,
+     "end": 288.64
+    },
+    {
+     "text": "da",
+     "start": 288.64,
+     "end": 288.76
+    },
+    {
+     "text": "bu",
+     "start": 288.76,
+     "end": 288.9
+    },
+    {
+     "text": "krizden",
+     "start": 288.9,
+     "end": 289.28
+    },
+    {
+     "text": "pay\u0131n\u0131",
+     "start": 289.28,
+     "end": 289.6
+    },
+    {
+     "text": "ald\u0131,",
+     "start": 289.6,
+     "end": 290.0
+    },
+    {
+     "text": "\u00e7\u00fcnk\u00fc",
+     "start": 290.0,
+     "end": 290.34
+    },
+    {
+     "text": "ekran",
+     "start": 290.34,
+     "end": 290.8
+    },
+    {
+     "text": "kartlar\u0131n\u0131n",
+     "start": 290.8,
+     "end": 291.36
+    },
+    {
+     "text": "belle\u011fi",
+     "start": 291.62,
+     "end": 291.88
+    },
+    {
+     "text": "de",
+     "start": 291.88,
+     "end": 291.96
+    },
+    {
+     "text": "ayn\u0131",
+     "start": 291.96,
+     "end": 292.28
+    },
+    {
+     "text": "\u00fcreticilerden",
+     "start": 292.28,
+     "end": 293.04
+    },
+    {
+     "text": "geliyor.",
+     "start": 293.04,
+     "end": 293.32
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "text": "Bir RTX 5060 ekran kart\u0131 May\u0131s 2026'n\u0131n sonunda en d\u00fc\u015f\u00fck yakla\u015f\u0131k 18 bin lirayd\u0131, 19 Kas\u0131m'da 32,5 bin lira.",
+   "start": 293.32,
+   "end": 302.92,
+   "words": [
+    {
+     "text": "Bir",
+     "start": 293.32,
+     "end": 293.86
+    },
+    {
+     "text": "RTX",
+     "start": 294.12,
+     "end": 294.38
+    },
+    {
+     "text": "5060",
+     "start": 294.38,
+     "end": 294.98
+    },
+    {
+     "text": "ekran",
+     "start": 294.98,
+     "end": 295.34
+    },
+    {
+     "text": "kart\u0131",
+     "start": 295.34,
+     "end": 295.82
+    },
+    {
+     "text": "May\u0131s",
+     "start": 295.82,
+     "end": 296.2
+    },
+    {
+     "text": "2026'n\u0131n",
+     "start": 296.65,
+     "end": 296.95
+    },
+    {
+     "text": "sonunda",
+     "start": 297.1,
+     "end": 297.58
+    },
+    {
+     "text": "en",
+     "start": 297.58,
+     "end": 297.94
+    },
+    {
+     "text": "d\u00fc\u015f\u00fck",
+     "start": 297.94,
+     "end": 298.26
+    },
+    {
+     "text": "yakla\u015f\u0131k",
+     "start": 298.26,
+     "end": 298.82
+    },
+    {
+     "text": "18",
+     "start": 298.82,
+     "end": 299.16
+    },
+    {
+     "text": "bin",
+     "start": 299.16,
+     "end": 299.48
+    },
+    {
+     "text": "lirayd\u0131,",
+     "start": 299.48,
+     "end": 299.96
+    },
+    {
+     "text": "19",
+     "start": 299.96,
+     "end": 300.58
+    },
+    {
+     "text": "Kas\u0131m'da",
+     "start": 301.193,
+     "end": 301.493
+    },
+    {
+     "text": "32,5",
+     "start": 301.807,
+     "end": 302.107
+    },
+    {
+     "text": "bin",
+     "start": 302.42,
+     "end": 302.68
+    },
+    {
+     "text": "lira.",
+     "start": 302.68,
+     "end": 302.92
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "text": "6 ayda y\u00fczde 82 art\u0131\u015f.",
+   "start": 302.92,
+   "end": 305.38,
+   "words": [
+    {
+     "text": "6",
+     "start": 302.92,
+     "end": 303.46
+    },
+    {
+     "text": "ayda",
+     "start": 303.46,
+     "end": 303.88
+    },
+    {
+     "text": "y\u00fczde",
+     "start": 303.88,
+     "end": 303.88
+    },
+    {
+     "text": "82",
+     "start": 303.88,
+     "end": 304.78
+    },
+    {
+     "text": "art\u0131\u015f.",
+     "start": 304.78,
+     "end": 305.38
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "text": "\u0130kinci elde bile durum ayn\u0131.",
+   "start": 305.38,
+   "end": 307.04,
+   "words": [
+    {
+     "text": "\u0130kinci",
+     "start": 305.38,
+     "end": 306.0
+    },
+    {
+     "text": "elde",
+     "start": 306.0,
+     "end": 306.32
+    },
+    {
+     "text": "bile",
+     "start": 306.32,
+     "end": 306.5
+    },
+    {
+     "text": "durum",
+     "start": 306.5,
+     "end": 306.7
+    },
+    {
+     "text": "ayn\u0131.",
+     "start": 306.7,
+     "end": 307.04
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "text": "Ben ge\u00e7en y\u0131l ikinci el RTX 3090 ilanlar\u0131na bakm\u0131\u015ft\u0131m, 30 bin lira civar\u0131ndayd\u0131.",
+   "start": 307.04,
+   "end": 312.66,
+   "words": [
+    {
+     "text": "Ben",
+     "start": 307.04,
+     "end": 307.58
+    },
+    {
+     "text": "ge\u00e7en",
+     "start": 307.58,
+     "end": 307.98
+    },
+    {
+     "text": "y\u0131l",
+     "start": 307.98,
+     "end": 308.14
+    },
+    {
+     "text": "ikinci",
+     "start": 308.14,
+     "end": 308.5
+    },
+    {
+     "text": "el",
+     "start": 308.727,
+     "end": 309.027
+    },
+    {
+     "text": "RTX",
+     "start": 308.953,
+     "end": 309.18
+    },
+    {
+     "text": "3090",
+     "start": 309.18,
+     "end": 309.72
+    },
+    {
+     "text": "ilanlar\u0131na",
+     "start": 309.72,
+     "end": 310.44
+    },
+    {
+     "text": "bakm\u0131\u015ft\u0131m,",
+     "start": 310.44,
+     "end": 310.96
+    },
+    {
+     "text": "30",
+     "start": 310.96,
+     "end": 311.42
+    },
+    {
+     "text": "bin",
+     "start": 311.42,
+     "end": 311.68
+    },
+    {
+     "text": "lira",
+     "start": 311.68,
+     "end": 311.86
+    },
+    {
+     "text": "civar\u0131ndayd\u0131.",
+     "start": 311.86,
+     "end": 312.66
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "text": "\u015eimdi bakt\u0131\u011f\u0131mda 60 bin lira civar\u0131nda ilanlar g\u00f6r\u00fcyorum.",
+   "start": 312.66,
+   "end": 316.3,
+   "words": [
+    {
+     "text": "\u015eimdi",
+     "start": 312.66,
+     "end": 313.04
+    },
+    {
+     "text": "bakt\u0131\u011f\u0131mda",
+     "start": 313.36,
+     "end": 313.66
+    },
+    {
+     "text": "60",
+     "start": 313.68,
+     "end": 314.12
+    },
+    {
+     "text": "bin",
+     "start": 314.12,
+     "end": 314.44
+    },
+    {
+     "text": "lira",
+     "start": 314.44,
+     "end": 314.62
+    },
+    {
+     "text": "civar\u0131nda",
+     "start": 314.62,
+     "end": 315.1
+    },
+    {
+     "text": "ilanlar",
+     "start": 315.1,
+     "end": 315.62
+    },
+    {
+     "text": "g\u00f6r\u00fcyorum.",
+     "start": 315.62,
+     "end": 316.3
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "text": "Bu kart\u0131n 24 gigabaytl\u0131k belle\u011fi var, bence yerel yapay zek\u00e2 modeli \u00e7al\u0131\u015ft\u0131rmak isteyenlerin bu kartlara y\u00f6nelmesi de fiyat\u0131 yukar\u0131 itiyor.",
+   "start": 316.3,
+   "end": 324.08,
+   "words": [
+    {
+     "text": "Bu",
+     "start": 316.3,
+     "end": 316.52
+    },
+    {
+     "text": "kart\u0131n",
+     "start": 316.52,
+     "end": 316.86
+    },
+    {
+     "text": "24",
+     "start": 316.86,
+     "end": 317.3
+    },
+    {
+     "text": "gigabaytl\u0131k",
+     "start": 317.653,
+     "end": 317.953
+    },
+    {
+     "text": "belle\u011fi",
+     "start": 318.007,
+     "end": 318.307
+    },
+    {
+     "text": "var,",
+     "start": 318.36,
+     "end": 318.54
+    },
+    {
+     "text": "bence",
+     "start": 318.54,
+     "end": 319.16
+    },
+    {
+     "text": "yerel",
+     "start": 319.16,
+     "end": 319.54
+    },
+    {
+     "text": "yapay",
+     "start": 319.54,
+     "end": 319.88
+    },
+    {
+     "text": "zek\u00e2",
+     "start": 319.88,
+     "end": 320.18
+    },
+    {
+     "text": "modeli",
+     "start": 320.18,
+     "end": 320.52
+    },
+    {
+     "text": "\u00e7al\u0131\u015ft\u0131rmak",
+     "start": 320.52,
+     "end": 321.04
+    },
+    {
+     "text": "isteyenlerin",
+     "start": 321.04,
+     "end": 321.64
+    },
+    {
+     "text": "bu",
+     "start": 321.64,
+     "end": 321.88
+    },
+    {
+     "text": "kartlara",
+     "start": 321.88,
+     "end": 322.3
+    },
+    {
+     "text": "y\u00f6nelmesi",
+     "start": 322.3,
+     "end": 322.78
+    },
+    {
+     "text": "de",
+     "start": 322.78,
+     "end": 323.0
+    },
+    {
+     "text": "fiyat\u0131",
+     "start": 323.0,
+     "end": 323.48
+    },
+    {
+     "text": "yukar\u0131",
+     "start": 323.48,
+     "end": 323.72
+    },
+    {
+     "text": "itiyor.",
+     "start": 323.72,
+     "end": 324.08
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "text": "Kendi hesab\u0131m\u0131 da yapt\u0131m: 20 Kas\u0131m fiyatlar\u0131yla orta seviye bir oyun bilgisayar\u0131 yakla\u015f\u0131k 101 bin lira tutuyor.",
+   "start": 324.08,
+   "end": 330.82,
+   "words": [
+    {
+     "text": "Kendi",
+     "start": 324.08,
+     "end": 324.64
+    },
+    {
+     "text": "hesab\u0131m\u0131",
+     "start": 324.64,
+     "end": 325.2
+    },
+    {
+     "text": "da",
+     "start": 325.2,
+     "end": 325.3
+    },
+    {
+     "text": "yapt\u0131m:",
+     "start": 325.3,
+     "end": 325.88
+    },
+    {
+     "text": "20",
+     "start": 325.88,
+     "end": 326.16
+    },
+    {
+     "text": "Kas\u0131m",
+     "start": 326.35,
+     "end": 326.54
+    },
+    {
+     "text": "fiyatlar\u0131yla",
+     "start": 326.54,
+     "end": 327.16
+    },
+    {
+     "text": "orta",
+     "start": 327.16,
+     "end": 327.62
+    },
+    {
+     "text": "seviye",
+     "start": 327.62,
+     "end": 327.98
+    },
+    {
+     "text": "bir",
+     "start": 327.98,
+     "end": 328.1
+    },
+    {
+     "text": "oyun",
+     "start": 328.1,
+     "end": 328.28
+    },
+    {
+     "text": "bilgisayar\u0131",
+     "start": 328.28,
+     "end": 328.96
+    },
+    {
+     "text": "yakla\u015f\u0131k",
+     "start": 328.96,
+     "end": 329.6
+    },
+    {
+     "text": "101",
+     "start": 329.6,
+     "end": 329.94
+    },
+    {
+     "text": "bin",
+     "start": 329.94,
+     "end": 330.22
+    },
+    {
+     "text": "lira",
+     "start": 330.22,
+     "end": 330.42
+    },
+    {
+     "text": "tutuyor.",
+     "start": 330.42,
+     "end": 330.82
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "text": "Bu sadece kasan\u0131n i\u00e7indeki par\u00e7alar, monit\u00f6r, klavye, fare, i\u015flemci so\u011futucusu ve Windows hari\u00e7 3,6 asgari \u00fccret, ve bu tutar\u0131n y\u00fczde 42'si sadece RAM.",
+   "start": 330.82,
+   "end": 342.0,
+   "words": [
+    {
+     "text": "Bu",
+     "start": 330.82,
+     "end": 331.26
+    },
+    {
+     "text": "sadece",
+     "start": 331.26,
+     "end": 331.6
+    },
+    {
+     "text": "kasan\u0131n",
+     "start": 331.93,
+     "end": 332.23
+    },
+    {
+     "text": "i\u00e7indeki",
+     "start": 332.26,
+     "end": 332.64
+    },
+    {
+     "text": "par\u00e7alar,",
+     "start": 332.64,
+     "end": 333.16
+    },
+    {
+     "text": "monit\u00f6r,",
+     "start": 333.43,
+     "end": 333.7
+    },
+    {
+     "text": "klavye,",
+     "start": 333.7,
+     "end": 334.6
+    },
+    {
+     "text": "fare,",
+     "start": 334.6,
+     "end": 335.08
+    },
+    {
+     "text": "i\u015flemci",
+     "start": 335.08,
+     "end": 335.78
+    },
+    {
+     "text": "so\u011futucusu",
+     "start": 335.78,
+     "end": 336.46
+    },
+    {
+     "text": "ve",
+     "start": 336.46,
+     "end": 336.6
+    },
+    {
+     "text": "Windows",
+     "start": 336.6,
+     "end": 336.94
+    },
+    {
+     "text": "hari\u00e7",
+     "start": 336.94,
+     "end": 337.52
+    },
+    {
+     "text": "3,6",
+     "start": 337.96,
+     "end": 338.26
+    },
+    {
+     "text": "asgari",
+     "start": 338.4,
+     "end": 338.9
+    },
+    {
+     "text": "\u00fccret,",
+     "start": 338.9,
+     "end": 339.3
+    },
+    {
+     "text": "ve",
+     "start": 339.3,
+     "end": 339.62
+    },
+    {
+     "text": "bu",
+     "start": 339.62,
+     "end": 339.8
+    },
+    {
+     "text": "tutar\u0131n",
+     "start": 339.8,
+     "end": 340.2
+    },
+    {
+     "text": "y\u00fczde",
+     "start": 340.2,
+     "end": 340.2
+    },
+    {
+     "text": "42'si",
+     "start": 340.2,
+     "end": 341.26
+    },
+    {
+     "text": "sadece",
+     "start": 341.26,
+     "end": 341.6
+    },
+    {
+     "text": "RAM.",
+     "start": 341.6,
+     "end": 342.0
+    }
+   ]
+  },
+  {
+   "part": 5,
+   "text": "Konsollarda da al\u0131\u015f\u0131k olmad\u0131\u011f\u0131m\u0131z bir \u015fey oluyor.",
+   "start": 343.04,
+   "end": 345.5,
+   "words": [
+    {
+     "text": "Konsollarda",
+     "start": 343.04,
+     "end": 343.76
+    },
+    {
+     "text": "da",
+     "start": 343.76,
+     "end": 343.92
+    },
+    {
+     "text": "al\u0131\u015f\u0131k",
+     "start": 343.92,
+     "end": 344.44
+    },
+    {
+     "text": "olmad\u0131\u011f\u0131m\u0131z",
+     "start": 344.44,
+     "end": 344.94
+    },
+    {
+     "text": "bir",
+     "start": 344.94,
+     "end": 345.08
+    },
+    {
+     "text": "\u015fey",
+     "start": 345.08,
+     "end": 345.26
+    },
+    {
+     "text": "oluyor.",
+     "start": 345.26,
+     "end": 345.5
+    }
+   ]
+  },
+  {
+   "part": 5,
+   "text": "Eskiden konsollar ya\u015fland\u0131k\u00e7a ucuzlard\u0131.",
+   "start": 345.96,
+   "end": 348.46,
+   "words": [
+    {
+     "text": "Eskiden",
+     "start": 345.96,
+     "end": 346.38
+    },
+    {
+     "text": "konsollar",
+     "start": 346.38,
+     "end": 346.96
+    },
+    {
+     "text": "ya\u015fland\u0131k\u00e7a",
+     "start": 346.96,
+     "end": 347.82
+    },
+    {
+     "text": "ucuzlard\u0131.",
+     "start": 347.82,
+     "end": 348.46
+    }
+   ]
+  },
+  {
+   "part": 5,
+   "text": "PlayStation 2, 299 dolara \u00e7\u0131kt\u0131, birka\u00e7 y\u0131l i\u00e7inde 199 dolara, sonra 99 dolara indi.",
+   "start": 348.94,
+   "end": 355.98,
+   "words": [
+    {
+     "text": "PlayStation",
+     "start": 348.94,
+     "end": 349.22
+    },
+    {
+     "text": "2,",
+     "start": 349.22,
+     "end": 349.72
+    },
+    {
+     "text": "299",
+     "start": 350.06,
+     "end": 350.48
+    },
+    {
+     "text": "dolara",
+     "start": 350.48,
+     "end": 351.26
+    },
+    {
+     "text": "\u00e7\u0131kt\u0131,",
+     "start": 351.26,
+     "end": 351.5
+    },
+    {
+     "text": "birka\u00e7",
+     "start": 351.96,
+     "end": 352.28
+    },
+    {
+     "text": "y\u0131l",
+     "start": 352.28,
+     "end": 352.4
+    },
+    {
+     "text": "i\u00e7inde",
+     "start": 352.4,
+     "end": 352.72
+    },
+    {
+     "text": "199",
+     "start": 352.72,
+     "end": 353.24
+    },
+    {
+     "text": "dolara,",
+     "start": 353.24,
+     "end": 354.02
+    },
+    {
+     "text": "sonra",
+     "start": 354.3,
+     "end": 354.54
+    },
+    {
+     "text": "99",
+     "start": 354.54,
+     "end": 355.14
+    },
+    {
+     "text": "dolara",
+     "start": 355.14,
+     "end": 355.68
+    },
+    {
+     "text": "indi.",
+     "start": 355.68,
+     "end": 355.98
+    }
+   ]
+  },
+  {
+   "part": 5,
+   "text": "PlayStation 5 ise ters y\u00f6nde gitti: Amerika'da dijital PS5, 399 dolardan 600 dolara \u00e7\u0131kt\u0131.",
+   "start": 356.34,
+   "end": 363.04,
+   "words": [
+    {
+     "text": "PlayStation",
+     "start": 356.34,
+     "end": 356.68
+    },
+    {
+     "text": "5",
+     "start": 356.68,
+     "end": 357.1
+    },
+    {
+     "text": "ise",
+     "start": 357.1,
+     "end": 357.38
+    },
+    {
+     "text": "ters",
+     "start": 357.38,
+     "end": 357.74
+    },
+    {
+     "text": "y\u00f6nde",
+     "start": 357.74,
+     "end": 358.02
+    },
+    {
+     "text": "gitti:",
+     "start": 358.02,
+     "end": 358.22
+    },
+    {
+     "text": "Amerika'da",
+     "start": 358.72,
+     "end": 359.26
+    },
+    {
+     "text": "dijital",
+     "start": 359.4,
+     "end": 359.54
+    },
+    {
+     "text": "PS5,",
+     "start": 359.54,
+     "end": 360.3
+    },
+    {
+     "text": "399",
+     "start": 360.54,
+     "end": 361.12
+    },
+    {
+     "text": "dolardan",
+     "start": 361.12,
+     "end": 361.9
+    },
+    {
+     "text": "600",
+     "start": 361.9,
+     "end": 362.38
+    },
+    {
+     "text": "dolara",
+     "start": 362.38,
+     "end": 362.84
+    },
+    {
+     "text": "\u00e7\u0131kt\u0131.",
+     "start": 362.84,
+     "end": 363.04
+    }
+   ]
+  },
+  {
+   "part": 5,
+   "text": "Xbox Series X de 500 dolardan 800 dolara \u00e7\u0131kt\u0131.",
+   "start": 363.52,
+   "end": 366.88,
+   "words": [
+    {
+     "text": "Xbox",
+     "start": 363.52,
+     "end": 363.86
+    },
+    {
+     "text": "Series",
+     "start": 363.86,
+     "end": 364.22
+    },
+    {
+     "text": "X",
+     "start": 364.22,
+     "end": 364.62
+    },
+    {
+     "text": "de",
+     "start": 364.62,
+     "end": 364.8
+    },
+    {
+     "text": "500",
+     "start": 364.8,
+     "end": 365.16
+    },
+    {
+     "text": "dolardan",
+     "start": 365.16,
+     "end": 365.72
+    },
+    {
+     "text": "800",
+     "start": 365.72,
+     "end": 366.1
+    },
+    {
+     "text": "dolara",
+     "start": 366.1,
+     "end": 366.64
+    },
+    {
+     "text": "\u00e7\u0131kt\u0131.",
+     "start": 366.64,
+     "end": 366.88
+    }
+   ]
+  },
+  {
+   "part": 5,
+   "text": "T\u00fcrkiye'de ise ilgin\u00e7 bir durum var.",
+   "start": 367.32,
+   "end": 369.1,
+   "words": [
+    {
+     "text": "T\u00fcrkiye'de",
+     "start": 367.32,
+     "end": 367.9
+    },
+    {
+     "text": "ise",
+     "start": 367.9,
+     "end": 368.12
+    },
+    {
+     "text": "ilgin\u00e7",
+     "start": 368.12,
+     "end": 368.6
+    },
+    {
+     "text": "bir",
+     "start": 368.6,
+     "end": 368.7
+    },
+    {
+     "text": "durum",
+     "start": 368.7,
+     "end": 368.86
+    },
+    {
+     "text": "var.",
+     "start": 368.86,
+     "end": 369.1
+    }
+   ]
+  },
+  {
+   "part": 5,
+   "text": "O g\u00fcnk\u00fc haberlere g\u00f6re PS5, 2020'de yakla\u015f\u0131k 8.300 liraya \u00e7\u0131kt\u0131, bu 3,57 asgari \u00fccretti, o y\u0131l konsollara ek g\u00fcmr\u00fck vergisi de vard\u0131.",
+   "start": 369.1,
+   "end": 379.34,
+   "words": [
+    {
+     "text": "O",
+     "start": 369.1,
+     "end": 369.62
+    },
+    {
+     "text": "g\u00fcnk\u00fc",
+     "start": 369.62,
+     "end": 369.88
+    },
+    {
+     "text": "haberlere",
+     "start": 369.88,
+     "end": 370.4
+    },
+    {
+     "text": "g\u00f6re",
+     "start": 370.4,
+     "end": 370.6
+    },
+    {
+     "text": "PS5,",
+     "start": 371.04,
+     "end": 371.34
+    },
+    {
+     "text": "2020'de",
+     "start": 371.48,
+     "end": 372.38
+    },
+    {
+     "text": "yakla\u015f\u0131k",
+     "start": 372.38,
+     "end": 372.9
+    },
+    {
+     "text": "8.300",
+     "start": 372.9,
+     "end": 373.68
+    },
+    {
+     "text": "liraya",
+     "start": 373.68,
+     "end": 374.06
+    },
+    {
+     "text": "\u00e7\u0131kt\u0131,",
+     "start": 374.06,
+     "end": 374.28
+    },
+    {
+     "text": "bu",
+     "start": 374.72,
+     "end": 374.84
+    },
+    {
+     "text": "3,57",
+     "start": 375.34,
+     "end": 375.64
+    },
+    {
+     "text": "asgari",
+     "start": 375.84,
+     "end": 376.14
+    },
+    {
+     "text": "\u00fccretti,",
+     "start": 376.34,
+     "end": 376.86
+    },
+    {
+     "text": "o",
+     "start": 377.16,
+     "end": 377.24
+    },
+    {
+     "text": "y\u0131l",
+     "start": 377.24,
+     "end": 377.4
+    },
+    {
+     "text": "konsollara",
+     "start": 377.4,
+     "end": 378.04
+    },
+    {
+     "text": "ek",
+     "start": 378.04,
+     "end": 378.28
+    },
+    {
+     "text": "g\u00fcmr\u00fck",
+     "start": 378.28,
+     "end": 378.64
+    },
+    {
+     "text": "vergisi",
+     "start": 378.64,
+     "end": 379.0
+    },
+    {
+     "text": "de",
+     "start": 379.0,
+     "end": 379.12
+    },
+    {
+     "text": "vard\u0131.",
+     "start": 379.12,
+     "end": 379.34
+    }
+   ]
+  },
+  {
+   "part": 5,
+   "text": "20 Kas\u0131m'da diskli PS5 Slim'in en d\u00fc\u015f\u00fck fiyat\u0131 yakla\u015f\u0131k 51 bin lira, yani 1,83 asgari \u00fccret.",
+   "start": 379.82,
+   "end": 386.82,
+   "words": [
+    {
+     "text": "20",
+     "start": 379.82,
+     "end": 380.06
+    },
+    {
+     "text": "Kas\u0131m'da",
+     "start": 380.06,
+     "end": 380.66
+    },
+    {
+     "text": "diskli",
+     "start": 380.78,
+     "end": 381.12
+    },
+    {
+     "text": "PS5",
+     "start": 381.12,
+     "end": 381.66
+    },
+    {
+     "text": "Slim'in",
+     "start": 381.9,
+     "end": 382.14
+    },
+    {
+     "text": "en",
+     "start": 382.14,
+     "end": 382.36
+    },
+    {
+     "text": "d\u00fc\u015f\u00fck",
+     "start": 382.36,
+     "end": 382.64
+    },
+    {
+     "text": "fiyat\u0131",
+     "start": 382.64,
+     "end": 383.1
+    },
+    {
+     "text": "yakla\u015f\u0131k",
+     "start": 383.1,
+     "end": 383.58
+    },
+    {
+     "text": "51",
+     "start": 383.58,
+     "end": 383.84
+    },
+    {
+     "text": "bin",
+     "start": 384.04,
+     "end": 384.24
+    },
+    {
+     "text": "lira,",
+     "start": 384.24,
+     "end": 384.44
+    },
+    {
+     "text": "yani",
+     "start": 384.7,
+     "end": 384.92
+    },
+    {
+     "text": "1,83",
+     "start": 385.453,
+     "end": 385.753
+    },
+    {
+     "text": "asgari",
+     "start": 385.987,
+     "end": 386.287
+    },
+    {
+     "text": "\u00fccret.",
+     "start": 386.52,
+     "end": 386.82
+    }
+   ]
+  },
+  {
+   "part": 5,
+   "text": "Yani asgari \u00fccrete g\u00f6re standart PS5 bug\u00fcn 2020'den daha ula\u015f\u0131labilir.",
+   "start": 387.24,
+   "end": 392.16,
+   "words": [
+    {
+     "text": "Yani",
+     "start": 387.24,
+     "end": 387.48
+    },
+    {
+     "text": "asgari",
+     "start": 387.78,
+     "end": 388.08
+    },
+    {
+     "text": "\u00fccrete",
+     "start": 388.08,
+     "end": 388.44
+    },
+    {
+     "text": "g\u00f6re",
+     "start": 388.44,
+     "end": 388.68
+    },
+    {
+     "text": "standart",
+     "start": 388.94,
+     "end": 389.2
+    },
+    {
+     "text": "PS5",
+     "start": 389.2,
+     "end": 390.02
+    },
+    {
+     "text": "bug\u00fcn",
+     "start": 390.02,
+     "end": 390.4
+    },
+    {
+     "text": "2020'den",
+     "start": 390.4,
+     "end": 391.34
+    },
+    {
+     "text": "daha",
+     "start": 391.34,
+     "end": 391.54
+    },
+    {
+     "text": "ula\u015f\u0131labilir.",
+     "start": 391.54,
+     "end": 392.16
+    }
+   ]
+  },
+  {
+   "part": 5,
+   "text": "Ama PS5 Pro \u00f6yle de\u011fil: o d\u00f6nemki haberlere g\u00f6re 2024'te neredeyse 50 bin liraya \u00e7\u0131km\u0131\u015ft\u0131, bu 2,94 asgari \u00fccretti.",
+   "start": 392.48,
+   "end": 401.18,
+   "words": [
+    {
+     "text": "Ama",
+     "start": 392.48,
+     "end": 392.68
+    },
+    {
+     "text": "PS5",
+     "start": 392.68,
+     "end": 393.3
+    },
+    {
+     "text": "Pro",
+     "start": 393.3,
+     "end": 393.58
+    },
+    {
+     "text": "\u00f6yle",
+     "start": 393.58,
+     "end": 393.86
+    },
+    {
+     "text": "de\u011fil:",
+     "start": 393.86,
+     "end": 394.1
+    },
+    {
+     "text": "o",
+     "start": 394.48,
+     "end": 394.62
+    },
+    {
+     "text": "d\u00f6nemki",
+     "start": 394.62,
+     "end": 394.98
+    },
+    {
+     "text": "haberlere",
+     "start": 394.98,
+     "end": 395.46
+    },
+    {
+     "text": "g\u00f6re",
+     "start": 395.46,
+     "end": 395.66
+    },
+    {
+     "text": "2024'te",
+     "start": 396.23,
+     "end": 396.53
+    },
+    {
+     "text": "neredeyse",
+     "start": 396.8,
+     "end": 397.4
+    },
+    {
+     "text": "50",
+     "start": 397.4,
+     "end": 397.7
+    },
+    {
+     "text": "bin",
+     "start": 397.81,
+     "end": 397.92
+    },
+    {
+     "text": "liraya",
+     "start": 397.92,
+     "end": 398.14
+    },
+    {
+     "text": "\u00e7\u0131km\u0131\u015ft\u0131,",
+     "start": 398.14,
+     "end": 398.68
+    },
+    {
+     "text": "bu",
+     "start": 398.68,
+     "end": 399.06
+    },
+    {
+     "text": "2,94",
+     "start": 399.613,
+     "end": 399.913
+    },
+    {
+     "text": "asgari",
+     "start": 400.167,
+     "end": 400.467
+    },
+    {
+     "text": "\u00fccretti.",
+     "start": 400.72,
+     "end": 401.18
+    }
+   ]
+  },
+  {
+   "part": 5,
+   "text": "20 Kas\u0131m'da en d\u00fc\u015f\u00fck fiyat\u0131 yakla\u015f\u0131k 95 bin lira, yani 3,38 asgari \u00fccret.",
+   "start": 401.52,
+   "end": 407.14,
+   "words": [
+    {
+     "text": "20",
+     "start": 401.52,
+     "end": 401.78
+    },
+    {
+     "text": "Kas\u0131m'da",
+     "start": 401.78,
+     "end": 402.38
+    },
+    {
+     "text": "en",
+     "start": 402.48,
+     "end": 402.6
+    },
+    {
+     "text": "d\u00fc\u015f\u00fck",
+     "start": 402.6,
+     "end": 402.88
+    },
+    {
+     "text": "fiyat\u0131",
+     "start": 402.88,
+     "end": 403.24
+    },
+    {
+     "text": "yakla\u015f\u0131k",
+     "start": 403.24,
+     "end": 403.7
+    },
+    {
+     "text": "95",
+     "start": 403.7,
+     "end": 404.0
+    },
+    {
+     "text": "bin",
+     "start": 404.27,
+     "end": 404.54
+    },
+    {
+     "text": "lira,",
+     "start": 404.54,
+     "end": 404.72
+    },
+    {
+     "text": "yani",
+     "start": 404.9,
+     "end": 405.18
+    },
+    {
+     "text": "3,38",
+     "start": 405.727,
+     "end": 406.027
+    },
+    {
+     "text": "asgari",
+     "start": 406.273,
+     "end": 406.573
+    },
+    {
+     "text": "\u00fccret.",
+     "start": 406.82,
+     "end": 407.14
+    }
+   ]
+  },
+  {
+   "part": 6,
+   "text": "Peki bu fiyatlarla bir oyun bilgisayar\u0131n\u0131 nas\u0131l toplars\u0131n\u0131z?",
+   "start": 408.24,
+   "end": 411.68,
+   "words": [
+    {
+     "text": "Peki",
+     "start": 408.24,
+     "end": 408.52
+    },
+    {
+     "text": "bu",
+     "start": 408.52,
+     "end": 408.94
+    },
+    {
+     "text": "fiyatlarla",
+     "start": 408.94,
+     "end": 409.56
+    },
+    {
+     "text": "bir",
+     "start": 409.56,
+     "end": 409.84
+    },
+    {
+     "text": "oyun",
+     "start": 409.84,
+     "end": 410.02
+    },
+    {
+     "text": "bilgisayar\u0131n\u0131",
+     "start": 410.02,
+     "end": 410.68
+    },
+    {
+     "text": "nas\u0131l",
+     "start": 410.68,
+     "end": 410.96
+    },
+    {
+     "text": "toplars\u0131n\u0131z?",
+     "start": 410.96,
+     "end": 411.68
+    }
+   ]
+  },
+  {
+   "part": 6,
+   "text": "Burada size bir \u00fcr\u00fcn \u00f6nermeyece\u011fim, y\u00f6ntemden bahsedece\u011fim.",
+   "start": 412.2,
+   "end": 415.26,
+   "words": [
+    {
+     "text": "Burada",
+     "start": 412.2,
+     "end": 412.38
+    },
+    {
+     "text": "size",
+     "start": 412.38,
+     "end": 412.66
+    },
+    {
+     "text": "bir",
+     "start": 412.66,
+     "end": 412.88
+    },
+    {
+     "text": "\u00fcr\u00fcn",
+     "start": 412.88,
+     "end": 413.12
+    },
+    {
+     "text": "\u00f6nermeyece\u011fim,",
+     "start": 413.12,
+     "end": 413.82
+    },
+    {
+     "text": "y\u00f6ntemden",
+     "start": 414.12,
+     "end": 414.6
+    },
+    {
+     "text": "bahsedece\u011fim.",
+     "start": 414.6,
+     "end": 415.26
+    }
+   ]
+  },
+  {
+   "part": 6,
+   "text": "Birincisi, hepsini bir anda almak zorunda de\u011filsiniz.",
+   "start": 415.7,
+   "end": 418.56,
+   "words": [
+    {
+     "text": "Birincisi,",
+     "start": 415.7,
+     "end": 416.18
+    },
+    {
+     "text": "hepsini",
+     "start": 416.6,
+     "end": 416.94
+    },
+    {
+     "text": "bir",
+     "start": 416.94,
+     "end": 417.14
+    },
+    {
+     "text": "anda",
+     "start": 417.14,
+     "end": 417.36
+    },
+    {
+     "text": "almak",
+     "start": 417.36,
+     "end": 417.66
+    },
+    {
+     "text": "zorunda",
+     "start": 417.66,
+     "end": 418.06
+    },
+    {
+     "text": "de\u011filsiniz.",
+     "start": 418.06,
+     "end": 418.56
+    }
+   ]
+  },
+  {
+   "part": 6,
+   "text": "Kredi kart\u0131yla bilgisayar al\u0131m\u0131nda 12 taksite kadar izin var, bu s\u0131n\u0131r\u0131 BDDK belirliyor.",
+   "start": 419.06,
+   "end": 424.56,
+   "words": [
+    {
+     "text": "Kredi",
+     "start": 419.06,
+     "end": 419.36
+    },
+    {
+     "text": "kart\u0131yla",
+     "start": 419.36,
+     "end": 419.76
+    },
+    {
+     "text": "bilgisayar",
+     "start": 419.76,
+     "end": 420.34
+    },
+    {
+     "text": "al\u0131m\u0131nda",
+     "start": 420.34,
+     "end": 420.76
+    },
+    {
+     "text": "12",
+     "start": 420.76,
+     "end": 421.12
+    },
+    {
+     "text": "taksite",
+     "start": 421.12,
+     "end": 421.58
+    },
+    {
+     "text": "kadar",
+     "start": 421.58,
+     "end": 421.86
+    },
+    {
+     "text": "izin",
+     "start": 421.86,
+     "end": 422.18
+    },
+    {
+     "text": "var,",
+     "start": 422.18,
+     "end": 422.34
+    },
+    {
+     "text": "bu",
+     "start": 422.68,
+     "end": 422.78
+    },
+    {
+     "text": "s\u0131n\u0131r\u0131",
+     "start": 422.78,
+     "end": 423.16
+    },
+    {
+     "text": "BDDK",
+     "start": 423.57,
+     "end": 423.87
+    },
+    {
+     "text": "belirliyor.",
+     "start": 423.98,
+     "end": 424.56
+    }
+   ]
+  },
+  {
+   "part": 6,
+   "text": "Bunu par\u00e7a par\u00e7a yapabilirsiniz.",
+   "start": 424.94,
+   "end": 426.56,
+   "words": [
+    {
+     "text": "Bunu",
+     "start": 424.94,
+     "end": 425.16
+    },
+    {
+     "text": "par\u00e7a",
+     "start": 425.16,
+     "end": 425.62
+    },
+    {
+     "text": "par\u00e7a",
+     "start": 425.62,
+     "end": 425.96
+    },
+    {
+     "text": "yapabilirsiniz.",
+     "start": 425.96,
+     "end": 426.56
+    }
+   ]
+  },
+  {
+   "part": 6,
+   "text": "Ben kendi bilgisayar\u0131m\u0131 b\u00f6yle toplad\u0131m.",
+   "start": 427.08,
+   "end": 428.88,
+   "words": [
+    {
+     "text": "Ben",
+     "start": 427.08,
+     "end": 427.26
+    },
+    {
+     "text": "kendi",
+     "start": 427.26,
+     "end": 427.5
+    },
+    {
+     "text": "bilgisayar\u0131m\u0131",
+     "start": 427.5,
+     "end": 428.16
+    },
+    {
+     "text": "b\u00f6yle",
+     "start": 428.16,
+     "end": 428.38
+    },
+    {
+     "text": "toplad\u0131m.",
+     "start": 428.38,
+     "end": 428.88
+    }
+   ]
+  },
+  {
+   "part": 6,
+   "text": "\u00d6nce anakart\u0131, RAM'i ve i\u015flemciyi taksitle ald\u0131m.",
+   "start": 429.24,
+   "end": 432.6,
+   "words": [
+    {
+     "text": "\u00d6nce",
+     "start": 429.24,
+     "end": 429.58
+    },
+    {
+     "text": "anakart\u0131,",
+     "start": 430.047,
+     "end": 430.347
+    },
+    {
+     "text": "RAM'i",
+     "start": 430.513,
+     "end": 430.813
+    },
+    {
+     "text": "ve",
+     "start": 430.98,
+     "end": 431.16
+    },
+    {
+     "text": "i\u015flemciyi",
+     "start": 431.16,
+     "end": 431.8
+    },
+    {
+     "text": "taksitle",
+     "start": 431.8,
+     "end": 432.32
+    },
+    {
+     "text": "ald\u0131m.",
+     "start": 432.32,
+     "end": 432.6
+    }
+   ]
+  },
+  {
+   "part": 6,
+   "text": "Taksitleri bitince ekran kart\u0131n\u0131 ald\u0131m, sonra da so\u011futucuyu.",
+   "start": 432.82,
+   "end": 436.12,
+   "words": [
+    {
+     "text": "Taksitleri",
+     "start": 432.82,
+     "end": 433.36
+    },
+    {
+     "text": "bitince",
+     "start": 433.36,
+     "end": 433.76
+    },
+    {
+     "text": "ekran",
+     "start": 433.76,
+     "end": 434.2
+    },
+    {
+     "text": "kart\u0131n\u0131",
+     "start": 434.2,
+     "end": 434.62
+    },
+    {
+     "text": "ald\u0131m,",
+     "start": 434.62,
+     "end": 435.02
+    },
+    {
+     "text": "sonra",
+     "start": 435.2,
+     "end": 435.4
+    },
+    {
+     "text": "da",
+     "start": 435.4,
+     "end": 435.58
+    },
+    {
+     "text": "so\u011futucuyu.",
+     "start": 435.58,
+     "end": 436.12
+    }
+   ]
+  },
+  {
+   "part": 6,
+   "text": "Bilgisayar\u0131 toplamam 9-10 ay s\u00fcrd\u00fc, ekran kart\u0131n\u0131n taksitleri de ondan sonra 9 ay daha s\u00fcrd\u00fc.",
+   "start": 436.12,
+   "end": 442.6,
+   "words": [
+    {
+     "text": "Bilgisayar\u0131",
+     "start": 436.12,
+     "end": 436.92
+    },
+    {
+     "text": "toplamam",
+     "start": 436.92,
+     "end": 437.42
+    },
+    {
+     "text": "9-10",
+     "start": 437.86,
+     "end": 438.16
+    },
+    {
+     "text": "ay",
+     "start": 438.3,
+     "end": 438.44
+    },
+    {
+     "text": "s\u00fcrd\u00fc,",
+     "start": 438.44,
+     "end": 439.04
+    },
+    {
+     "text": "ekran",
+     "start": 439.12,
+     "end": 439.42
+    },
+    {
+     "text": "kart\u0131n\u0131n",
+     "start": 439.42,
+     "end": 439.82
+    },
+    {
+     "text": "taksitleri",
+     "start": 439.82,
+     "end": 440.44
+    },
+    {
+     "text": "de",
+     "start": 440.44,
+     "end": 440.58
+    },
+    {
+     "text": "ondan",
+     "start": 440.82,
+     "end": 441.06
+    },
+    {
+     "text": "sonra",
+     "start": 441.06,
+     "end": 441.3
+    },
+    {
+     "text": "9",
+     "start": 441.3,
+     "end": 441.6
+    },
+    {
+     "text": "ay",
+     "start": 441.6,
+     "end": 441.86
+    },
+    {
+     "text": "daha",
+     "start": 441.86,
+     "end": 442.04
+    },
+    {
+     "text": "s\u00fcrd\u00fc.",
+     "start": 442.04,
+     "end": 442.6
+    }
+   ]
+  },
+  {
+   "part": 6,
+   "text": "Yani toplamda 18 ay gibi bir s\u00fcre.",
+   "start": 442.7,
+   "end": 445.08,
+   "words": [
+    {
+     "text": "Yani",
+     "start": 442.7,
+     "end": 442.92
+    },
+    {
+     "text": "toplamda",
+     "start": 442.92,
+     "end": 443.68
+    },
+    {
+     "text": "18",
+     "start": 443.68,
+     "end": 444.06
+    },
+    {
+     "text": "ay",
+     "start": 444.06,
+     "end": 444.44
+    },
+    {
+     "text": "gibi",
+     "start": 444.44,
+     "end": 444.6
+    },
+    {
+     "text": "bir",
+     "start": 444.6,
+     "end": 444.84
+    },
+    {
+     "text": "s\u00fcre.",
+     "start": 444.84,
+     "end": 445.08
+    }
+   ]
+  },
+  {
+   "part": 6,
+   "text": "Yaln\u0131z taksiti b\u00fct\u00e7enizi zorlayacak kadar uzatmay\u0131n, her ay ne \u00f6deyece\u011finizi ba\u015ftan hesaplay\u0131n.",
+   "start": 445.42,
+   "end": 450.66,
+   "words": [
+    {
+     "text": "Yaln\u0131z",
+     "start": 445.42,
+     "end": 445.74
+    },
+    {
+     "text": "taksiti",
+     "start": 445.74,
+     "end": 446.34
+    },
+    {
+     "text": "b\u00fct\u00e7enizi",
+     "start": 446.34,
+     "end": 446.88
+    },
+    {
+     "text": "zorlayacak",
+     "start": 446.88,
+     "end": 447.44
+    },
+    {
+     "text": "kadar",
+     "start": 447.44,
+     "end": 447.68
+    },
+    {
+     "text": "uzatmay\u0131n,",
+     "start": 447.68,
+     "end": 448.22
+    },
+    {
+     "text": "her",
+     "start": 448.54,
+     "end": 448.7
+    },
+    {
+     "text": "ay",
+     "start": 448.7,
+     "end": 448.86
+    },
+    {
+     "text": "ne",
+     "start": 448.86,
+     "end": 449.02
+    },
+    {
+     "text": "\u00f6deyece\u011finizi",
+     "start": 449.02,
+     "end": 449.62
+    },
+    {
+     "text": "ba\u015ftan",
+     "start": 449.62,
+     "end": 450.08
+    },
+    {
+     "text": "hesaplay\u0131n.",
+     "start": 450.08,
+     "end": 450.66
+    }
+   ]
+  },
+  {
+   "part": 6,
+   "text": "\u0130kincisi, s\u0131ray\u0131 fiyat\u0131 artmas\u0131 beklenen par\u00e7adan ba\u015flat\u0131n.",
+   "start": 450.84,
+   "end": 454.22,
+   "words": [
+    {
+     "text": "\u0130kincisi,",
+     "start": 450.84,
+     "end": 451.38
+    },
+    {
+     "text": "s\u0131ray\u0131",
+     "start": 451.76,
+     "end": 452.08
+    },
+    {
+     "text": "fiyat\u0131",
+     "start": 452.08,
+     "end": 452.4
+    },
+    {
+     "text": "artmas\u0131",
+     "start": 452.4,
+     "end": 452.7
+    },
+    {
+     "text": "beklenen",
+     "start": 452.7,
+     "end": 453.2
+    },
+    {
+     "text": "par\u00e7adan",
+     "start": 453.2,
+     "end": 453.64
+    },
+    {
+     "text": "ba\u015flat\u0131n.",
+     "start": 453.64,
+     "end": 454.22
+    }
+   ]
+  },
+  {
+   "part": 6,
+   "text": "Microsoft, bellek ve depolama fiyatlar\u0131n\u0131n 2027 sonbahar\u0131na kadar bir kez daha ikiye katlanmas\u0131n\u0131 bekledi\u011fini s\u00f6yl\u00fcyor.",
+   "start": 454.58,
+   "end": 461.46,
+   "words": [
+    {
+     "text": "Microsoft,",
+     "start": 454.58,
+     "end": 455.08
+    },
+    {
+     "text": "bellek",
+     "start": 455.44,
+     "end": 455.74
+    },
+    {
+     "text": "ve",
+     "start": 455.74,
+     "end": 455.88
+    },
+    {
+     "text": "depolama",
+     "start": 455.88,
+     "end": 456.3
+    },
+    {
+     "text": "fiyatlar\u0131n\u0131n",
+     "start": 456.3,
+     "end": 457.02
+    },
+    {
+     "text": "2027",
+     "start": 457.02,
+     "end": 457.82
+    },
+    {
+     "text": "sonbahar\u0131na",
+     "start": 458.16,
+     "end": 458.46
+    },
+    {
+     "text": "kadar",
+     "start": 458.5,
+     "end": 458.76
+    },
+    {
+     "text": "bir",
+     "start": 458.76,
+     "end": 459.1
+    },
+    {
+     "text": "kez",
+     "start": 459.1,
+     "end": 459.44
+    },
+    {
+     "text": "daha",
+     "start": 459.44,
+     "end": 459.58
+    },
+    {
+     "text": "ikiye",
+     "start": 459.58,
+     "end": 459.92
+    },
+    {
+     "text": "katlanmas\u0131n\u0131",
+     "start": 459.92,
+     "end": 460.54
+    },
+    {
+     "text": "bekledi\u011fini",
+     "start": 460.54,
+     "end": 461.04
+    },
+    {
+     "text": "s\u00f6yl\u00fcyor.",
+     "start": 461.04,
+     "end": 461.46
+    }
+   ]
+  },
+  {
+   "part": 6,
+   "text": "TrendForce da 2027'de bellek fiyatlar\u0131n\u0131n y\u00fcksek kalaca\u011f\u0131n\u0131 yaz\u0131yor, Micron da art\u0131\u015f\u0131n yava\u015flayarak s\u00fcrece\u011fini s\u00f6yl\u00fcyor.",
+   "start": 461.86,
+   "end": 469.06,
+   "words": [
+    {
+     "text": "TrendForce",
+     "start": 461.86,
+     "end": 462.16
+    },
+    {
+     "text": "da",
+     "start": 462.26,
+     "end": 462.56
+    },
+    {
+     "text": "2027'de",
+     "start": 462.66,
+     "end": 463.7
+    },
+    {
+     "text": "bellek",
+     "start": 463.7,
+     "end": 464.14
+    },
+    {
+     "text": "fiyatlar\u0131n\u0131n",
+     "start": 464.14,
+     "end": 464.74
+    },
+    {
+     "text": "y\u00fcksek",
+     "start": 464.74,
+     "end": 465.08
+    },
+    {
+     "text": "kalaca\u011f\u0131n\u0131",
+     "start": 465.08,
+     "end": 465.62
+    },
+    {
+     "text": "yaz\u0131yor,",
+     "start": 465.62,
+     "end": 465.98
+    },
+    {
+     "text": "Micron",
+     "start": 466.3,
+     "end": 466.6
+    },
+    {
+     "text": "da",
+     "start": 466.62,
+     "end": 466.92
+    },
+    {
+     "text": "art\u0131\u015f\u0131n",
+     "start": 466.94,
+     "end": 467.48
+    },
+    {
+     "text": "yava\u015flayarak",
+     "start": 467.48,
+     "end": 468.12
+    },
+    {
+     "text": "s\u00fcrece\u011fini",
+     "start": 468.12,
+     "end": 468.6
+    },
+    {
+     "text": "s\u00f6yl\u00fcyor.",
+     "start": 468.6,
+     "end": 469.06
+    }
+   ]
+  },
+  {
+   "part": 6,
+   "text": "Kesin bir \u015fey yok, ama bu tabloda RAM'i ertelemek bence pek mant\u0131kl\u0131 de\u011fil.",
+   "start": 469.42,
+   "end": 473.66,
+   "words": [
+    {
+     "text": "Kesin",
+     "start": 469.42,
+     "end": 469.76
+    },
+    {
+     "text": "bir",
+     "start": 469.76,
+     "end": 469.86
+    },
+    {
+     "text": "\u015fey",
+     "start": 469.86,
+     "end": 470.0
+    },
+    {
+     "text": "yok,",
+     "start": 470.0,
+     "end": 470.24
+    },
+    {
+     "text": "ama",
+     "start": 470.24,
+     "end": 470.72
+    },
+    {
+     "text": "bu",
+     "start": 470.72,
+     "end": 471.06
+    },
+    {
+     "text": "tabloda",
+     "start": 471.34,
+     "end": 471.64
+    },
+    {
+     "text": "RAM'i",
+     "start": 471.62,
+     "end": 471.9
+    },
+    {
+     "text": "ertelemek",
+     "start": 471.9,
+     "end": 472.4
+    },
+    {
+     "text": "bence",
+     "start": 472.4,
+     "end": 472.76
+    },
+    {
+     "text": "pek",
+     "start": 472.76,
+     "end": 473.0
+    },
+    {
+     "text": "mant\u0131kl\u0131",
+     "start": 473.0,
+     "end": 473.44
+    },
+    {
+     "text": "de\u011fil.",
+     "start": 473.44,
+     "end": 473.66
+    }
+   ]
+  },
+  {
+   "part": 6,
+   "text": "Ekran kart\u0131 i\u00e7in net bir tahmin yok, sadece belle\u011finin ayn\u0131 \u00fcreticilerden geldi\u011fini biliyoruz.",
+   "start": 474.04,
+   "end": 479.26,
+   "words": [
+    {
+     "text": "Ekran",
+     "start": 474.04,
+     "end": 474.34
+    },
+    {
+     "text": "kart\u0131",
+     "start": 474.34,
+     "end": 474.7
+    },
+    {
+     "text": "i\u00e7in",
+     "start": 474.7,
+     "end": 474.86
+    },
+    {
+     "text": "net",
+     "start": 474.86,
+     "end": 475.18
+    },
+    {
+     "text": "bir",
+     "start": 475.18,
+     "end": 475.34
+    },
+    {
+     "text": "tahmin",
+     "start": 475.34,
+     "end": 475.64
+    },
+    {
+     "text": "yok,",
+     "start": 475.64,
+     "end": 475.92
+    },
+    {
+     "text": "sadece",
+     "start": 476.24,
+     "end": 476.58
+    },
+    {
+     "text": "belle\u011finin",
+     "start": 476.87,
+     "end": 477.16
+    },
+    {
+     "text": "ayn\u0131",
+     "start": 477.16,
+     "end": 477.5
+    },
+    {
+     "text": "\u00fcreticilerden",
+     "start": 477.5,
+     "end": 478.22
+    },
+    {
+     "text": "geldi\u011fini",
+     "start": 478.22,
+     "end": 478.68
+    },
+    {
+     "text": "biliyoruz.",
+     "start": 478.68,
+     "end": 479.26
+    }
+   ]
+  },
+  {
+   "part": 6,
+   "text": "\u00dc\u00e7\u00fcnc\u00fcs\u00fc, b\u00fcy\u00fck b\u00fct\u00e7eniz varsa haz\u0131r sistem kampanyalar\u0131n\u0131 bekleyebilirsiniz.",
+   "start": 479.52,
+   "end": 483.8,
+   "words": [
+    {
+     "text": "\u00dc\u00e7\u00fcnc\u00fcs\u00fc,",
+     "start": 479.52,
+     "end": 480.2
+    },
+    {
+     "text": "b\u00fcy\u00fck",
+     "start": 480.38,
+     "end": 480.56
+    },
+    {
+     "text": "b\u00fct\u00e7eniz",
+     "start": 480.56,
+     "end": 480.96
+    },
+    {
+     "text": "varsa",
+     "start": 480.96,
+     "end": 481.42
+    },
+    {
+     "text": "haz\u0131r",
+     "start": 481.42,
+     "end": 481.86
+    },
+    {
+     "text": "sistem",
+     "start": 481.86,
+     "end": 482.18
+    },
+    {
+     "text": "kampanyalar\u0131n\u0131",
+     "start": 482.18,
+     "end": 483.0
+    },
+    {
+     "text": "bekleyebilirsiniz.",
+     "start": 483.0,
+     "end": 483.8
+    }
+   ]
+  },
+  {
+   "part": 6,
+   "text": "Bu y\u0131l Black Friday 27 Kas\u0131m'da, ama T\u00fcrkiye'de ma\u011fazalar kendi adlar\u0131 ve tarihleriyle indirim yap\u0131yor.",
+   "start": 484.22,
+   "end": 489.84,
+   "words": [
+    {
+     "text": "Bu",
+     "start": 484.22,
+     "end": 484.4
+    },
+    {
+     "text": "y\u0131l",
+     "start": 484.4,
+     "end": 484.54
+    },
+    {
+     "text": "Black",
+     "start": 484.54,
+     "end": 484.78
+    },
+    {
+     "text": "Friday",
+     "start": 484.78,
+     "end": 485.16
+    },
+    {
+     "text": "27",
+     "start": 485.16,
+     "end": 485.56
+    },
+    {
+     "text": "Kas\u0131m'da,",
+     "start": 485.56,
+     "end": 486.28
+    },
+    {
+     "text": "ama",
+     "start": 486.48,
+     "end": 486.66
+    },
+    {
+     "text": "T\u00fcrkiye'de",
+     "start": 486.66,
+     "end": 487.26
+    },
+    {
+     "text": "ma\u011fazalar",
+     "start": 487.47,
+     "end": 487.68
+    },
+    {
+     "text": "kendi",
+     "start": 487.68,
+     "end": 487.98
+    },
+    {
+     "text": "adlar\u0131",
+     "start": 487.98,
+     "end": 488.42
+    },
+    {
+     "text": "ve",
+     "start": 488.42,
+     "end": 488.6
+    },
+    {
+     "text": "tarihleriyle",
+     "start": 488.6,
+     "end": 489.32
+    },
+    {
+     "text": "indirim",
+     "start": 489.32,
+     "end": 489.56
+    },
+    {
+     "text": "yap\u0131yor.",
+     "start": 489.56,
+     "end": 489.84
+    }
+   ]
+  },
+  {
+   "part": 6,
+   "text": "Burada i\u015finize yarayacak bir kural var: 1 A\u011fustos 2026'dan beri indirimde g\u00f6sterilen eski fiyat, indirimden \u00f6nceki son 10 g\u00fcn\u00fcn en d\u00fc\u015f\u00fck fiyat\u0131 olmak zorunda.",
+   "start": 489.84,
+   "end": 499.72,
+   "words": [
+    {
+     "text": "Burada",
+     "start": 489.84,
+     "end": 490.48
+    },
+    {
+     "text": "i\u015finize",
+     "start": 490.48,
+     "end": 491.12
+    },
+    {
+     "text": "yarayacak",
+     "start": 491.12,
+     "end": 491.52
+    },
+    {
+     "text": "bir",
+     "start": 491.52,
+     "end": 491.68
+    },
+    {
+     "text": "kural",
+     "start": 491.68,
+     "end": 491.96
+    },
+    {
+     "text": "var:",
+     "start": 491.96,
+     "end": 492.16
+    },
+    {
+     "text": "1",
+     "start": 492.487,
+     "end": 492.787
+    },
+    {
+     "text": "A\u011fustos",
+     "start": 492.813,
+     "end": 493.113
+    },
+    {
+     "text": "2026'dan",
+     "start": 493.14,
+     "end": 494.14
+    },
+    {
+     "text": "beri",
+     "start": 494.14,
+     "end": 494.44
+    },
+    {
+     "text": "indirimde",
+     "start": 494.44,
+     "end": 494.92
+    },
+    {
+     "text": "g\u00f6sterilen",
+     "start": 494.92,
+     "end": 495.42
+    },
+    {
+     "text": "eski",
+     "start": 495.42,
+     "end": 495.84
+    },
+    {
+     "text": "fiyat,",
+     "start": 495.84,
+     "end": 496.18
+    },
+    {
+     "text": "indirimden",
+     "start": 496.32,
+     "end": 496.8
+    },
+    {
+     "text": "\u00f6nceki",
+     "start": 496.8,
+     "end": 497.2
+    },
+    {
+     "text": "son",
+     "start": 497.2,
+     "end": 497.42
+    },
+    {
+     "text": "10",
+     "start": 497.42,
+     "end": 497.82
+    },
+    {
+     "text": "g\u00fcn\u00fcn",
+     "start": 497.82,
+     "end": 498.2
+    },
+    {
+     "text": "en",
+     "start": 498.2,
+     "end": 498.38
+    },
+    {
+     "text": "d\u00fc\u015f\u00fck",
+     "start": 498.38,
+     "end": 498.68
+    },
+    {
+     "text": "fiyat\u0131",
+     "start": 498.68,
+     "end": 499.0
+    },
+    {
+     "text": "olmak",
+     "start": 499.0,
+     "end": 499.22
+    },
+    {
+     "text": "zorunda.",
+     "start": 499.22,
+     "end": 499.72
+    }
+   ]
+  },
+  {
+   "part": 6,
+   "text": "Yine de almadan \u00f6nce haz\u0131r sistemin fiyat\u0131n\u0131, i\u00e7indeki par\u00e7alar\u0131n tek tek toplam\u0131yla kar\u015f\u0131la\u015ft\u0131r\u0131n.",
+   "start": 500.04,
+   "end": 505.66,
+   "words": [
+    {
+     "text": "Yine",
+     "start": 500.04,
+     "end": 500.28
+    },
+    {
+     "text": "de",
+     "start": 500.28,
+     "end": 500.44
+    },
+    {
+     "text": "almadan",
+     "start": 500.44,
+     "end": 500.92
+    },
+    {
+     "text": "\u00f6nce",
+     "start": 500.92,
+     "end": 501.24
+    },
+    {
+     "text": "haz\u0131r",
+     "start": 501.24,
+     "end": 501.62
+    },
+    {
+     "text": "sistemin",
+     "start": 501.62,
+     "end": 502.08
+    },
+    {
+     "text": "fiyat\u0131n\u0131,",
+     "start": 502.08,
+     "end": 502.64
+    },
+    {
+     "text": "i\u00e7indeki",
+     "start": 502.86,
+     "end": 503.22
+    },
+    {
+     "text": "par\u00e7alar\u0131n",
+     "start": 503.22,
+     "end": 503.88
+    },
+    {
+     "text": "tek",
+     "start": 503.88,
+     "end": 504.1
+    },
+    {
+     "text": "tek",
+     "start": 504.1,
+     "end": 504.3
+    },
+    {
+     "text": "toplam\u0131yla",
+     "start": 504.3,
+     "end": 504.86
+    },
+    {
+     "text": "kar\u015f\u0131la\u015ft\u0131r\u0131n.",
+     "start": 504.86,
+     "end": 505.66
+    }
+   ]
+  },
+  {
+   "part": 6,
+   "text": "D\u00f6rd\u00fcnc\u00fcs\u00fc, b\u00fct\u00e7eniz d\u00fc\u015f\u00fckse ikinci el.",
+   "start": 505.98,
+   "end": 508.64,
+   "words": [
+    {
+     "text": "D\u00f6rd\u00fcnc\u00fcs\u00fc,",
+     "start": 505.98,
+     "end": 506.7
+    },
+    {
+     "text": "b\u00fct\u00e7eniz",
+     "start": 506.88,
+     "end": 507.24
+    },
+    {
+     "text": "d\u00fc\u015f\u00fckse",
+     "start": 507.24,
+     "end": 507.88
+    },
+    {
+     "text": "ikinci",
+     "start": 507.88,
+     "end": 508.4
+    },
+    {
+     "text": "el.",
+     "start": 508.4,
+     "end": 508.64
+    }
+   ]
+  },
+  {
+   "part": 6,
+   "text": "\u0130kinci elde uygun fiyatl\u0131 sistem toplayanlar var, ama burada dikkatli olman\u0131z laz\u0131m.",
+   "start": 508.92,
+   "end": 513.56,
+   "words": [
+    {
+     "text": "\u0130kinci",
+     "start": 508.92,
+     "end": 509.28
+    },
+    {
+     "text": "elde",
+     "start": 509.28,
+     "end": 509.6
+    },
+    {
+     "text": "uygun",
+     "start": 509.6,
+     "end": 509.96
+    },
+    {
+     "text": "fiyatl\u0131",
+     "start": 509.96,
+     "end": 510.34
+    },
+    {
+     "text": "sistem",
+     "start": 510.34,
+     "end": 510.58
+    },
+    {
+     "text": "toplayanlar",
+     "start": 510.58,
+     "end": 511.3
+    },
+    {
+     "text": "var,",
+     "start": 511.3,
+     "end": 511.54
+    },
+    {
+     "text": "ama",
+     "start": 511.54,
+     "end": 512.02
+    },
+    {
+     "text": "burada",
+     "start": 512.02,
+     "end": 512.4
+    },
+    {
+     "text": "dikkatli",
+     "start": 512.4,
+     "end": 512.92
+    },
+    {
+     "text": "olman\u0131z",
+     "start": 512.92,
+     "end": 513.28
+    },
+    {
+     "text": "laz\u0131m.",
+     "start": 513.28,
+     "end": 513.56
+    }
+   ]
+  },
+  {
+   "part": 6,
+   "text": "Faturas\u0131 olan \u00fcr\u00fcn\u00fc tercih edin ve garantinin kimde oldu\u011funa bak\u0131n.",
+   "start": 513.88,
+   "end": 517.28,
+   "words": [
+    {
+     "text": "Faturas\u0131",
+     "start": 513.88,
+     "end": 514.34
+    },
+    {
+     "text": "olan",
+     "start": 514.34,
+     "end": 514.52
+    },
+    {
+     "text": "\u00fcr\u00fcn\u00fc",
+     "start": 514.52,
+     "end": 514.84
+    },
+    {
+     "text": "tercih",
+     "start": 514.84,
+     "end": 515.24
+    },
+    {
+     "text": "edin",
+     "start": 515.24,
+     "end": 515.5
+    },
+    {
+     "text": "ve",
+     "start": 515.5,
+     "end": 515.7
+    },
+    {
+     "text": "garantinin",
+     "start": 515.7,
+     "end": 516.26
+    },
+    {
+     "text": "kimde",
+     "start": 516.26,
+     "end": 516.72
+    },
+    {
+     "text": "oldu\u011funa",
+     "start": 516.72,
+     "end": 517.1
+    },
+    {
+     "text": "bak\u0131n.",
+     "start": 517.1,
+     "end": 517.28
+    }
+   ]
+  },
+  {
+   "part": 6,
+   "text": "Valorant oynuyorsan\u0131z bir risk daha var.",
+   "start": 517.28,
+   "end": 519.86,
+   "words": [
+    {
+     "text": "Valorant",
+     "start": 517.28,
+     "end": 518.1
+    },
+    {
+     "text": "oynuyorsan\u0131z",
+     "start": 518.4,
+     "end": 518.7
+    },
+    {
+     "text": "bir",
+     "start": 518.7,
+     "end": 519.1
+    },
+    {
+     "text": "risk",
+     "start": 519.1,
+     "end": 519.34
+    },
+    {
+     "text": "daha",
+     "start": 519.34,
+     "end": 519.56
+    },
+    {
+     "text": "var.",
+     "start": 519.56,
+     "end": 519.86
+    }
+   ]
+  },
+  {
+   "part": 6,
+   "text": "Riot, a\u011f\u0131r hile vakalar\u0131nda sadece hesab\u0131 de\u011fil, bilgisayar\u0131n par\u00e7alar\u0131n\u0131 da banlayabiliyor.",
+   "start": 520.08,
+   "end": 525.3,
+   "words": [
+    {
+     "text": "Riot,",
+     "start": 520.08,
+     "end": 520.34
+    },
+    {
+     "text": "a\u011f\u0131r",
+     "start": 520.68,
+     "end": 520.96
+    },
+    {
+     "text": "hile",
+     "start": 520.96,
+     "end": 521.2
+    },
+    {
+     "text": "vakalar\u0131nda",
+     "start": 521.2,
+     "end": 521.88
+    },
+    {
+     "text": "sadece",
+     "start": 521.88,
+     "end": 522.36
+    },
+    {
+     "text": "hesab\u0131",
+     "start": 522.36,
+     "end": 522.98
+    },
+    {
+     "text": "de\u011fil,",
+     "start": 522.98,
+     "end": 523.16
+    },
+    {
+     "text": "bilgisayar\u0131n",
+     "start": 523.42,
+     "end": 523.92
+    },
+    {
+     "text": "par\u00e7alar\u0131n\u0131",
+     "start": 523.92,
+     "end": 524.56
+    },
+    {
+     "text": "da",
+     "start": 524.56,
+     "end": 524.7
+    },
+    {
+     "text": "banlayabiliyor.",
+     "start": 524.7,
+     "end": 525.3
+    }
+   ]
+  },
+  {
+   "part": 6,
+   "text": "Ekim'de bir oyuncu ikinci el i\u015flemci ald\u0131 ve Valorant'\u0131 a\u00e7amad\u0131. Anlatt\u0131\u011f\u0131na g\u00f6re hesab\u0131 banl\u0131 de\u011fildi, ban i\u015flemcinin \u00f6nceki sahibinden kalm\u0131\u015ft\u0131. Bu haberlere \u00e7\u0131kt\u0131 ama Riot bu iddiay\u0131 pek olas\u0131 bulmad\u0131.",
+   "start": 525.68,
+   "end": 538.06,
+   "words": [
+    {
+     "text": "Ekim'de",
+     "start": 525.68,
+     "end": 526.08
+    },
+    {
+     "text": "bir",
+     "start": 526.08,
+     "end": 526.2
+    },
+    {
+     "text": "oyuncu",
+     "start": 526.2,
+     "end": 526.64
+    },
+    {
+     "text": "ikinci",
+     "start": 526.64,
+     "end": 527.04
+    },
+    {
+     "text": "el",
+     "start": 527.04,
+     "end": 527.2
+    },
+    {
+     "text": "i\u015flemci",
+     "start": 527.2,
+     "end": 527.66
+    },
+    {
+     "text": "ald\u0131",
+     "start": 527.66,
+     "end": 528.06
+    },
+    {
+     "text": "ve",
+     "start": 528.06,
+     "end": 528.22
+    },
+    {
+     "text": "Valorant'\u0131",
+     "start": 528.52,
+     "end": 528.82
+    },
+    {
+     "text": "a\u00e7amad\u0131.",
+     "start": 528.82,
+     "end": 529.26
+    },
+    {
+     "text": "Anlatt\u0131\u011f\u0131na",
+     "start": 529.6,
+     "end": 530.16
+    },
+    {
+     "text": "g\u00f6re",
+     "start": 530.16,
+     "end": 530.36
+    },
+    {
+     "text": "hesab\u0131",
+     "start": 530.36,
+     "end": 530.94
+    },
+    {
+     "text": "banl\u0131",
+     "start": 530.94,
+     "end": 531.24
+    },
+    {
+     "text": "de\u011fildi,",
+     "start": 531.24,
+     "end": 531.68
+    },
+    {
+     "text": "ban",
+     "start": 531.98,
+     "end": 532.14
+    },
+    {
+     "text": "i\u015flemcinin",
+     "start": 532.14,
+     "end": 532.78
+    },
+    {
+     "text": "\u00f6nceki",
+     "start": 532.78,
+     "end": 533.28
+    },
+    {
+     "text": "sahibinden",
+     "start": 533.28,
+     "end": 533.82
+    },
+    {
+     "text": "kalm\u0131\u015ft\u0131.",
+     "start": 533.82,
+     "end": 534.42
+    },
+    {
+     "text": "Bu",
+     "start": 534.76,
+     "end": 534.88
+    },
+    {
+     "text": "haberlere",
+     "start": 534.88,
+     "end": 535.3
+    },
+    {
+     "text": "\u00e7\u0131kt\u0131",
+     "start": 535.3,
+     "end": 535.56
+    },
+    {
+     "text": "ama",
+     "start": 535.56,
+     "end": 535.98
+    },
+    {
+     "text": "Riot",
+     "start": 535.98,
+     "end": 536.5
+    },
+    {
+     "text": "bu",
+     "start": 536.5,
+     "end": 536.82
+    },
+    {
+     "text": "iddiay\u0131",
+     "start": 537.03,
+     "end": 537.24
+    },
+    {
+     "text": "pek",
+     "start": 537.24,
+     "end": 537.42
+    },
+    {
+     "text": "olas\u0131",
+     "start": 537.42,
+     "end": 537.72
+    },
+    {
+     "text": "bulmad\u0131.",
+     "start": 537.72,
+     "end": 538.06
+    }
+   ]
+  },
+  {
+   "part": 6,
+   "text": "Riot'un hile kar\u015f\u0131t\u0131 sistem y\u00f6neticisine g\u00f6re bu banlar en fazla 4 ay s\u00fcr\u00fcyor.",
+   "start": 538.54,
+   "end": 543.22,
+   "words": [
+    {
+     "text": "Riot'un",
+     "start": 538.54,
+     "end": 538.84
+    },
+    {
+     "text": "hile",
+     "start": 539.02,
+     "end": 539.32
+    },
+    {
+     "text": "kar\u015f\u0131t\u0131",
+     "start": 539.32,
+     "end": 539.82
+    },
+    {
+     "text": "sistem",
+     "start": 539.82,
+     "end": 540.08
+    },
+    {
+     "text": "y\u00f6neticisine",
+     "start": 540.44,
+     "end": 540.74
+    },
+    {
+     "text": "g\u00f6re",
+     "start": 540.8,
+     "end": 541.08
+    },
+    {
+     "text": "bu",
+     "start": 541.08,
+     "end": 541.42
+    },
+    {
+     "text": "banlar",
+     "start": 541.42,
+     "end": 541.86
+    },
+    {
+     "text": "en",
+     "start": 541.86,
+     "end": 542.08
+    },
+    {
+     "text": "fazla",
+     "start": 542.08,
+     "end": 542.38
+    },
+    {
+     "text": "4",
+     "start": 542.38,
+     "end": 542.66
+    },
+    {
+     "text": "ay",
+     "start": 542.66,
+     "end": 542.88
+    },
+    {
+     "text": "s\u00fcr\u00fcyor.",
+     "start": 542.88,
+     "end": 543.22
+    }
+   ]
+  },
+  {
+   "part": 6,
+   "text": "Yani ikinci el par\u00e7a al\u0131rken sat\u0131c\u0131ya mutlaka sorun.",
+   "start": 543.6,
+   "end": 546.76,
+   "words": [
+    {
+     "text": "Yani",
+     "start": 543.6,
+     "end": 543.86
+    },
+    {
+     "text": "ikinci",
+     "start": 543.86,
+     "end": 544.3
+    },
+    {
+     "text": "el",
+     "start": 544.3,
+     "end": 544.48
+    },
+    {
+     "text": "par\u00e7a",
+     "start": 544.48,
+     "end": 544.8
+    },
+    {
+     "text": "al\u0131rken",
+     "start": 544.8,
+     "end": 545.22
+    },
+    {
+     "text": "sat\u0131c\u0131ya",
+     "start": 545.22,
+     "end": 545.82
+    },
+    {
+     "text": "mutlaka",
+     "start": 545.82,
+     "end": 546.32
+    },
+    {
+     "text": "sorun.",
+     "start": 546.32,
+     "end": 546.76
+    }
+   ]
+  },
+  {
+   "part": 6,
+   "text": "Be\u015fincisi, ihtiyac\u0131n\u0131z yoksa y\u00fckseltmeyin.",
+   "start": 546.76,
+   "end": 549.88,
+   "words": [
+    {
+     "text": "Be\u015fincisi,",
+     "start": 546.76,
+     "end": 547.7
+    },
+    {
+     "text": "ihtiyac\u0131n\u0131z",
+     "start": 548.02,
+     "end": 548.6
+    },
+    {
+     "text": "yoksa",
+     "start": 548.6,
+     "end": 549.12
+    },
+    {
+     "text": "y\u00fckseltmeyin.",
+     "start": 549.12,
+     "end": 549.88
+    }
+   ]
+  },
+  {
+   "part": 6,
+   "text": "Steam'in Ekim 2026 donan\u0131m anketinde en yayg\u0131n ekran kartlar\u0131ndan biri h\u00e2l\u00e2 RTX 3060, oyuncular\u0131n yar\u0131s\u0131 da 1080p ekranda oynuyor.",
+   "start": 550.3,
+   "end": 559.58,
+   "words": [
+    {
+     "text": "Steam'in",
+     "start": 550.3,
+     "end": 550.6
+    },
+    {
+     "text": "Ekim",
+     "start": 550.72,
+     "end": 551.04
+    },
+    {
+     "text": "2026",
+     "start": 551.04,
+     "end": 551.76
+    },
+    {
+     "text": "donan\u0131m",
+     "start": 552.107,
+     "end": 552.407
+    },
+    {
+     "text": "anketinde",
+     "start": 552.453,
+     "end": 552.753
+    },
+    {
+     "text": "en",
+     "start": 552.8,
+     "end": 553.24
+    },
+    {
+     "text": "yayg\u0131n",
+     "start": 553.24,
+     "end": 553.58
+    },
+    {
+     "text": "ekran",
+     "start": 553.58,
+     "end": 553.86
+    },
+    {
+     "text": "kartlar\u0131ndan",
+     "start": 553.86,
+     "end": 554.48
+    },
+    {
+     "text": "biri",
+     "start": 554.48,
+     "end": 554.74
+    },
+    {
+     "text": "h\u00e2l\u00e2",
+     "start": 555.27,
+     "end": 555.57
+    },
+    {
+     "text": "RTX",
+     "start": 555.8,
+     "end": 556.1
+    },
+    {
+     "text": "3060,",
+     "start": 556.33,
+     "end": 556.63
+    },
+    {
+     "text": "oyuncular\u0131n",
+     "start": 556.86,
+     "end": 557.4
+    },
+    {
+     "text": "yar\u0131s\u0131",
+     "start": 557.4,
+     "end": 557.76
+    },
+    {
+     "text": "da",
+     "start": 557.76,
+     "end": 557.94
+    },
+    {
+     "text": "1080p",
+     "start": 557.94,
+     "end": 558.78
+    },
+    {
+     "text": "ekranda",
+     "start": 558.78,
+     "end": 559.24
+    },
+    {
+     "text": "oynuyor.",
+     "start": 559.24,
+     "end": 559.58
+    }
+   ]
+  },
+  {
+   "part": 6,
+   "text": "League of Legends, Valorant ve Counter-Strike 2 i\u00e7in yeni nesil bir kart zaten \u015fart de\u011fil.",
+   "start": 559.94,
+   "end": 564.94,
+   "words": [
+    {
+     "text": "League",
+     "start": 559.94,
+     "end": 560.12
+    },
+    {
+     "text": "of",
+     "start": 560.12,
+     "end": 560.32
+    },
+    {
+     "text": "Legends,",
+     "start": 560.32,
+     "end": 560.64
+    },
+    {
+     "text": "Valorant",
+     "start": 560.98,
+     "end": 561.36
+    },
+    {
+     "text": "ve",
+     "start": 561.36,
+     "end": 561.6
+    },
+    {
+     "text": "Counter-Strike",
+     "start": 561.94,
+     "end": 562.24
+    },
+    {
+     "text": "2",
+     "start": 562.28,
+     "end": 562.54
+    },
+    {
+     "text": "i\u00e7in",
+     "start": 562.54,
+     "end": 562.9
+    },
+    {
+     "text": "yeni",
+     "start": 562.9,
+     "end": 563.22
+    },
+    {
+     "text": "nesil",
+     "start": 563.22,
+     "end": 563.56
+    },
+    {
+     "text": "bir",
+     "start": 563.56,
+     "end": 563.7
+    },
+    {
+     "text": "kart",
+     "start": 563.7,
+     "end": 563.92
+    },
+    {
+     "text": "zaten",
+     "start": 563.92,
+     "end": 564.24
+    },
+    {
+     "text": "\u015fart",
+     "start": 564.24,
+     "end": 564.74
+    },
+    {
+     "text": "de\u011fil.",
+     "start": 564.74,
+     "end": 564.94
+    }
+   ]
+  },
+  {
+   "part": 6,
+   "text": "Ve son olarak, yapmaman\u0131z gerekenler.",
+   "start": 565.26,
+   "end": 567.5,
+   "words": [
+    {
+     "text": "Ve",
+     "start": 565.26,
+     "end": 565.42
+    },
+    {
+     "text": "son",
+     "start": 565.42,
+     "end": 565.66
+    },
+    {
+     "text": "olarak,",
+     "start": 565.66,
+     "end": 566.02
+    },
+    {
+     "text": "yapmaman\u0131z",
+     "start": 566.02,
+     "end": 566.94
+    },
+    {
+     "text": "gerekenler.",
+     "start": 566.94,
+     "end": 567.5
+    }
+   ]
+  },
+  {
+   "part": 6,
+   "text": "VPN ile ba\u015fka \u00fclkeden ucuza oyun almak Steam'in kullan\u0131c\u0131 s\u00f6zle\u015fmesinde a\u00e7\u0131k\u00e7a yasak, hesab\u0131n\u0131z kapat\u0131labilir.",
+   "start": 567.8,
+   "end": 574.42,
+   "words": [
+    {
+     "text": "VPN",
+     "start": 567.8,
+     "end": 568.2
+    },
+    {
+     "text": "ile",
+     "start": 568.2,
+     "end": 568.5
+    },
+    {
+     "text": "ba\u015fka",
+     "start": 568.5,
+     "end": 568.82
+    },
+    {
+     "text": "\u00fclkeden",
+     "start": 568.82,
+     "end": 569.3
+    },
+    {
+     "text": "ucuza",
+     "start": 569.3,
+     "end": 569.8
+    },
+    {
+     "text": "oyun",
+     "start": 569.8,
+     "end": 569.96
+    },
+    {
+     "text": "almak",
+     "start": 569.96,
+     "end": 570.34
+    },
+    {
+     "text": "Steam'in",
+     "start": 570.64,
+     "end": 570.94
+    },
+    {
+     "text": "kullan\u0131c\u0131",
+     "start": 570.94,
+     "end": 571.4
+    },
+    {
+     "text": "s\u00f6zle\u015fmesinde",
+     "start": 571.4,
+     "end": 572.16
+    },
+    {
+     "text": "a\u00e7\u0131k\u00e7a",
+     "start": 572.16,
+     "end": 572.76
+    },
+    {
+     "text": "yasak,",
+     "start": 572.76,
+     "end": 573.1
+    },
+    {
+     "text": "hesab\u0131n\u0131z",
+     "start": 573.34,
+     "end": 573.82
+    },
+    {
+     "text": "kapat\u0131labilir.",
+     "start": 573.82,
+     "end": 574.42
+    }
+   ]
+  },
+  {
+   "part": 6,
+   "text": "GTA 6'n\u0131n bilgisayar s\u00fcr\u00fcm\u00fc de hen\u00fcz yok, internette dola\u015fan indirme dosyalar\u0131 sahte, g\u00fcvenlik ara\u015ft\u0131rmac\u0131lar\u0131 birinin i\u00e7inden zararl\u0131 yaz\u0131l\u0131m \u00e7\u0131kt\u0131\u011f\u0131n\u0131 yazd\u0131.",
+   "start": 574.42,
+   "end": 584.2,
+   "words": [
+    {
+     "text": "GTA",
+     "start": 574.42,
+     "end": 575.24
+    },
+    {
+     "text": "6'n\u0131n",
+     "start": 575.58,
+     "end": 575.88
+    },
+    {
+     "text": "bilgisayar",
+     "start": 575.92,
+     "end": 576.54
+    },
+    {
+     "text": "s\u00fcr\u00fcm\u00fc",
+     "start": 576.54,
+     "end": 576.88
+    },
+    {
+     "text": "de",
+     "start": 576.88,
+     "end": 577.0
+    },
+    {
+     "text": "hen\u00fcz",
+     "start": 577.0,
+     "end": 577.32
+    },
+    {
+     "text": "yok,",
+     "start": 577.32,
+     "end": 577.46
+    },
+    {
+     "text": "internette",
+     "start": 577.76,
+     "end": 578.28
+    },
+    {
+     "text": "dola\u015fan",
+     "start": 578.28,
+     "end": 578.74
+    },
+    {
+     "text": "indirme",
+     "start": 578.74,
+     "end": 579.16
+    },
+    {
+     "text": "dosyalar\u0131",
+     "start": 579.16,
+     "end": 579.66
+    },
+    {
+     "text": "sahte,",
+     "start": 579.66,
+     "end": 580.08
+    },
+    {
+     "text": "g\u00fcvenlik",
+     "start": 580.6,
+     "end": 580.9
+    },
+    {
+     "text": "ara\u015ft\u0131rmac\u0131lar\u0131",
+     "start": 581.12,
+     "end": 581.42
+    },
+    {
+     "text": "birinin",
+     "start": 581.64,
+     "end": 582.04
+    },
+    {
+     "text": "i\u00e7inden",
+     "start": 582.04,
+     "end": 582.54
+    },
+    {
+     "text": "zararl\u0131",
+     "start": 582.54,
+     "end": 583.04
+    },
+    {
+     "text": "yaz\u0131l\u0131m",
+     "start": 583.04,
+     "end": 583.4
+    },
+    {
+     "text": "\u00e7\u0131kt\u0131\u011f\u0131n\u0131",
+     "start": 583.4,
+     "end": 583.8
+    },
+    {
+     "text": "yazd\u0131.",
+     "start": 583.8,
+     "end": 584.2
+    }
+   ]
+  },
+  {
+   "part": 7,
+   "text": "Toparlayal\u0131m.",
+   "start": 585.2,
+   "end": 585.9,
+   "words": [
+    {
+     "text": "Toparlayal\u0131m.",
+     "start": 585.2,
+     "end": 585.9
+    }
+   ]
+  },
+  {
+   "part": 7,
+   "text": "Asgari \u00fccretle \u00f6l\u00e7\u00fcnce oyunlar 2020'den daha pahal\u0131 de\u011fil.",
+   "start": 586.34,
+   "end": 590.04,
+   "words": [
+    {
+     "text": "Asgari",
+     "start": 586.34,
+     "end": 586.76
+    },
+    {
+     "text": "\u00fccretle",
+     "start": 586.76,
+     "end": 587.18
+    },
+    {
+     "text": "\u00f6l\u00e7\u00fcnce",
+     "start": 587.18,
+     "end": 587.72
+    },
+    {
+     "text": "oyunlar",
+     "start": 587.72,
+     "end": 588.32
+    },
+    {
+     "text": "2020'den",
+     "start": 588.32,
+     "end": 589.18
+    },
+    {
+     "text": "daha",
+     "start": 589.18,
+     "end": 589.38
+    },
+    {
+     "text": "pahal\u0131",
+     "start": 589.38,
+     "end": 589.82
+    },
+    {
+     "text": "de\u011fil.",
+     "start": 589.82,
+     "end": 590.04
+    }
+   ]
+  },
+  {
+   "part": 7,
+   "text": "Ama lirayla bak\u0131nca, maa\u015f\u0131 ya da har\u00e7l\u0131\u011f\u0131 bu kadar artmayan herkes i\u00e7in \u00e7ok daha pahal\u0131.",
+   "start": 590.54,
+   "end": 595.72,
+   "words": [
+    {
+     "text": "Ama",
+     "start": 590.54,
+     "end": 590.76
+    },
+    {
+     "text": "lirayla",
+     "start": 590.76,
+     "end": 591.28
+    },
+    {
+     "text": "bak\u0131nca,",
+     "start": 591.28,
+     "end": 591.8
+    },
+    {
+     "text": "maa\u015f\u0131",
+     "start": 591.8,
+     "end": 592.5
+    },
+    {
+     "text": "ya",
+     "start": 592.5,
+     "end": 592.6
+    },
+    {
+     "text": "da",
+     "start": 592.6,
+     "end": 592.72
+    },
+    {
+     "text": "har\u00e7l\u0131\u011f\u0131",
+     "start": 592.72,
+     "end": 593.16
+    },
+    {
+     "text": "bu",
+     "start": 593.16,
+     "end": 593.4
+    },
+    {
+     "text": "kadar",
+     "start": 593.4,
+     "end": 593.6
+    },
+    {
+     "text": "artmayan",
+     "start": 593.6,
+     "end": 594.08
+    },
+    {
+     "text": "herkes",
+     "start": 594.08,
+     "end": 594.4
+    },
+    {
+     "text": "i\u00e7in",
+     "start": 594.4,
+     "end": 594.78
+    },
+    {
+     "text": "\u00e7ok",
+     "start": 594.78,
+     "end": 595.12
+    },
+    {
+     "text": "daha",
+     "start": 595.12,
+     "end": 595.32
+    },
+    {
+     "text": "pahal\u0131.",
+     "start": 595.32,
+     "end": 595.72
+    }
+   ]
+  },
+  {
+   "part": 7,
+   "text": "Ger\u00e7ek patlama ise yapay zek\u00e2 y\u00fcz\u00fcnden bellekte, ekran kart\u0131nda ve bilgisayar toplamada.",
+   "start": 596.12,
+   "end": 601.66,
+   "words": [
+    {
+     "text": "Ger\u00e7ek",
+     "start": 596.12,
+     "end": 596.46
+    },
+    {
+     "text": "patlama",
+     "start": 596.73,
+     "end": 597.0
+    },
+    {
+     "text": "ise",
+     "start": 597.0,
+     "end": 597.2
+    },
+    {
+     "text": "yapay",
+     "start": 597.2,
+     "end": 597.66
+    },
+    {
+     "text": "zek\u00e2",
+     "start": 597.8,
+     "end": 597.94
+    },
+    {
+     "text": "y\u00fcz\u00fcnden",
+     "start": 597.94,
+     "end": 598.48
+    },
+    {
+     "text": "bellekte,",
+     "start": 598.7,
+     "end": 599.28
+    },
+    {
+     "text": "ekran",
+     "start": 599.46,
+     "end": 599.74
+    },
+    {
+     "text": "kart\u0131nda",
+     "start": 599.74,
+     "end": 600.26
+    },
+    {
+     "text": "ve",
+     "start": 600.26,
+     "end": 600.58
+    },
+    {
+     "text": "bilgisayar",
+     "start": 600.58,
+     "end": 601.14
+    },
+    {
+     "text": "toplamada.",
+     "start": 601.14,
+     "end": 601.66
+    }
+   ]
+  },
+  {
+   "part": 7,
+   "text": "Bence en b\u00fcy\u00fck de\u011fi\u015fiklik \u015fu: eskiden bilgisayar\u0131 bir seferde toplamak normaldi, \u015fimdi plan yapmak gerekiyor.",
+   "start": 602.04,
+   "end": 608.42,
+   "words": [
+    {
+     "text": "Bence",
+     "start": 602.04,
+     "end": 602.32
+    },
+    {
+     "text": "en",
+     "start": 602.32,
+     "end": 602.58
+    },
+    {
+     "text": "b\u00fcy\u00fck",
+     "start": 602.58,
+     "end": 602.78
+    },
+    {
+     "text": "de\u011fi\u015fiklik",
+     "start": 602.78,
+     "end": 603.32
+    },
+    {
+     "text": "\u015fu:",
+     "start": 603.32,
+     "end": 603.58
+    },
+    {
+     "text": "eskiden",
+     "start": 603.98,
+     "end": 604.34
+    },
+    {
+     "text": "bilgisayar\u0131",
+     "start": 604.34,
+     "end": 604.88
+    },
+    {
+     "text": "bir",
+     "start": 604.88,
+     "end": 605.1
+    },
+    {
+     "text": "seferde",
+     "start": 605.32,
+     "end": 605.54
+    },
+    {
+     "text": "toplamak",
+     "start": 605.54,
+     "end": 606.0
+    },
+    {
+     "text": "normaldi,",
+     "start": 606.0,
+     "end": 606.6
+    },
+    {
+     "text": "\u015fimdi",
+     "start": 606.84,
+     "end": 607.18
+    },
+    {
+     "text": "plan",
+     "start": 607.18,
+     "end": 607.54
+    },
+    {
+     "text": "yapmak",
+     "start": 607.54,
+     "end": 607.94
+    },
+    {
+     "text": "gerekiyor.",
+     "start": 607.94,
+     "end": 608.42
+    }
+   ]
+  },
+  {
+   "part": 7,
+   "text": "\u015eimdi s\u00f6z sizde arkada\u015flar.",
+   "start": 608.8,
+   "end": 610.18,
+   "words": [
+    {
+     "text": "\u015eimdi",
+     "start": 608.8,
+     "end": 609.12
+    },
+    {
+     "text": "s\u00f6z",
+     "start": 609.36,
+     "end": 609.66
+    },
+    {
+     "text": "sizde",
+     "start": 609.6,
+     "end": 609.84
+    },
+    {
+     "text": "arkada\u015flar.",
+     "start": 609.84,
+     "end": 610.18
+    }
+   ]
+  },
+  {
+   "part": 7,
+   "text": "Siz bilgisayar\u0131n\u0131z\u0131 bir seferde mi toplad\u0131n\u0131z, yoksa siz de par\u00e7a par\u00e7a m\u0131?",
+   "start": 610.74,
+   "end": 614.76,
+   "words": [
+    {
+     "text": "Siz",
+     "start": 610.74,
+     "end": 610.9
+    },
+    {
+     "text": "bilgisayar\u0131n\u0131z\u0131",
+     "start": 610.9,
+     "end": 611.72
+    },
+    {
+     "text": "bir",
+     "start": 611.72,
+     "end": 611.86
+    },
+    {
+     "text": "seferde",
+     "start": 612.08,
+     "end": 612.3
+    },
+    {
+     "text": "mi",
+     "start": 612.3,
+     "end": 612.38
+    },
+    {
+     "text": "toplad\u0131n\u0131z,",
+     "start": 612.38,
+     "end": 612.9
+    },
+    {
+     "text": "yoksa",
+     "start": 612.9,
+     "end": 613.56
+    },
+    {
+     "text": "siz",
+     "start": 613.56,
+     "end": 613.8
+    },
+    {
+     "text": "de",
+     "start": 613.8,
+     "end": 613.98
+    },
+    {
+     "text": "par\u00e7a",
+     "start": 613.98,
+     "end": 614.28
+    },
+    {
+     "text": "par\u00e7a",
+     "start": 614.28,
+     "end": 614.64
+    },
+    {
+     "text": "m\u0131?",
+     "start": 614.64,
+     "end": 614.76
+    }
+   ]
+  },
+  {
+   "part": 7,
+   "text": "Yorumlara yaz\u0131n.",
+   "start": 614.76,
+   "end": 615.86,
+   "words": [
+    {
+     "text": "Yorumlara",
+     "start": 614.76,
+     "end": 615.48
+    },
+    {
+     "text": "yaz\u0131n.",
+     "start": 615.48,
+     "end": 615.86
+    }
+   ]
+  },
+  {
+   "part": 7,
+   "text": "Bu tarz hesaplar\u0131 sevdiyseniz abone olmay\u0131 ve videoyu be\u011fenmeyi unutmay\u0131n.",
+   "start": 616.1,
+   "end": 619.96,
+   "words": [
+    {
+     "text": "Bu",
+     "start": 616.1,
+     "end": 616.18
+    },
+    {
+     "text": "tarz",
+     "start": 616.18,
+     "end": 616.42
+    },
+    {
+     "text": "hesaplar\u0131",
+     "start": 616.42,
+     "end": 616.86
+    },
+    {
+     "text": "sevdiyseniz",
+     "start": 616.86,
+     "end": 617.52
+    },
+    {
+     "text": "abone",
+     "start": 617.52,
+     "end": 617.98
+    },
+    {
+     "text": "olmay\u0131",
+     "start": 617.98,
+     "end": 618.52
+    },
+    {
+     "text": "ve",
+     "start": 618.52,
+     "end": 618.62
+    },
+    {
+     "text": "videoyu",
+     "start": 618.62,
+     "end": 619.06
+    },
+    {
+     "text": "be\u011fenmeyi",
+     "start": 619.06,
+     "end": 619.54
+    },
+    {
+     "text": "unutmay\u0131n.",
+     "start": 619.54,
+     "end": 619.96
+    }
+   ]
+  },
+  {
+   "part": 7,
+   "text": "Bir sonraki videoda g\u00f6r\u00fc\u015fmek \u00fczere.",
+   "start": 620.2,
+   "end": 621.74,
+   "words": [
+    {
+     "text": "Bir",
+     "start": 620.2,
+     "end": 620.32
+    },
+    {
+     "text": "sonraki",
+     "start": 620.32,
+     "end": 620.7
+    },
+    {
+     "text": "videoda",
+     "start": 620.7,
+     "end": 621.02
+    },
+    {
+     "text": "g\u00f6r\u00fc\u015fmek",
+     "start": 621.02,
+     "end": 621.42
+    },
+    {
+     "text": "\u00fczere.",
+     "start": 621.42,
+     "end": 621.74
+    }
+   ]
+  }
+ ]
+}
