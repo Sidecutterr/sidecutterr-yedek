@@ -19,7 +19,7 @@ Ne zaman: LoL Shorts kurgusunda; render'dan önce (bekçi zorlar).
 - Ne karanlık ne bembeyaz: arka plan sahnenin splash'ı, tam ekran, hafif bulanık, yana kayar, üstte orta tonda açık perde; başlık/kapanışta splash'lar sırayla. Karanlık splash `brightness(1.35)`.
 - Yamadaki ilgili şampiyonların hepsi girer; eleme gerekecekse önce kullanıcıya sor.
 - Renk anlamı: düzenlenen = mor, güçlenen = yeşil, zayıflayan = kırmızı; başlık etiketi videonun listesinin renginde.
-- 6 hareket tekniği uzun + Shorts'ta gereken yerde (25 Kas, emsal değil): `YOUTUBE KANALLARI/Motha AI/Kanal/varliklar/promax_tiplemeler/SECKI.md`.
+- 6 hareket tekniği uzun + Shorts'ta gereken yerde (25 Kas, emsal değil) + animasyon skill'leri tablosu (29 Kas, Sidecutterr sütunu): `YOUTUBE KANALLARI/Motha AI/Kanal/varliklar/promax_tiplemeler/SECKI.md`.
 - Girişte ilk kareden "YAMA NOTLARI · 26.21" kartı (~1-2 sn), sonra şampiyonlar.
 - Koridor ikonları `Kanal/varliklar/koridor_ikonlari` (top, jungle, middle, bottom, utility): kart köşesinde, "orman" gibi yerlerde; emoji yok.
 - Her şampiyonun koridoru: probuilds.net, `Kanal/araclar/koridor_probuilds.py <id>`; ana + payı %25'ten fazla ikinci koridor. Tahminle ya da yama notu cümlesiyle yazma.
